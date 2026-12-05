@@ -1,0 +1,8 @@
+<resources>
+    <string name="preferred_language">اللغه المفضله</string>
+    <string name="next">التالي</string>
+    <string name="app_under_development">بسم الله الرحمن الرحيم وبه نستعين. هذا التطبيق لا يزال قيد التطوير، وما هو إلا شيء بسيط للفكرة الأساسية، والتي سيتم تقديمها مستقبلا على شكل تحديثات دورية إن شاء الله. إذا لاحظت مشاكل أو لديك أي أسئلة، اتصل بي على البريد الإلكتروني التالي osmo1051@gmai.com.</string>
+    <string name="create_account">إنشاء حساب ليس ضروريا. يمكنك الاستمرار بدونه، ولكن قد تلاحظ أن بعض الميزات التي تتطلب أن يكون لديك حساب مقيدة. لا تقلق، بياناتك آمنة.</string>
+    <string name="continue_without_account">الاستمرار بدون حساب</string>
+    <string name="signWithGoogle">سجل باستخدام حساب Google</string>
+</resources>

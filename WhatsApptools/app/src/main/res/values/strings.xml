@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">WhatsApp tools</string>
+    <string name="clean_junk_files">Clean junk files</string>
+    <string name="documents">Documents</string>
+    <string name="no_i_want_to_stay">No, I want to stay</string>
+    <string name="yes">Yes</string>
+    <string name="are_you_sure_you_want_exit_app">Are you sure you want exit.</string>
+</resources>

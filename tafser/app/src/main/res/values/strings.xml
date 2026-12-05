@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name" translatable="false">التفسير الميسر</string>
+    <string name="chose_any_app">أختر تطبيقاً للمتابعه</string>
+    <string name="notif_desc">خدمه التذكيرات تعمل نتمني لك وقتاً طيباً</string>
+</resources>

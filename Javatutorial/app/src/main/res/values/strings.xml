@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Learn Java</string>
+    <string name="chose_any_app">Choose any application</string>
+    <string name="rate_app">Rate app</string>
+    <string name="share_app">Share app</string>
+    <string name="language">Language</string>
+</resources>

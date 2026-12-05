@@ -1,0 +1,1697 @@
+{
+  "data": [
+    {
+      "id": 1,
+      "img": "img1",
+      "title": "Roda kayu tertua di dunia",
+      "shortDesc": "Roda kayu tertua di dunia telah wujud selama lebih daripada 5,000 tahun",
+      "desc": "Ia ditemui pada tahun 2002, kira-kira 12 batu di selatan Ljubljana, ibu kota Slovenia, dan kini ditempatkan di muzium bandar itu. ",
+      "date": "2002",
+      "url": "https://en.wikipedia.org/wiki/Ljubljana_Marshes_Wheel"
+    },
+    {
+      "id": 2,
+      "img": "img2",
+      "title": "Sudan mempunyai 255 piramid",
+      "shortDesc": "Sudan mempunyai lebih banyak piramid daripada mana-mana negara di dunia",
+      "desc": "Sudan bukan sahaja mempunyai lebih banyak piramid daripada Mesir, tetapi bilangannya tidak hampir. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Nubian_pyramids"
+    },
+    {
+      "id": 3,
+      "img": "img3",
+      "title": "Afrika di keempat-empat hemisfera",
+      "shortDesc": "Terdapat bahagian Afrika di keempat-empat hemisfera",
+      "desc": "Bagi orang yang pendidikannya banyak tertumpu pada dunia Barat, mungkin mengejutkan untuk mengetahui dengan tepat betapa besarnya benua Afrika. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Africa"
+    },
+    {
+      "id": 4,
+      "img": "img4",
+      "title": "Kornea tidak mengandungi saluran darah",
+      "shortDesc": "Kornea adalah salah satu daripada hanya dua bahagian tubuh manusia tanpa saluran darah",
+      "desc": "Kornea adalah bahagian mata yang jelas yang menutupi pupil dan bahagian mata yang lain. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Cornea"
+    },
+    {
+      "id": 5,
+      "img": "img5",
+      "title": "Filem animasi pertama di dunia",
+      "shortDesc": "Filem animasi pertama di dunia dibuat di Argentina",
+      "desc": "Walaupun anda mengetahui banyak perkara trivia Disney, anda mungkin menganggap bahawa penghormatan filem animasi pertama adalah milik filem Walt Disney 1937 Snow White and the Seven Dwarfs. ",
+      "date": "9/11/1917",
+      "url": "https://en.wikipedia.org/wiki/El_Ap%C3%B3stol"
+    },
+    {
+      "id": 6,
+      "img": "img6",
+      "title": "Kek coklat Jerman dicipta di Texas",
+      "shortDesc": "Bahagian \"Jerman\" kek coklat Jerman berasal dari seorang lelaki Amerika-bukan negara Eropah.",
+      "desc": "Bahagian \"Jerman\" kek coklat Jerman berasal dari seorang lelaki Amerika-bukan negara Eropah. ",
+      "date": "13 Jun 1957",
+      "url": ""
+    },
+    {
+      "id": 7,
+      "img": "img7",
+      "title": "Filipina",
+      "shortDesc": "Filipina terdiri daripada 7,641 pulau",
+      "desc": "Filipina ialah sebuah kepulauan, yang bermaksud ia terdiri daripada sekumpulan pulau-7,641 pulau, tepatnya. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Philippines"
+    },
+    {
+      "id": 8,
+      "img": "img8",
+      "title": "Keretapi Trans-Siberia yang terpanjang di dunia",
+      "shortDesc": "Perjalanan sehala di Keretapi Trans-Siberia melibatkan menyeberangi 3,901 jambatan",
+      "desc": "Bukan sahaja Kereta Api Trans-Siberia merupakan kereta api terpanjang di Rusia, tetapi ia juga yang terpanjang di dunia. ",
+      "date": "21 Jun 1904",
+      "url": "https://en.wikipedia.org/wiki/Trans-Siberian_Railway"
+    },
+    {
+      "id": 9,
+      "img": "img9",
+      "title": "Terdapat cukup emas di dalam Bumi untuk melapisi planet ini",
+      "shortDesc": "Cukup untuk melapisi seluruh permukaan Bumi dalam 1.5 kaki emas.",
+      "desc": "Ternyata, terdapat sedikit emas di-atau, sebenarnya, di-planet kita: 99 peratus daripada logam berharga boleh ditemui di teras Bumi, laporan Discover Magazine. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 10,
+      "img": "img10",
+      "title": "Manusia hanya boleh menggunakan sebahagian kecil daripada air Bumi",
+      "shortDesc": "manusia hanya boleh menggunakan 0.007 peratus air tersebut",
+      "desc": "Di sekolah, kami telah diajar bahawa kebanyakan (khususnya, 71 peratus) permukaan planet ini diliputi air. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Air"
+    },
+    {
+      "id": 11,
+      "img": "img11",
+      "title": "Sungai Mississippi",
+      "shortDesc": "Ia mengambil setitis air selama 90 hari untuk mengembara ke seluruh Sungai Mississippi",
+      "desc": "Menjangkau 2,340 batu, Sungai Mississippi ialah tadahan air ketiga terbesar di dunia. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Mississippi_River"
+    },
+    {
+      "id": 12,
+      "img": "img12",
+      "title": "Orang pernah makan arsenik",
+      "shortDesc": "Orang pernah makan arsenik untuk memperbaiki kulit mereka",
+      "desc": "Anda mungkin pernah mendengar tentang bagaimana banyak kosmetik kegemaran orang Victoria dipenuhi dengan arsenik, tetapi ia menjadi lebih teruk. ",
+      "date": "abad ke-19",
+      "url": "https://en.wikipedia.org/wiki/Arsenik"
+    },
+    {
+      "id": 13,
+      "img": "img13",
+      "title": "Jepun mempunyai satu mesin layan diri untuk setiap 40 orang",
+      "shortDesc": "Jepun dianggap mempunyai salah satu kepadatan mesin layan diri tertinggi di dunia",
+      "desc": "Jepun dianggap mempunyai salah satu kepadatan mesin layan diri tertinggi di dunia, dengan satu untuk setiap 40 orang di negara itu. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 14,
+      "img": "img14",
+      "title": "McDonald's",
+      "shortDesc": "McDonald's pernah membuat brokoli berperisa bubblegum",
+      "desc": "Fakta gila McDonald's ini akan membuatkan selera anda merangkak. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 15,
+      "img": "img15",
+      "title": "Oren pertama bukan oren",
+      "shortDesc": "Jeruk asli dari Asia Tenggara ialah kacukan jeruk limau-pomelo, dan ia sebenarnya berwarna hijau.",
+      "desc": "Jeruk asli dari Asia Tenggara ialah kacukan jeruk limau-pomelo, dan ia sebenarnya berwarna hijau. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 16,
+      "img": "img16",
+      "title": "Scotland",
+      "shortDesc": "Scotland mempunyai 421 perkataan untuk salji",
+      "desc": "Ya, 421! ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 17,
+      "img": "img17",
+      "title": "Ujian Samsung",
+      "shortDesc": "Samsung menguji ketahanan telefon dengan robot berbentuk punggung",
+      "desc": "Orang ramai menyimpan telefon mereka di dalam poket belakang mereka sepanjang masa, itulah sebabnya Samsung mencipta robot berbentuk seperti punggung untuk \"duduk\" pada telefon mereka untuk memastikan mereka dapat menerima tekanan. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 18,
+      "img": "img18",
+      "title": "Anggota bomba menggunakan agen pembasah untuk menjadikan air lebih basah",
+      "shortDesc": "Bahan kimia mengurangkan ketegangan permukaan air kosong supaya lebih mudah merebak dan lebih baik meresap ke dalam objek, itulah sebabnya ia dikenali sebagai \"air basah.\"",
+      "desc": "Bahan kimia mengurangkan ketegangan permukaan air kosong supaya lebih mudah merebak dan lebih baik meresap ke dalam objek, itulah sebabnya ia dikenali sebagai \"air basah.\"",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 19,
+      "img": "img19",
+      "title": "kucing",
+      "shortDesc": "Kucing mempunyai lebih sedikit jari kaki di kaki belakang mereka",
+      "desc": "Seperti kebanyakan mamalia berkaki empat, kucing mempunyai lima jari kaki di bahagian depan, tetapi kaki belakang mereka hanya mempunyai empat jari kaki. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 20,
+      "img": "img20",
+      "title": "Poket kecil dalam seluar jeans itu direka untuk menyimpan jam tangan poket",
+      "shortDesc": "Seluar jeans asal hanya mempunyai empat poket: poket kecil itu, ditambah dua lagi di hadapan dan hanya satu di belakang.",
+      "desc": "Seluar jeans asal hanya mempunyai empat poket: poket kecil itu, ditambah dua lagi di hadapan dan hanya satu di belakang.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 21,
+      "img": "img21",
+      "title": "Kebanyakan watak Disney memakai sarung tangan untuk memastikan animasi mudah",
+      "shortDesc": "Walt Disney mungkin menjadi orang pertama yang meletakkan sarung tangan pada wataknya, seperti yang dilihat dalam The Opry House 1929, yang dibintangi oleh Mickey Mouse.",
+      "desc": "Walt Disney mungkin menjadi orang pertama yang meletakkan sarung tangan pada wataknya, seperti yang dilihat dalam The Opry House 1929, yang dibintangi oleh Mickey Mouse. ",
+      "date": "1929",
+      "url": ""
+    },
+    {
+      "id": 22,
+      "img": "img22",
+      "title": "Bendera Amerika semasa direka oleh pelajar sekolah menengah",
+      "shortDesc": "Ia bermula sebagai projek sekolah untuk kelas sejarah tahun rendah Bob Heft pada tahun 1958, dan ia hanya memperoleh B-tolak.",
+      "desc": "Ia bermula sebagai projek sekolah untuk kelas sejarah tahun rendah Bob Heft pada tahun 1958, dan ia hanya memperoleh B-tolak. ",
+      "date": "1958",
+      "url": "https://en.wikipedia.org/wiki/Flag_of_the_United_States"
+    },
+    {
+      "id": 23,
+      "img": "img23",
+      "title": "Lembu tidak mempunyai gigi depan atas",
+      "shortDesc": "Mereka memang mempunyai geraham di bahagian atas, di belakang mulut mereka, tetapi di mana anda menjangkakan gigi kacip atas, lembu, biri-biri dan kambing mempunyai lapisan tisu tebal yang dipanggil pad gigi. ",
+      "desc": "Mereka memang mempunyai geraham di bahagian atas, di belakang mulut mereka, tetapi di mana anda menjangkakan gigi kacip atas, lembu, biri-biri dan kambing mempunyai lapisan tisu tebal yang dipanggil pad gigi. ",
+      "date": "",
+      "url": "https://petkeen.com/do-cows-have-top-teeth/"
+    },
+    {
+      "id": 24,
+      "img": "img24",
+      "title": "Terima kasih kepada percetakan 3D, NASA pada dasarnya boleh menghantar e-mel alat kepada angkasawan",
+      "shortDesc": "Mendapatkan peralatan baharu ke Stesen Angkasa lepas mengambil masa berbulan-bulan atau bertahun-tahun, tetapi teknologi baharu bermakna alatan itu sudah siap dalam beberapa jam.",
+      "desc": "Mendapatkan peralatan baharu ke Stesen Angkasa lepas mengambil masa berbulan-bulan atau bertahun-tahun, tetapi teknologi baharu bermakna alatan itu sudah siap dalam beberapa jam.",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/3D_printing"
+    },
+    {
+      "id": 25,
+      "img": "img25",
+      "title": "Hanya satu perempat daripada Gurun Sahara yang berpasir",
+      "shortDesc": "Kebanyakannya dilitupi kerikil, walaupun ia juga mengandungi gunung dan oasis.",
+      "desc": "Kebanyakannya dilitupi kerikil, walaupun ia juga mengandungi gunung dan oasis. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 26,
+      "img": "img26",
+      "title": "Pisang tumbuh terbalik",
+      "shortDesc": "Atau secara teknikal, kami mengupasnya secara terbalik. ",
+      "desc": "Atau secara teknikal, kami mengupasnya secara terbalik. ",
+      "date": "",
+      "url": "https://ms.wikipedia.org/wiki/Banana"
+    },
+    {
+      "id": 27,
+      "img": "img27",
+      "title": "Terdapat gunung berapi aktif di bulan semasa dinosaur masih hidup",
+      "shortDesc": "Kebanyakan gunung berapi mungkin berhenti meletus kira-kira satu bilion tahun yang lalu, tetapi penemuan NASA mencadangkan mungkin masih terdapat aliran lava aktif 100 juta tahun yang lalu, ketika dinosaur masih berkeliaran.",
+      "desc": "Kebanyakan gunung berapi mungkin berhenti meletus kira-kira satu bilion tahun yang lalu, tetapi penemuan NASA mencadangkan mungkin masih terdapat aliran lava aktif 100 juta tahun yang lalu, ketika dinosaur masih berkeliaran.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 28,
+      "img": "img28",
+      "title": "Hidung dan telinga manusia bertambah besar apabila kita meningkat usia",
+      "shortDesc": "Adalah perkara biasa untuk melihat dakwaan bahawa hidung dan telinga kita adalah satu-satunya bahagian badan kita yang terus membesar seiring dengan peningkatan usia, tetapi itu tidak betul. ",
+      "desc": "Adalah perkara biasa untuk melihat dakwaan bahawa hidung dan telinga kita adalah satu-satunya bahagian badan kita yang terus membesar seiring dengan peningkatan usia, tetapi itu tidak betul. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 29,
+      "img": "img29",
+      "title": "Mercedes mencipta kereta yang dikawal oleh kayu bedik",
+      "shortDesc": "Kayu bedik dalam kereta Mercedes F200 1966 mempamerkan kelajuan dan arah yang dikawal, menggantikan kedua-dua stereng dan pedal.",
+      "desc": "Kayu bedik dalam kereta Mercedes F200 1966 mempamerkan kelajuan dan arah yang dikawal, menggantikan kedua-dua stereng dan pedal. ",
+      "date": "1966",
+      "url": ""
+    },
+    {
+      "id": 30,
+      "img": "img30",
+      "title": "Kerajaan A.S. menyimpan setiap tweet awam dari 2006 hingga 2017",
+      "shortDesc": "Bermula pada tahun 2018, Perpustakaan Kongres memutuskan untuk hanya menyimpan tweet atas \"dasar yang sangat selektif\", termasuk pilihan raya dan mereka yang berurusan dengan sesuatu kepentingan negara, seperti dasar awam.",
+      "desc": "Bermula pada tahun 2018, Perpustakaan Kongres memutuskan untuk hanya menyimpan tweet atas \"dasar yang sangat selektif\", termasuk pilihan raya dan mereka yang berurusan dengan sesuatu kepentingan negara, seperti dasar awam.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 31,
+      "img": "img31",
+      "title": "CIA dan Starbucks",
+      "shortDesc": "Ibu pejabat CIA mempunyai Starbucks sendiri, tetapi barista tidak menulis nama pada cawan",
+      "desc": "Resitnya tertera \"Nombor 1 Kedai\" dan bukannya \"Starbucks\", dan pekerjanya memerlukan pengiring untuk meninggalkan jawatan kerja mereka.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 32,
+      "img": "img32",
+      "title": "Hanya ada satu ibu negeri A.S. tanpa McDonald's",
+      "shortDesc": "Montpelier, Vermont, tidak mempunyai Gerbang Emas itu. ",
+      "desc": "Montpelier, Vermont, tidak mempunyai Gerbang Emas itu. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 33,
+      "img": "img33",
+      "title": "Orang Eropah takut makan tomato apabila ia diperkenalkan",
+      "shortDesc": "Ulama berpendapat Hernán Cortés membawa benih pada tahun 1519 dengan tujuan buah-buahan digunakan sebagai hiasan di taman.",
+      "desc": "Ulama berpendapat Hernán Cortés membawa benih pada tahun 1519 dengan tujuan buah-buahan digunakan sebagai hiasan di taman. ",
+      "date": "1519",
+      "url": "https://ms.wikipedia.org/wiki/Tomato"
+    },
+    {
+      "id": 34,
+      "img": "img34",
+      "title": "Pencipta perkakas gelombang mikro hanya menerima $2 untuk penemuannya",
+      "shortDesc": "Percy Spencer bekerja sebagai penyelidik untuk Syarikat Perkakas Amerika (kini Raytheon) apabila dia menyedari bahawa set radar menggunakan gelombang elektromagnet mencairkan bar gula-gula di dalam poketnya.",
+      "desc": "Percy Spencer bekerja sebagai penyelidik untuk Syarikat Perkakas Amerika (kini Raytheon) apabila dia menyedari bahawa set radar menggunakan gelombang elektromagnet mencairkan bar gula-gula di dalam poketnya. ",
+      "date": "",
+      "url": "url"
+    },
+    {
+      "id": 35,
+      "img": "img35",
+      "title": "Menara Eiffel boleh tumbuh lebih daripada enam inci semasa musim panas",
+      "shortDesc": "Suhu yang tinggi menyebabkan seterika mengembang.",
+      "desc": "Suhu yang tinggi menyebabkan seterika mengembang.",
+      "date": "",
+      "url": "https://techiescientist.com/does-metal-expand-when-heated/"
+    },
+    {
+      "id": 36,
+      "img": "img36",
+      "title": "Kesilapan perubatan adalah punca utama kematian",
+      "shortDesc": "Menurut pasukan penyelidik Johns Hopkins, 250,000 kematian di Amerika Syarikat disebabkan oleh kesilapan perubatan setiap tahun.",
+      "desc": "Menurut pasukan penyelidik Johns Hopkins, 250,000 kematian di Amerika Syarikat disebabkan oleh kesilapan perubatan setiap tahun. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 37,
+      "img": "img37",
+      "title": "Sloth mempunyai lebih banyak tulang leher daripada zirafah",
+      "shortDesc": "Walaupun terdapat perbezaan panjang leher, terdapat lebih banyak tulang di leher sloth daripada zirafah.",
+      "desc": "Walaupun terdapat perbezaan panjang leher, terdapat lebih banyak tulang di leher sloth daripada zirafah. ",
+      "date": "",
+      "url": "https://www.cam.ac.uk/research/news/how-sloths-got-their-long-neck"
+    },
+    {
+      "id": 38,
+      "img": "img38",
+      "title": "Lebah boleh terbang lebih tinggi daripada Gunung Everest",
+      "shortDesc": "Lebah boleh terbang lebih tinggi daripada 29,525 kaki di atas paras laut, menurut National Geographic.",
+      "desc": "Lebah boleh terbang lebih tinggi daripada 29,525 kaki di atas paras laut, menurut National Geographic. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 39,
+      "img": "img39",
+      "title": "Orang Mesir purba menggunakan tikus mati untuk meredakan sakit gigi",
+      "shortDesc": "Di Mesir Purba, orang meletakkan tikus mati ke dalam mulut mereka jika mereka sakit gigi",
+      "desc": "Di Mesir Purba, orang meletakkan tikus mati ke dalam mulut mereka jika mereka mengalami sakit gigi, menurut buku Nathan Belofsky Strange Medicine: A Shocking History of Real Medical Practices Through the Ages. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 40,
+      "img": "img40",
+      "title": "Manusia telah melompat lebih jauh daripada kuda dalam Sukan Olimpik",
+      "shortDesc": "Rekod dunia Olimpik untuk lompat jauh manusia terpanjang adalah lebih besar daripada rekod dunia untuk lompat jauh kuda terpanjang.",
+      "desc": "Rekod dunia Olimpik untuk lompat jauh manusia terpanjang adalah lebih besar daripada rekod dunia untuk lompat jauh kuda terpanjang. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 41,
+      "img": "img41",
+      "title": "Jepun mengeluarkan Kit Kats yang diinspirasikan oleh sushi",
+      "shortDesc": "Kedai Coklat Kit Kat Tokyo membuat tiga jenis bar coklat yang diilhamkan oleh sushi tetapi sebenarnya tidak berasa seperti ikan mentah.",
+      "desc": "Untuk masa yang terhad pada tahun 2017, kedai Kit Kat Chocolatory Tokyo membuat tiga jenis bar coklat yang diinspirasikan daripada sushi tetapi sebenarnya tidak berasa seperti ikan mentah. ",
+      "date": "2017",
+      "url": ""
+    },
+    {
+      "id": 42,
+      "img": "img42",
+      "title": "Pembuat espreso telah dihantar ke angkasa pada tahun 2015",
+      "shortDesc": "Pencinta kopi akan menghargai fakta ruang yang menarik ini",
+      "desc": "Pencinta kopi akan menghargai fakta angkasa yang menarik ini: Samantha Cristoforetti ialah angkasawan pertama yang mendapat rumah yang hangat dan selesa dihantar kepadanya semasa berada di orbit. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 43,
+      "img": "img43",
+      "title": "Cerita Mainan 2",
+      "shortDesc": "Seorang pekerja di Pixar secara tidak sengaja memadamkan urutan Toy Story 2 semasa pengeluaran",
+      "desc": "Ed Catmull, pengasas bersama Pixar, menulis dalam bukunya, Creativity Inc., bahawa tahun sebelum filem itu keluar, seseorang memasukkan arahan '/bin/rm -r -f *' pada pemacu tempat fail disimpan, ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 44,
+      "img": "img44",
+      "title": "Steve Jobs, Steve Wozniak dan Ron Wayne memulakan Apple Inc. pada Hari April Fools",
+      "shortDesc": "Tiga inovator teknologi menandatangani dokumen untuk membentuk Syarikat Komputer Apple pada 1 April 1976.",
+      "desc": "Tiga inovator teknologi menandatangani dokumen untuk membentuk Syarikat Komputer Apple pada 1 April 1976. Tetapi syarikat itu tidak diperbadankan sepenuhnya sehingga 3 Januari 1977. Tiga puluh tahun kemudian, syarikat itu dinamakan semula sebagai Apple Inc. dan bukan jenaka. ",
+      "date": "1976",
+      "url": ""
+    },
+    {
+      "id": 45,
+      "img": "img45",
+      "title": "Pencipta basikal roda tiga secara peribadi menghantar dua kepada Ratu Victoria",
+      "shortDesc": "Ratu Victoria sedang dalam lawatan di Isle of Wight apabila kuda dan keretanya tidak dapat bersaing dengan seorang wanita yang menunggang basikal roda tiga.",
+      "desc": "Pada tahun 1881, Ratu Victoria sedang dalam lawatan di Isle of Wight apabila kuda dan keretanya tidak dapat bersaing dengan seorang wanita yang menunggang basikal roda tiga. ",
+      "date": "1881",
+      "url": ""
+    },
+    {
+      "id": 46,
+      "img": "img46",
+      "title": "Sinaps otak anda mengecut semasa anda tidur",
+      "shortDesc": "Penyelidik di Pusat Tidur dan Kesedaran Universiti Wisconsin-Madison mengkaji tikus untuk memerhatikan apa yang berlaku kepada otak mereka semasa mereka tidur.",
+      "desc": "Penyelidik di Pusat Tidur dan Kesedaran Universiti Wisconsin-Madison mengkaji tikus untuk memerhatikan apa yang berlaku kepada otak mereka semasa mereka tidur. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 47,
+      "img": "img47",
+      "title": "Seterika wafel memberi inspirasi kepada salah satu pasangan pertama Nike",
+      "shortDesc": "Dia mula-mula mencipta kasut Cortez tetapi mahukan kasut yang lebih ringan dan boleh dipakai pada pelbagai permukaan.",
+      "desc": "Bill Bowerman adalah jurulatih trek dan padang pada tahun 1950-an yang tidak menyukai cara kasut larian dibuat. ",
+      "date": "1950-an",
+      "url": ""
+    },
+    {
+      "id": 48,
+      "img": "img48",
+      "title": "Novel pertama di dunia berakhir pada pertengahan ayat",
+      "shortDesc": "The Tale of Genji, yang ditulis oleh Murasaki Shikibu pada abad ke-11, dianggap sebagai novel pertama di dunia.",
+      "desc": "The Tale of Genji, yang ditulis oleh Murasaki Shikibu pada abad ke-11, dianggap sebagai novel pertama di dunia. ",
+      "date": "abad ke-11",
+      "url": ""
+    },
+    {
+      "id": 49,
+      "img": "img49",
+      "title": "Juara Dunia Scrabble berbahasa Perancis itu tidak berbahasa Perancis",
+      "shortDesc": "Orang asli New Zealand, Nigel Richards menghafal keseluruhan kamus Scrabble Perancis, yang mempunyai 386,000 perkataan, dalam sembilan minggu untuk mendapat gelarannya.",
+      "desc": "Orang asli New Zealand, Nigel Richards menghafal keseluruhan kamus Scrabble Perancis, yang mempunyai 386,000 perkataan, dalam sembilan minggu untuk mendapat gelarannya. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 50,
+      "img": "img50",
+      "title": "Seorang wanita menghubungi polis apabila ais krimnya tidak mempunyai taburan yang mencukupi",
+      "shortDesc": "Polis West Midlands di England mengeluarkan rakaman seorang wanita yang menelefon 999 (versi U.K. 911) kerana terdapat \"bit di satu pihak dan tiada di sisi yang lain,\" katanya dalam rakaman itu.",
+      "desc": "Polis West Midlands di England mengeluarkan rakaman seorang wanita yang menelefon 999 (versi U.K. 911) kerana terdapat \"bit di satu pihak dan tiada di sisi yang lain,\" katanya dalam rakaman itu. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 51,
+      "img": "img51",
+      "title": "Beras Pakcik Ben telah dihantar ke udara kepada tentera Perang Dunia II",
+      "shortDesc": "Ahli kimia Jerman Erich Huzenlaub mencipta proses merebus beras untuk menyimpan lebih banyak nutrien dalam nasi dan mengurangkan masa memasak.",
+      "desc": "Ahli kimia Jerman Erich Huzenlaub mencipta proses merebus beras untuk menyimpan lebih banyak nutrien dalam nasi dan mengurangkan masa memasak. ",
+      "date": "1947",
+      "url": ""
+    },
+    {
+      "id": 52,
+      "img": "img52",
+      "title": "Penyu sungai Amerika Selatan bercakap dalam telur mereka",
+      "shortDesc": "Penyu tidak mempunyai pita suara, dan telinga mereka adalah dalaman, jadi saintis percaya bahawa penyu itu pekak dan tidak berkomunikasi melalui bunyi.",
+      "desc": "Penyu tidak mempunyai pita suara, dan telinga mereka adalah dalaman, jadi saintis percaya bahawa penyu itu pekak dan tidak berkomunikasi melalui bunyi. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 53,
+      "img": "img53",
+      "title": "Penisilin pertama kali dipanggil \"jus acuan\"",
+      "shortDesc": "Pada tahun 1928, ahli bakteriologi Alexander Fleming meninggalkan hidangan petri di makmalnya semasa dia sedang bercuti-hanya untuk kembali dan mendapati bahawa beberapa cecair di sekeliling acuan telah membunuh bakteria dalam hidangan itu.",
+      "desc": "Pada tahun 1928, ahli bakteriologi Alexander Fleming meninggalkan hidangan petri di makmalnya semasa dia sedang bercuti-hanya untuk kembali dan mendapati bahawa beberapa cecair di sekeliling acuan telah membunuh bakteria dalam hidangan itu. ",
+      "date": "1928",
+      "url": ""
+    },
+    {
+      "id": 54,
+      "img": "img54",
+      "title": "Kereta dorong pertama direka bentuk untuk ditarik oleh kambing (atau haiwan yang sama saiz)",
+      "shortDesc": "shortDesc",
+      "desc": "William Kent, seorang arkitek landskap, mencipta kereta dorong pertama untuk Duke of Devonshire ketiga pada tahun 1733. Tetapi ibu bapa kelas atas hampir tidak dijangka berusaha untuk mengangkut anak-anak mereka, jadi Kent mereka bentuk modelnya untuk ditarik oleh haiwan kecil, ",
+      "date": "1733",
+      "url": ""
+    },
+    {
+      "id": 55,
+      "img": "img55",
+      "title": "20 Mei 1873, adalah \"hari lahir\" seluar jeans biru",
+      "shortDesc": "Menurut syarikat Levi Strauss, ini adalah hari di mana Levi Strauss dan Jacob Davis, inovator di sebalik seluar jeans biru kukuh yang kita semua suka, mendapat paten mengenai proses menambah rivet logam pada seluar kerja denim lelaki.",
+      "desc": "Menurut syarikat Levi Strauss, ini adalah hari di mana Levi Strauss dan Jacob Davis, inovator di sebalik seluar jeans biru kukuh yang kita semua suka, mendapat paten mengenai proses menambah rivet logam pada seluar kerja denim lelaki. ",
+      "date": "1873",
+      "url": ""
+    },
+    {
+      "id": 56,
+      "img": "img56",
+      "title": "Ngauman singa MGM adalah tanda dagangan",
+      "shortDesc": "Pada permulaan mana-mana filem yang dibuat oleh studio Metro-Goldwyn-Mayer, singa ikonik mengaum ke arah penonton.",
+      "desc": "Pada permulaan mana-mana filem yang dibuat oleh studio Metro-Goldwyn-Mayer, singa ikonik mengaum ke arah penonton. ",
+      "date": "1980-an",
+      "url": ""
+    },
+    {
+      "id": 57,
+      "img": "img57",
+      "title": "Rambut Neil Armstrong dijual pada tahun 2004 dengan harga $3,000",
+      "shortDesc": "Pembeli bertuah, John Reznikoff, memegang Rekod Dunia Guinness untuk koleksi rambut terbesar daripada selebriti sejarah, lapor NBC.",
+      "desc": "Pembeli bertuah, John Reznikoff, memegang Rekod Dunia Guinness untuk koleksi rambut terbesar daripada selebriti sejarah, lapor NBC. ",
+      "date": "2004",
+      "url": ""
+    },
+    {
+      "id": 58,
+      "img": "img58",
+      "title": "Thomas Edison ialah sebab anda suka video kucing",
+      "shortDesc": "Selepas mencipta kinetograf pada tahun 1892, Edison dapat merakam dan menonton imej bergerak untuk kali pertama.",
+      "desc": "Selepas mencipta kinetograf pada tahun 1892, Edison dapat merakam dan menonton imej bergerak untuk kali pertama. ",
+      "date": "1892",
+      "url": ""
+    },
+    {
+      "id": 59,
+      "img": "img59",
+      "title": "Lebah boleh membuat madu berwarna",
+      "shortDesc": "Di Perancis, terdapat loji biogas yang menguruskan sisa dari kilang coklat Mars, tempat M",
+      "desc": "Di Perancis, terdapat loji biogas yang menguruskan sisa dari kilang coklat Mars, tempat M",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 60,
+      "img": "img60",
+      "title": "Pisang bersinar biru di bawah lampu hitam",
+      "shortDesc": "Untuk mata setiap hari dalam keadaan normal, pisang masak kelihatan kuning kerana pigmen organik yang dipanggil karotenoid. ",
+      "desc": "Untuk mata setiap hari dalam keadaan normal, pisang masak kelihatan kuning kerana pigmen organik yang dipanggil karotenoid. ",
+      "date": "",
+      "url": "https://www.nsf.gov/news/news_images.jsp?cntn_id=115564"
+    },
+    {
+      "id": 61,
+      "img": "img61",
+      "title": "Bola tenis Wimbledon disimpan pada 68 darjah Fahrenheit",
+      "shortDesc": "Suhu bola tenis mempengaruhi cara ia melantun.",
+      "desc": "Suhu bola tenis mempengaruhi cara ia melantun. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 62,
+      "img": "img62",
+      "title": "Seorang pemain bersenjata satu menjaringkan gol kemenangan dalam Piala Dunia pertama",
+      "shortDesc": "bermain dalam pasukan bola sepak Uruguay semasa Piala Dunia kali pertama pada tahun 1930.",
+      "desc": "Héctor Castro, yang secara tidak sengaja memotong lengan kanannya semasa menggunakan gergaji elektrik semasa remaja, bermain dalam pasukan bola sepak Uruguay semasa Piala Dunia pertama kali pada tahun 1930. Dalam perlawanan terakhir antara Uruguay dan Argentina, Castro menjaringkan gol kemenangan dalam ",
+      "date": "1930",
+      "url": ""
+    },
+    {
+      "id": 63,
+      "img": "img63",
+      "title": "Macaques di Jepun tahu cara menggunakan snek mesin layan diri.",
+      "shortDesc": "Itu tidak begitu mengagumkan. ",
+      "desc": "Itu tidak begitu mengagumkan. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 64,
+      "img": "img64",
+      "title": "Ikan lumba-lumba saling memberi nama tertentu.",
+      "shortDesc": "Namun, nama-nama ini tidak seperti nama manusia.",
+      "desc": "Namun, nama-nama ini tidak seperti nama manusia. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 65,
+      "img": "img65",
+      "title": "Puffins mengawan seumur hidup.",
+      "shortDesc": "Mereka juga membuat rumah yang sangat selesa untuk bayi mereka",
+      "desc": "Mereka juga membuat rumah yang sangat selesa untuk bayi mereka. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 66,
+      "img": "img66",
+      "title": "Quokka adalah haiwan paling gembira yang pernah ada.",
+      "shortDesc": "Mereka bukan sahaja sentiasa tersenyum, tetapi mereka juga salah satu haiwan yang paling mesra terhadap manusia.",
+      "desc": "Mereka bukan sahaja sentiasa tersenyum, tetapi mereka juga salah satu haiwan yang paling mesra terhadap manusia.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 67,
+      "img": "img67",
+      "title": "Matahari adalah lebih besar daripada yang anda boleh bayangkan",
+      "shortDesc": "Apabila anda melihat ke langit dan melihat matahari memancar ke arah anda, sukar untuk mengetahui betapa besarnya ia.",
+      "desc": "Apabila anda melihat ke langit dan melihat matahari memancar ke arah anda, sukar untuk mengetahui betapa besarnya ia.  ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 68,
+      "img": "img68",
+      "title": "Ais panas adalah satu perkara",
+      "shortDesc": "Kira-kira 33 tahun cahaya jauhnya adalah exoplanet yang dipanggil Gliese 436 b. ",
+      "desc": "Kira-kira 33 tahun cahaya jauhnya adalah exoplanet yang dipanggil Gliese 436 b. ",
+      "date": "",
+      "url": "https://ms.wikipedia.org/wiki/Gliese_436_b"
+    },
+    {
+      "id": 69,
+      "img": "img69",
+      "title": "Uranus adalah unik",
+      "shortDesc": "Sebagai satu-satunya planet yang berputar di sisinya, Uranus membuat para saintis bingung.",
+      "desc": "Sebagai satu-satunya planet yang berputar di sisinya, Uranus membuat para saintis bingung. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Uranus"
+    },
+    {
+      "id": 70,
+      "img": "img70",
+      "title": "Kurangkan berat badan dengan melompat planet",
+      "shortDesc": "Jika anda, katakan, 140 paun, adakah anda tahu anda akan menjadi kira-kira 53 paun di Mercury?",
+      "desc": "Jika anda, katakan, 140 paun, adakah anda tahu anda akan menjadi kira-kira 53 paun di Mercury?  ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 71,
+      "img": "img71",
+      "title": "Bergeraklah, bulan batu",
+      "shortDesc": "Anda tidak perlu pergi jauh ke Marikh untuk mendapatkan cenderahati dari angkasa.",
+      "desc": "Anda tidak perlu pergi jauh ke Marikh untuk mendapatkan cenderahati dari angkasa. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 72,
+      "img": "img72",
+      "title": "Pluto yang malang",
+      "shortDesc": "Pluto secara tidak sengaja ditendang dari pasukan planet bersaiz penuh yang kami anggap sebahagian daripada sistem suria kita.",
+      "desc": "Pluto secara tidak sengaja ditendang dari pasukan planet bersaiz penuh yang kami anggap sebahagian daripada sistem suria kita. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Pluto"
+    },
+    {
+      "id": 73,
+      "img": "img73",
+      "title": "Perjalanan yang jauh",
+      "shortDesc": "Kali terakhir sistem suria kita berada dalam kedudukan semasa di sekitar Bima Sakti, dinosaur terawal mula-mula menjelajah Bumi.",
+      "desc": "Kali terakhir sistem suria kita berada dalam kedudukan semasa di sekitar Bima Sakti, dinosaur terawal mula-mula menjelajah Bumi. ",
+      "date": "2018",
+      "url": "url"
+    },
+    {
+      "id": 74,
+      "img": "img74",
+      "title": "Bumi semakin perlahan",
+      "shortDesc": "Pada zaman dinosaur, sehari hanya 23 jam.",
+      "desc": "Pada zaman dinosaur, sehari hanya 23 jam. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 75,
+      "img": "img75",
+      "title": "Ilusi optikal",
+      "shortDesc": "Matahari dan bulan mungkin kelihatan agak serupa dalam saiz apabila anda melihat ke langit, tetapi jangan biarkan mata anda menipu anda.",
+      "desc": "Matahari dan bulan mungkin kelihatan agak serupa dalam saiz apabila anda melihat ke langit, tetapi jangan biarkan mata anda menipu anda. ",
+      "date": "2018",
+      "url": "url"
+    },
+    {
+      "id": 76,
+      "img": "img76",
+      "title": "Penampakan bulan siang hari",
+      "shortDesc": "Bergantung pada kedudukan bulan di atas ufuk dan bagaimana ia bertepatan dengan kedudukan matahari, anda sepatutnya dapat melihat bulan pada waktu siang.",
+      "desc": "Bergantung pada kedudukan bulan di atas ufuk dan bagaimana ia bertepatan dengan kedudukan matahari, anda sepatutnya dapat melihat bulan pada waktu siang. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 77,
+      "img": "img77",
+      "title": "Peta sistem suria adalah salah",
+      "shortDesc": "Jika peta sistem suria dicipta mengikut skala, ia akan menjadi terlalu besar untuk digantung.",
+      "desc": "Jika peta sistem suria dicipta mengikut skala, ia akan menjadi terlalu besar untuk digantung. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 78,
+      "img": "img78",
+      "title": "Selamat tinggal, Polaris",
+      "shortDesc": "Polaris, Bintang Utara kami, tidak akan meninggalkan kami dalam masa terdekat—sekurang-kurangnya untuk 12,000 tahun lagi.",
+      "desc": "Polaris, Bintang Utara kami, tidak akan meninggalkan kami dalam masa terdekat—sekurang-kurangnya untuk 12,000 tahun lagi. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 79,
+      "img": "img79",
+      "title": "Marikh agak berkarat",
+      "shortDesc": "Walaupun tidak ada air di Marikh, ia berwarna merah berkarat di permukaannya dan begitu juga langitnya.",
+      "desc": "Walaupun tidak ada air di Marikh, ia berwarna merah berkarat di permukaannya dan begitu juga langitnya. ",
+      "date": "",
+      "url": "https://ms.wikipedia.org/wiki/Marikh"
+    },
+    {
+      "id": 80,
+      "img": "img80",
+      "title": "Walaupun air mata anda tidak akan jatuh",
+      "shortDesc": "Sama ada air mata atau air lama biasa, suasana tanpa berat di angkasa menyebabkan cecair melekat pada permukaan dan bukannya jatuh.",
+      "desc": "Sama ada air mata atau air lama biasa, suasana tanpa berat di angkasa menyebabkan cecair melekat pada permukaan dan bukannya jatuh. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 81,
+      "img": "img81",
+      "title": "Venus berjalan panas dan sejuk",
+      "shortDesc": "Planet dengan reputasi atmosfera lima kali lebih panas daripada air mendidih, Zuhrah juga mempunyai tempat yang sejuk.",
+      "desc": "Planet dengan reputasi atmosfera lima kali lebih panas daripada air mendidih, Zuhrah juga mempunyai tempat yang sejuk. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 82,
+      "img": "img82",
+      "title": "Air bulan mungkin satu hari nanti",
+      "shortDesc": "Satu kajian telah mendapati bahawa bulan mungkin suatu hari nanti menjadi sumber ruang untuk air, kerana ia mengandungi lebih banyak H2O daripada yang difikirkan sebelum ini.",
+      "desc": "Satu kajian telah mendapati bahawa bulan mungkin suatu hari nanti menjadi sumber ruang untuk air, kerana ia mengandungi lebih banyak H2O daripada yang difikirkan sebelum ini. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 83,
+      "img": "img83",
+      "title": "Perut manusia boleh melarutkan pisau cukur",
+      "shortDesc": "Jika anda pernah menelan pisau cukur, jangan panik. ",
+      "desc": "Jika anda pernah menelan pisau cukur, jangan panik. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 84,
+      "img": "img84",
+      "title": "Laser boleh terperangkap dalam air",
+      "shortDesc": "Perkara hebat yang dipanggil \"total pantulan dalaman\" berlaku apabila anda menghalakan pancaran laser pada pancutan air yang mengalir.",
+      "desc": "Perkara hebat yang dipanggil \"total pantulan dalaman\" berlaku apabila anda menghalakan pancaran laser pada pancutan air yang mengalir. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 85,
+      "img": "img85",
+      "title": "Oksigen bumi dihasilkan oleh lautan",
+      "shortDesc": "Pernahkah anda berhenti untuk berfikir dari mana datangnya oksigen?",
+      "desc": "Pernahkah anda berhenti untuk berfikir dari mana datangnya oksigen? ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 86,
+      "img": "img86",
+      "title": "Haiwan menggunakan medan magnet Bumi untuk orientasi",
+      "shortDesc": "Haiwan darat yang hilang mungkin tidak dapat mencari jalan pulang, tetapi haiwan laut mungkin.",
+      "desc": "Haiwan darat yang hilang mungkin tidak dapat mencari jalan pulang, tetapi haiwan laut mungkin. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 87,
+      "img": "img87",
+      "title": "Awan boleh mempunyai berat sekitar satu juta paun",
+      "shortDesc": "Purata awan kumulus boleh menimbang sehingga satu juta paun, menurut USGS.",
+      "desc": "Impian zaman kanak-kanak anda terapung di atas awan tanpa berat mungkin tidak dapat menahan fakta sains ini: Purata awan kumulus boleh menimbang sehingga satu juta paun, menurut USGS. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 88,
+      "img": "img88",
+      "title": "Tanah penuh dengan kehidupan",
+      "shortDesc": "Dalam hanya satu sudu teh tanah, terdapat lebih banyak mikroorganisma daripada manusia di planet ini.",
+      "desc": "Dalam hanya satu sudu teh tanah, terdapat lebih banyak mikroorganisma daripada manusia di planet ini. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 89,
+      "img": "img89",
+      "title": "Tikus ketawa apabila mereka digelitik",
+      "shortDesc": "Makhluk ini lebih dinamik daripada yang kita fikirkan. ",
+      "desc": "Makhluk ini lebih dinamik daripada yang kita fikirkan. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 90,
+      "img": "img90",
+      "title": "Pisang adalah radioaktif",
+      "shortDesc": " Pisang mengandungi kalium, dan sejak kalium mereput, itu menjadikan buah kuning sedikit radioaktif.",
+      "desc": "Pisang mengandungi kalium, dan sejak kalium mereput, itu menjadikan buah kuning sedikit radioaktif. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 91,
+      "img": "img91",
+      "title": "Air panas membeku lebih cepat daripada air sejuk",
+      "shortDesc": "Ini mungkin kelihatan berlawanan dengan intuisi, tetapi ia dipanggil kesan Mpemba.",
+      "desc": "Ini mungkin kelihatan berlawanan dengan intuisi, tetapi ia dipanggil kesan Mpemba. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 92,
+      "img": "img92",
+      "title": "Terdapat lebih banyak pokok di Bumi daripada bintang di galaksi kita",
+      "shortDesc": "Pakar NASA percaya terdapat antara 100 bilion hingga 400 bilion bintang di Bima Sakti.",
+      "desc": "Pakar NASA percaya terdapat antara 100 bilion hingga 400 bilion bintang di Bima Sakti. ",
+      "date": "2015",
+      "url": ""
+    },
+    {
+      "id": 93,
+      "img": "img93",
+      "title": "Manusia mempunyai gen daripada spesies lain",
+      "shortDesc": "Kita suka menganggap manusia lebih hebat daripada makhluk hidup yang lain",
+      "desc": "Kami suka menganggap manusia sebagai lebih hebat daripada makhluk hidup lain, tetapi realitinya, genom kami terdiri daripada sebanyak 145 gen yang telah melompat daripada bakteria, kulat, organisma bersel tunggal lain, dan virus, menurut satu kajian yang diterbitkan. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 94,
+      "img": "img94",
+      "title": "Ia boleh menghujani berlian di planet lain",
+      "shortDesc": "Atmosfera di Neptune, Uranus, dan Zuhal mempunyai tekanan yang melampau sehingga mereka boleh mengkristalkan atom karbon dan mengubahnya menjadi berlian",
+      "desc": "Atmosfera di Neptunus, Uranus, dan Zuhal mempunyai tekanan yang melampau sehingga mereka boleh mengkristalkan atom karbon dan mengubahnya menjadi berlian, laporan American Scientist. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 95,
+      "img": "img95",
+      "title": "Terdapat kira-kira 2.5 bilion T. rex di Bumi, tetapi tidak semuanya pada masa yang sama",
+      "shortDesc": "Manusia telah mengagumi saiz T. rexes sejak pertama kali menyusun rangka penuh.",
+      "desc": "Manusia telah mengagumi saiz T. rexes sejak pertama kali menyusun rangka penuh.  ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 96,
+      "img": "img96",
+      "title": "Kira-kira separuh daripada badan anda adalah bakteria",
+      "shortDesc": "tubuh manusia terdiri daripada 39 trilion bakteria",
+      "desc": "Pakar menganggarkan bahawa tubuh manusia terdiri daripada 39 trilion bakteria dan 30 trilion sel manusia—kira-kira nisbah 1:1.3. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 97,
+      "img": "img97",
+      "title": "Lelaki lebih cenderung buta warna berbanding wanita",
+      "shortDesc": "Gen yang bertanggungjawab untuk jenis buta warna yang paling biasa terdapat pada kromosom X, jelas Institut Mata Negara.",
+      "desc": "Gen yang bertanggungjawab untuk jenis buta warna yang paling biasa terdapat pada kromosom X, jelas Institut Mata Negara. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 98,
+      "img": "img98",
+      "title": "Kelawar tidak jatuh sakit daripada kebanyakan virus",
+      "shortDesc": "Dan ya, itu termasuk coronavirus.",
+      "desc": "Dan ya, itu termasuk coronavirus. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 99,
+      "img": "img99",
+      "title": "Manusia mampu menghasilkan racun",
+      "shortDesc": "Percaya atau tidak, sementara manusia pada masa ini tidak menghasilkan racun, secara teknikal, kita boleh",
+      "desc": "Percaya atau tidak, sementara manusia pada masa ini tidak menghasilkan racun, secara teknikal, kita boleh. ",
+      "date": "",
+      "url": ""
+    }
+  ],
+  "questions": [
+    {
+      "question": "Berapa minit dalam seminggu penuh?",
+      "option1": "90000",
+      "option2": "10000",
+      "option3": "10080",
+      "option4": "90080",
+      "trueAnswer": "10080"
+    },
+    {
+      "question": "Berapakah bilangan unsur dalam jadual berkala?",
+      "option1": "100",
+      "option2": "118",
+      "option3": "99",
+      "option4": "120",
+      "trueAnswer": "118"
+    },
+    {
+      "question": "Studio permainan apa yang membuat siri Red Dead Redemption?",
+      "option1": "Sony PlayStation",
+      "option2": "Anjing nakal",
+      "option3": "Studio RD",
+      "option4": "Permainan Rockstar",
+      "trueAnswer": "Permainan Rockstar"
+    },
+    {
+      "question": "Berapakah jumlah ayat Al-Kursi?",
+      "option1": "42",
+      "option2": "56",
+      "option3": "50",
+      "option4": "52",
+      "trueAnswer": "50"
+    },
+    {
+      "question": "Siapakah sahabat yang membela Rasulullah s.a.w. dalam Perang Uhud sehingga tangan kanannya lumpuh?",
+      "option1": "Thalhah bin Obaid",
+      "option2": "Saad bin Moaz",
+      "option3": "Abdullah bin Masood",
+      "option4": "Bilal bin Rabah",
+      "trueAnswer": "Thalhah bin Obaid"
+    },
+    {
+      "question": "Siapakah yang mendapati bahawa bumi beredar mengelilingi matahari?",
+      "option1": "Isaac Newton",
+      "option2": "Nicolaus Copernicus",
+      "option3": "Socrates",
+      "option4": "Tanpa Nama",
+      "trueAnswer": "Nicolaus Copernicus"
+    },
+    {
+      "question": "Planet manakah yang mempunyai paling banyak bulan?",
+      "option1": "Pluto",
+      "option2": "Zuhal",
+      "option3": "Bumi",
+      "option4": "Marikh",
+      "trueAnswer": "Zuhal"
+    },
+    {
+      "question": "Berapa banyak surah dalam Al-Quran?",
+      "option1": "112",
+      "option2": "116",
+      "option3": "100",
+      "option4": "114",
+      "trueAnswer": "114"
+    },
+    {
+      "question": "Berapa banyak ayat Al-Quran?",
+      "option1": "6246",
+      "option2": "6236",
+      "option3": "6226",
+      "option4": "6216",
+      "trueAnswer": "6236"
+    },
+    {
+      "question": "Negara manakah yang paling banyak memenangi Piala Dunia?",
+      "option1": "Argentina",
+      "option2": "Jerman",
+      "option3": "Brazil",
+      "option4": "England",
+      "trueAnswer": "Brazil"
+    },
+    {
+      "question": "Berapa banyak tulang yang kita ada dalam telinga?",
+      "option1": "9",
+      "option2": "6",
+      "option3": "3",
+      "option4": "1",
+      "trueAnswer": "3"
+    },
+    {
+      "question": "Apakah rancangan Netflix yang mempunyai tontonan penstriman paling banyak pada tahun 2021?",
+      "option1": "Permainan takhta",
+      "option2": "Peaky Blinders",
+      "option3": "Permainan Sotong",
+      "option4": "La Casa De Papel",
+      "trueAnswer": "Permainan Sotong"
+    },
+    {
+      "question": "Apakah ayat yang menggabungkan semua huruf dalam bahasa Arab?",
+      "option1": "Ayat terakhir dalam Surah Al-Fath",
+      "option2": "al-Kursi vrse",
+      "option3": "Ayat terakhir Surah Al-Baqarah",
+      "option4": "Ayat pertama Surah Al-Kahfi",
+      "trueAnswer": "Ayat terakhir dalam Surah Al-Fath"
+    },
+    {
+      "question": "Apakah surah yang tidak diawali dengan basmalah?",
+      "option1": "Surah Al-Jumu'ah",
+      "option2": "Al-Fatihah",
+      "option3": "Surah Tawbah",
+      "option4": "Tiada jawapan",
+      "trueAnswer": "Surah Tawbah"
+    },
+    {
+      "question": "Apakah burung terpantas di dunia?",
+      "option1": "The Peregrine Falcon",
+      "option2": "Corvus",
+      "option3": "Burung belatuk",
+      "option4": "burung kakak tua",
+      "trueAnswer": "The Peregrine Falcon"
+    },
+    {
+      "question": "Apakah mata wang pertama dalam sejarah negara Islam?",
+      "option1": "Dinar",
+      "option2": "Riyal",
+      "option3": "Dirham",
+      "option4": "pon",
+      "trueAnswer": "Dinar"
+    },
+    {
+      "question": "Siapakah nama hamba yang soleh yang didampingi oleh Nabi Allah, Musa a.s?",
+      "option1": "Al-Khidr",
+      "option2": "Zulkarnain",
+      "option3": "Ibrahim, salam sejahtera ke atasnya",
+      "option4": "Zakariya, selamat sejahtera",
+      "trueAnswer": "Al-Khidr"
+    },
+    {
+      "question": "Di antara makhluk laut, saintis mengklasifikasikan salah satu daripadanya sebagai yang paling bijak, jadi apakah namanya?",
+      "option1": "ikan lumba-lumba",
+      "option2": "burung kakak tua",
+      "option3": "Penguin",
+      "option4": "anjing",
+      "trueAnswer": "ikan lumba-lumba"
+    },
+    {
+      "question": "Laut apakah yang memisahkan Eropah dari Afrika?",
+      "option1": "Laut Mediterranean",
+      "option2": "Laut Merah",
+      "option3": "Laut Arab",
+      "option4": "Laut Hitam",
+      "trueAnswer": "Laut Mediterranean"
+    },
+    {
+      "question": "Apakah warna lidah zirafah?",
+      "option1": "merah",
+      "option2": "hijau",
+      "option3": "Biru",
+      "option4": "Hitam",
+      "trueAnswer": "Biru"
+    },
+    {
+      "question": "Apakah warna dalam 75% bendera negara?",
+      "option1": "merah",
+      "option2": "hijau",
+      "option3": "Biru",
+      "option4": "Hitam",
+      "trueAnswer": "hijau"
+    },
+    {
+      "question": "Pada tahun apakah bencana Chernobyl berlaku?",
+      "option1": "1988",
+      "option2": "1986",
+      "option3": "1886",
+      "option4": "1990",
+      "trueAnswer": "1986"
+    },
+    {
+      "question": "Apakah unit ukuran bagi medan magnet?",
+      "option1": "Tesla",
+      "option2": "Volt",
+      "option3": "Ampere",
+      "option4": "Kedua",
+      "trueAnswer": "Tesla"
+    },
+    {
+      "question": "Apabila bunyi bergerak dari udara ke air, apakah yang kekal malar?",
+      "option1": "Kelajuan",
+      "option2": "Keragu-raguan",
+      "option3": "Keadaan tenaga",
+      "option4": "tiada apa",
+      "trueAnswer": "Keragu-raguan"
+    },
+    {
+      "question": "Jika anda mempunyai bola logam berongga dalam bentuk bulat, apabila bola itu dipanaskan berapakah isipadu rongga itu?",
+      "option1": "lebih besar daripada saiz asal",
+      "option2": "kurang daripada saiz asal",
+      "option3": "sama dengan saiz asal",
+      "option4": "Gandakan saiz asal",
+      "trueAnswer": "lebih besar daripada saiz asal"
+    },
+    {
+      "question": "Apakah sebab wujudnya titisan hujan sfera?",
+      "option1": "Keadaan tenaga",
+      "option2": "Ketegangan permukaan",
+      "option3": "Graviti",
+      "option4": "Lajunya hujan",
+      "trueAnswer": "Ketegangan permukaan"
+    },
+    {
+      "question": "Apakah unit yang digunakan untuk mengukur tekanan?",
+      "option1": "Pascal",
+      "option2": "Tesla",
+      "option3": "KG",
+      "option4": "Newton",
+      "trueAnswer": "Pascal"
+    },
+    {
+      "question": "Setiap berapa tahun Sukan Olimpik diadakan?",
+      "option1": "4 tahun",
+      "option2": "3 tahun",
+      "option3": "2 tahun",
+      "option4": "1 tahun",
+      "trueAnswer": "4 tahun"
+    },
+    {
+      "question": "Berapakah bilangan pemain yang dimiliki oleh pasukan besbol?",
+      "option1": "3 pemain",
+      "option2": "6 pemain",
+      "option3": "9 pemain",
+      "option4": "12 pemain",
+      "trueAnswer": "9 pemain"
+    },
+    {
+      "question": "Apakah hasil pembahagian 121 dengan 11?",
+      "option1": "9",
+      "option2": "11",
+      "option3": "12",
+      "option4": "10",
+      "trueAnswer": "11"
+    },
+    {
+      "question": "Hasil darab 8 x 60",
+      "option1": "480",
+      "option2": "490",
+      "option3": "580",
+      "option4": "590",
+      "trueAnswer": "480"
+    },
+    {
+      "question": "Apakah nombor perdana seterusnya selepas 7?",
+      "option1": "11",
+      "option2": "18",
+      "option3": "16",
+      "option4": "21",
+      "trueAnswer": "11"
+    },
+    {
+      "question": "131 x 0 x 300 x 4",
+      "option1": "1100",
+      "option2": "0",
+      "option3": "4080",
+      "option4": "2020",
+      "trueAnswer": "0"
+    },
+    {
+      "question": "23 + 3 ÷ 3",
+      "option1": "22",
+      "option2": "23",
+      "option3": "24",
+      "option4": "25",
+      "trueAnswer": "24"
+    },
+    {
+      "question": "Berapa bulan ada 30 hari?",
+      "option1": "7",
+      "option2": "5",
+      "option3": "4",
+      "option4": "1",
+      "trueAnswer": "4"
+    },
+    {
+      "question": "Keputusan Nombor berikut: 5.23 8.79",
+      "option1": "14.35",
+      "option2": "14.05",
+      "option3": "14.02",
+      "option4": "14.52",
+      "trueAnswer": "14.02"
+    },
+    {
+      "question": "Berapakah sifar dibahagikan dengan sebarang nombor?",
+      "option1": "Jumlah",
+      "option2": "0",
+      "option3": "1",
+      "option4": "Pembahagian tidak boleh dilakukan",
+      "trueAnswer": "0"
+    },
+    {
+      "question": "Apakah ibu negara Lubnan?",
+      "option1": "Kaherah",
+      "option2": "Tokyo",
+      "option3": "Beirut",
+      "option4": "Berlin",
+      "trueAnswer": "Beirut"
+    },
+    {
+      "question": "Apakah ibu negara Jepun?",
+      "option1": "Beirut",
+      "option2": "Kaherah",
+      "option3": "Berlin",
+      "option4": "Tokyo",
+      "trueAnswer": "Tokyo"
+    },
+    {
+      "question": "Apakah Ibu Kota Mesir?",
+      "option1": "Kaherah",
+      "option2": "Tokyo",
+      "option3": "Abu Dhabi",
+      "option4": "Riyadh",
+      "trueAnswer": "Kaherah"
+    },
+    {
+      "question": "Apakah ibu negara Jerman?",
+      "option1": "Berlin",
+      "option2": "Tokyo",
+      "option3": "Kaherah",
+      "option4": "Beirut",
+      "trueAnswer": "Berlin"
+    },
+    {
+      "question": "Apakah ibu negara Arab Saudi?",
+      "option1": "Berlin",
+      "option2": "Riyadh",
+      "option3": "Muscat",
+      "option4": "Beirut",
+      "trueAnswer": "Riyadh"
+    },
+    {
+      "question": "Apakah ibu negara UAE?",
+      "option1": "Abu Dhabi",
+      "option2": "Beirut",
+      "option3": "Muscat",
+      "option4": "Berlin",
+      "trueAnswer": "Abu Dhabi"
+    },
+    {
+      "question": "Apakah ibu kota Oman?",
+      "option1": "Beirut",
+      "option2": "Riyadh",
+      "option3": "Muscat",
+      "option4": "Kaherah",
+      "trueAnswer": "Muscat"
+    },
+    {
+      "question": "Apakah negara Teluk Arab yang terbesar dari segi keluasan?",
+      "option1": "Arab Saudi",
+      "option2": "UAE",
+      "option3": "Iraq",
+      "option4": "Bahrain",
+      "trueAnswer": "Arab Saudi"
+    },
+    {
+      "question": "Apakah negara Teluk Arab terkecil dari segi keluasan?",
+      "option1": "Arab Saudi",
+      "option2": "UAE",
+      "option3": "Iraq",
+      "option4": "Bahrain",
+      "trueAnswer": "Bahrain"
+    },
+    {
+      "question": "Apakah cara pengangkutan terpantas yang ada pada masa ini?",
+      "option1": "Kapal terbang",
+      "option2": "Kereta api",
+      "option3": "Kereta itu",
+      "option4": "motosikal itu",
+      "trueAnswer": "Kapal terbang"
+    },
+    {
+      "question": "Apakah nama negara Islam yang mengambil Istanbul sebagai ibu kotanya?",
+      "option1": "negeri Ayyubiyah",
+      "option2": "Empayar Uthmaniyyah",
+      "option3": "negeri Umayyah",
+      "option4": "negeri Fatimiyah",
+      "trueAnswer": "Empayar Uthmaniyyah"
+    },
+    {
+      "question": "Pelangi terdiri daripada berapa warna?",
+      "option1": "3",
+      "option2": "5",
+      "option3": "7",
+      "option4": "9",
+      "trueAnswer": "7"
+    },
+    {
+      "question": "Apakah ibu negara Ethiopia?",
+      "option1": "Addis Ababa",
+      "option2": "Kaherah",
+      "option3": "Buenos Aires",
+      "option4": "Canberra",
+      "trueAnswer": "Addis Ababa"
+    },
+    {
+      "question": "Berapa banyak huruf yang terdapat dalam bahasa Inggeris?",
+      "option1": "21",
+      "option2": "28",
+      "option3": "32",
+      "option4": "26",
+      "trueAnswer": "26"
+    },
+    {
+      "question": "Apakah dataran tinggi terbesar di dunia?",
+      "option1": "dataran tinggi Tibet",
+      "option2": "Dataran tinggi Adrar",
+      "option3": "Dataran tinggi Hijaz",
+      "option4": "Dataran Tinggi Hadramout",
+      "trueAnswer": "dataran tinggi Tibet"
+    },
+    {
+      "question": "Apakah bahan yang dihasilkan dengan mencampurkan kuprum dan timah bersama?",
+      "option1": "Kobalt",
+      "option2": "Perak",
+      "option3": "Gangsa",
+      "option4": "timah",
+      "trueAnswer": "Gangsa"
+    },
+    {
+      "question": "Apakah punca utama malaria?",
+      "option1": "kucing",
+      "option2": "Nyamuk betina",
+      "option3": "anjing",
+      "option4": "Gajah",
+      "trueAnswer": "Nyamuk betina"
+    },
+    {
+      "question": "berapa banyak negara arab yang ada?",
+      "option1": "20",
+      "option2": "22",
+      "option3": "24",
+      "option4": "26",
+      "trueAnswer": "22"
+    },
+    {
+      "question": "Peperangan yang berlangsung selama 40 tahun pada zaman jahiliah antara suku Taghlib dan Bakr, apakah namanya?",
+      "option1": "perang Arab",
+      "option2": "Perang Bassous",
+      "option3": "perang Teluk",
+      "option4": "Perang Suku",
+      "trueAnswer": "Perang Bassous"
+    },
+    {
+      "question": "Haiwan apakah yang kelihatan hidup dalam bongkah salji selama 33 hari?",
+      "option1": "kala jengking",
+      "option2": "Nyamuk betina",
+      "option3": "anjing",
+      "option4": "Gajah",
+      "trueAnswer": "kala jengking"
+    },
+    {
+      "question": "Siapa yang menemui jadual pendaraban?",
+      "option1": "Socrates",
+      "option2": "Pythagoras",
+      "option3": "Alkhawarizmi",
+      "option4": "Newton",
+      "trueAnswer": "Pythagoras"
+    },
+    {
+      "question": "Salah seorang yang pertama mengucapkan salam kepada junjungan kita Muhammad di kalangan para sahabat.",
+      "option1": "Umar bin al-khattab",
+      "option2": "Ali bin Abi Talib",
+      "option3": "Abu Dhar Al-Ghafari",
+      "option4": "Orang lain",
+      "trueAnswer": "Abu Dhar Al-Ghafari"
+    },
+    {
+      "question": "Kadar di mana lebah mengepakkan sayapnya sesaat.",
+      "option1": "600",
+      "option2": "360",
+      "option3": "540",
+      "option4": "120",
+      "trueAnswer": "360"
+    },
+    {
+      "question": "Buku yang terkenal untuk dunia Arab, Abu Bakar al-Razi, jadi apakah itu?",
+      "option1": "Ubat dan penyakit",
+      "option2": "imej hati",
+      "option3": "Perubatan rohani",
+      "option4": "ubat herba",
+      "trueAnswer": "Perubatan rohani"
+    },
+    {
+      "question": "Berapa bulankah kandungan gajah betina?",
+      "option1": "9 bulan",
+      "option2": "11 bulan",
+      "option3": "22 bulan",
+      "option4": "32 bulan",
+      "trueAnswer": "22 bulan"
+    },
+    {
+      "question": "Mengapakah tumbuhan kelihatan kebanyakannya hijau?",
+      "option1": "Kerana ia tidak mengandungi klorofil",
+      "option2": "Kerana ia mengandungi klorofil",
+      "option3": "Kerana ia mengandungi kanji",
+      "option4": "Kerana ia tidak mengandungi kanji",
+      "trueAnswer": "Kerana ia mengandungi klorofil"
+    },
+    {
+      "question": "Adakah anda tahu berapa liter darah dalam seseorang?",
+      "option1": "3",
+      "option2": "6",
+      "option3": "9",
+      "option4": "12",
+      "trueAnswer": "6"
+    },
+    {
+      "question": "Unit ukuran bunyi",
+      "option1": "dB",
+      "option2": "Ω",
+      "option3": "V",
+      "option4": "saya",
+      "trueAnswer": "dB"
+    },
+    {
+      "question": "Berapakah bilangan sel dalam badan manusia dewasa?",
+      "option1": "23 bilion sel",
+      "option2": "32 bilion sel",
+      "option3": "46 bilion sel",
+      "option4": "64 bilion sel",
+      "trueAnswer": "32 bilion sel"
+    },
+    {
+      "question": "Adakah anda tahu vitamin yang bertanggungjawab untuk menguatkan penglihatan?",
+      "option1": "Vitamin A",
+      "option2": "Vitamin B",
+      "option3": "vitamin C",
+      "option4": "Vitamin D",
+      "trueAnswer": "Vitamin A"
+    },
+    {
+      "question": "Dalam berapa tahun perlawanan Piala Dunia antara pasukan itu berlangsung?",
+      "option1": "1902 ",
+      "option2": "1884",
+      "option3": "1930",
+      "option4": "1963",
+      "trueAnswer": "1930"
+    },
+    {
+      "question": "Dia memenangi Piala Dunia dua kali berturut-turut, siapa dia?",
+      "option1": "Itali",
+      "option2": "Jerman",
+      "option3": "Brazil",
+      "option4": "England",
+      "trueAnswer": "Itali"
+    },
+    {
+      "question": "Berapakah jumlah sujud yang disebutkan dalam Al-Quran?",
+      "option1": "12",
+      "option2": "13",
+      "option3": "14",
+      "option4": "15",
+      "trueAnswer": "15"
+    },
+    {
+      "question": "Siapakah yang pertama menemui permainan domino?",
+      "option1": "orang Babylon",
+      "option2": "orang Jerman",
+      "option3": "orang Arab",
+      "option4": "Orang Jepun",
+      "trueAnswer": "orang Babylon"
+    },
+    {
+      "question": "Mereka adalah orang pertama yang tawaf di Kaabah.",
+      "option1": "Manusia",
+      "option2": "malaikat",
+      "option3": "Jin",
+      "option4": "Tiada jawapan",
+      "trueAnswer": "malaikat"
+    },
+    {
+      "question": "Berapa kaki untuk seekor semut?",
+      "option1": "4",
+      "option2": "2",
+      "option3": "6",
+      "option4": "8",
+      "trueAnswer": "6"
+    },
+    {
+      "question": "Apakah masjid pertama yang dibina di Mesir?",
+      "option1": "Masjid Amr Ibn Al-Aas",
+      "option2": "Masjid Muhammad Ali",
+      "option3": "Masjid Al-Azhar",
+      "option4": "Masjid Al-Hussein",
+      "trueAnswer": "Masjid Amr Ibn Al-Aas"
+    },
+    {
+      "question": "Berapakah bilangan gigi dalam kucing itu?",
+      "option1": "30",
+      "option2": "40",
+      "option3": "50",
+      "option4": "60",
+      "trueAnswer": "40"
+    },
+    {
+      "question": "Apakah haiwan terpantas di dunia?",
+      "option1": "kuda itu",
+      "option2": "Singa",
+      "option3": "Cheetah",
+      "option4": "harimau",
+      "trueAnswer": "Cheetah"
+    },
+    {
+      "question": "Berapakah bilangan hati dalam sotong?",
+      "option1": "0",
+      "option2": "1",
+      "option3": "2",
+      "option4": "3",
+      "trueAnswer": "3"
+    },
+    {
+      "question": "Apakah haiwan yang paling berat di planet ini?",
+      "option1": "Paus biru",
+      "option2": "Gajah itu",
+      "option3": "jerung",
+      "option4": "Ikan tuna",
+      "trueAnswer": "Paus biru"
+    },
+    {
+      "question": "Pernah menandatangani Khudaibiya?",
+      "option1": "tahun 1 Hijrah",
+      "option2": "tahun 3 Hijrah",
+      "option3": "tahun 6 Hijrah",
+      "option4": "tahun 9 Hijrah",
+      "trueAnswer": "tahun 6 Hijrah"
+    },
+    {
+      "question": "Apakah yang dimaksudkan dengan istilah emas hitam?",
+      "option1": "karbon",
+      "option2": "Laut Mati",
+      "option3": "petroleum",
+      "option4": "arang batu",
+      "trueAnswer": "petroleum"
+    },
+    {
+      "question": "Seorang saintis Mesir yang terkenal di dunia yang memenangi Hadiah Nobel; ",
+      "option1": "Farouk Zewail",
+      "option2": "Ahmed El-Baz",
+      "option3": "Farouk El-Baz",
+      "option4": "Ahmad Zewail",
+      "trueAnswer": "Ahmad Zewail"
+    },
+    {
+      "question": "Piramid Khufu di Giza adalah Piramid Besar, berapa tingginya?",
+      "option1": "99 meter",
+      "option2": "121 meter",
+      "option3": "138 meter",
+      "option4": "142 meter",
+      "trueAnswer": "138 meter"
+    },
+    {
+      "question": "Negara manakah yang mempunyai penduduk terbesar di dunia?",
+      "option1": "China",
+      "option2": "India",
+      "option3": "Malaysia",
+      "option4": "Jepun",
+      "trueAnswer": "China"
+    },
+    {
+      "question": "Ia adalah Teluk terbesar di dunia; ",
+      "option1": "Teluk Mexico",
+      "option2": "Teluk Benggala",
+      "option3": "Teluk Arab",
+      "option4": "Teluk Parsi",
+      "trueAnswer": "Teluk Mexico"
+    },
+    {
+      "question": "Apakah negara Arab di mana terletaknya kota Baitulmaqdis?",
+      "option1": "Mesir",
+      "option2": "Arab Saudi",
+      "option3": "Palestin",
+      "option4": "Lubnan",
+      "trueAnswer": "Palestin"
+    },
+    {
+      "question": "seorang saintis yang membuktikan dan menemui undang-undang tarikan graviti; ",
+      "option1": "Addison",
+      "option2": "Newton",
+      "option3": "Marconi",
+      "option4": "Hertz",
+      "trueAnswer": "Newton"
+    },
+    {
+      "question": "Siapakah ibu kepada manusia sejak zaman dahulu?",
+      "option1": "Mariam",
+      "option2": "Hawa",
+      "option3": "ayishah",
+      "option4": "Fatema",
+      "trueAnswer": "Hawa"
+    },
+    {
+      "question": "Apakah yang pertama dicipta daripada manusia?",
+      "option1": "Adam",
+      "option2": "Ibrahim",
+      "option3": "Nuh",
+      "option4": "Ismail",
+      "trueAnswer": "Adam"
+    },
+    {
+      "question": "Apakah bandar ibu negara Turki?",
+      "option1": "Istanbul",
+      "option2": "Antalya",
+      "option3": "Ankara",
+      "option4": "Qastamoni",
+      "trueAnswer": "Ankara"
+    },
+    {
+      "question": "Apakah satu-satunya haiwan yang matanya terbuka semasa tidur?",
+      "option1": "singa",
+      "option2": "ikan paus",
+      "option3": "ikan lumba-lumba",
+      "option4": "unta",
+      "trueAnswer": "ikan lumba-lumba"
+    },
+    {
+      "question": "Haiwan apakah yang mempunyai ingatan paling kuat di dunia?",
+      "option1": "singa",
+      "option2": "ikan paus",
+      "option3": "ikan lumba-lumba",
+      "option4": "unta",
+      "trueAnswer": "unta"
+    },
+    {
+      "question": "Apakah burung pertama yang muncul di Bumi?",
+      "option1": "burung gagak",
+      "option2": "elang",
+      "option3": "Burung pipit",
+      "option4": "helang",
+      "trueAnswer": "burung gagak"
+    },
+    {
+      "question": "Ada negara yang melancarkan serangan nuklear ke atas Hiroshima dan Nagasaki, jadi apakah negara ini?",
+      "option1": "England",
+      "option2": "Amerika Syarikat",
+      "option3": "Jerman",
+      "option4": "Perancis",
+      "trueAnswer": "Amerika Syarikat"
+    },
+    {
+      "question": "Haiwan apakah yang dianggap sebagai haiwan invertebrata paling pintar di seluruh dunia?",
+      "option1": "ikan",
+      "option2": "ikan paus",
+      "option3": "sotong",
+      "option4": "ikan lumba-lumba",
+      "trueAnswer": "sotong"
+    },
+    {
+      "question": "Berapakah bilangan negara Arab di benua Afrika?",
+      "option1": "9",
+      "option2": "12",
+      "option3": "6",
+      "option4": "8",
+      "trueAnswer": "9"
+    },
+    {
+      "question": "Sungai terpanjang di dunia?",
+      "option1": "Sungai Yangtze",
+      "option2": "Sungai Amazon",
+      "option3": "Sungai Nil",
+      "option4": "Sungai tidak wujud di sini",
+      "trueAnswer": "Sungai Amazon"
+    },
+    {
+      "question": "Jenis batu yang paling kuat, apakah itu?",
+      "option1": "Batu kapur",
+      "option2": "mutiara",
+      "option3": "berlian",
+      "option4": "emas",
+      "trueAnswer": "berlian"
+    },
+    {
+      "question": "Di kota manakah Imam Ahmed bin Hanbal dilahirkan?",
+      "option1": "Mekah",
+      "option2": "Afrika Utara",
+      "option3": "Eropah Timur",
+      "option4": "Baghdad",
+      "trueAnswer": "Baghdad"
+    },
+    {
+      "question": "Di benua manakah terletaknya Negara Palestin?",
+      "option1": "Amerika Selatan",
+      "option2": "Eropah",
+      "option3": "Asia",
+      "option4": "Afrika",
+      "trueAnswer": "Asia"
+    },
+    {
+      "question": "Makhluk laut terpantas, apakah itu?",
+      "option1": "ikan tuna",
+      "option2": "jerung",
+      "option3": "ikan paus",
+      "option4": "Kuda laut",
+      "trueAnswer": "ikan tuna"
+    }
+  ]
+}

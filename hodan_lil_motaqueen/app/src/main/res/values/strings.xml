@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name" translatable="false">هُدًى لِّلْمُتَّقِينَ</string>
+    <string name="preferred_language">Preferred Language</string>
+    <string name="ar" translatable="false">العربيه</string>
+    <string name="en" translatable="false">English</string>
+    <string name="next">Next</string>
+    <string name="app_under_development">In the name of God, the Most Gracious, the Most Merciful, and with it we seek help. This application is still under development, and it is only a simple thing for the basic idea, which will be presented in the future in the form of periodic updates, God willing. If you notice problems or have any questions, contact me at the following email osmo1051@gmai.com.</string>
+    <string name="create_account">Creating an account is not necessary. You can continue without it, but you may notice that some features that require you to have an account are restricted. Do not worry, your data is secure.</string>
+    <string name="continue_without_account">Continue without an account</string>
+    <string name="signWithGoogle">Sign with a Google account</string>
+    <string name="default_web_client_id" translatable="false">436154097430-a8q9l85hbasmvsdhfo0t9dqcvs0pkq14.apps.googleusercontent.com</string>
+</resources>

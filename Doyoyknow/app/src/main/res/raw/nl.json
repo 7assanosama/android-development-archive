@@ -1,0 +1,1681 @@
+{
+  "data": [
+    {
+      "id": 1,
+      "img": "img1",
+      "title": "Het oudste houten wiel ter wereld",
+      "shortDesc": "Het oudste houten wiel ter wereld bestaat al meer dan 5000 jaar",
+      "desc": "Het werd gevonden in 2002, ongeveer 12 mijl ten zuiden van Ljubljana, de hoofdstad van Slovenië, en is nu gehuisvest in het museum van de stad. ",
+      "date": "2002",
+      "url": "https://en.wikipedia.org/wiki/Ljubljana_Marshes_Wheel"
+    },
+    {
+      "id": 2,
+      "img": "img2",
+      "title": "Soedan heeft 255 piramides",
+      "shortDesc": "Soedan heeft meer piramides dan enig land ter wereld",
+      "desc": "Soedan heeft niet alleen meer piramides dan Egypte, maar de aantallen komen niet eens in de buurt. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Nubian_pyramids"
+    },
+    {
+      "id": 3,
+      "img": "img3",
+      "title": "Afrika in alle vier de halfronden",
+      "shortDesc": "Er zijn delen van Afrika op alle vier de halfronden",
+      "desc": "Voor mensen wiens opleiding grotendeels gericht was op de westerse wereld, kan het verrassend zijn om erachter te komen hoe enorm het Afrikaanse continent precies is. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Africa"
+    },
+    {
+      "id": 4,
+      "img": "img4",
+      "title": "Het hoornvlies bevat geen bloedvaten",
+      "shortDesc": "Het hoornvlies is een van de slechts twee delen van het menselijk lichaam zonder bloedvaten",
+      "desc": "Het hoornvlies is het heldere deel van het oog dat de pupil en andere delen van het oog bedekt. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Cornea"
+    },
+    {
+      "id": 5,
+      "img": "img5",
+      "title": "'s Werelds eerste animatiefilm",
+      "shortDesc": "In Argentinië werd de eerste animatiefilm ter wereld gemaakt",
+      "desc": "Zelfs als je veel Disney-trivia kent, zou je kunnen aannemen dat de eer van de eerste animatiefilm toebehoort aan Walt Disney's film Sneeuwwitje en de zeven dwergen uit 1937. ",
+      "date": "9/11/1917",
+      "url": "https://en.wikipedia.org/wiki/El_Ap%C3%B3stol"
+    },
+    {
+      "id": 6,
+      "img": "img6",
+      "title": "Duitse chocoladetaart is uitgevonden in Texas",
+      "shortDesc": "Het \"Duitse\" deel van de Duitse chocoladetaart komt van een Amerikaanse man, niet van een Europees land.",
+      "desc": "Het \"Duitse\" deel van de Duitse chocoladetaart komt van een Amerikaanse man, niet van een Europees land. ",
+      "date": "13 juni 1957",
+      "url": ""
+    },
+    {
+      "id": 7,
+      "img": "img7",
+      "title": "Filippijnen",
+      "shortDesc": "De Filippijnen bestaan ​​uit 7.641 eilanden",
+      "desc": "De Filippijnen is een archipel, wat betekent dat het bestaat uit een groep eilanden - 7.641 eilanden om precies te zijn. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Filippijnen"
+    },
+    {
+      "id": 8,
+      "img": "img8",
+      "title": "Trans-Siberische spoorlijn de langste ter wereld",
+      "shortDesc": "Een enkele reis op de Trans-Siberische spoorlijn omvat het oversteken van 3.901 bruggen",
+      "desc": "De Trans-Siberische spoorlijn is niet alleen de langste spoorlijn in Rusland, maar ook de langste ter wereld. ",
+      "date": "21 juni 1904",
+      "url": "https://en.wikipedia.org/wiki/Trans-Siberian_Railway"
+    },
+    {
+      "id": 9,
+      "img": "img9",
+      "title": "Er is genoeg goud in de aarde om de planeet te bedekken",
+      "shortDesc": "Genoeg om het hele oppervlak van de aarde te bedekken met 1,5 voet goud.",
+      "desc": "Blijkt dat er nogal wat goud op, of eigenlijk in, onze planeet is: 99 procent van het edelmetaal is te vinden in de kern van de aarde, meldt Discover Magazine. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 10,
+      "img": "img10",
+      "title": "De mens kan slechts een klein deel van het water op aarde gebruiken",
+      "shortDesc": "mensen kunnen slechts 0,007 procent van dat water gebruiken",
+      "desc": "Op school werd ons geleerd dat het grootste deel (meer bepaald 71 procent) van het oppervlak van de planeet bedekt is met water. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Water"
+    },
+    {
+      "id": 11,
+      "img": "img11",
+      "title": "Mississippi rivier",
+      "shortDesc": "Een druppel water doet er 90 dagen over om de hele Mississippi af te leggen",
+      "desc": "Met een lengte van 2.340 mijl is de rivier de Mississippi het op twee na grootste stroomgebied ter wereld. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Mississippi_River"
+    },
+    {
+      "id": 12,
+      "img": "img12",
+      "title": "Vroeger aten mensen arseen",
+      "shortDesc": "Vroeger aten mensen arseen om hun huid te verbeteren",
+      "desc": "Je hebt waarschijnlijk gehoord over hoe veel van de favoriete cosmetica van de Victorianen doorzeefd waren met arseen, maar het wordt erger. ",
+      "date": "19e eeuw",
+      "url": "https://en.wikipedia.org/wiki/Arsenic"
+    },
+    {
+      "id": 13,
+      "img": "img13",
+      "title": "Japan heeft één automaat voor elke 40 inwoners",
+      "shortDesc": "Er wordt aangenomen dat Japan een van de hoogste dichtheden van automaten ter wereld heeft",
+      "desc": "Aangenomen wordt dat Japan een van de hoogste dichtheden van automaten ter wereld heeft, met één op elke 40 mensen in het land. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 14,
+      "img": "img14",
+      "title": "McDonald's",
+      "shortDesc": "McDonald's maakte ooit broccoli met kauwgomsmaak",
+      "desc": "Dit gekke McDonald's-feitje zal je smaakpapillen doen kruipen. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 15,
+      "img": "img15",
+      "title": "De eerste sinaasappels waren niet oranje",
+      "shortDesc": "De originele sinaasappelen uit Zuidoost-Azië waren een mandarijn-pomelo-hybride en ze waren eigenlijk groen.",
+      "desc": "De originele sinaasappelen uit Zuidoost-Azië waren een mandarijn-pomelo-hybride en ze waren eigenlijk groen. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 16,
+      "img": "img16",
+      "title": "Schotland",
+      "shortDesc": "Schotland heeft 421 woorden voor sneeuw",
+      "desc": "Ja, 421! ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 17,
+      "img": "img17",
+      "title": "Samsung test",
+      "shortDesc": "Samsung test de duurzaamheid van telefoons met een kolfvormige robot",
+      "desc": "Mensen stoppen hun telefoons de hele tijd in hun achterzak, daarom heeft Samsung een robot in de vorm van een kolf gemaakt om op hun telefoons te \"zitten\" om ervoor te zorgen dat ze de druk aankunnen. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 18,
+      "img": "img18",
+      "title": "Brandweerlieden gebruiken wetting agents om water natter te maken",
+      "shortDesc": "De chemicaliën verminderen de oppervlaktespanning van gewoon water, zodat het gemakkelijker te verspreiden is en beter doordringt in objecten, daarom staat het bekend als \"nat water\".",
+      "desc": "De chemicaliën verminderen de oppervlaktespanning van gewoon water, zodat het gemakkelijker te verspreiden is en beter doordringt in objecten, daarom staat het bekend als \"nat water\".",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 19,
+      "img": "img19",
+      "title": "Katten",
+      "shortDesc": "Katten hebben minder tenen aan hun achterpoten",
+      "desc": "Zoals de meeste vierpotige zoogdieren hebben katten vijf tenen aan de voorkant, maar hun achterpoten hebben slechts vier tenen. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 20,
+      "img": "img20",
+      "title": "Dat kleine zakje in spijkerbroek is ontworpen om zakhorloges in op te bergen",
+      "shortDesc": "De originele spijkerbroek had maar vier zakken: dat kleine zakje, plus nog twee aan de voorkant en slechts één aan de achterkant.",
+      "desc": "De originele spijkerbroek had maar vier zakken: dat kleine zakje, plus nog twee aan de voorkant en slechts één aan de achterkant.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 21,
+      "img": "img21",
+      "title": "De meeste Disney-personages dragen handschoenen om de animatie eenvoudig te houden",
+      "shortDesc": "Walt Disney was misschien wel de eerste die zijn personages handschoenen aandeed, zoals te zien was in The Opry House uit 1929, met Mickey Mouse in de hoofdrol.",
+      "desc": "Walt Disney was misschien wel de eerste die zijn personages handschoenen aandeed, zoals te zien was in The Opry House uit 1929, met Mickey Mouse in de hoofdrol. ",
+      "date": "1929",
+      "url": ""
+    },
+    {
+      "id": 22,
+      "img": "img22",
+      "title": "De huidige Amerikaanse vlag is ontworpen door een middelbare scholier",
+      "shortDesc": "Het begon als een schoolproject voor de geschiedenisklas van het eerste jaar van Bob Heft in 1958, en het verdiende slechts een B-minus.",
+      "desc": "Het begon als een schoolproject voor de geschiedenisklas van het eerste jaar van Bob Heft in 1958, en het verdiende slechts een B-minus. ",
+      "date": "1958",
+      "url": "https://en.wikipedia.org/wiki/Flag_of_the_United_States"
+    },
+    {
+      "id": 23,
+      "img": "img23",
+      "title": "Koeien hebben geen bovenste voortanden",
+      "shortDesc": "Ze hebben wel kiezen bovenop, achter in hun mond, maar waar je bovensnijtanden zou verwachten, hebben koeien, schapen en geiten een dikke laag weefsel, een tandkussentje genoemd. ",
+      "desc": "Ze hebben wel kiezen bovenop, achter in hun mond, maar waar je bovensnijtanden zou verwachten, hebben koeien, schapen en geiten een dikke laag weefsel, een tandkussentje genoemd. ",
+      "date": "",
+      "url": "https://petkeen.com/do-cows-have-top-teeth/"
+    },
+    {
+      "id": 24,
+      "img": "img24",
+      "title": "Dankzij 3D-printen kan NASA in feite tools naar astronauten e-mailen",
+      "shortDesc": "Het kostte vroeger maanden of jaren om nieuwe apparatuur naar het ruimtestation te brengen, maar dankzij de nieuwe technologie zijn de gereedschappen binnen enkele uren klaar.",
+      "desc": "Het kostte vroeger maanden of jaren om nieuwe apparatuur naar het ruimtestation te brengen, maar dankzij de nieuwe technologie zijn de gereedschappen binnen enkele uren klaar.",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/3D_printing"
+    },
+    {
+      "id": 25,
+      "img": "img25",
+      "title": "Slechts een kwart van de Sahara-woestijn bestaat uit zand",
+      "shortDesc": "Het meeste is bedekt met grind, hoewel het ook bergen en oases bevat.",
+      "desc": "Het meeste is bedekt met grind, hoewel het ook bergen en oases bevat. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 26,
+      "img": "img26",
+      "title": "Bananen groeien ondersteboven",
+      "shortDesc": "Of technisch gezien schillen we ze ondersteboven. ",
+      "desc": "Of technisch gezien schillen we ze ondersteboven. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Banaan"
+    },
+    {
+      "id": 27,
+      "img": "img27",
+      "title": "Er waren actieve vulkanen op de maan toen dinosaurussen nog leefden",
+      "shortDesc": "De meeste vulkanen stopten waarschijnlijk ongeveer een miljard jaar geleden met uitbarsten, maar NASA-bevindingen hebben gesuggereerd dat er 100 miljoen jaar geleden nog actieve lavastroom was, toen er nog dinosaurussen rondzwierven.",
+      "desc": "De meeste vulkanen stopten waarschijnlijk ongeveer een miljard jaar geleden met uitbarsten, maar NASA-bevindingen hebben gesuggereerd dat er 100 miljoen jaar geleden nog actieve lavastroom was, toen er nog dinosaurussen rondzwierven.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 28,
+      "img": "img28",
+      "title": "Menselijke neuzen en oren worden groter naarmate we ouder worden",
+      "shortDesc": "Het is vrij gebruikelijk om de bewering te zien dat onze neus en oren de enige delen van ons lichaam zijn die blijven groeien naarmate we ouder worden, maar dat is niet helemaal waar. ",
+      "desc": "Het is vrij gebruikelijk om de bewering te zien dat onze neus en oren de enige delen van ons lichaam zijn die blijven groeien naarmate we ouder worden, maar dat is niet helemaal waar. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 29,
+      "img": "img29",
+      "title": "Mercedes heeft een auto uitgevonden die wordt bestuurd door een joystick",
+      "shortDesc": "De joystick in de Mercedes F200-showauto uit 1966 regelde snelheid en richting, waarbij zowel het stuur als de pedalen werden vervangen.",
+      "desc": "De joystick in de Mercedes F200-showauto uit 1966 regelde snelheid en richting, waarbij zowel het stuur als de pedalen werden vervangen. ",
+      "date": "1966",
+      "url": ""
+    },
+    {
+      "id": 30,
+      "img": "img30",
+      "title": "De Amerikaanse regering heeft elke openbare tweet van 2006 tot en met 2017 bewaard",
+      "shortDesc": "Vanaf 2018 besloot de Library of Congress om alleen tweets op \"zeer selectieve basis\" te bewaren, inclusief verkiezingen en berichten over iets van nationaal belang, zoals openbaar beleid.",
+      "desc": "Vanaf 2018 besloot de Library of Congress om alleen tweets op \"zeer selectieve basis\" te bewaren, inclusief verkiezingen en berichten over iets van nationaal belang, zoals openbaar beleid.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 31,
+      "img": "img31",
+      "title": "CIA en Starbucks",
+      "shortDesc": "Het hoofdkwartier van de CIA heeft zijn eigen Starbucks, maar barista's schrijven geen namen op de kopjes",
+      "desc": "Op de kassabonnen staat \"Winkel nummer 1\" in plaats van \"Starbucks\", en de werknemers hebben een escorte nodig om hun werkposten te verlaten.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 32,
+      "img": "img32",
+      "title": "Er is maar één Amerikaanse hoofdstad zonder McDonald's",
+      "shortDesc": "Montpelier, Vermont, heeft geen van die Gouden Bogen. ",
+      "desc": "Montpelier, Vermont, heeft geen van die Gouden Bogen. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 33,
+      "img": "img33",
+      "title": "Europeanen waren bang om tomaten te eten toen ze werden geïntroduceerd",
+      "shortDesc": "Geleerden denken dat Hernán Cortés de zaden in 1519 meebracht met de bedoeling dat de vruchten als versiering in tuinen zouden worden gebruikt.",
+      "desc": "Geleerden denken dat Hernán Cortés de zaden in 1519 meebracht met de bedoeling dat de vruchten als versiering in tuinen zouden worden gebruikt. ",
+      "date": "1519",
+      "url": "https://en.wikipedia.org/wiki/Tomato"
+    },
+    {
+      "id": 34,
+      "img": "img34",
+      "title": "De uitvinder van het magnetronapparaat ontving slechts $ 2 voor zijn ontdekking",
+      "shortDesc": "Percy Spencer werkte als onderzoeker voor American Appliance Company (nu Raytheon) toen hij merkte dat een radarset met behulp van elektromagnetische golven de reep in zijn zak deed smelten.",
+      "desc": "Percy Spencer werkte als onderzoeker voor American Appliance Company (nu Raytheon) toen hij merkte dat een radarset met behulp van elektromagnetische golven de reep in zijn zak deed smelten. ",
+      "date": "",
+      "url": "url"
+    },
+    {
+      "id": 35,
+      "img": "img35",
+      "title": "De Eiffeltoren kan in de zomer meer dan vijftien centimeter groeien",
+      "shortDesc": "Door de hoge temperaturen zet het ijzer uit.",
+      "desc": "Door de hoge temperaturen zet het ijzer uit.",
+      "date": "",
+      "url": "https://techiescientist.com/does-metal-expand-when-heated/"
+    },
+    {
+      "id": 36,
+      "img": "img36",
+      "title": "Medische fouten zijn een van de belangrijkste doodsoorzaken",
+      "shortDesc": "Volgens een onderzoeksteam van Johns Hopkins worden jaarlijks 250.000 sterfgevallen in de Verenigde Staten veroorzaakt door medische fouten.",
+      "desc": "Volgens een onderzoeksteam van Johns Hopkins worden jaarlijks 250.000 sterfgevallen in de Verenigde Staten veroorzaakt door medische fouten. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 37,
+      "img": "img37",
+      "title": "Luiaards hebben meer nekbeenderen dan giraffen",
+      "shortDesc": "Ondanks het verschil in neklengte zitten er meer botten in de nek van een luiaard dan van een giraffe.",
+      "desc": "Ondanks het verschil in neklengte zitten er meer botten in de nek van een luiaard dan van een giraffe. ",
+      "date": "",
+      "url": "https://www.cam.ac.uk/research/news/how-sloths-got-their-long-neck"
+    },
+    {
+      "id": 38,
+      "img": "img38",
+      "title": "Bijen kunnen hoger vliegen dan de Mount Everest",
+      "shortDesc": "Volgens National Geographic kunnen bijen hoger vliegen dan 29.525 voet boven zeeniveau.",
+      "desc": "Volgens National Geographic kunnen bijen hoger vliegen dan 29.525 voet boven zeeniveau. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 39,
+      "img": "img39",
+      "title": "Oude Egyptenaren gebruikten dode muizen om kiespijn te verlichten",
+      "shortDesc": "In het oude Egypte stopten mensen een dode muis in hun mond als ze kiespijn hadden",
+      "desc": "In het oude Egypte stopten mensen een dode muis in hun mond als ze kiespijn hadden, volgens Nathan Belofsky's boek Strange Medicine: A Shocking History of Real Medical Practices Through the Ages. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 40,
+      "img": "img40",
+      "title": "Mensen zijn verder gesprongen dan paarden op de Olympische Spelen",
+      "shortDesc": "Het olympische wereldrecord voor het langste verspringen van een mens is groter dan het wereldrecord voor het langste verspringen van een paard.",
+      "desc": "Het olympische wereldrecord voor het langste verspringen van een mens is groter dan het wereldrecord voor het langste verspringen van een paard. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 41,
+      "img": "img41",
+      "title": "Japan heeft op sushi geïnspireerde Kit Kats uitgebracht",
+      "shortDesc": "Tokyo's Kit Kat Chocolatory-winkel maakte drie soorten chocoladereep die waren geïnspireerd op sushi, maar eigenlijk niet naar rauwe vis smaakten.",
+      "desc": "In 2017 maakte de Kit Kat Chocolatory-winkel in Tokio voor een beperkte tijd drie soorten chocoladereep die waren geïnspireerd op sushi, maar eigenlijk niet naar rauwe vis smaakten. ",
+      "date": "2017",
+      "url": ""
+    },
+    {
+      "id": 42,
+      "img": "img42",
+      "title": "In 2015 werd een espressomachine de ruimte in gestuurd",
+      "shortDesc": "Koffieliefhebbers zullen dit interessante ruimtefeit waarderen",
+      "desc": "Koffieliefhebbers zullen dit interessante ruimtefeit waarderen: Samantha Cristoforetti was de eerste astronaut die een warm en gezellig stukje thuis naar haar toegestuurd kreeg terwijl ze in een baan om de aarde was. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 43,
+      "img": "img43",
+      "title": "Speelgoedverhaal 2",
+      "shortDesc": "Een medewerker van Pixar heeft tijdens de productie per ongeluk een reeks van Toy Story 2 verwijderd",
+      "desc": "Ed Catmull, medeoprichter van Pixar, schreef in zijn boek Creativity Inc. dat het jaar voordat de film uitkwam, iemand het commando '/bin/rm -r -f *' invoerde op de schijf waarop de bestanden waren opgeslagen, ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 44,
+      "img": "img44",
+      "title": "Steve Jobs, Steve Wozniak en Ron Wayne begonnen Apple Inc. op 1 april",
+      "shortDesc": "De drie technologische vernieuwers ondertekenden de documenten om op 1 april 1976 Apple Computer Company op te richten.",
+      "desc": "De drie technologische vernieuwers ondertekenden de documenten om op 1 april 1976 de Apple Computer Company te vormen. Maar het bedrijf werd pas op 3 januari 1977 volledig opgericht. Dertig jaar later werd het bedrijf omgedoopt tot Apple Inc. en dat is geen grap. ",
+      "date": "1976",
+      "url": ""
+    },
+    {
+      "id": 45,
+      "img": "img45",
+      "title": "De uitvinder van de driewieler heeft er persoonlijk twee afgeleverd aan koningin Victoria",
+      "shortDesc": "Koningin Victoria was op tournee op het Isle of Wight toen haar paard en wagen een vrouw op een driewieler niet konden bijhouden.",
+      "desc": "In 1881 was koningin Victoria op tournee op het Isle of Wight toen haar paard en wagen een vrouw op een driewieler niet konden bijhouden. ",
+      "date": "1881",
+      "url": ""
+    },
+    {
+      "id": 46,
+      "img": "img46",
+      "title": "Je hersensynapsen krimpen terwijl je slaapt",
+      "shortDesc": "Onderzoekers van het University of Wisconsin-Madison Center for Sleep and Consciousness bestudeerden muizen om te observeren wat er met hun hersenen gebeurt terwijl ze slapen.",
+      "desc": "Onderzoekers van het University of Wisconsin-Madison Center for Sleep and Consciousness bestudeerden muizen om te observeren wat er met hun hersenen gebeurt terwijl ze slapen. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 47,
+      "img": "img47",
+      "title": "Een wafelijzer inspireerde een van de eerste paar Nikes",
+      "shortDesc": "Hij creëerde eerst de Cortez-schoen, maar wilde een sneaker die nog lichter was en op verschillende ondergronden kon worden gedragen.",
+      "desc": "Bill Bowerman was een atletiekcoach in de jaren vijftig die niet hield van de manier waarop hardloopschoenen werden gemaakt. ",
+      "date": "1950",
+      "url": ""
+    },
+    {
+      "id": 48,
+      "img": "img48",
+      "title": "De eerste roman ter wereld eindigt halverwege een zin",
+      "shortDesc": "The Tale of Genji, geschreven door Murasaki Shikibu in de 11e eeuw, wordt beschouwd als 's werelds eerste roman.",
+      "desc": "The Tale of Genji, geschreven door Murasaki Shikibu in de 11e eeuw, wordt beschouwd als 's werelds eerste roman. ",
+      "date": "11de eeuw",
+      "url": ""
+    },
+    {
+      "id": 49,
+      "img": "img49",
+      "title": "De Franstalige Scrabble Wereldkampioen spreekt geen Frans",
+      "shortDesc": "Nigel Richards, geboren in Nieuw-Zeeland, leerde het hele Franse Scrabble-woordenboek, dat 386.000 woorden telt, in negen weken uit zijn hoofd om zijn titel te verdienen.",
+      "desc": "Nigel Richards, geboren in Nieuw-Zeeland, leerde het hele Franse Scrabble-woordenboek, dat 386.000 woorden telt, in negen weken uit zijn hoofd om zijn titel te verdienen. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 50,
+      "img": "img50",
+      "title": "Een vrouw belde de politie toen haar ijsje niet genoeg hagelslag had",
+      "shortDesc": "De politie van West Midlands in Engeland heeft een opname vrijgegeven van een vrouw die 999 belde (de Britse versie van 911) omdat er \"stukjes aan de ene kant waren en geen aan de andere kant\", zegt ze in de opname.",
+      "desc": "De politie van West Midlands in Engeland heeft een opname vrijgegeven van een vrouw die 999 belde (de Britse versie van 911) omdat er \"stukjes aan de ene kant waren en geen aan de andere kant\", zegt ze in de opname. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 51,
+      "img": "img51",
+      "title": "De rijst van oom Ben werd vanuit de lucht gedropt voor troepen uit de Tweede Wereldoorlog",
+      "shortDesc": "De Duitse chemicus Erich Huzenlaub vond een proces uit om rijst voor te koken om meer voedingsstoffen in de rijst te behouden en de kooktijd te verkorten.",
+      "desc": "De Duitse chemicus Erich Huzenlaub vond een proces uit om rijst voor te koken om meer voedingsstoffen in de rijst te behouden en de kooktijd te verkorten. ",
+      "date": "1947",
+      "url": ""
+    },
+    {
+      "id": 52,
+      "img": "img52",
+      "title": "Zuid-Amerikaanse rivierschildpadden praten in hun eieren",
+      "shortDesc": "Schildpadden hebben geen stembanden en hun oren zijn inwendig, dus wetenschappers geloofden dat schildpadden doof waren en niet communiceerden via geluiden.",
+      "desc": "Schildpadden hebben geen stembanden en hun oren zijn inwendig, dus wetenschappers geloofden dat schildpadden doof waren en niet communiceerden via geluiden. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 53,
+      "img": "img53",
+      "title": "Penicilline werd eerst \"schimmelsap\" genoemd",
+      "shortDesc": "In 1928 liet bacterioloog Alexander Fleming een petrischaal in zijn laboratorium achter terwijl hij op vakantie was - alleen om terug te keren en te ontdekken dat wat vloeistof rond de schimmel de bacteriën in de schaal had gedood.",
+      "desc": "In 1928 liet bacterioloog Alexander Fleming een petrischaal in zijn laboratorium achter terwijl hij op vakantie was - alleen om terug te keren en te ontdekken dat wat vloeistof rond de schimmel de bacteriën in de schaal had gedood. ",
+      "date": "1928",
+      "url": ""
+    },
+    {
+      "id": 54,
+      "img": "img54",
+      "title": "De eerste kinderwagen is ontworpen om te worden getrokken door een geit (of dier van vergelijkbare grootte)",
+      "shortDesc": "korteBeschrijving",
+      "desc": "William Kent, een landschapsarchitect, vond in 1733 de eerste kinderwagen uit voor de derde hertog van Devonshire. Maar van ouders uit de hogere klasse werd nauwelijks verwacht dat ze moeite zouden doen om hun kinderen rond te vervoeren, dus ontwierp Kent zijn model om door een klein dier te worden voortgetrokken. ",
+      "date": "1733",
+      "url": ""
+    },
+    {
+      "id": 55,
+      "img": "img55",
+      "title": "20 mei 1873 is de \"verjaardag\" van de spijkerbroek",
+      "shortDesc": "Volgens het bedrijf Levi Strauss was dit de dag dat Levi Strauss en Jacob Davis, de vernieuwers achter de stevige spijkerbroek waar we allemaal van houden, een patent kregen op het proces van het toevoegen van metalen klinknagels aan spijkerbroeken voor heren.",
+      "desc": "Volgens het bedrijf Levi Strauss was dit de dag dat Levi Strauss en Jacob Davis, de vernieuwers achter de stevige spijkerbroek waar we allemaal van houden, een patent kregen op het proces van het toevoegen van metalen klinknagels aan spijkerbroeken voor heren. ",
+      "date": "1873",
+      "url": ""
+    },
+    {
+      "id": 56,
+      "img": "img56",
+      "title": "Het MGM leeuwengebrul is een handelsmerk",
+      "shortDesc": "Aan het begin van elke film gemaakt door de Metro-Goldwyn-Mayer-studio brult de iconische leeuw naar het publiek.",
+      "desc": "Aan het begin van elke film gemaakt door de Metro-Goldwyn-Mayer-studio brult de iconische leeuw naar het publiek. ",
+      "date": "jaren 80",
+      "url": ""
+    },
+    {
+      "id": 57,
+      "img": "img57",
+      "title": "Het haar van Neil Armstrong werd in 2004 verkocht voor $ 3.000",
+      "shortDesc": "De gelukkige koper, John Reznikoff, heeft het Guinness World Record voor de grootste collectie haar van historische beroemdheden, meldt NBC.",
+      "desc": "De gelukkige koper, John Reznikoff, heeft het Guinness World Record voor de grootste collectie haar van historische beroemdheden, meldt NBC. ",
+      "date": "2004",
+      "url": ""
+    },
+    {
+      "id": 58,
+      "img": "img58",
+      "title": "Thomas Edison is de reden waarom je van kattenvideo's houdt",
+      "shortDesc": "Na de uitvinding van de kinetograaf in 1892 kon Edison voor het eerst bewegende beelden opnemen en bekijken.",
+      "desc": "Na de uitvinding van de kinetograaf in 1892 kon Edison voor het eerst bewegende beelden opnemen en bekijken. ",
+      "date": "1892",
+      "url": ""
+    },
+    {
+      "id": 59,
+      "img": "img59",
+      "title": "Bijen kunnen gekleurde honing maken",
+      "shortDesc": "In Frankrijk is er een biogasinstallatie die afval beheert van een Mars-chocoladefabriek, waar M",
+      "desc": "In Frankrijk is er een biogasinstallatie die afval beheert van een Mars-chocoladefabriek, waar M",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 60,
+      "img": "img60",
+      "title": "Bananen gloeien blauw onder blacklights",
+      "shortDesc": "Voor het dagelijkse oog lijken rijpe bananen onder normale omstandigheden geel vanwege organische pigmenten die carotenoïden worden genoemd. ",
+      "desc": "Voor het dagelijkse oog lijken rijpe bananen onder normale omstandigheden geel vanwege organische pigmenten die carotenoïden worden genoemd. ",
+      "date": "",
+      "url": "https://www.nsf.gov/news/news_images.jsp?cntn_id=115564"
+    },
+    {
+      "id": 61,
+      "img": "img61",
+      "title": "Wimbledon-tennisballen worden op 68 graden Fahrenheit gehouden",
+      "shortDesc": "De temperatuur van een tennisbal beïnvloedt hoe deze stuitert.",
+      "desc": "De temperatuur van een tennisbal beïnvloedt hoe deze stuitert. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 62,
+      "img": "img62",
+      "title": "Een eenarmige speler scoorde het winnende doelpunt in het eerste WK",
+      "shortDesc": "speelde in het Uruguayaanse voetbalteam tijdens het allereerste WK ooit in 1930.",
+      "desc": "Héctor Castro, die als tiener per ongeluk zijn rechteronderarm afsneed terwijl hij een elektrische zaag gebruikte, speelde in het Uruguayaanse voetbalteam tijdens het allereerste WK ooit in 1930. In de laatste wedstrijd tussen Uruguay en Argentinië scoorde Castro het winnende doelpunt in ",
+      "date": "1930",
+      "url": ""
+    },
+    {
+      "id": 63,
+      "img": "img63",
+      "title": "Makaken in Japan weten hoe ze snacks uit automaten moeten gebruiken.",
+      "shortDesc": "Dat is niet zo indrukwekkend. ",
+      "desc": "Dat is niet zo indrukwekkend. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 64,
+      "img": "img64",
+      "title": "Dolfijnen geven elkaar specifieke namen.",
+      "shortDesc": "Deze namen zijn echter niet zoals menselijke namen.",
+      "desc": "Deze namen zijn echter niet zoals menselijke namen. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 65,
+      "img": "img65",
+      "title": "Papegaaiduikers vormen een partner voor het leven.",
+      "shortDesc": "Ze maken ook ongelooflijk gezellige huizen voor hun baby's",
+      "desc": "Ze maken ook ongelooflijk gezellige huizen voor hun baby's. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 66,
+      "img": "img66",
+      "title": "De quokka is het gelukkigste dier ooit.",
+      "shortDesc": "Ze glimlachen niet alleen altijd, maar ze zijn ook een van de vriendelijkste dieren tegenover mensen.",
+      "desc": "Ze glimlachen niet alleen altijd, maar ze zijn ook een van de vriendelijkste dieren tegenover mensen.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 67,
+      "img": "img67",
+      "title": "De zon is groter dan je je kunt voorstellen",
+      "shortDesc": "Als je naar de lucht kijkt en de zon op je neer ziet stralen, is het moeilijk te zeggen hoe groot hij werkelijk is.",
+      "desc": "Als je naar de lucht kijkt en de zon op je neer ziet stralen, is het moeilijk te zeggen hoe groot hij werkelijk is.  ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 68,
+      "img": "img68",
+      "title": "Heet ijs is een ding",
+      "shortDesc": "Ongeveer 33 lichtjaar verwijderd is een exoplaneet genaamd Gliese 436 b. ",
+      "desc": "Ongeveer 33 lichtjaar verwijderd is een exoplaneet genaamd Gliese 436 b. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Gliese_436_b"
+    },
+    {
+      "id": 69,
+      "img": "img69",
+      "title": "Uranus is eigenzinnig",
+      "shortDesc": "Als enige planeet die op zijn kant draait, heeft Uranus wetenschappers verbijsterd.",
+      "desc": "Als enige planeet die op zijn kant draait, heeft Uranus wetenschappers verbijsterd. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Uranus"
+    },
+    {
+      "id": 70,
+      "img": "img70",
+      "title": "Afvallen door planeethoppen",
+      "shortDesc": "Als je bijvoorbeeld 140 pond weegt, wist je dan dat je op Mercury ongeveer 53 pond zou zijn?",
+      "desc": "Als je bijvoorbeeld 140 pond weegt, wist je dan dat je op Mercury ongeveer 53 pond zou zijn?  ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 71,
+      "img": "img71",
+      "title": "Beweeg over, maanstenen",
+      "shortDesc": "Je hoeft niet alle kanten op naar Mars om een ​​souvenir uit de ruimte te halen.",
+      "desc": "Je hoeft niet alle kanten op naar Mars om een ​​souvenir uit de ruimte te halen. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 72,
+      "img": "img72",
+      "title": "Arme Pluto",
+      "shortDesc": "Pluto werd zonder pardon uit het team van planeten op ware grootte geschopt die we beschouwen als onderdeel van ons zonnestelsel.",
+      "desc": "Pluto werd zonder pardon uit het team van planeten op ware grootte geschopt die we beschouwen als onderdeel van ons zonnestelsel. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Pluto"
+    },
+    {
+      "id": 73,
+      "img": "img73",
+      "title": "Een lange reis",
+      "shortDesc": "De laatste keer dat ons zonnestelsel zich in zijn huidige positie rond de Melkweg bevond, zwierven de vroegste dinosaurussen voor het eerst over de aarde.",
+      "desc": "De laatste keer dat ons zonnestelsel zich in zijn huidige positie rond de Melkweg bevond, zwierven de vroegste dinosaurussen voor het eerst over de aarde. ",
+      "date": "2018",
+      "url": "url"
+    },
+    {
+      "id": 74,
+      "img": "img74",
+      "title": "De aarde vertraagt",
+      "shortDesc": "In de tijd van de dinosauriërs duurde een dag maar 23 uur.",
+      "desc": "In de tijd van de dinosauriërs duurde een dag maar 23 uur. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 75,
+      "img": "img75",
+      "title": "Optische illusie",
+      "shortDesc": "De zon en de maan lijken qua grootte redelijk op elkaar als je naar de lucht kijkt, maar laat je niet misleiden door je ogen.",
+      "desc": "De zon en de maan lijken qua grootte redelijk op elkaar als je naar de lucht kijkt, maar laat je niet misleiden door je ogen. ",
+      "date": "2018",
+      "url": "url"
+    },
+    {
+      "id": 76,
+      "img": "img76",
+      "title": "Maanwaarneming overdag",
+      "shortDesc": "Afhankelijk van de positie van de maan boven de horizon en hoe deze samenvalt met de positie van de zon, zou je de maan overdag moeten kunnen zien.",
+      "desc": "Afhankelijk van de positie van de maan boven de horizon en hoe deze samenvalt met de positie van de zon, zou je de maan overdag moeten kunnen zien. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 77,
+      "img": "img77",
+      "title": "Kaarten van het zonnestelsel kloppen niet",
+      "shortDesc": "Als een kaart van het zonnestelsel op schaal zou zijn gemaakt, zou deze veel te groot zijn om op te hangen.",
+      "desc": "Als een kaart van het zonnestelsel op schaal zou zijn gemaakt, zou deze veel te groot zijn om op te hangen. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 78,
+      "img": "img78",
+      "title": "Tot ziens, Polaris",
+      "shortDesc": "Polaris, onze Poolster, zal ons niet snel verlaten - althans niet de komende 12.000 jaar.",
+      "desc": "Polaris, onze Poolster, zal ons niet snel verlaten - althans niet de komende 12.000 jaar. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 79,
+      "img": "img79",
+      "title": "Mars is een beetje roestig",
+      "shortDesc": "Hoewel er geen water op Mars is, is het roestig rood aan het oppervlak en dat geldt ook voor de lucht.",
+      "desc": "Hoewel er geen water op Mars is, is het roestig rood aan het oppervlak en dat geldt ook voor de lucht. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Mars"
+    },
+    {
+      "id": 80,
+      "img": "img80",
+      "title": "Zelfs je tranen zullen niet vallen",
+      "shortDesc": "Of het nu gaat om tranen of gewoon oud water, de gewichtloze atmosfeer in de ruimte zorgt ervoor dat vloeistof zich aan een oppervlak hecht in plaats van valt.",
+      "desc": "Of het nu gaat om tranen of gewoon oud water, de gewichtloze atmosfeer in de ruimte zorgt ervoor dat vloeistof zich aan een oppervlak hecht in plaats van valt. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 81,
+      "img": "img81",
+      "title": "Venus loopt warm en koud",
+      "shortDesc": "Een planeet met een reputatie voor een atmosfeer die vijf keer heter is dan kokend water, Venus heeft ook een koude plek.",
+      "desc": "Een planeet met een reputatie voor een atmosfeer die vijf keer heter is dan kokend water, Venus heeft ook een koude plek. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 82,
+      "img": "img82",
+      "title": "Maanwater zou op een dag iets kunnen zijn",
+      "shortDesc": "Een studie heeft uitgewezen dat de maan ooit een ruimtebron voor water zou kunnen zijn, omdat deze veel meer H2O bevat dan eerder werd gedacht.",
+      "desc": "Een studie heeft uitgewezen dat de maan ooit een ruimtebron voor water zou kunnen zijn, omdat deze veel meer H2O bevat dan eerder werd gedacht. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 83,
+      "img": "img83",
+      "title": "De menselijke maag kan scheermesjes oplossen",
+      "shortDesc": "Als je ooit een scheermesje inslikt, raak dan niet in paniek. ",
+      "desc": "Als je ooit een scheermesje inslikt, raak dan niet in paniek. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 84,
+      "img": "img84",
+      "title": "Een laser kan vast komen te zitten in water",
+      "shortDesc": "Er gebeurt iets cools dat \"totale interne reflectie\" wordt genoemd wanneer je een laserstraal op een straal stromend water richt.",
+      "desc": "Er gebeurt iets cools dat \"totale interne reflectie\" wordt genoemd wanneer je een laserstraal op een straal stromend water richt. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 85,
+      "img": "img85",
+      "title": "De zuurstof van de aarde wordt geproduceerd door de oceaan",
+      "shortDesc": "Heb je er ooit bij stilgestaan ​​waar zuurstof vandaan komt?",
+      "desc": "Heb je er ooit bij stilgestaan ​​waar zuurstof vandaan komt? ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 86,
+      "img": "img86",
+      "title": "Dieren gebruiken het magnetische veld van de aarde om zich te oriënteren",
+      "shortDesc": "Verdwaalde landdieren kunnen hun weg naar huis misschien niet vinden, maar zeedieren wel.",
+      "desc": "Verdwaalde landdieren kunnen hun weg naar huis misschien niet vinden, maar zeedieren wel. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 87,
+      "img": "img87",
+      "title": "Een wolk kan ongeveer een miljoen pond wegen",
+      "shortDesc": "De gemiddelde cumuluswolk kan volgens de USGS tot een miljoen pond wegen.",
+      "desc": "Je kinderdromen om op een gewichtloze wolk te drijven, zijn misschien niet bestand tegen dit wetenschappelijke feit: de gemiddelde cumuluswolk kan volgens de USGS wel een miljoen pond wegen. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 88,
+      "img": "img88",
+      "title": "De bodem zit vol leven",
+      "shortDesc": "In slechts één theelepel aarde zijn er meer micro-organismen dan mensen op aarde.",
+      "desc": "In slechts één theelepel aarde zijn er meer micro-organismen dan mensen op aarde. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 89,
+      "img": "img89",
+      "title": "Ratten lachen als ze gekieteld worden",
+      "shortDesc": "Deze wezens zijn dynamischer dan we denken. ",
+      "desc": "Deze wezens zijn dynamischer dan we denken. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 90,
+      "img": "img90",
+      "title": "Bananen zijn radioactief",
+      "shortDesc": " Bananen bevatten kalium, en aangezien kalium vervalt, maakt dat de gele vrucht licht radioactief.",
+      "desc": "Bananen bevatten kalium, en aangezien kalium vervalt, maakt dat de gele vrucht licht radioactief. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 91,
+      "img": "img91",
+      "title": "Heet water bevriest sneller dan koud water",
+      "shortDesc": "Dit lijkt misschien contra-intuïtief, maar het wordt het Mpemba-effect genoemd.",
+      "desc": "Dit lijkt misschien contra-intuïtief, maar het wordt het Mpemba-effect genoemd. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 92,
+      "img": "img92",
+      "title": "Er zijn meer bomen op aarde dan sterren in ons sterrenstelsel",
+      "shortDesc": "NASA-experts denken dat er ergens tussen de 100 miljard en 400 miljard sterren in de Melkweg kunnen zijn.",
+      "desc": "NASA-experts denken dat er ergens tussen de 100 miljard en 400 miljard sterren in de Melkweg kunnen zijn. ",
+      "date": "2015",
+      "url": ""
+    },
+    {
+      "id": 93,
+      "img": "img93",
+      "title": "Mensen hebben genen van andere soorten",
+      "shortDesc": "We beschouwen mensen graag als superieur aan andere levende wezens",
+      "desc": "We denken graag dat mensen superieur zijn aan andere levende wezens, maar de realiteit is dat ons genoom uit maar liefst 145 genen bestaat die zijn voortgekomen uit bacteriën, schimmels, andere eencellige organismen en virussen, volgens een gepubliceerde studie ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 94,
+      "img": "img94",
+      "title": "Het kan diamanten regenen op andere planeten",
+      "shortDesc": "De atmosferen van Neptunus, Uranus en Saturnus hebben zo'n extreme druk dat ze koolstofatomen kunnen kristalliseren en in diamanten kunnen veranderen",
+      "desc": "De atmosferen van Neptunus, Uranus en Saturnus hebben zo'n extreme druk dat ze koolstofatomen kunnen kristalliseren en ze in diamanten kunnen veranderen, meldt American Scientist. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 95,
+      "img": "img95",
+      "title": "Er waren ongeveer 2,5 miljard T. rexen op aarde, maar niet allemaal tegelijk",
+      "shortDesc": "Mensen hebben zich verwonderd over de grootte van T. rexes sinds ze voor het eerst een volledig skelet in elkaar zetten.",
+      "desc": "Mensen hebben zich verwonderd over de grootte van T. rexes sinds ze voor het eerst een volledig skelet in elkaar zetten.  ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 96,
+      "img": "img96",
+      "title": "Ongeveer de helft van je lichaam bestaat uit bacteriën",
+      "shortDesc": "menselijk lichaam bestaat uit 39 biljoen bacteriën",
+      "desc": "Experts schatten dat het menselijk lichaam uit 39 biljoen bacteriën en 30 biljoen menselijke cellen bestaat, een verhouding van ongeveer 1:1,3. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 97,
+      "img": "img97",
+      "title": "Mannen zijn vaker kleurenblind dan vrouwen",
+      "shortDesc": "De genen die verantwoordelijk zijn voor de meest voorkomende vorm van kleurenblindheid bevinden zich op het X-chromosoom, legt het National Eye Institute uit.",
+      "desc": "De genen die verantwoordelijk zijn voor de meest voorkomende vorm van kleurenblindheid bevinden zich op het X-chromosoom, legt het National Eye Institute uit. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 98,
+      "img": "img98",
+      "title": "Vleermuizen worden niet ziek van de meeste virussen",
+      "shortDesc": "En ja, daar horen ook coronavirussen bij.",
+      "desc": "En ja, daar horen ook coronavirussen bij. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 99,
+      "img": "img99",
+      "title": "Mensen zijn in staat gif te produceren",
+      "shortDesc": "Geloof het of niet, terwijl mensen momenteel geen gif produceren, technisch gezien zouden we dat wel kunnen",
+      "desc": "Geloof het of niet, terwijl mensen momenteel geen gif produceren, technisch gezien zouden we dat wel kunnen. ",
+      "date": "",
+      "url": ""
+    }
+  ],
+  "questions": [
+    {
+      "question": "Hoeveel minuten zijn er in een volledige week?",
+      "option1": "90000",
+      "option2": "10000",
+      "option3": "10080",
+      "option4": "90080",
+      "trueAnswer": "10080"
+    },
+    {
+      "question": "Hoeveel elementen zitten er in het periodiek systeem?",
+      "option1": "100",
+      "option2": "118",
+      "option3": "99",
+      "option4": "120",
+      "trueAnswer": "118"
+    },
+    {
+      "question": "Welke gamestudio maakt de Red Dead Redemption-serie?",
+      "option1": "Sony Playstation",
+      "option2": "Stoute hond",
+      "option3": "RD-studio",
+      "option4": "Rockstar-spellen",
+      "trueAnswer": "Rockstar-spellen"
+    },
+    {
+      "question": "Hoeveel woorden van Ayat Al-Kursi?",
+      "option1": "42",
+      "option2": "56",
+      "option3": "50",
+      "option4": "52",
+      "trueAnswer": "50"
+    },
+    {
+      "question": "Wie is de metgezel die de Boodschapper van God, moge Gods gebeden en vrede met hem zijn, verdedigde in de Slag bij Uhud totdat zijn rechterhand verlamd raakte?",
+      "option1": "Talha bin Obaid",
+      "option2": "Saad bin Moaz",
+      "option3": "Abdullah bin Masoed",
+      "option4": "Bilal bin Rabah",
+      "trueAnswer": "Talha bin Obaid"
+    },
+    {
+      "question": "Wie ontdekte dat de aarde om de zon draait?",
+      "option1": "Isaac Newton",
+      "option2": "Nicolaus Copernicus",
+      "option3": "Socrates",
+      "option4": "Anoniem",
+      "trueAnswer": "Nicolaus Copernicus"
+    },
+    {
+      "question": "Welke planeet heeft de meeste manen?",
+      "option1": "Pluto",
+      "option2": "Saturnus",
+      "option3": "Aarde",
+      "option4": "Mars",
+      "trueAnswer": "Saturnus"
+    },
+    {
+      "question": "Hoeveel soera's in de Heilige Koran?",
+      "option1": "112",
+      "option2": "116",
+      "option3": "100",
+      "option4": "114",
+      "trueAnswer": "114"
+    },
+    {
+      "question": "Hoeveel verzen van de Heilige Koran?",
+      "option1": "6246",
+      "option2": "6236",
+      "option3": "6226",
+      "option4": "6216",
+      "trueAnswer": "6236"
+    },
+    {
+      "question": "Welk land heeft de meeste WK's gewonnen?",
+      "option1": "Argentinië",
+      "option2": "Duitsland",
+      "option3": "Brazilië",
+      "option4": "Engeland",
+      "trueAnswer": "Brazilië"
+    },
+    {
+      "question": "Hoeveel botten hebben we in een oor?",
+      "option1": "9",
+      "option2": "6",
+      "option3": "3",
+      "option4": "1",
+      "trueAnswer": "3"
+    },
+    {
+      "question": "Welke Netflix-show had de meeste streamingweergaven in 2021?",
+      "option1": "Game of Thrones",
+      "option2": "Peaky Blinders",
+      "option3": "Inktvis spel",
+      "option4": "La casa de papel",
+      "trueAnswer": "Inktvis spel"
+    },
+    {
+      "question": "In welk vers komen alle letters van de Arabische taal samen?",
+      "option1": "Het laatste vers in Surah Al-Fath",
+      "option2": "al-Kursi vrse",
+      "option3": "Het laatste vers van Surah Al-Baqarah",
+      "option4": "Het eerste vers van Surah Al-Kahf",
+      "trueAnswer": "Het laatste vers in Surah Al-Fath"
+    },
+    {
+      "question": "Wat is de soera die niet begint met de basmalah?",
+      "option1": "Soera Al-Jumu'ah",
+      "option2": "Al-Fatihah",
+      "option3": "Soera Tawbah",
+      "option4": "Er is geen antwoord",
+      "trueAnswer": "Soera Tawbah"
+    },
+    {
+      "question": "Wat is de snelste vogel ter wereld?",
+      "option1": "De slechtvalk",
+      "option2": "Corvus",
+      "option3": "Specht",
+      "option4": "Papegaai",
+      "trueAnswer": "De slechtvalk"
+    },
+    {
+      "question": "Wat is de eerste valuta in de geschiedenis van de islamitische staat?",
+      "option1": "Dinar",
+      "option2": "Riaal",
+      "option3": "Dirhams",
+      "option4": "Pond",
+      "trueAnswer": "Dinar"
+    },
+    {
+      "question": "Wat is de naam van de rechtschapen dienaar die werd vergezeld door de profeet van God, Mozes, vrede zij met hem?",
+      "option1": "Al Khidr",
+      "option2": "Zulkarnain",
+      "option3": "Abraham, vrede zij met hem",
+      "option4": "Zakariya, vrede zij met hem",
+      "trueAnswer": "Al Khidr"
+    },
+    {
+      "question": "Onder de zeedieren classificeerden wetenschappers een van hen als de meest intelligente, dus wat is de naam?",
+      "option1": "Dolfijn",
+      "option2": "Papegaai",
+      "option3": "pinguïn",
+      "option4": "Hond",
+      "trueAnswer": "Dolfijn"
+    },
+    {
+      "question": "Welke zee scheidt Europa van Afrika?",
+      "option1": "De Middellandse Zee",
+      "option2": "De rode Zee",
+      "option3": "Arabische zee",
+      "option4": "Zwarte Zee",
+      "trueAnswer": "De Middellandse Zee"
+    },
+    {
+      "question": "Welke kleur heeft de tong van de giraf?",
+      "option1": "Rood",
+      "option2": "Groente",
+      "option3": "Blauw",
+      "option4": "Zwart",
+      "trueAnswer": "Blauw"
+    },
+    {
+      "question": "Welke kleur heeft 75% van de vlaggen van landen?",
+      "option1": "Rood",
+      "option2": "Groente",
+      "option3": "Blauw",
+      "option4": "Zwart",
+      "trueAnswer": "Groente"
+    },
+    {
+      "question": "In welk jaar vond de ramp in Tsjernobyl plaats?",
+      "option1": "1988",
+      "option2": "1986",
+      "option3": "1886",
+      "option4": "1990",
+      "trueAnswer": "1986"
+    },
+    {
+      "question": "Wat is de maateenheid voor een magnetisch veld?",
+      "option1": "Tesla",
+      "option2": "Volt",
+      "option3": "Ampère",
+      "option4": "Tweede",
+      "trueAnswer": "Tesla"
+    },
+    {
+      "question": "Als geluid zich van lucht naar water verplaatst, wat blijft dan constant?",
+      "option1": "Snelheid",
+      "option2": "Besluiteloosheid",
+      "option3": "Energie situatie",
+      "option4": "Niks",
+      "trueAnswer": "Besluiteloosheid"
+    },
+    {
+      "question": "Als je een holle metalen bal in een ronde vorm hebt, wat zal dan het volume van de holte zijn als de bal wordt verwarmd?",
+      "option1": "groter dan de originele maat",
+      "option2": "kleiner dan de originele grootte",
+      "option3": "gelijk aan de originele grootte",
+      "option4": "Verdubbel de originele grootte",
+      "trueAnswer": "groter dan de originele maat"
+    },
+    {
+      "question": "Wat is de reden voor de vorm van bolvormige regendruppels?",
+      "option1": "Energie situatie",
+      "option2": "Oppervlaktespanning",
+      "option3": "Zwaartekracht",
+      "option4": "De snelheid van de regen",
+      "trueAnswer": "Oppervlaktespanning"
+    },
+    {
+      "question": "Welke eenheid wordt gebruikt om druk te meten?",
+      "option1": "Pascal",
+      "option2": "Tesla",
+      "option3": "KG",
+      "option4": "Newton",
+      "trueAnswer": "Pascal"
+    },
+    {
+      "question": "Om de zoveel jaar worden de Olympische Spelen gehouden?",
+      "option1": "4 jaar",
+      "option2": "3 jaar",
+      "option3": "2 jaar",
+      "option4": "1 jaar",
+      "trueAnswer": "4 jaar"
+    },
+    {
+      "question": "Hoeveel spelers heeft een honkbalteam?",
+      "option1": "3 spelers",
+      "option2": "6 spelers",
+      "option3": "9 spelers",
+      "option4": "12 spelers",
+      "trueAnswer": "9 spelers"
+    },
+    {
+      "question": "Wat is het resultaat van het delen van 121 door 11?",
+      "option1": "9",
+      "option2": "11",
+      "option3": "12",
+      "option4": "10",
+      "trueAnswer": "11"
+    },
+    {
+      "question": "Het product van 8 x 60",
+      "option1": "480",
+      "option2": "490",
+      "option3": "580",
+      "option4": "590",
+      "trueAnswer": "480"
+    },
+    {
+      "question": "Wat is het volgende priemgetal na 7?",
+      "option1": "11",
+      "option2": "18",
+      "option3": "16",
+      "option4": "21",
+      "trueAnswer": "11"
+    },
+    {
+      "question": "Hoeveel maanden hebben 30 dagen?",
+      "option1": "7",
+      "option2": "5",
+      "option3": "4",
+      "option4": "1",
+      "trueAnswer": "4"
+    },
+    {
+      "question": "Resultaat van de volgende getallen: 5,23 8,79",
+      "option1": "14.35 uur",
+      "option2": "14.05",
+      "option3": "14.02",
+      "option4": "14.52",
+      "trueAnswer": "14.02"
+    },
+    {
+      "question": "Hoeveel is nul gedeeld door een getal?",
+      "option1": "Het nummer",
+      "option2": "0",
+      "option3": "1",
+      "option4": "Deling kan niet",
+      "trueAnswer": "0"
+    },
+    {
+      "question": "Wat is de hoofdstad van Libanon?",
+      "option1": "Cairo",
+      "option2": "Tokio",
+      "option3": "Beiroet",
+      "option4": "Berlijn",
+      "trueAnswer": "Beiroet"
+    },
+    {
+      "question": "Wat is de hoofdstad van Japan?",
+      "option1": "Beiroet",
+      "option2": "Cairo",
+      "option3": "Berlijn",
+      "option4": "Tokio",
+      "trueAnswer": "Tokio"
+    },
+    {
+      "question": "Wat is de hoofdstad van Egypte?",
+      "option1": "Cairo",
+      "option2": "Tokio",
+      "option3": "Abu Dhabi",
+      "option4": "Riyad",
+      "trueAnswer": "Cairo"
+    },
+    {
+      "question": "Wat is de hoofdstad van Duitsland?",
+      "option1": "Berlijn",
+      "option2": "Tokio",
+      "option3": "Cairo",
+      "option4": "Beiroet",
+      "trueAnswer": "Berlijn"
+    },
+    {
+      "question": "Wat is de hoofdstad van Saoedi-Arabië?",
+      "option1": "Berlijn",
+      "option2": "Riyad",
+      "option3": "Muscateldruif",
+      "option4": "Beiroet",
+      "trueAnswer": "Riyad"
+    },
+    {
+      "question": "Wat is de hoofdstad van de VAE?",
+      "option1": "Abu Dhabi",
+      "option2": "Beiroet",
+      "option3": "Muscateldruif",
+      "option4": "Berlijn",
+      "trueAnswer": "Abu Dhabi"
+    },
+    {
+      "question": "Wat is de hoofdstad van Oman?",
+      "option1": "Beiroet",
+      "option2": "Riyad",
+      "option3": "Muscateldruif",
+      "option4": "Cairo",
+      "trueAnswer": "Muscateldruif"
+    },
+    {
+      "question": "Wat is qua oppervlakte het grootste land in de Arabische Golf?",
+      "option1": "Saoedi-Arabië",
+      "option2": "VAE",
+      "option3": "Irak",
+      "option4": "Bahrein",
+      "trueAnswer": "Saoedi-Arabië"
+    },
+    {
+      "question": "Wat is qua oppervlakte het kleinste land in de Arabische Golf?",
+      "option1": "Saoedi-Arabië",
+      "option2": "VAE",
+      "option3": "Irak",
+      "option4": "Bahrein",
+      "trueAnswer": "Bahrein"
+    },
+    {
+      "question": "Wat is op dit moment het snelste vervoermiddel?",
+      "option1": "Het vliegtuig",
+      "option2": "De trein",
+      "option3": "De auto",
+      "option4": "De motorfiets",
+      "trueAnswer": "Het vliegtuig"
+    },
+    {
+      "question": "Wat is de naam van de islamitische staat die Istanboel tot hoofdstad nam?",
+      "option1": "Ayyubidische staat",
+      "option2": "Ottomaanse Rijk",
+      "option3": "Omajjaden staat",
+      "option4": "Fatimidische staat",
+      "trueAnswer": "Ottomaanse Rijk"
+    },
+    {
+      "question": "Uit hoeveel kleuren bestaat een regenboog?",
+      "option1": "3",
+      "option2": "5",
+      "option3": "7",
+      "option4": "9",
+      "trueAnswer": "7"
+    },
+    {
+      "question": "Wat is de hoofdstad van Ethiopië?",
+      "option1": "Addis Ababa",
+      "option2": "Cairo",
+      "option3": "Buenos Aires",
+      "option4": "Canberra",
+      "trueAnswer": "Addis Ababa"
+    },
+    {
+      "question": "Hoeveel letters heeft de Engelse taal?",
+      "option1": "21",
+      "option2": "28",
+      "option3": "32",
+      "option4": "26",
+      "trueAnswer": "26"
+    },
+    {
+      "question": "Wat is het grootste plateau ter wereld?",
+      "option1": "Tibetaans Plateau",
+      "option2": "Adrar-plateau",
+      "option3": "Hijaz-plateau",
+      "option4": "Hadramout-plateau",
+      "trueAnswer": "Tibetaans Plateau"
+    },
+    {
+      "question": "Wat is de stof die ontstaat door koper en tin met elkaar te mengen?",
+      "option1": "Kobalt",
+      "option2": "Zilver",
+      "option3": "Bronzen",
+      "option4": "Blik",
+      "trueAnswer": "Bronzen"
+    },
+    {
+      "question": "Wat is de belangrijkste oorzaak van malaria?",
+      "option1": "De katten",
+      "option2": "Vrouwelijke mug",
+      "option3": "Honden",
+      "option4": "Olifant",
+      "trueAnswer": "Vrouwelijke mug"
+    },
+    {
+      "question": "hoeveel Arabische landen zijn er?",
+      "option1": "20",
+      "option2": "22",
+      "option3": "24",
+      "option4": "26",
+      "trueAnswer": "22"
+    },
+    {
+      "question": "Een oorlog die in de pre-islamitische periode 40 jaar duurde tussen de stammen van Taghlib en Bakr, hoe heet die?",
+      "option1": "Arabische oorlog",
+      "option2": "Bassous oorlog",
+      "option3": "Golfoorlog",
+      "option4": "Stammenoorlog",
+      "trueAnswer": "Bassous oorlog"
+    },
+    {
+      "question": "Welk dier lijkt 33 dagen in een sneeuwblok te leven?",
+      "option1": "De schorpioen",
+      "option2": "Vrouwelijke mug",
+      "option3": "Honden",
+      "option4": "Olifant",
+      "trueAnswer": "De schorpioen"
+    },
+    {
+      "question": "Wie heeft de tafel van vermenigvuldiging ontdekt?",
+      "option1": "Socrates",
+      "option2": "Pythagoras",
+      "option3": "Alkhawarizmi",
+      "option4": "Newton",
+      "trueAnswer": "Pythagoras"
+    },
+    {
+      "question": "Een van de eersten die hallo zei tegen onze meester Mohammed onder de metgezellen.",
+      "option1": "Omar bin al Khattab",
+      "option2": "Ali bin Abi Talib",
+      "option3": "Abu Dhar Al-Ghafari",
+      "option4": "Een ander persoon",
+      "trueAnswer": "Abu Dhar Al-Ghafari"
+    },
+    {
+      "question": "De snelheid waarmee een bij per seconde met haar vleugel klapt.",
+      "option1": "600",
+      "option2": "360",
+      "option3": "540",
+      "option4": "120",
+      "trueAnswer": "360"
+    },
+    {
+      "question": "Een beroemd boek voor de Arabische wereld, Abu Bakr al-Razi, dus wat is het?",
+      "option1": "Geneesmiddelen en ziekten",
+      "option2": "afbeelding van de lever",
+      "option3": "Geestelijke geneeskunde",
+      "option4": "kruidenmedicijn",
+      "trueAnswer": "Geestelijke geneeskunde"
+    },
+    {
+      "question": "Hoeveel maanden is de zwangerschap van een vrouwtjesolifant?",
+      "option1": "9 maanden",
+      "option2": "11 maanden",
+      "option3": "22 maanden",
+      "option4": "32 maanden",
+      "trueAnswer": "22 maanden"
+    },
+    {
+      "question": "Waarom lijken planten meestal groen?",
+      "option1": "Omdat het geen chlorofyl bevat",
+      "option2": "Omdat het chlorofyl bevat",
+      "option3": "Omdat het zetmeel bevat",
+      "option4": "Omdat het geen zetmeel bevat",
+      "trueAnswer": "Omdat het chlorofyl bevat"
+    },
+    {
+      "question": "Weet jij hoeveel liter bloed er in een mens zit?",
+      "option1": "3",
+      "option2": "6",
+      "option3": "9",
+      "option4": "12",
+      "trueAnswer": "6"
+    },
+    {
+      "question": "Meeteenheid van geluid",
+      "option1": "dB",
+      "option2": "Ω",
+      "option3": "V",
+      "option4": "l",
+      "trueAnswer": "dB"
+    },
+    {
+      "question": "Hoeveel cellen zijn er in het volwassen menselijk lichaam?",
+      "option1": "23 miljard cellen",
+      "option2": "32 miljard cellen",
+      "option3": "46 miljard cellen",
+      "option4": "64 miljard cellen",
+      "trueAnswer": "32 miljard cellen"
+    },
+    {
+      "question": "Kent u de vitamine die verantwoordelijk is voor het versterken van het gezichtsvermogen?",
+      "option1": "Vitamine A",
+      "option2": "Vitamine B",
+      "option3": "vitamine C",
+      "option4": "Vitamine D",
+      "trueAnswer": "Vitamine A"
+    },
+    {
+      "question": "In hoeveel jaar vond de WK-wedstrijd tussen de teams plaats?",
+      "option1": "1902 ",
+      "option2": "1884",
+      "option3": "1930",
+      "option4": "1963",
+      "trueAnswer": "1930"
+    },
+    {
+      "question": "Ze won het WK twee keer op rij, wie is zij?",
+      "option1": "Italië",
+      "option2": "Duitsland",
+      "option3": "Brazilië",
+      "option4": "Engeland",
+      "trueAnswer": "Italië"
+    },
+    {
+      "question": "Wat is het aantal knielingen dat in de Heilige Koran wordt genoemd?",
+      "option1": "12",
+      "option2": "13",
+      "option3": "14",
+      "option4": "15",
+      "trueAnswer": "15"
+    },
+    {
+      "question": "Wie was de eerste die het dominospel ontdekte?",
+      "option1": "Babyloniërs",
+      "option2": "Duitsers",
+      "option3": "Arabieren",
+      "option4": "De japanners",
+      "trueAnswer": "Babyloniërs"
+    },
+    {
+      "question": "Zij zijn de eersten die rond de Kaaba lopen.",
+      "option1": "Mensen",
+      "option2": "engelen",
+      "option3": "djinn",
+      "option4": "Er is geen antwoord",
+      "trueAnswer": "engelen"
+    },
+    {
+      "question": "Hoeveel voet voor een mier?",
+      "option1": "4",
+      "option2": "2",
+      "option3": "6",
+      "option4": "8",
+      "trueAnswer": "6"
+    },
+    {
+      "question": "Wat is de eerste moskee gebouwd in Egypte?",
+      "option1": "Amr Ibn Al-Aas-moskee",
+      "option2": "Muhammad Ali-moskee",
+      "option3": "Al-Azhar-moskee",
+      "option4": "Al-Hussein-moskee",
+      "trueAnswer": "Amr Ibn Al-Aas-moskee"
+    },
+    {
+      "question": "Wat is het aantal tanden van de kat?",
+      "option1": "30",
+      "option2": "40",
+      "option3": "50",
+      "option4": "60",
+      "trueAnswer": "40"
+    },
+    {
+      "question": "Wat is het snelste dier ter wereld?",
+      "option1": "Het paard",
+      "option2": "De Leeuw",
+      "option3": "Jachtluipaard",
+      "option4": "Tijger",
+      "trueAnswer": "Jachtluipaard"
+    },
+    {
+      "question": "Wat is het aantal harten in een octopus?",
+      "option1": "0",
+      "option2": "1",
+      "option3": "2",
+      "option4": "3",
+      "trueAnswer": "3"
+    },
+    {
+      "question": "Wat is het zwaarste dier op aarde?",
+      "option1": "De blauwe Walvis",
+      "option2": "De olifant",
+      "option3": "Haaien",
+      "option4": "Tonijn",
+      "trueAnswer": "De blauwe Walvis"
+    },
+    {
+      "question": "Eenmaal ondertekend Khudaibiya?",
+      "option1": "jaar 1 AH",
+      "option2": "jaar 3 AH",
+      "option3": "jaar 6 AH",
+      "option4": "jaar 9 AH",
+      "trueAnswer": "jaar 6 AH"
+    },
+    {
+      "question": "Waar verwijst de term zwart goud naar?",
+      "option1": "koolstof",
+      "option2": "Dode Zee",
+      "option3": "aardolie",
+      "option4": "steenkool",
+      "trueAnswer": "aardolie"
+    },
+    {
+      "question": "Een wereldberoemde Egyptische wetenschapper die de Nobelprijs won; ",
+      "option1": "Faroek Zewail",
+      "option2": "Ahmed El-Baz",
+      "option3": "Farouk El-Baz",
+      "option4": "Ahmed Zewail",
+      "trueAnswer": "Ahmed Zewail"
+    },
+    {
+      "question": "De Piramide van Khufu in Gizeh is de Grote Piramide, hoe hoog is hij?",
+      "option1": "99 meter",
+      "option2": "121 meter",
+      "option3": "138 meter",
+      "option4": "142 meter",
+      "trueAnswer": "138 meter"
+    },
+    {
+      "question": "Welk land heeft de grootste bevolking ter wereld?",
+      "option1": "China",
+      "option2": "Indië",
+      "option3": "Maleisië",
+      "option4": "Japan",
+      "trueAnswer": "China"
+    },
+    {
+      "question": "Het is de grootste Golf ter wereld; ",
+      "option1": "De golf van Mexico",
+      "option2": "Baai van Bengalen",
+      "option3": "Arabische Golf",
+      "option4": "Perzische Golf",
+      "trueAnswer": "De golf van Mexico"
+    },
+    {
+      "question": "Wat is het Arabische land waarin de stad Jeruzalem ligt?",
+      "option1": "Egypte",
+      "option2": "Saoedi-Arabië",
+      "option3": "Palestina",
+      "option4": "Libanon",
+      "trueAnswer": "Palestina"
+    },
+    {
+      "question": "een wetenschapper die de wet van de zwaartekracht bewees en ontdekte; ",
+      "option1": "Addison",
+      "option2": "Newton",
+      "option3": "Marconi",
+      "option4": "Hertz",
+      "trueAnswer": "Newton"
+    },
+    {
+      "question": "Wie is de moeder van de mens sinds de oudheid?",
+      "option1": "Mariam",
+      "option2": "Vooravond",
+      "option3": "ayisha",
+      "option4": "lotema",
+      "trueAnswer": "Vooravond"
+    },
+    {
+      "question": "Wat is het eerste dat uit mensen is gemaakt?",
+      "option1": "Adam",
+      "option2": "Ibrahim",
+      "option3": "Noach",
+      "option4": "Ismaël",
+      "trueAnswer": "Adam"
+    },
+    {
+      "question": "Welke stad is de hoofdstad van Turkije?",
+      "option1": "Istanbul",
+      "option2": "Antalya",
+      "option3": "Ankara",
+      "option4": "Qastamoni",
+      "trueAnswer": "Ankara"
+    },
+    {
+      "question": "Wat is het enige dier waarvan de ogen open zijn tijdens het slapen?",
+      "option1": "de Leeuw",
+      "option2": "Walvis",
+      "option3": "dolfijn",
+      "option4": "Kameel",
+      "trueAnswer": "dolfijn"
+    },
+    {
+      "question": "Welk dier heeft het krachtigste geheugen ter wereld?",
+      "option1": "de Leeuw",
+      "option2": "Walvis",
+      "option3": "dolfijn",
+      "option4": "Kameel",
+      "trueAnswer": "Kameel"
+    },
+    {
+      "question": "Wat is de eerste vogel die op aarde verscheen?",
+      "option1": "de kraai",
+      "option2": "valk",
+      "option3": "Mus",
+      "option4": "adelaar",
+      "trueAnswer": "de kraai"
+    },
+    {
+      "question": "Er is een land dat een nucleaire aanval op Hiroshima en Nagasaki heeft gelanceerd, dus wat is dit land?",
+      "option1": "Engeland",
+      "option2": "de Verenigde Staten van Amerika",
+      "option3": "Duitsland",
+      "option4": "Frankrijk",
+      "trueAnswer": "de Verenigde Staten van Amerika"
+    },
+    {
+      "question": "Welk dier wordt beschouwd als het slimste ongewervelde dier ter wereld?",
+      "option1": "vis",
+      "option2": "Walvis",
+      "option3": "Octopus",
+      "option4": "dolfijn",
+      "trueAnswer": "Octopus"
+    },
+    {
+      "question": "Hoeveel Arabische landen bevinden zich op het Afrikaanse continent?",
+      "option1": "9",
+      "option2": "12",
+      "option3": "6",
+      "option4": "8",
+      "trueAnswer": "9"
+    },
+    {
+      "question": "De langste rivier ter wereld?",
+      "option1": "de Yangtze-rivier",
+      "option2": "Amazone rivier",
+      "option3": "De rivier de Nijl",
+      "option4": "De rivier bestaat hier niet",
+      "trueAnswer": "Amazone rivier"
+    },
+    {
+      "question": "De sterkste soorten stenen, wat zijn dat?",
+      "option1": "Kalksteen",
+      "option2": "parels",
+      "option3": "diamant",
+      "option4": "goud",
+      "trueAnswer": "diamant"
+    },
+    {
+      "question": "In welke stad werd Imam Ahmed bin Hanbal geboren?",
+      "option1": "Mekka",
+      "option2": "Noord Afrika",
+      "option3": "Oost-Europa",
+      "option4": "Bagdad",
+      "trueAnswer": "Bagdad"
+    },
+    {
+      "question": "Op welk continent ligt de staat Palestina?",
+      "option1": "Zuid-Amerika",
+      "option2": "Europa",
+      "option3": "Azië",
+      "option4": "Afrika",
+      "trueAnswer": "Azië"
+    },
+    {
+      "question": "Het snelste zeedier, wat is het?",
+      "option1": "tonijn",
+      "option2": "Haaien",
+      "option3": "Walvis",
+      "option4": "zeepaardje",
+      "trueAnswer": "tonijn"
+    }
+  ]
+}

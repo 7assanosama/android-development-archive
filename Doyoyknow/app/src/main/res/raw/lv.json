@@ -1,0 +1,1697 @@
+{
+  "data": [
+    {
+      "id": 1,
+      "img": "img1",
+      "title": "Pasaulē vecākais koka ritenis",
+      "shortDesc": "Pasaulē vecākais koka ritenis pastāv jau vairāk nekā 5000 gadu",
+      "desc": "Tas tika atrasts 2002. gadā, aptuveni 12 jūdzes uz dienvidiem no Slovēnijas galvaspilsētas Ļubļanas, un tagad tas atrodas pilsētas muzejā. ",
+      "date": "2002. gads",
+      "url": "https://en.wikipedia.org/wiki/Ljubljana_Marshes_Wheel"
+    },
+    {
+      "id": 2,
+      "img": "img2",
+      "title": "Sudānā ir 255 piramīdas",
+      "shortDesc": "Sudānā ir vairāk piramīdu nekā jebkurā pasaules valstī",
+      "desc": "Sudānā ir ne tikai vairāk piramīdu nekā Ēģiptē, bet arī skaitļi nav pat tuvu. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Nubian_pyramids"
+    },
+    {
+      "id": 3,
+      "img": "img3",
+      "title": "Āfrika visās četrās puslodēs",
+      "shortDesc": "Āfrikas daļas atrodas visās četrās puslodēs",
+      "desc": "Cilvēkiem, kuru izglītība lielā mērā bija vērsta uz Rietumu pasauli, var būt pārsteidzoši uzzināt, cik milzīgs ir Āfrikas kontinents. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Africa"
+    },
+    {
+      "id": 4,
+      "img": "img4",
+      "title": "Radzene nesatur asinsvadus",
+      "shortDesc": "Radzene ir viena no divām cilvēka ķermeņa daļām bez asinsvadiem",
+      "desc": "Radzene ir skaidra acs daļa, kas aptver zīlīti un citas acs daļas. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Cornea"
+    },
+    {
+      "id": 5,
+      "img": "img5",
+      "title": "Pasaulē pirmā animācijas spēlfilma",
+      "shortDesc": "Argentīnā tika uzņemta pasaulē pirmā animācijas spēlfilma",
+      "desc": "Pat ja jūs zināt daudz Disneja nieku, jūs varētu pieņemt, ka pirmās animācijas filmas gods pieder Volta Disneja 1937. gada filmai Sniegbaltīte un septiņi rūķīši. ",
+      "date": "11.09.1917",
+      "url": "https://en.wikipedia.org/wiki/El_Ap%C3%B3stol"
+    },
+    {
+      "id": 6,
+      "img": "img6",
+      "title": "Vācu šokolādes kūka tika izgudrota Teksasā",
+      "shortDesc": "Vācu šokolādes kūkas “vāciskā” daļa nāk no amerikāņa, nevis Eiropas valsts.",
+      "desc": "Vācu šokolādes kūkas “vāciskā” daļa nāk no amerikāņa, nevis Eiropas valsts. ",
+      "date": "1957. gada 13. jūnijs",
+      "url": ""
+    },
+    {
+      "id": 7,
+      "img": "img7",
+      "title": "Filipīnas",
+      "shortDesc": "Filipīnas sastāv no 7641 salas",
+      "desc": "Filipīnas ir arhipelāgs, kas nozīmē, ka to veido salu grupa — precīzāk sakot, 7641 sala. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Filipīnas"
+    },
+    {
+      "id": 8,
+      "img": "img8",
+      "title": "Transsibīrijas dzelzceļš ir garākais pasaulē",
+      "shortDesc": "Vienvirziena brauciens pa Transsibīrijas dzelzceļu ietver 3901 tilta šķērsošanu",
+      "desc": "Transsibīrijas dzelzceļš ir ne tikai garākais dzelzceļš Krievijā, bet arī garākais pasaulē. ",
+      "date": "1904. gada 21. jūnijs",
+      "url": "https://en.wikipedia.org/wiki/Trans-Siberian_Railway"
+    },
+    {
+      "id": 9,
+      "img": "img9",
+      "title": "Zemes iekšpusē ir pietiekami daudz zelta, lai pārklātu planētu",
+      "shortDesc": "Pietiekami, lai pārklātu visu Zemes virsmu ar 1,5 pēdām zeltu.",
+      "desc": "Izrādās, ka uz mūsu planētas ir diezgan daudz zelta: 99% dārgmetālu var atrast Zemes kodolā, ziņo Discover Magazine. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 10,
+      "img": "img10",
+      "title": "Cilvēki var izmantot tikai nelielu daļu no Zemes ūdens",
+      "shortDesc": "cilvēki var izmantot tikai 0,007 procentus no šī ūdens",
+      "desc": "Skolā mums mācīja, ka lielāko daļu (konkrēti, 71 procentu) planētas virsmas klāj ūdens. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Ūdens"
+    },
+    {
+      "id": 11,
+      "img": "img11",
+      "title": "Misisipi upe",
+      "shortDesc": "Lai ceļotu pa visu Misisipi upi, ir nepieciešamas 90 dienas ūdens piliens",
+      "desc": "Misisipi upe, kas aptver 2340 jūdzes, ir trešā lielākā ūdensšķirtne pasaulē. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Mississippi_River"
+    },
+    {
+      "id": 12,
+      "img": "img12",
+      "title": "Reiz cilvēki ēda arsēnu",
+      "shortDesc": "Cilvēki kādreiz ēda arsēnu, lai uzlabotu savu ādu",
+      "desc": "Jūs droši vien esat dzirdējuši par to, ka liela daļa Viktorijas laikmeta iecienītās kosmētikas bija pārsātināta ar arsēnu, taču tas kļūst sliktāks. ",
+      "date": "19. gadsimts",
+      "url": "https://en.wikipedia.org/wiki/Arsēns"
+    },
+    {
+      "id": 13,
+      "img": "img13",
+      "title": "Japānā ir viens tirdzniecības automāts uz katriem 40 cilvēkiem",
+      "shortDesc": "Tiek uzskatīts, ka Japānā ir viens no lielākajiem tirdzniecības automātu blīvumiem pasaulē",
+      "desc": "Tiek uzskatīts, ka Japānā ir viens no lielākajiem tirdzniecības automātiem pasaulē, viens uz katriem 40 cilvēkiem valstī. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 14,
+      "img": "img14",
+      "title": "McDonalds",
+      "shortDesc": "McDonald’s savulaik gatavoja brokoļus ar burbuļvannu garšu",
+      "desc": "Šis trakais McDonald’s fakts liks jūsu garšas kārpiņām rāpot. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 15,
+      "img": "img15",
+      "title": "Pirmie apelsīni nebija oranži",
+      "shortDesc": "Sākotnējie apelsīni no Dienvidaustrumāzijas bija mandarīna-pomelo hibrīds, un tie faktiski bija zaļi.",
+      "desc": "Sākotnējie apelsīni no Dienvidaustrumāzijas bija mandarīna-pomelo hibrīds, un tie faktiski bija zaļi. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 16,
+      "img": "img16",
+      "title": "Skotija",
+      "shortDesc": "Skotijā sniega apzīmēšanai ir 421 vārds",
+      "desc": "Jā, 421! ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 17,
+      "img": "img17",
+      "title": "Samsung testi",
+      "shortDesc": "Samsung pārbauda tālruņa izturību ar muca formas robotu",
+      "desc": "Cilvēki visu laiku glabā savus tālruņus aizmugurējās kabatās, tāpēc Samsung izveidoja robotu, kas veidots kā muca, lai “sēdētu” uz viņu tālruņiem, lai pārliecinātos, ka viņi spēj izturēt spiedienu. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 18,
+      "img": "img18",
+      "title": "Ugunsdzēsēji izmanto mitrināšanas līdzekļus, lai padarītu ūdeni mitrāku",
+      "shortDesc": "Ķīmiskās vielas samazina vienkārša ūdens virsmas spraigumu, tāpēc tas ir vieglāk izkliedēts un labāk iesūcas objektos, tāpēc to sauc par \"slapjo ūdeni\".",
+      "desc": "Ķīmiskās vielas samazina vienkārša ūdens virsmas spraigumu, tāpēc tas ir vieglāk izkliedēts un labāk iesūcas objektos, tāpēc to sauc par \"slapjo ūdeni\".",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 19,
+      "img": "img19",
+      "title": "Kaķi",
+      "shortDesc": "Kaķiem uz muguras ķepām ir mazāk pirkstu",
+      "desc": "Tāpat kā lielākajai daļai četrkājaino zīdītāju, kaķiem ir pieci pirksti priekšpusē, bet aizmugurējām ķepām ir tikai četri pirksti. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 20,
+      "img": "img20",
+      "title": "Šī mazā džinsu kabata bija paredzēta kabatas pulksteņu glabāšanai",
+      "shortDesc": "Oriģinālajiem džinsiem bija tikai četras kabatas: šī mazā kabata, kā arī vēl divas priekšpusē un tikai viena aizmugurē.",
+      "desc": "Oriģinālajiem džinsiem bija tikai četras kabatas: šī mazā kabata, kā arī vēl divas priekšpusē un tikai viena aizmugurē.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 21,
+      "img": "img21",
+      "title": "Lielākā daļa Disneja varoņu valkā cimdus, lai animācija būtu vienkārša",
+      "shortDesc": "Iespējams, Volts Disnejs bija pirmais, kas saviem varoņiem uzvilka cimdus, kā tas redzams 1929. gada filmā The Opry House ar Mikipeli galvenajā lomā.",
+      "desc": "Iespējams, Volts Disnejs bija pirmais, kas saviem varoņiem uzvilka cimdus, kā tas redzams 1929. gada filmā The Opry House ar Mikipeli galvenajā lomā. ",
+      "date": "1929. gads",
+      "url": ""
+    },
+    {
+      "id": 22,
+      "img": "img22",
+      "title": "Pašreizējo Amerikas karogu izstrādāja vidusskolnieks",
+      "shortDesc": "Tas sākās kā skolas projekts Boba Hefta jaunākā kursa vēstures klasei 1958. gadā, un tas ieguva tikai B mīnusu.",
+      "desc": "Tas sākās kā skolas projekts Boba Hefta jaunākā kursa vēstures klasei 1958. gadā, un tas ieguva tikai B mīnusu. ",
+      "date": "1958. gads",
+      "url": "https://en.wikipedia.org/wiki/Flag_of_the_United_States"
+    },
+    {
+      "id": 23,
+      "img": "img23",
+      "title": "Govīm nav augšējo priekšējo zobu",
+      "shortDesc": "Viņiem ir molāri augšpusē, mutes aizmugurē, bet vietās, kur jūs varētu sagaidīt augšējos priekšzobus, govīm, aitām un kazām ir biezs audu slānis, ko sauc par zobu spilventiņu. ",
+      "desc": "Viņiem ir molāri augšpusē, mutes aizmugurē, bet vietās, kur jūs varētu sagaidīt augšējos priekšzobus, govīm, aitām un kazām ir biezs audu slānis, ko sauc par zobu spilventiņu. ",
+      "date": "",
+      "url": "https://petkeen.com/do-cows-have-top-teeth/"
+    },
+    {
+      "id": 24,
+      "img": "img24",
+      "title": "Pateicoties 3D drukāšanai, NASA pamatā var nosūtīt rīkus astronautiem pa e-pastu",
+      "shortDesc": "Jauna aprīkojuma nogādāšana kosmosa stacijā prasīja mēnešus vai gadus, taču jaunā tehnoloģija nozīmē, ka instrumenti ir gatavi dažu stundu laikā.",
+      "desc": "Jauna aprīkojuma nogādāšana kosmosa stacijā prasīja mēnešus vai gadus, taču jaunā tehnoloģija nozīmē, ka instrumenti ir gatavi dažu stundu laikā.",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/3D_printing"
+    },
+    {
+      "id": 25,
+      "img": "img25",
+      "title": "Tikai ceturtā daļa Sahāras tuksneša ir smilšaina",
+      "shortDesc": "Lielāko daļu tā klāj grants, lai gan tajā ir arī kalni un oāzes.",
+      "desc": "Lielāko daļu tā klāj grants, lai gan tajā ir arī kalni un oāzes. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 26,
+      "img": "img26",
+      "title": "Banāni aug otrādi",
+      "shortDesc": "Vai arī tehniski mēs tos nolobām otrādi. ",
+      "desc": "Vai arī tehniski mēs tos nolobām otrādi. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Banāns"
+    },
+    {
+      "id": 27,
+      "img": "img27",
+      "title": "Dinozauru dzīves laikā uz Mēness bija aktīvi vulkāni",
+      "shortDesc": "Lielākā daļa vulkānu, iespējams, pārtrauca izvirdumu apmēram pirms miljarda gadu, taču NASA atklājumi liecina, ka pirms 100 miljoniem gadu, kad dinozauri vēl klejoja, joprojām varēja būt aktīva lavas plūsma.",
+      "desc": "Lielākā daļa vulkānu, iespējams, pārtrauca izvirdumu apmēram pirms miljarda gadu, taču NASA atklājumi liecina, ka pirms 100 miljoniem gadu, kad dinozauri vēl klejoja, joprojām varēja būt aktīva lavas plūsma.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 28,
+      "img": "img28",
+      "title": "Novecojot, cilvēka deguns un ausis kļūst lielāki",
+      "shortDesc": "Diezgan bieži tiek novērots apgalvojums, ka mūsu deguns un ausis ir vienīgās mūsu ķermeņa daļas, kas, novecojot, turpina augt, taču tā nav gluži taisnība. ",
+      "desc": "Diezgan bieži tiek novērots apgalvojums, ka mūsu deguns un ausis ir vienīgās mūsu ķermeņa daļas, kas, novecojot, turpina augt, taču tā nav gluži taisnība. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 29,
+      "img": "img29",
+      "title": "Mercedes izgudroja automašīnu, kuru kontrolē kursorsvira",
+      "shortDesc": "Kursorsvira 1966. gada Mercedes F200 vitrīnas automašīnā kontrolēja ātrumu un virzienu, aizstājot gan stūri, gan pedāļus.",
+      "desc": "Kursorsvira 1966. gada Mercedes F200 vitrīnas automašīnā kontrolēja ātrumu un virzienu, aizstājot gan stūri, gan pedāļus. ",
+      "date": "1966. gads",
+      "url": ""
+    },
+    {
+      "id": 30,
+      "img": "img30",
+      "title": "ASV valdība saglabāja katru publisko tvītu no 2006. līdz 2017. gadam",
+      "shortDesc": "Sākot ar 2018. gadu, Kongresa bibliotēka nolēma saglabāt tvītus tikai “ļoti selektīvi”, tostarp par vēlēšanām un tiem, kas attiecas uz kaut ko valsts interesēm, piemēram, sabiedrisko politiku.",
+      "desc": "Sākot ar 2018. gadu, Kongresa bibliotēka nolēma saglabāt tvītus tikai “ļoti selektīvi”, tostarp par vēlēšanām un tiem, kas attiecas uz kaut ko valsts interesēm, piemēram, sabiedrisko politiku.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 31,
+      "img": "img31",
+      "title": "CIP un Starbucks",
+      "shortDesc": "CIP galvenajā mītnē ir savs Starbucks, bet baristas neraksta vārdus uz krūzēm",
+      "desc": "Tās kvītīs ir rakstīts “Veikals Nr. 1”, nevis “Starbucks”, un tā darbiniekiem ir nepieciešams eskorts, lai atstātu darba vietas.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 32,
+      "img": "img32",
+      "title": "Ir tikai viena ASV štata galvaspilsēta bez McDonald's",
+      "shortDesc": "Monpeljē, Vērmontā, nav nevienas no šīm Zelta arkām. ",
+      "desc": "Monpeljē, Vērmontā, nav nevienas no šīm Zelta arkām. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 33,
+      "img": "img33",
+      "title": "Eiropieši baidījās ēst tomātus, kad tie tika ieviesti",
+      "shortDesc": "Zinātnieki domā, ka Hernans Kortess sēklas atnesa 1519. gadā, lai augļus izmantotu dekoratīviem nolūkiem dārzos.",
+      "desc": "Zinātnieki domā, ka Hernans Kortess sēklas atnesa 1519. gadā, lai augļus izmantotu dekoratīviem nolūkiem dārzos. ",
+      "date": "1519. gads",
+      "url": "https://en.wikipedia.org/wiki/Tomāts"
+    },
+    {
+      "id": 34,
+      "img": "img34",
+      "title": "Mikroviļņu iekārtas izgudrotājs par savu atklājumu saņēma tikai 2 dolārus",
+      "shortDesc": "Persijs Spensers strādāja par pētnieku uzņēmumā American Appliance Company (tagad Raytheon), kad viņš pamanīja, ka radara komplekts, kas izmanto elektromagnētiskos viļņus, izkausē viņa kabatā esošo konfekšu batoniņu.",
+      "desc": "Persijs Spensers strādāja par pētnieku uzņēmumā American Appliance Company (tagad Raytheon), kad viņš pamanīja, ka radara komplekts, kas izmanto elektromagnētiskos viļņus, izkausē viņa kabatā esošo konfekšu batoniņu. ",
+      "date": "",
+      "url": "url"
+    },
+    {
+      "id": 35,
+      "img": "img35",
+      "title": "Eifeļa tornis vasaras laikā var izaugt vairāk nekā sešas collas",
+      "shortDesc": "Augstās temperatūras dēļ dzelzs izplešas.",
+      "desc": "Augstās temperatūras dēļ dzelzs izplešas.",
+      "date": "",
+      "url": "https://techiescientist.com/does-metal-expand-when-heated/"
+    },
+    {
+      "id": 36,
+      "img": "img36",
+      "title": "Medicīniskās kļūdas ir galvenais nāves cēlonis",
+      "shortDesc": "Saskaņā ar Džona Hopkinsa pētījumu grupas datiem, 250 000 nāves gadījumu Amerikas Savienotajās Valstīs katru gadu izraisa medicīniska kļūda.",
+      "desc": "Saskaņā ar Džona Hopkinsa pētījumu grupas datiem, 250 000 nāves gadījumu Amerikas Savienotajās Valstīs katru gadu izraisa medicīniska kļūda. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 37,
+      "img": "img37",
+      "title": "Slinkumiem ir vairāk kakla kaulu nekā žirafēm",
+      "shortDesc": "Neskatoties uz atšķirīgo kakla garumu, slinkuma kaklā ir vairāk kaulu nekā žirafei.",
+      "desc": "Neskatoties uz atšķirīgo kakla garumu, slinkuma kaklā ir vairāk kaulu nekā žirafei. ",
+      "date": "",
+      "url": "https://www.cam.ac.uk/research/news/how-sloths-got-their-long-neck"
+    },
+    {
+      "id": 38,
+      "img": "img38",
+      "title": "Bites var lidot augstāk par Everestu",
+      "shortDesc": "Saskaņā ar National Geographic, bites var lidot augstāk par 29 525 pēdām virs jūras līmeņa.",
+      "desc": "Saskaņā ar National Geographic, bites var lidot augstāk par 29 525 pēdām virs jūras līmeņa. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 39,
+      "img": "img39",
+      "title": "Senie ēģiptieši izmantoja beigtas peles, lai atvieglotu zobu sāpes",
+      "shortDesc": "Senajā Ēģiptē cilvēki lika mutē beigtu peli, ja viņiem sāpēja zobs",
+      "desc": "Senajā Ēģiptē cilvēki ielika beigtu peli mutē, ja viņiem sāpēja zobs, teikts Neitana Belofska grāmatā Strange Medicine: A Shocking History of Real Medical Practices Through the Ages. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 40,
+      "img": "img40",
+      "title": "Cilvēki olimpiskajās spēlēs ir lēkuši tālāk par zirgiem",
+      "shortDesc": "Olimpiskais pasaules rekords garākajā tāllēkšanā cilvēkā ir lielāks nekā pasaules rekords garākā zirga tāllēkšanā.",
+      "desc": "Olimpiskais pasaules rekords garākajā tāllēkšanā cilvēkā ir lielāks nekā pasaules rekords garākā zirga tāllēkšanā. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 41,
+      "img": "img41",
+      "title": "Japāna izlaida suši iedvesmoto Kit Kats",
+      "shortDesc": "Tokijas Kit Kat Chocolatory veikals izgatavoja trīs veidu šokolādes tāfelītes, kas bija iedvesmotas no suši, bet patiesībā negaršoja pēc jēlas zivs.",
+      "desc": "Ierobežotu laiku 2017. gadā Tokijas Kit Kat Chocolatory veikals ražoja trīs veidu šokolādes tāfelītes, kuras bija iedvesmotas no suši, taču patiesībā negaršoja pēc jēlas zivs. ",
+      "date": "2017. gads",
+      "url": ""
+    },
+    {
+      "id": 42,
+      "img": "img42",
+      "title": "2015. gadā kosmosā tika nosūtīts espresso automāts",
+      "shortDesc": "Kafijas cienītāji novērtēs šo interesanto kosmosa faktu",
+      "desc": "Kafijas cienītāji novērtēs šo interesanto kosmosa faktu: Samanta Kristoforeti bija pirmā astronaute, kurai orbītā atsūtīja siltu un mājīgu māju. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 43,
+      "img": "img43",
+      "title": "Rotaļlietu stāsts 2",
+      "shortDesc": "Pixar darbinieks ražošanas laikā nejauši izdzēsa Toy Story 2 secību",
+      "desc": "Eds Ketmuls, Pixar līdzdibinātājs, savā grāmatā Creativity Inc. rakstīja, ka gadu pirms filmas iznākšanas kāds diskā, kurā tika saglabāti faili, ievadīja komandu \"/bin/rm -r -f *\". ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 44,
+      "img": "img44",
+      "title": "Stīvs Džobss, Stīvs Vozņaks un Rons Veins izveidoja Apple Inc. 1. aprīļa dienā",
+      "shortDesc": "Trīs tehnoloģiju novatori parakstīja dokumentus, lai izveidotu Apple Computer Company 1976. gada 1. aprīlī.",
+      "desc": "Trīs tehnoloģiju novatori parakstīja dokumentus, lai izveidotu Apple Computer Company 1976. gada 1. aprīlī. Taču uzņēmums tika pilnībā reģistrēts tikai 1977. gada 3. janvārī. Pēc trīsdesmit gadiem uzņēmums tika pārdēvēts par Apple Inc., un tas nav joks. ",
+      "date": "1976. gads",
+      "url": ""
+    },
+    {
+      "id": 45,
+      "img": "img45",
+      "title": "Trīsriteņa izgudrotājs personīgi divus nogādāja karalienei Viktorijai",
+      "shortDesc": "Karaliene Viktorija devās ekskursijā pa Vaitas salu, kad viņas zirgs un kariete nespēja tikt līdzi sievietei, kas brauca ar trīsriteni.",
+      "desc": "1881. gadā karaliene Viktorija devās tūrē uz Vaitas salu, kad viņas zirgs un pajūgs nespēja tikt līdzi sievietei, kas brauca ar trīsriteni. ",
+      "date": "1881. gads",
+      "url": ""
+    },
+    {
+      "id": 46,
+      "img": "img46",
+      "title": "Jūsu smadzeņu sinapses samazinās miega laikā",
+      "shortDesc": "Viskonsinas Universitātes Medisonas Miega un apziņas centra pētnieki pētīja peles, lai novērotu, kas notiek ar viņu smadzenēm miega laikā.",
+      "desc": "Viskonsinas Universitātes Medisonas Miega un apziņas centra pētnieki pētīja peles, lai novērotu, kas notiek ar viņu smadzenēm miega laikā. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 47,
+      "img": "img47",
+      "title": "Vafeļu gludeklis iedvesmoja vienu no pirmajiem Nikes pāriem",
+      "shortDesc": "Vispirms viņš radīja Cortez apavus, bet vēlējās vēl vieglākas kedas, ko varētu valkāt uz dažādām virsmām.",
+      "desc": "Bils Bovermens bija vieglatlētikas treneris 1950. gados, kuram nepatika skriešanas apavu izgatavošana. ",
+      "date": "1950. gadi",
+      "url": ""
+    },
+    {
+      "id": 48,
+      "img": "img48",
+      "title": "Pasaulē pirmais romāns beidzas teikuma vidū",
+      "shortDesc": "\"Stāsts par Genji\", ko Murasaki Šikibu sarakstīja 11. gadsimtā, tiek uzskatīts par pasaulē pirmo romānu.",
+      "desc": "\"Stāsts par Genji\", ko Murasaki Šikibu sarakstīja 11. gadsimtā, tiek uzskatīts par pasaulē pirmo romānu. ",
+      "date": "11. gadsimts",
+      "url": ""
+    },
+    {
+      "id": 49,
+      "img": "img49",
+      "title": "Franču valodas Scrabble pasaules čempions nerunā franču valodā",
+      "shortDesc": "Jaunzēlandes iedzīvotājs Naidžels Ričardss deviņu nedēļu laikā iegaumēja visu franču Scrabble vārdnīcu, kurā ir 386 000 vārdu, lai nopelnītu savu titulu.",
+      "desc": "Jaunzēlandes iedzīvotājs Naidžels Ričardss deviņu nedēļu laikā iegaumēja visu franču Scrabble vārdnīcu, kurā ir 386 000 vārdu, lai nopelnītu savu titulu. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 50,
+      "img": "img50",
+      "title": "Kāda sieviete izsauca policiju, kad viņas saldējumam nebija pietiekami daudz smidzinājumu",
+      "shortDesc": "Anglijas Rietummidlendas policija publicēja ierakstu ar sievieti, kura zvanīja 999 (Apvienotās Karalistes versija 911), jo \"vienā pusē bija gabali, bet otrā nebija\", viņa saka ierakstā.",
+      "desc": "Anglijas Rietummidlendas policija publicēja ierakstu ar sievieti, kura zvanīja 999 (Apvienotās Karalistes versija 911), jo \"vienā pusē bija gabali, bet otrā nebija\", viņa saka ierakstā. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 51,
+      "img": "img51",
+      "title": "Tēvoča Bena rīsi tika pa gaisu nomesti Otrā pasaules kara karaspēkam",
+      "shortDesc": "Vācu ķīmiķis Ērihs Huzenlaubs izgudroja rīsu vārīšanas procesu, lai rīsos saglabātu vairāk barības vielu un saīsinātu gatavošanas laiku.",
+      "desc": "Vācu ķīmiķis Ērihs Huzenlaubs izgudroja rīsu vārīšanas procesu, lai rīsos saglabātu vairāk barības vielu un saīsinātu gatavošanas laiku. ",
+      "date": "1947. gads",
+      "url": ""
+    },
+    {
+      "id": 52,
+      "img": "img52",
+      "title": "Dienvidamerikas upju bruņurupuči runā savās olās",
+      "shortDesc": "Bruņurupučiem nav balss saišu, un viņu ausis ir iekšējas, tāpēc zinātnieki uzskatīja, ka bruņurupuči ir kurli un nesazinās ar skaņām.",
+      "desc": "Bruņurupučiem nav balss saišu, un viņu ausis ir iekšējas, tāpēc zinātnieki uzskatīja, ka bruņurupuči ir kurli un nesazinās ar skaņām. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 53,
+      "img": "img53",
+      "title": "Penicilīnu pirmo reizi sauca par \"pelējuma sulu\".",
+      "shortDesc": "1928. gadā bakteriologs Aleksandrs Flemings atstāja Petri trauciņu savā laboratorijā, kamēr viņš bija atvaļinājumā, lai tikai atgrieztos un konstatētu, ka kāds šķidrums ap pelējumu ir nogalinājis traukā esošās baktērijas.",
+      "desc": "1928. gadā bakteriologs Aleksandrs Flemings atstāja Petri trauciņu savā laboratorijā, kamēr viņš bija atvaļinājumā, lai tikai atgrieztos un konstatētu, ka kāds šķidrums ap pelējumu ir nogalinājis traukā esošās baktērijas. ",
+      "date": "1928. gads",
+      "url": ""
+    },
+    {
+      "id": 54,
+      "img": "img54",
+      "title": "Pirmie ratiņi tika izstrādāti tā, lai tos vilktu kaza (vai līdzīga izmēra dzīvnieks)",
+      "shortDesc": "shortDesc",
+      "desc": "Viljams Kents, ainavu arhitekts, 1733. gadā izgudroja pirmos ratiņus trešajam Devonšīras hercogam. Taču diez vai bija paredzēts, ka augstākās klases vecāki pieliktu pūles, lai pārvadātu savus bērnus, tāpēc Kents izstrādāja savu modeli, lai to vilktu mazs dzīvnieks. ",
+      "date": "1733. gads",
+      "url": ""
+    },
+    {
+      "id": 55,
+      "img": "img55",
+      "title": "1873. gada 20. maijs ir zilo džinsu “dzimšanas diena”.",
+      "shortDesc": "Saskaņā ar uzņēmuma Levi Strauss teikto, šī bija diena, kad Levijs Štrauss un Džeikobs Deiviss, mūsu visu iecienīto izturīgo zilo džinsu novatori, ieguva patentu par metāla kniežu pievienošanu vīriešu džinsa darba biksēm.",
+      "desc": "Saskaņā ar uzņēmuma Levi Strauss teikto, šī bija diena, kad Levijs Štrauss un Džeikobs Deiviss, mūsu visu iecienīto izturīgo zilo džinsu novatori, ieguva patentu par metāla kniežu pievienošanu vīriešu džinsa darba biksēm. ",
+      "date": "1873. gads",
+      "url": ""
+    },
+    {
+      "id": 56,
+      "img": "img56",
+      "title": "MGM lauvas rēkt ir preču zīme",
+      "shortDesc": "Jebkuras studijas Metro-Goldwyn-Mayer uzņemtās filmas sākumā ikoniskā lauva rēc uz skatītājiem.",
+      "desc": "Jebkuras studijas Metro-Goldwyn-Mayer uzņemtās filmas sākumā ikoniskā lauva rēc uz skatītājiem. ",
+      "date": "1980. gadi",
+      "url": ""
+    },
+    {
+      "id": 57,
+      "img": "img57",
+      "title": "Neila Ārmstronga mati tika pārdoti 2004. gadā par 3000 USD",
+      "shortDesc": "Laimīgajam pircējam Džonam Rezņikovam pieder Ginesa rekords par lielāko vēsturisko slavenību matu kolekciju, ziņo NBC.",
+      "desc": "Laimīgajam pircējam Džonam Rezņikovam pieder Ginesa rekords par lielāko vēsturisko slavenību matu kolekciju, ziņo NBC. ",
+      "date": "2004. gads",
+      "url": ""
+    },
+    {
+      "id": 58,
+      "img": "img58",
+      "title": "Tomass Edisons ir iemesls, kāpēc jums patīk kaķu video",
+      "shortDesc": "Pēc kinetogrāfa izgudrošanas 1892. gadā Edisons pirmo reizi spēja ierakstīt un skatīties kustīgus attēlus.",
+      "desc": "Pēc kinetogrāfa izgudrošanas 1892. gadā Edisons pirmo reizi spēja ierakstīt un skatīties kustīgus attēlus. ",
+      "date": "1892. gads",
+      "url": ""
+    },
+    {
+      "id": 59,
+      "img": "img59",
+      "title": "Bites var pagatavot krāsainu medu",
+      "shortDesc": "Francijā ir biogāzes rūpnīca, kas apsaimnieko Marsa šokolādes rūpnīcas atkritumus, kur M",
+      "desc": "Francijā ir biogāzes rūpnīca, kas apsaimnieko Marsa šokolādes rūpnīcas atkritumus, kur M",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 60,
+      "img": "img60",
+      "title": "Banāni zem melnām gaismām mirdz zilā krāsā",
+      "shortDesc": "Ikdienas acīm normālos apstākļos nogatavojušies banāni šķiet dzelteni organisko pigmentu, ko sauc par karotinoīdiem, dēļ. ",
+      "desc": "Ikdienas acīm normālos apstākļos nogatavojušies banāni šķiet dzelteni organisko pigmentu, ko sauc par karotinoīdiem, dēļ. ",
+      "date": "",
+      "url": "https://www.nsf.gov/news/news_images.jsp?cntn_id=115564"
+    },
+    {
+      "id": 61,
+      "img": "img61",
+      "title": "Vimbldonas tenisa bumbiņas tiek turētas 68 grādos pēc Fārenheita",
+      "shortDesc": "Tenisa bumbiņas temperatūra ietekmē tās atlēcienus.",
+      "desc": "Tenisa bumbiņas temperatūra ietekmē tās atlēcienus. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 62,
+      "img": "img62",
+      "title": "Uzvaras vārtus pirmajā pasaules čempionātā guva vienroku spēlētājs",
+      "shortDesc": "spēlēja Urugvajas futbola komandā pirmo Pasaules kausa izcīņas laikā 1930. gadā.",
+      "desc": "Hektors Kastro, kurš pusaudža gados, izmantojot elektrisko zāģi, nejauši nogrieza labo apakšdelmu, spēlēja Urugvajas futbola izlasē pirmo Pasaules kausa izcīņas laikā 1930. gadā. Pēdējā spēlē starp Urugvaju un Argentīnu Kastro guva uzvaras vārtus ",
+      "date": "1930. gads",
+      "url": ""
+    },
+    {
+      "id": 63,
+      "img": "img63",
+      "title": "Japānas makaki prot izmantot uzkodas tirdzniecības automātos.",
+      "shortDesc": "Tas nav tik iespaidīgi. ",
+      "desc": "Tas nav tik iespaidīgi. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 64,
+      "img": "img64",
+      "title": "Delfīni dod viens otram īpašus vārdus.",
+      "shortDesc": "Tomēr šie vārdi nav līdzīgi cilvēku vārdiem.",
+      "desc": "Tomēr šie vārdi nav līdzīgi cilvēku vārdiem. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 65,
+      "img": "img65",
+      "title": "Puffins mate visu mūžu.",
+      "shortDesc": "Viņi arī veido neticami mājīgas mājas saviem mazuļiem",
+      "desc": "Viņi arī veido neticami mājīgas mājas saviem mazuļiem. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 66,
+      "img": "img66",
+      "title": "Kvoka ir visu laiku laimīgākais dzīvnieks.",
+      "shortDesc": "Viņi ne tikai vienmēr smaida, bet arī ir vieni no draudzīgākajiem dzīvniekiem pret cilvēkiem.",
+      "desc": "Viņi ne tikai vienmēr smaida, bet arī ir vieni no draudzīgākajiem dzīvniekiem pret cilvēkiem.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 67,
+      "img": "img67",
+      "title": "Saule ir lielāka, nekā jūs pat varat iedomāties",
+      "shortDesc": "Kad paskatās uz debesīm un redzi, ka saule spīd uz tevi, ir grūti pateikt, cik liela tā ir patiesi.",
+      "desc": "Kad paskatās uz debesīm un redzi, ka saule spīd uz tevi, ir grūti pateikt, cik liela tā ir patiesi.  ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 68,
+      "img": "img68",
+      "title": "Karsts ledus ir lieta",
+      "shortDesc": "Apmēram 33 gaismas gadu attālumā atrodas eksoplanēta ar nosaukumu Gliese 436 b. ",
+      "desc": "Apmēram 33 gaismas gadu attālumā atrodas eksoplanēta ar nosaukumu Gliese 436 b. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Gliese_436_b"
+    },
+    {
+      "id": 69,
+      "img": "img69",
+      "title": "Urāns ir savdabīgs",
+      "shortDesc": "Kā vienīgā planēta, kas griežas uz sāniem, Urāns ir zinātnieku neizpratnē.",
+      "desc": "Kā vienīgā planēta, kas griežas uz sāniem, Urāns ir zinātnieku neizpratnē. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Uranus"
+    },
+    {
+      "id": 70,
+      "img": "img70",
+      "title": "Zaudējiet svaru, lēkājot uz planētas",
+      "shortDesc": "Ja jūs, teiksim, sverat 140 mārciņas, vai zinājāt, ka uz Mercury jūs sverat apmēram 53 mārciņas?",
+      "desc": "Ja jūs, teiksim, sverat 140 mārciņas, vai zinājāt, ka uz Mercury jūs sverat apmēram 53 mārciņas?  ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 71,
+      "img": "img71",
+      "title": "Pārvietojies, mēness klinšu",
+      "shortDesc": "Jums nav jādodas uz Marsu, lai iegūtu suvenīru no kosmosa.",
+      "desc": "Jums nav jādodas uz Marsu, lai iegūtu suvenīru no kosmosa. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 72,
+      "img": "img72",
+      "title": "Nabaga Plutons",
+      "shortDesc": "Plutons bez ceremonijām tika izmests no pilna izmēra planētu komandas, ko mēs uzskatām par daļu no mūsu Saules sistēmas.",
+      "desc": "Plutons bez ceremonijām tika izmests no pilna izmēra planētu komandas, ko mēs uzskatām par daļu no mūsu Saules sistēmas. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Plutons"
+    },
+    {
+      "id": 73,
+      "img": "img73",
+      "title": "Garš ceļojums",
+      "shortDesc": "Pēdējo reizi, kad mūsu Saules sistēma atradās pašreizējā stāvoklī ap Piena ceļu, agrākie dinozauri vispirms klejoja pa Zemi.",
+      "desc": "Pēdējo reizi, kad mūsu Saules sistēma atradās pašreizējā stāvoklī ap Piena ceļu, agrākie dinozauri vispirms klejoja pa Zemi. ",
+      "date": "2018. gads",
+      "url": "url"
+    },
+    {
+      "id": 74,
+      "img": "img74",
+      "title": "Zeme palēninās",
+      "shortDesc": "Dinozauru laikos diena bija tikai 23 stundas gara.",
+      "desc": "Dinozauru laikos diena bija tikai 23 stundas gara. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 75,
+      "img": "img75",
+      "title": "Optiskā ilūzija",
+      "shortDesc": "Saule un mēness var izskatīties diezgan līdzīgi, kad skatāties debesīs, taču neļaujiet acīm jūs maldināt.",
+      "desc": "Saule un mēness var izskatīties diezgan līdzīgi, kad skatāties debesīs, taču neļaujiet acīm jūs maldināt. ",
+      "date": "2018. gads",
+      "url": "url"
+    },
+    {
+      "id": 76,
+      "img": "img76",
+      "title": "Mēness vērošana dienas laikā",
+      "shortDesc": "Atkarībā no mēness stāvokļa virs horizonta un tā, kā tas sakrīt ar saules stāvokli, jums vajadzētu būt iespējai redzēt mēness dienas laikā.",
+      "desc": "Atkarībā no mēness stāvokļa virs horizonta un tā, kā tas sakrīt ar saules stāvokli, jums vajadzētu būt iespējai redzēt mēness dienas laikā. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 77,
+      "img": "img77",
+      "title": "Saules sistēmas kartes ir nepareizas",
+      "shortDesc": "Ja Saules sistēmas karte tiktu izveidota mērogā, tā būtu pārāk liela, lai to pakārtu.",
+      "desc": "Ja Saules sistēmas karte tiktu izveidota mērogā, tā būtu pārāk liela, lai to pakārtu. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 78,
+      "img": "img78",
+      "title": "Uz redzēšanos, Polaris",
+      "shortDesc": "Polaris, mūsu Ziemeļzvaigzne, mūs nepametīs tuvākajā laikā — vismaz vēl 12 000 gadu.",
+      "desc": "Polaris, mūsu Ziemeļzvaigzne, mūs nepametīs tuvākajā laikā — vismaz vēl 12 000 gadu. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 79,
+      "img": "img79",
+      "title": "Marss ir nedaudz sarūsējis",
+      "shortDesc": "Lai gan uz Marsa nav ūdens, tā virsma ir rūsgani sarkana, tāpat arī debesis.",
+      "desc": "Lai gan uz Marsa nav ūdens, tā virsma ir rūsgani sarkana, tāpat arī debesis. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Mars"
+    },
+    {
+      "id": 80,
+      "img": "img80",
+      "title": "Pat tavas asaras nebirs",
+      "shortDesc": "Neatkarīgi no tā, vai tās ir asaras vai vienkāršs vecs ūdens, bezsvara atmosfēra kosmosā liek šķidrumam pielipt pie virsmas, nevis nokrist.",
+      "desc": "Neatkarīgi no tā, vai tās ir asaras vai vienkāršs vecs ūdens, bezsvara atmosfēra kosmosā liek šķidrumam pielipt pie virsmas, nevis nokrist. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 81,
+      "img": "img81",
+      "title": "Venera skrien karsti un auksti",
+      "shortDesc": "Planētai, kuras atmosfēra ir piecas reizes karstāka par verdošu ūdeni, Venērai ir arī auksta vieta.",
+      "desc": "Planētai, kuras atmosfēra ir piecas reizes karstāka par verdošu ūdeni, Venērai ir arī auksta vieta. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 82,
+      "img": "img82",
+      "title": "Mēness ūdens kādu dienu varētu būt lieta",
+      "shortDesc": "Pētījumā konstatēts, ka mēness kādu dienu varētu būt ūdens kosmosa resurss, jo tajā ir daudz vairāk H2O, nekā tika uzskatīts iepriekš.",
+      "desc": "Pētījumā konstatēts, ka mēness kādu dienu varētu būt ūdens kosmosa resurss, jo tajā ir daudz vairāk H2O, nekā tika uzskatīts iepriekš. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 83,
+      "img": "img83",
+      "title": "Cilvēka kuņģis var izšķīdināt skuvekļa asmeņus",
+      "shortDesc": "Ja kādreiz norijat skuvekļa asmeni, nekrītiet panikā. ",
+      "desc": "Ja kādreiz norijat skuvekļa asmeni, nekrītiet panikā. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 84,
+      "img": "img84",
+      "title": "Lāzers var iesprūst ūdenī",
+      "shortDesc": "Forša lieta, ko sauc par “pilnīgo iekšējo atspīdumu”, notiek, kad vēršat lāzera staru uz plūstoša ūdens strūklu.",
+      "desc": "Forša lieta, ko sauc par “pilnīgo iekšējo atspīdumu”, notiek, kad vēršat lāzera staru uz plūstoša ūdens strūklu. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 85,
+      "img": "img85",
+      "title": "Zemes skābekli ražo okeāns",
+      "shortDesc": "Vai esat kādreiz apstājies, lai padomātu, no kurienes nāk skābeklis?",
+      "desc": "Vai esat kādreiz apstājies, lai padomātu, no kurienes nāk skābeklis? ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 86,
+      "img": "img86",
+      "title": "Dzīvnieki orientācijai izmanto Zemes magnētisko lauku",
+      "shortDesc": "Pazudušie sauszemes dzīvnieki var nespēt atrast ceļu uz mājām, bet jūras dzīvnieki var.",
+      "desc": "Pazudušie sauszemes dzīvnieki var nespēt atrast ceļu uz mājām, bet jūras dzīvnieki var. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 87,
+      "img": "img87",
+      "title": "Mākonis var svērt apmēram miljonu mārciņu",
+      "shortDesc": "Saskaņā ar USGS datiem, vidējais gubu mākonis var svērt līdz miljonam mārciņu.",
+      "desc": "Jūsu bērnības sapņi peldēt uz bezsvara mākoņa var neizturēt šo zinātnes faktu: saskaņā ar USGS vidējais gubu mākonis var svērt līdz pat miljonam mārciņu. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 88,
+      "img": "img88",
+      "title": "Augsne ir dzīvības pilna",
+      "shortDesc": "Tikai vienā tējkarotē augsnes ir vairāk mikroorganismu nekā cilvēku uz planētas.",
+      "desc": "Tikai vienā tējkarotē augsnes ir vairāk mikroorganismu nekā cilvēku uz planētas. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 89,
+      "img": "img89",
+      "title": "Žurkas smejas, kad tās tiek kutinātas",
+      "shortDesc": "Šīs radības ir dinamiskākas, nekā mēs domājam. ",
+      "desc": "Šīs radības ir dinamiskākas, nekā mēs domājam. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 90,
+      "img": "img90",
+      "title": "Banāni ir radioaktīvi",
+      "shortDesc": " Banāni satur kāliju, un, tā kā kālijs sadalās, tas padara dzeltenos augļus nedaudz radioaktīvus.",
+      "desc": "Banāni satur kāliju, un, tā kā kālijs sadalās, tas padara dzeltenos augļus nedaudz radioaktīvus. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 91,
+      "img": "img91",
+      "title": "Karstais ūdens sasalst ātrāk nekā auksts",
+      "shortDesc": "Tas var šķist pretrunīgi, taču to sauc par Mpemba efektu.",
+      "desc": "Tas var šķist pretrunīgi, taču to sauc par Mpemba efektu. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 92,
+      "img": "img92",
+      "title": "Mūsu galaktikā uz Zemes ir vairāk koku nekā zvaigžņu",
+      "shortDesc": "NASA eksperti uzskata, ka Piena ceļā varētu būt no 100 līdz 400 miljardiem zvaigžņu.",
+      "desc": "NASA eksperti uzskata, ka Piena ceļā varētu būt no 100 līdz 400 miljardiem zvaigžņu. ",
+      "date": "2015. gads",
+      "url": ""
+    },
+    {
+      "id": 93,
+      "img": "img93",
+      "title": "Cilvēkiem ir citu sugu gēni",
+      "shortDesc": "Mums patīk domāt, ka cilvēki ir pārāki par citām dzīvām radībām",
+      "desc": "Mums patīk domāt, ka cilvēki ir pārāki par citām dzīvām radībām, taču realitāte ir tāda, ka mūsu genoms sastāv no 145 gēniem, kas ir izlēkuši no baktērijām, sēnītēm, citiem vienšūnas organismiem un vīrusiem, liecina publicēts pētījums. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 94,
+      "img": "img94",
+      "title": "Uz citām planētām var līt dimanti",
+      "shortDesc": "Neptūna, Urāna un Saturna atmosfērā ir tik ārkārtējs spiediens, ka tie var kristalizēt oglekļa atomus un pārvērst tos dimantos",
+      "desc": "Atmosfērā Neptūnā, Urānā un Saturnā ir tik ārkārtējs spiediens, ka tie var kristalizēt oglekļa atomus un pārvērst tos dimantos, ziņo American Scientist. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 95,
+      "img": "img95",
+      "title": "Uz Zemes bija aptuveni 2,5 miljardi T. reksu, bet ne visi vienlaikus",
+      "shortDesc": "Cilvēki ir brīnījušies par T. rexes lielumu kopš pirmās pilnīgas skeleta salikšanas.",
+      "desc": "Cilvēki ir brīnījušies par T. rexes lielumu kopš pirmās pilnīgas skeleta salikšanas.  ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 96,
+      "img": "img96",
+      "title": "Apmēram puse no jūsu ķermeņa ir baktērijas",
+      "shortDesc": "cilvēka ķermenis sastāv no 39 triljoniem baktēriju",
+      "desc": "Eksperti lēš, ka cilvēka ķermenis sastāv no 39 triljoniem baktēriju un 30 triljoniem cilvēka šūnu — attiecība ir aptuveni 1:1,3. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 97,
+      "img": "img97",
+      "title": "Vīrieši biežāk ir daltoniķi nekā sievietes",
+      "shortDesc": "Gēni, kas ir atbildīgi par visizplatītāko daltonisma veidu, ir atrodami X hromosomā, skaidro Nacionālais acu institūts.",
+      "desc": "Gēni, kas ir atbildīgi par visizplatītāko daltonisma veidu, ir atrodami X hromosomā, skaidro Nacionālais acu institūts. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 98,
+      "img": "img98",
+      "title": "Sikspārņi neslimo ar lielāko daļu vīrusu",
+      "shortDesc": "Un jā, tas ietver arī koronavīrusus.",
+      "desc": "Un jā, tas ietver arī koronavīrusus. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 99,
+      "img": "img99",
+      "title": "Cilvēki spēj ražot indi",
+      "shortDesc": "Ticiet vai nē, kamēr cilvēki pašlaik neražo indi, tehniski mēs to varētu",
+      "desc": "Ticiet vai nē, kamēr cilvēki pašlaik neražo indi, tehniski mēs to varētu. ",
+      "date": "",
+      "url": ""
+    }
+  ],
+  "questions": [
+    {
+      "question": "Cik minūtes ir pilnā nedēļā?",
+      "option1": "90 000",
+      "option2": "10 000",
+      "option3": "10080",
+      "option4": "90080",
+      "trueAnswer": "10080"
+    },
+    {
+      "question": "Cik elementu ir periodiskajā tabulā?",
+      "option1": "100",
+      "option2": "118",
+      "option3": "99",
+      "option4": "120",
+      "trueAnswer": "118"
+    },
+    {
+      "question": "Kura spēļu studija veido Red Dead Redemption sēriju?",
+      "option1": "Sony PlayStation",
+      "option2": "Nepaklausīgs suns",
+      "option3": "RD studija",
+      "option4": "Rockstar spēles",
+      "trueAnswer": "Rockstar spēles"
+    },
+    {
+      "question": "Cik Ayat Al-Kursi vārdu?",
+      "option1": "42",
+      "option2": "56",
+      "option3": "50",
+      "option4": "52",
+      "trueAnswer": "50"
+    },
+    {
+      "question": "Kas ir tas pavadonis, kurš aizstāvēja Dieva Vēstnesi, lai Dieva lūgšanas un miers viņam Uhudas kaujā, līdz viņa labā roka tika paralizēta?",
+      "option1": "Talha bin Obaids",
+      "option2": "Sāds bin Moazs",
+      "option3": "Abdulla bin Masūds",
+      "option4": "Bilal bin Rabah",
+      "trueAnswer": "Talha bin Obaids"
+    },
+    {
+      "question": "Kurš atklāja, ka zeme griežas ap sauli?",
+      "option1": "Īzaks Ņūtons",
+      "option2": "Nikolajs Koperniks",
+      "option3": "Sokrāts",
+      "option4": "Anonīms",
+      "trueAnswer": "Nikolajs Koperniks"
+    },
+    {
+      "question": "Kurai planētai ir visvairāk pavadoņu?",
+      "option1": "Plutons",
+      "option2": "Saturns",
+      "option3": "Zeme",
+      "option4": "Marss",
+      "trueAnswer": "Saturns"
+    },
+    {
+      "question": "Cik suras ir Svētajā Korānā?",
+      "option1": "112",
+      "option2": "116",
+      "option3": "100",
+      "option4": "114",
+      "trueAnswer": "114"
+    },
+    {
+      "question": "Cik daudz Svētā Korāna pantu?",
+      "option1": "6246",
+      "option2": "6236",
+      "option3": "6226",
+      "option4": "6216",
+      "trueAnswer": "6236"
+    },
+    {
+      "question": "Kura valsts ir uzvarējusi visvairāk Pasaules kausos?",
+      "option1": "Argentīna",
+      "option2": "Vācija",
+      "option3": "Brazīlija",
+      "option4": "Anglija",
+      "trueAnswer": "Brazīlija"
+    },
+    {
+      "question": "Cik kaulu mums ir ausī?",
+      "option1": "9",
+      "option2": "6",
+      "option3": "3",
+      "option4": "1",
+      "trueAnswer": "3"
+    },
+    {
+      "question": "Kurai Netflix pārraidei 2021. gadā bija visvairāk straumēšanas skatījumu?",
+      "option1": "Troņu spēles",
+      "option2": "Peaky Blinders",
+      "option3": "Kalmāru spēle",
+      "option4": "La Casa De Papel",
+      "trueAnswer": "Kalmāru spēle"
+    },
+    {
+      "question": "Kāds ir pants, kurā visi arābu valodas burti ir apvienoti?",
+      "option1": "Pēdējais pants surah Al-Fath",
+      "option2": "al-Kursi vrse",
+      "option3": "Surah Al-Baqarah pēdējais pants",
+      "option4": "Surah Al-Kahf pirmais pants",
+      "trueAnswer": "Pēdējais pants surah Al-Fath"
+    },
+    {
+      "question": "Kas ir tā sura, kas nesākas ar basmalu?",
+      "option1": "Surah Al-Jumu'ah",
+      "option2": "Al-Fatiha",
+      "option3": "Surah Tawbah",
+      "option4": "Nav atbildes",
+      "trueAnswer": "Surah Tawbah"
+    },
+    {
+      "question": "Kāds ir pasaulē ātrākais putns?",
+      "option1": "Lielais piekūns",
+      "option2": "Corvus",
+      "option3": "Dzenis",
+      "option4": "Papagailis",
+      "trueAnswer": "Lielais piekūns"
+    },
+    {
+      "question": "Kāda ir pirmā valūta Islāma valsts vēsturē?",
+      "option1": "Dinārs",
+      "option2": "Riāls",
+      "option3": "Dirhams",
+      "option4": "Mārciņa",
+      "trueAnswer": "Dinārs"
+    },
+    {
+      "question": "Kā sauc to taisnīgo kalpu, kuru pavadīja Dieva pravietis Mozus, miers ar viņu?",
+      "option1": "Al-Khidr",
+      "option2": "Zulkarnain",
+      "option3": "Ābrahām, miers ar viņu",
+      "option4": "Zakariya, miers ar viņu",
+      "trueAnswer": "Al-Khidr"
+    },
+    {
+      "question": "Starp jūras radībām zinātnieki vienu no tiem klasificēja kā visgudrāko, tad kāds ir tās nosaukums?",
+      "option1": "Delfīns",
+      "option2": "Papagailis",
+      "option3": "Pingvīns",
+      "option4": "Suns",
+      "trueAnswer": "Delfīns"
+    },
+    {
+      "question": "Kāda jūra atdala Eiropu no Āfrikas?",
+      "option1": "Vidusjūra",
+      "option2": "Sarkanā jūra",
+      "option3": "Arābijas jūra",
+      "option4": "Melnā jūra",
+      "trueAnswer": "Vidusjūra"
+    },
+    {
+      "question": "Kādā krāsā ir žirafes mēle?",
+      "option1": "sarkans",
+      "option2": "Zaļš",
+      "option3": "Zils",
+      "option4": "Melns",
+      "trueAnswer": "Zils"
+    },
+    {
+      "question": "Kādā krāsā ir 75% valstu karogu?",
+      "option1": "sarkans",
+      "option2": "Zaļš",
+      "option3": "Zils",
+      "option4": "Melns",
+      "trueAnswer": "Zaļš"
+    },
+    {
+      "question": "Kurā gadā notika Černobiļas katastrofa?",
+      "option1": "1988. gads",
+      "option2": "1986. gads",
+      "option3": "1886. gads",
+      "option4": "1990. gads",
+      "trueAnswer": "1986. gads"
+    },
+    {
+      "question": "Kāda ir magnētiskā lauka mērvienība?",
+      "option1": "Tesla",
+      "option2": "Volt",
+      "option3": "Ampere",
+      "option4": "Otrkārt",
+      "trueAnswer": "Tesla"
+    },
+    {
+      "question": "Kad skaņa pārvietojas no gaisa uz ūdeni, kas paliek nemainīgs?",
+      "option1": "Ātrums",
+      "option2": "Neizlēmība",
+      "option3": "Enerģētikas situācija",
+      "option4": "Nekas",
+      "trueAnswer": "Neizlēmība"
+    },
+    {
+      "question": "Ja jums ir doba metāla bumbiņa apļveida formā, kāds būs dobuma tilpums, kad bumba tiek uzkarsēta?",
+      "option1": "lielāks par sākotnējo izmēru",
+      "option2": "mazāks par sākotnējo izmēru",
+      "option3": "vienāds ar sākotnējo izmēru",
+      "option4": "Divkāršot sākotnējo izmēru",
+      "trueAnswer": "lielāks par sākotnējo izmēru"
+    },
+    {
+      "question": "Kāds ir sfērisku lietus pilienu formas iemesls?",
+      "option1": "Enerģētikas situācija",
+      "option2": "Virsmas spraigums",
+      "option3": "Gravitācija",
+      "option4": "Lietus ātrums",
+      "trueAnswer": "Virsmas spraigums"
+    },
+    {
+      "question": "Kādu vienību izmanto spiediena mērīšanai?",
+      "option1": "Paskāls",
+      "option2": "Tesla",
+      "option3": "KILOGRAMS",
+      "option4": "Ņūtons",
+      "trueAnswer": "Paskāls"
+    },
+    {
+      "question": "Ik pēc cik gadiem notiek olimpiskās spēles?",
+      "option1": "4 gadi",
+      "option2": "3 gadi",
+      "option3": "2 gadi",
+      "option4": "1 gads",
+      "trueAnswer": "4 gadi"
+    },
+    {
+      "question": "Cik spēlētāju ir beisbola komandā?",
+      "option1": "3 spēlētāji",
+      "option2": "6 spēlētāji",
+      "option3": "9 spēlētāji",
+      "option4": "12 spēlētāji",
+      "trueAnswer": "9 spēlētāji"
+    },
+    {
+      "question": "Kāds ir rezultāts, dalot 121 ar 11?",
+      "option1": "9",
+      "option2": "11",
+      "option3": "12",
+      "option4": "10",
+      "trueAnswer": "11"
+    },
+    {
+      "question": "Produkts 8x60",
+      "option1": "480",
+      "option2": "490",
+      "option3": "580",
+      "option4": "590",
+      "trueAnswer": "480"
+    },
+    {
+      "question": "Kāds ir nākamais pirmskaitlis pēc 7?",
+      "option1": "11",
+      "option2": "18",
+      "option3": "16",
+      "option4": "21",
+      "trueAnswer": "11"
+    },
+    {
+      "question": "131 x 0 x 300 x 4",
+      "option1": "1100",
+      "option2": "0",
+      "option3": "4080",
+      "option4": "2020",
+      "trueAnswer": "0"
+    },
+    {
+      "question": "23 + 3 ÷ 3",
+      "option1": "22",
+      "option2": "23",
+      "option3": "24",
+      "option4": "25",
+      "trueAnswer": "24"
+    },
+    {
+      "question": "Cik mēnešos ir 30 dienas?",
+      "option1": "7",
+      "option2": "5",
+      "option3": "4",
+      "option4": "1",
+      "trueAnswer": "4"
+    },
+    {
+      "question": "Rezultāts no šādiem skaitļiem: 5,23 8,79",
+      "option1": "14.35",
+      "option2": "14.05",
+      "option3": "14.02",
+      "option4": "14.52",
+      "trueAnswer": "14.02"
+    },
+    {
+      "question": "Cik nulle ir dalīta ar jebkuru skaitli?",
+      "option1": "Numurs",
+      "option2": "0",
+      "option3": "1",
+      "option4": "Sadalīšanu nevar veikt",
+      "trueAnswer": "0"
+    },
+    {
+      "question": "Kas ir Libānas galvaspilsēta?",
+      "option1": "Kaira",
+      "option2": "Tokija",
+      "option3": "Beirūta",
+      "option4": "Berlīne",
+      "trueAnswer": "Beirūta"
+    },
+    {
+      "question": "Kas ir Japānas galvaspilsēta?",
+      "option1": "Beirūta",
+      "option2": "Kaira",
+      "option3": "Berlīne",
+      "option4": "Tokija",
+      "trueAnswer": "Tokija"
+    },
+    {
+      "question": "Kas ir Ēģiptes galvaspilsēta?",
+      "option1": "Kaira",
+      "option2": "Tokija",
+      "option3": "Abu dabī",
+      "option4": "Rijāda",
+      "trueAnswer": "Kaira"
+    },
+    {
+      "question": "Kas ir Vācijas galvaspilsēta?",
+      "option1": "Berlīne",
+      "option2": "Tokija",
+      "option3": "Kaira",
+      "option4": "Beirūta",
+      "trueAnswer": "Berlīne"
+    },
+    {
+      "question": "Kas ir Saūda Arābijas galvaspilsēta?",
+      "option1": "Berlīne",
+      "option2": "Rijāda",
+      "option3": "Maskata",
+      "option4": "Beirūta",
+      "trueAnswer": "Rijāda"
+    },
+    {
+      "question": "Kas ir AAE galvaspilsēta?",
+      "option1": "Abu dabī",
+      "option2": "Beirūta",
+      "option3": "Maskata",
+      "option4": "Berlīne",
+      "trueAnswer": "Abu dabī"
+    },
+    {
+      "question": "Kas ir Omānas galvaspilsēta?",
+      "option1": "Beirūta",
+      "option2": "Rijāda",
+      "option3": "Maskata",
+      "option4": "Kaira",
+      "trueAnswer": "Maskata"
+    },
+    {
+      "question": "Kura ir lielākā Arābu līča valsts platības ziņā?",
+      "option1": "Saūda Arābija",
+      "option2": "AAE",
+      "option3": "Irāka",
+      "option4": "Bahreina",
+      "trueAnswer": "Saūda Arābija"
+    },
+    {
+      "question": "Kura ir platības ziņā mazākā Persijas līča valsts?",
+      "option1": "Saūda Arābija",
+      "option2": "AAE",
+      "option3": "Irāka",
+      "option4": "Bahreina",
+      "trueAnswer": "Bahreina"
+    },
+    {
+      "question": "Kāds šobrīd ir ātrākais pieejamais transporta veids?",
+      "option1": "Lidmašīna",
+      "option2": "Vilciens",
+      "option3": "Mašīna",
+      "option4": "Motocikls",
+      "trueAnswer": "Lidmašīna"
+    },
+    {
+      "question": "Kā sauc islāma valsti, kas pieņēma Stambulu par savu galvaspilsētu?",
+      "option1": "Ayyubid štats",
+      "option2": "Osmaņu impērija",
+      "option3": "Omeijādu štats",
+      "option4": "Noguris stāvoklis",
+      "trueAnswer": "Osmaņu impērija"
+    },
+    {
+      "question": "No cik krāsām sastāv varavīksne?",
+      "option1": "3",
+      "option2": "5",
+      "option3": "7",
+      "option4": "9",
+      "trueAnswer": "7"
+    },
+    {
+      "question": "Kas ir Etiopijas galvaspilsēta?",
+      "option1": "Adisabeba",
+      "option2": "Kaira",
+      "option3": "Buenosairesa",
+      "option4": "Kanbera",
+      "trueAnswer": "Adisabeba"
+    },
+    {
+      "question": "Cik burtu ir angļu valodā?",
+      "option1": "21",
+      "option2": "28",
+      "option3": "32",
+      "option4": "26",
+      "trueAnswer": "26"
+    },
+    {
+      "question": "Kāds ir lielākais plato pasaulē?",
+      "option1": "Tibetas plato",
+      "option2": "Adāras plato",
+      "option3": "Hijazas plato",
+      "option4": "Hadramotas plato",
+      "trueAnswer": "Tibetas plato"
+    },
+    {
+      "question": "Kāda ir viela, kas rodas, sajaucot varu un alvu?",
+      "option1": "Kobalts",
+      "option2": "Sudrabs",
+      "option3": "Bronza",
+      "option4": "Alva",
+      "trueAnswer": "Bronza"
+    },
+    {
+      "question": "Kāds ir galvenais malārijas cēlonis?",
+      "option1": "Kaķi",
+      "option2": "Moskītu mātīte",
+      "option3": "Suņi",
+      "option4": "Zilonis",
+      "trueAnswer": "Moskītu mātīte"
+    },
+    {
+      "question": "cik arābu valstu ir?",
+      "option1": "20",
+      "option2": "22",
+      "option3": "24",
+      "option4": "26",
+      "trueAnswer": "22"
+    },
+    {
+      "question": "Karš, kas ilga 40 gadus pirmsislāma periodā starp Taghlib un Bakr ciltīm, kāds ir tā nosaukums?",
+      "option1": "Arābu karš",
+      "option2": "Basu karš",
+      "option3": "Persijas līča karš",
+      "option4": "Cilšu karš",
+      "trueAnswer": "Basu karš"
+    },
+    {
+      "question": "Kāds dzīvnieks, šķiet, dzīvo sniega bluķī 33 dienas?",
+      "option1": "Skorpions",
+      "option2": "Moskītu mātīte",
+      "option3": "Suņi",
+      "option4": "Zilonis",
+      "trueAnswer": "Skorpions"
+    },
+    {
+      "question": "Kurš atklāja reizināšanas tabulu?",
+      "option1": "Sokrāts",
+      "option2": "Pitagors",
+      "option3": "Alkhawarizmi",
+      "option4": "Ņūtons",
+      "trueAnswer": "Pitagors"
+    },
+    {
+      "question": "Viens no pirmajiem, kurš kompanjonu vidū sveicināja mūsu kungu Muhamedu.",
+      "option1": "Omārs bin al-khattabs",
+      "option2": "Ali bin Abi Talibs",
+      "option3": "Abū Dhar Al-Ghafari",
+      "option4": "Cita persona",
+      "trueAnswer": "Abū Dhar Al-Ghafari"
+    },
+    {
+      "question": "Biežums, ar kādu bite vicina spārnu sekundē.",
+      "option1": "600",
+      "option2": "360",
+      "option3": "540",
+      "option4": "120",
+      "trueAnswer": "360"
+    },
+    {
+      "question": "Slavenā grāmata arābu pasaulei Abu Bakr al-Razi, kas tā ir?",
+      "option1": "Zāles un slimības",
+      "option2": "aknu attēls",
+      "option3": "Garīgā medicīna",
+      "option4": "augu izcelsmes zāles",
+      "trueAnswer": "Garīgā medicīna"
+    },
+    {
+      "question": "Cik mēnešus ir grūtniecība ziloņu mātītei?",
+      "option1": "9 mēneši",
+      "option2": "11 mēneši",
+      "option3": "22 mēneši",
+      "option4": "32 mēneši",
+      "trueAnswer": "22 mēneši"
+    },
+    {
+      "question": "Kāpēc augi lielākoties izskatās zaļi?",
+      "option1": "Jo tas nesatur hlorofilu",
+      "option2": "Jo tas satur hlorofilu",
+      "option3": "Jo tajā ir ciete",
+      "option4": "Jo tajā nav cietes",
+      "trueAnswer": "Jo tas satur hlorofilu"
+    },
+    {
+      "question": "Vai jūs zināt, cik litru asiņu ir cilvēkā?",
+      "option1": "3",
+      "option2": "6",
+      "option3": "9",
+      "option4": "12",
+      "trueAnswer": "6"
+    },
+    {
+      "question": "Skaņas mērvienība",
+      "option1": "dB",
+      "option2": "Ω",
+      "option3": "V",
+      "option4": "es",
+      "trueAnswer": "dB"
+    },
+    {
+      "question": "Cik šūnu ir pieauguša cilvēka ķermenī?",
+      "option1": "23 miljardi šūnu",
+      "option2": "32 miljardi šūnu",
+      "option3": "46 miljardi šūnu",
+      "option4": "64 miljardi šūnu",
+      "trueAnswer": "32 miljardi šūnu"
+    },
+    {
+      "question": "Vai jūs zināt vitamīnu, kas ir atbildīgs par redzes stiprināšanu?",
+      "option1": "A vitamīns",
+      "option2": "B vitamīns",
+      "option3": "C vitamīns",
+      "option4": "D vitamīns",
+      "trueAnswer": "A vitamīns"
+    },
+    {
+      "question": "Pēc cik gadiem notika Pasaules kausa spēle starp komandām?",
+      "option1": "1902. gads ",
+      "option2": "1884. gads",
+      "option3": "1930. gads",
+      "option4": "1963. gads",
+      "trueAnswer": "1930. gads"
+    },
+    {
+      "question": "Viņa divas reizes pēc kārtas uzvarēja Pasaules kausā, kas viņa ir?",
+      "option1": "Itālija",
+      "option2": "Vācija",
+      "option3": "Brazīlija",
+      "option4": "Anglija",
+      "trueAnswer": "Itālija"
+    },
+    {
+      "question": "Kāds ir Svētajā Korānā pieminēto noliekšanās gadījumu skaits?",
+      "option1": "12",
+      "option2": "13",
+      "option3": "14",
+      "option4": "15",
+      "trueAnswer": "15"
+    },
+    {
+      "question": "Kurš bija pirmais, kurš atklāja domino spēli?",
+      "option1": "babilonieši",
+      "option2": "vācieši",
+      "option3": "arābi",
+      "option4": "Japāņi",
+      "trueAnswer": "babilonieši"
+    },
+    {
+      "question": "Viņi ir pirmie, kas apceļo Kaabu.",
+      "option1": "Cilvēki",
+      "option2": "Eņģeļi",
+      "option3": "Jinn",
+      "option4": "Nav atbildes",
+      "trueAnswer": "Eņģeļi"
+    },
+    {
+      "question": "Cik pēdu skudrai?",
+      "option1": "4",
+      "option2": "2",
+      "option3": "6",
+      "option4": "8",
+      "trueAnswer": "6"
+    },
+    {
+      "question": "Kāda ir pirmā mošeja, kas uzcelta Ēģiptē?",
+      "option1": "Amr Ibn Al-Aas mošeja",
+      "option2": "Muhameda Ali mošeja",
+      "option3": "Al-Azhar mošeja",
+      "option4": "Al-Huseina mošeja",
+      "trueAnswer": "Amr Ibn Al-Aas mošeja"
+    },
+    {
+      "question": "Kāds ir zobu skaits kaķim?",
+      "option1": "30",
+      "option2": "40",
+      "option3": "50",
+      "option4": "60",
+      "trueAnswer": "40"
+    },
+    {
+      "question": "Kāds ir ātrākais dzīvnieks pasaulē?",
+      "option1": "Zirgs",
+      "option2": "Lauva",
+      "option3": "Gepards",
+      "option4": "Tīģeris",
+      "trueAnswer": "Gepards"
+    },
+    {
+      "question": "Kāds ir siržu skaits astoņkājiem?",
+      "option1": "0",
+      "option2": "1",
+      "option3": "2",
+      "option4": "3",
+      "trueAnswer": "3"
+    },
+    {
+      "question": "Kāds ir smagākais dzīvnieks uz planētas?",
+      "option1": "Zilais valis",
+      "option2": "Zilonis",
+      "option3": "Haizivis",
+      "option4": "Tuncis",
+      "trueAnswer": "Zilais valis"
+    },
+    {
+      "question": "Reiz parakstīja Khudaibiya?",
+      "option1": "gads 1 AH",
+      "option2": "gads 3 AH",
+      "option3": "gads 6 AH",
+      "option4": "gads 9 AH",
+      "trueAnswer": "gads 6 AH"
+    },
+    {
+      "question": "Uz ko attiecas termins melnais zelts?",
+      "option1": "ogleklis",
+      "option2": "Mirusī jūra",
+      "option3": "naftas",
+      "option4": "ogles",
+      "trueAnswer": "naftas"
+    },
+    {
+      "question": "Pasaulslavens ēģiptiešu zinātnieks, kurš ieguva Nobela prēmiju; ",
+      "option1": "Faruks Zevails",
+      "option2": "Ahmeds El-Bazs",
+      "option3": "Faruk El-Baz",
+      "option4": "Ahmeds Zevails",
+      "trueAnswer": "Ahmeds Zevails"
+    },
+    {
+      "question": "Khufu piramīda Gīzā ir Lielā piramīda, cik augsta tā ir?",
+      "option1": "99 metri",
+      "option2": "121 metrs",
+      "option3": "138 metri",
+      "option4": "142 metri",
+      "trueAnswer": "138 metri"
+    },
+    {
+      "question": "Kurā valstī ir lielākais iedzīvotāju skaits pasaulē?",
+      "option1": "Ķīna",
+      "option2": "Indija",
+      "option3": "Malaizija",
+      "option4": "Japāna",
+      "trueAnswer": "Ķīna"
+    },
+    {
+      "question": "Tas ir lielākais līcis pasaulē; ",
+      "option1": "Meksikas līcis",
+      "option2": "Bengālijas līcis",
+      "option3": "Arābu līcis",
+      "option4": "Persijas līcis",
+      "trueAnswer": "Meksikas līcis"
+    },
+    {
+      "question": "Kura ir arābu valsts, kurā atrodas Jeruzaleme?",
+      "option1": "Ēģipte",
+      "option2": "Saūda Arābija",
+      "option3": "Palestīna",
+      "option4": "Libāna",
+      "trueAnswer": "Palestīna"
+    },
+    {
+      "question": "zinātnieks, kurš pierādīja un atklāja gravitācijas pievilkšanas likumu; ",
+      "option1": "Addison",
+      "option2": "Ņūtons",
+      "option3": "Markoni",
+      "option4": "Hertz",
+      "trueAnswer": "Ņūtons"
+    },
+    {
+      "question": "Kas ir cilvēku māte kopš seniem laikiem?",
+      "option1": "Mariam",
+      "option2": "Ieva",
+      "option3": "ayishah",
+      "option4": "Fatema",
+      "trueAnswer": "Ieva"
+    },
+    {
+      "question": "Kas ir pirmais, kas radīts no cilvēkiem?",
+      "option1": "Ādams",
+      "option2": "Ibrahims",
+      "option3": "Noa",
+      "option4": "Ismaēls",
+      "trueAnswer": "Ādams"
+    },
+    {
+      "question": "Kura pilsēta ir Turcijas galvaspilsēta?",
+      "option1": "Stambula",
+      "option2": "Antālija",
+      "option3": "Ankara",
+      "option4": "Kastamoni",
+      "trueAnswer": "Ankara"
+    },
+    {
+      "question": "Kurš ir vienīgais dzīvnieks, kuram guļot ir atvērtas acis?",
+      "option1": "Lauva",
+      "option2": "valis",
+      "option3": "delfīns",
+      "option4": "Kamielis",
+      "trueAnswer": "delfīns"
+    },
+    {
+      "question": "Kuram dzīvniekam ir visspēcīgākā atmiņa pasaulē?",
+      "option1": "Lauva",
+      "option2": "valis",
+      "option3": "delfīns",
+      "option4": "Kamielis",
+      "trueAnswer": "Kamielis"
+    },
+    {
+      "question": "Kāds ir pirmais putns, kas parādījās uz Zemes?",
+      "option1": "vārna",
+      "option2": "piekūns",
+      "option3": "Zvirbulis",
+      "option4": "ērglis",
+      "trueAnswer": "vārna"
+    },
+    {
+      "question": "Ir valsts, kas uzsāka kodoluzbrukumu Hirosimai un Nagasaki, kas tad ir šī valsts?",
+      "option1": "Anglija",
+      "option2": "Amerikas Savienotās Valstis",
+      "option3": "Vācija",
+      "option4": "Francija",
+      "trueAnswer": "Amerikas Savienotās Valstis"
+    },
+    {
+      "question": "Kurš dzīvnieks tiek uzskatīts par gudrāko bezmugurkaulnieku visā pasaulē?",
+      "option1": "zivis",
+      "option2": "valis",
+      "option3": "astoņkājis",
+      "option4": "delfīns",
+      "trueAnswer": "astoņkājis"
+    },
+    {
+      "question": "Cik arābu valstu ir Āfrikas kontinentā?",
+      "option1": "9",
+      "option2": "12",
+      "option3": "6",
+      "option4": "8",
+      "trueAnswer": "9"
+    },
+    {
+      "question": "Garākā upe pasaulē?",
+      "option1": "Jandzi upe",
+      "option2": "Amazones upe",
+      "option3": "Nīlas upe",
+      "option4": "Upe šeit neeksistē",
+      "trueAnswer": "Amazones upe"
+    },
+    {
+      "question": "Spēcīgākie akmeņu veidi, kādi tie ir?",
+      "option1": "Kaļķakmens",
+      "option2": "pērles",
+      "option3": "dimants",
+      "option4": "zelts",
+      "trueAnswer": "dimants"
+    },
+    {
+      "question": "Kurā pilsētā dzimis imāms Ahmeds bin Hanbals?",
+      "option1": "Meka",
+      "option2": "Ziemeļāfrika",
+      "option3": "Austrumeiropa",
+      "option4": "Bagdāde",
+      "trueAnswer": "Bagdāde"
+    },
+    {
+      "question": "Kurā kontinentā atrodas Palestīnas valsts?",
+      "option1": "Dienvidamerika",
+      "option2": "Eiropā",
+      "option3": "Āzija",
+      "option4": "Āfrika",
+      "trueAnswer": "Āzija"
+    },
+    {
+      "question": "Ātrākā jūras radība, kas tas ir?",
+      "option1": "tuncis",
+      "option2": "Haizivis",
+      "option3": "valis",
+      "option4": "Jūras zirdziņš",
+      "trueAnswer": "tuncis"
+    }
+  ]
+}

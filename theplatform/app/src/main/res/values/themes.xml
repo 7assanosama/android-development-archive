@@ -1,0 +1,32 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Base.Theme.Theplatform" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <item name="colorPrimary">@color/my_light_primary</item>
+        <item name="android:windowTranslucentStatus">true</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:fontFamily">@font/elmessiri</item>
+    </style>
+
+    <style name="Theme.Theplatform" parent="Base.Theme.Theplatform" />
+
+    <style name="WideDialog" parent="Theme.Material3.DayNight.Dialog">
+        <!-- Customize your light theme here. -->
+        <item name="colorPrimary">@color/my_light_primary</item>
+        <item name="android:hapticFeedbackEnabled">true</item>
+        <item name="android:soundEffectsEnabled">true</item>
+        <item name="android:windowMinWidthMajor">94%</item>
+        <item name="android:windowMinWidthMinor">94%</item>
+        <item name="android:fontFamily">@font/elmessiri</item>
+    </style>
+
+    <style name="Theme.Theplatform.NoActionBar">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+        <item name="android:fontFamily">@font/elmessiri</item>
+    </style>
+
+    <style name="Theme.Theplatform.AppBarOverlay" parent="ThemeOverlay.AppCompat.Dark.ActionBar" />
+
+    <style name="Theme.Theplatform.PopupOverlay" parent="ThemeOverlay.AppCompat.Light" />
+</resources>

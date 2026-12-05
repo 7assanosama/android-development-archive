@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">مولد كلمات المرور وحفظها</string>
+    <string name="share">شارك التطبيق</string>
+    <string name="passwords">كلمات المرور</string>
+    <string name="password_generator">توليد كلمه مرور</string>
+    <string name="support">الدعم</string>
+    <string name="more_apps">مزيد من التطبيقات</string>
+    <string name="chose_any_app">اختر تطبيقاً للمتابعه بواسطته :</string>
+    <string name="share_app">شارك التطبيق</string>
+    <string name="rate_app">تقييم التطبيق</string>
+    <string name="no_i_want_to_stay">لا</string>
+    <string name="yes">نعم</string>
+    <string name="are_you_sure_you_want_exit_app">هل تريد الخروج</string>
+    <string name="copyDone">تم النسخ</string>
+    <string name="regenerate">اعاده توليد</string>
+    <string name="copy">نسخ</string>
+    <string name="save_password">حفظ كلمه المرور</string>
+    <string name="cancel">الغاء</string>
+    <string name="save">حفظ</string>
+    <string name="del">حذف</string>
+    <string name="are_you_sure">هل انت متأكد !?</string>
+    <string name="done">تم</string>
+    <string name="title">العنوان :</string>
+    <string name="password2">كلمه المرور :</string>
+    <string name="no_passwords_found">لا يوجد كلمات مرور!</string>
+</resources>

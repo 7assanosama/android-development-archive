@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:gravity="center"
+        android:padding="22dp"
+        android:background="@color/black"
+        android:layout_height="match_parent">
+
+
+    <ImageView
+            android:id="@+id/reset"
+            android:layout_width="74dp"
+            android:layout_height="74dp"
+            android:layout_gravity="end"
+            android:src="@drawable/ic_reset" />
+
+    <Space
+            android:layout_width="wrap_content"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+
+    <TextView
+            android:id="@+id/counter"
+            android:layout_width="wrap_content"
+            android:textStyle="bold"
+            android:typeface="serif"
+            android:textAlignment="center"
+            android:textSize="72sp"
+            android:textColor="@color/white"
+            android:layout_height="wrap_content"
+            android:text="0" />
+
+    <Space
+            android:layout_width="wrap_content"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+
+    <EditText
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="اضغط لكتابه الذكر هنا"
+            android:textColor="@color/white"
+            android:textStyle="bold"
+            android:textAlignment="center"
+            android:background="@null"
+            android:textSize="26sp" />
+
+    <ImageView
+            android:id="@+id/plusOne"
+            android:layout_width="match_parent"
+            android:adjustViewBounds="true"
+            android:scaleType="fitCenter"
+            android:layout_height="250dp"
+            android:src="@drawable/ic_add" />
+</LinearLayout>

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item
+                android:id="@+id/sebhaa"
+                android:icon="@drawable/ic_sebhaa"
+                android:onClick="onOptionsItemSelected"
+                android:title="السبحه الألكترونيه" />
+        <item
+                android:id="@+id/add_bookmark"
+                android:icon="@drawable/ic_add_bookmark"
+                android:onClick="onOptionsItemSelected"
+                android:title="إضافه علامه مرجعيه" />
+        <item
+                android:id="@+id/bookmarks"
+                android:icon="@drawable/ic_bookmark"
+                android:onClick="onOptionsItemSelected"
+                android:title="العلامات المرجعيه" />
+        <item
+                android:id="@+id/index"
+                android:icon="@drawable/ic_index"
+                android:onClick="onOptionsItemSelected"
+                android:title="الفهرس" />
+        <item
+                android:id="@+id/elagzzaa"
+                android:icon="@drawable/ic_goza"
+                android:onClick="onOptionsItemSelected"
+                android:title="اجزاء القران الكريم" />
+        <item
+                android:id="@+id/view_type"
+                android:icon="@drawable/ic_view_type"
+                android:onClick="onOptionsItemSelected"
+                android:title="طريقه العرض" />
+        <item
+                android:id="@+id/rotate"
+                android:icon="@drawable/ic_rotate"
+                android:onClick="onOptionsItemSelected"
+                android:title="تدوير الشاشه" />
+        <item
+                android:id="@+id/notify"
+                android:icon="@drawable/ic_notify"
+                android:onClick="onOptionsItemSelected"
+                android:title="تنبيهات الذكر" />
+        <item
+                android:id="@+id/tafseer"
+                android:icon="@drawable/ic_book"
+                android:onClick="onOptionsItemSelected"
+                android:title="تطبيق التفسير الميسر" />
+        <item
+                android:id="@+id/support"
+                android:icon="@drawable/ic_support"
+                android:onClick="onOptionsItemSelected"
+                android:title="لديك استفسار؟ تواصل معنا" />
+        <item
+                android:id="@+id/shareApp"
+                android:icon="@drawable/ic_share"
+                android:onClick="onOptionsItemSelected"
+                android:title="شارك التطبيق وشاركنا في الأجر" />
+        <item
+                android:id="@+id/rateApp"
+                android:icon="@drawable/ic_rate"
+                android:onClick="onOptionsItemSelected"
+                android:title="تقييم التطبيق" />
+    </group>
+</menu>

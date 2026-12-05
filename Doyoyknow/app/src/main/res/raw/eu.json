@@ -1,0 +1,1697 @@
+{
+  "data": [
+    {
+      "id": 1,
+      "img": "img1",
+      "title": "Munduko egurrezko gurpil zaharrena",
+      "shortDesc": "Munduko egurrezko gurpil zaharrena 5.000 urte baino gehiago daramatza",
+      "desc": "2002an aurkitu zuten, Ljubljanatik 12 kilometro hegoaldera, Eslovenia hiriburutik, eta gaur egun hiriko museoan dago. ",
+      "date": "2002",
+      "url": "https://en.wikipedia.org/wiki/Ljubljana_Marshes_Wheel"
+    },
+    {
+      "id": 2,
+      "img": "img2",
+      "title": "Sudanek 255 piramide ditu",
+      "shortDesc": "Sudanek munduko edozein herrialdek baino piramide gehiago ditu",
+      "desc": "Sudanek Egiptok baino piramide gehiago dituela ez ezik, zenbakiak ez dira hurbilak ere. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Nubian_pyramids"
+    },
+    {
+      "id": 3,
+      "img": "img3",
+      "title": "Afrika lau hemisferioetan",
+      "shortDesc": "Afrikako zatiak daude lau hemisferioetan",
+      "desc": "Heziketa hein handi batean Mendebaldeko mundura bideratua zuten pertsonentzat, harrigarria izan daiteke Afrikako kontinentea zeinen handia den jakitea. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Africa"
+    },
+    {
+      "id": 4,
+      "img": "img4",
+      "title": "Korneak ez du odol hodirik",
+      "shortDesc": "Kornea odol-hodirik gabeko giza gorputzaren bi ataletako bat da",
+      "desc": "Kornea pupila eta begiaren beste atal batzuk estaltzen dituen begiaren zati argia da. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Cornea"
+    },
+    {
+      "id": 5,
+      "img": "img5",
+      "title": "Munduko lehen animaziozko film luzea",
+      "shortDesc": "Argentinan egin zen munduko lehen animaziozko film luzea",
+      "desc": "Disneyren bitxikeria asko ezagutzen badituzu ere, pentsa dezakezu animaziozko lehen film luzearen ohorea Walt Disneyren 1937ko Edurnezuri eta zazpi ipotxak filmari dagokiola. ",
+      "date": "1917/9/11",
+      "url": "https://en.wikipedia.org/wiki/El_Ap%C3%B3stol"
+    },
+    {
+      "id": 6,
+      "img": "img6",
+      "title": "Txokolate tarta alemaniarra Texasen asmatu zen",
+      "shortDesc": "Txokolate pastel alemaniarren zati \"alemaniarra\" gizon amerikar batetik dator, ez Europako herrialde batetik.",
+      "desc": "Txokolate pastel alemaniarren zati \"alemaniarra\" gizon amerikar batetik dator, ez Europako herrialde batetik. ",
+      "date": "1957ko ekainaren 13a",
+      "url": ""
+    },
+    {
+      "id": 7,
+      "img": "img7",
+      "title": "Filipinak",
+      "shortDesc": "Filipinak 7.641 uhartek osatzen dute",
+      "desc": "Filipinak artxipelago bat da, hau da, uharte-multzo batek —7.641 uharte, hain zuzen— osatuta dago. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Filipinak"
+    },
+    {
+      "id": 8,
+      "img": "img8",
+      "title": "Transiberiar trenbidea munduko luzeena da",
+      "shortDesc": "Transiberiar trenbidean joaneko bidaia batek 3.901 zubi zeharkatu behar ditu",
+      "desc": "Transiberiar trenbidea Errusiako trenbiderik luzeena ez ezik, munduko luzeena ere bada. ",
+      "date": "1904ko ekainaren 21a",
+      "url": "https://en.wikipedia.org/wiki/Trans-Siberian_Railway"
+    },
+    {
+      "id": 9,
+      "img": "img9",
+      "title": "Lurraren barruan nahikoa urre dago planeta estaltzeko",
+      "shortDesc": "Nahikoa Lurraren gainazal osoa 1,5 oin urrez estaltzeko.",
+      "desc": "Bihurtzen da, urre dezente dago gure planetan edo, benetan, gure planetan: metal preziatuaren ehuneko 99 Lurraren muinean aurki daiteke, Discover Magazine-k jakinarazi duenez. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 10,
+      "img": "img10",
+      "title": "Gizakiak Lurraren uraren zati txiki bat baino ez du erabil dezake",
+      "shortDesc": "gizakiak ur horren ehuneko 0,007 bakarrik erabil dezake",
+      "desc": "Eskolan, planetaren azaleraren gehiengoa (zehazki, ehuneko 71) urez estalita dagoela irakatsi ziguten. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Ura"
+    },
+    {
+      "id": 11,
+      "img": "img11",
+      "title": "Mississippi ibaia",
+      "shortDesc": "Mississippi ibai osoa ibiltzeko 90 egun behar ditu ur tanta bat",
+      "desc": "2.340 milia dituena, Mississippi ibaia munduko hirugarren isurialde handiena da. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Mississippi_River"
+    },
+    {
+      "id": 12,
+      "img": "img12",
+      "title": "Jendeak artsenikoa jaten zuen behin",
+      "shortDesc": "Jendeak behin artsenikoa jaten zuen azala hobetzeko",
+      "desc": "Seguruenik, viktoriarren kosmetikarik gogokoenetako asko artsenikoz josita zeudenen berri izan duzu, baina okerrera egiten du. ",
+      "date": "mendea",
+      "url": "https://en.wikipedia.org/wiki/Arsenic"
+    },
+    {
+      "id": 13,
+      "img": "img13",
+      "title": "Japoniak makina bana du 40 pertsona bakoitzeko",
+      "shortDesc": "Japoniak munduko vending-makinen dentsitate handienetako bat duela uste da",
+      "desc": "Japoniak munduko vending-makinen dentsitate handienetako bat duela uste da, herrialdeko 40 pertsona bakoitzeko bat. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 14,
+      "img": "img14",
+      "title": "McDonald's",
+      "shortDesc": "McDonald's-ek behin txikle zaporeko brokolia egin zuen",
+      "desc": "McDonald's gertaera zoro honek zure dastamen-papilak arakatuko ditu. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 15,
+      "img": "img15",
+      "title": "Lehen laranjak ez ziren laranjak",
+      "shortDesc": "Asiako hego-ekialdeko jatorrizko laranjak mandarina-pomelo hibridoa ziren, eta benetan berdeak ziren.",
+      "desc": "Asiako hego-ekialdeko jatorrizko laranjak mandarina-pomelo hibridoa ziren, eta benetan berdeak ziren. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 16,
+      "img": "img16",
+      "title": "Eskozia",
+      "shortDesc": "Eskoziak 421 hitz ditu elurrarentzat",
+      "desc": "Bai, 421! ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 17,
+      "img": "img17",
+      "title": "Samsung probak",
+      "shortDesc": "Samsung-ek telefonoaren iraunkortasuna probatzen du ipurdi itxurako robot batekin",
+      "desc": "Jendeak telefonoak atzeko poltsikoetan gordetzen ditu denbora guztian, eta horregatik Samsung-ek ipurdi itxurako robot bat sortu zuen telefonoetan \"esertzeko\" presioa jasan dezaketela ziurtatzeko. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 18,
+      "img": "img18",
+      "title": "Suhiltzaileek hezetzaileak erabiltzen dituzte ura hezetzeko",
+      "shortDesc": "Produktu kimikoek ur arruntaren gainazaleko tentsioa murrizten dute, beraz, errazago zabaltzen da eta objektuetan hobeto bustitzen dira, horregatik \"ur hezea\" bezala ezagutzen da.",
+      "desc": "Produktu kimikoek ur arruntaren gainazaleko tentsioa murrizten dute, beraz, errazago zabaltzen da eta objektuetan hobeto bustitzen dira, horregatik \"ur hezea\" bezala ezagutzen da.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 19,
+      "img": "img19",
+      "title": "Katuak",
+      "shortDesc": "Katuek behatz gutxiago dituzte atzeko oinetan",
+      "desc": "Lau hankako ugaztun gehienek bezala, katuek bost behatz dituzte aurrealdean, baina atzeko oinetakoek lau behatz baino ez dituzte. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 20,
+      "img": "img20",
+      "title": "Jeans jantzitako poltsiko txiki hori poltsikoko erlojuak gordetzeko diseinatu zen",
+      "shortDesc": "Jatorrizko bakeroek lau poltsiko baino ez zituzten: poltsiko txiki hori, gehi beste bi aurrealdean eta bakarra atzealdean.",
+      "desc": "Jatorrizko bakeroek lau poltsiko baino ez zituzten: poltsiko txiki hori, gehi beste bi aurrealdean eta bakarra atzealdean.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 21,
+      "img": "img21",
+      "title": "Disneyko pertsonaia gehienek eskularruak janzten dituzte animazioa sinplea mantentzeko",
+      "shortDesc": "Walt Disney izan zitekeen bere pertsonaiei eskularruak jartzen lehena, 1929ko The Opry House filmean ikusi zen bezala, Mickey Mouse protagonista zuena.",
+      "desc": "Walt Disney izan zitekeen bere pertsonaiei eskularruak jartzen lehena, 1929ko The Opry House filmean ikusi zen bezala, Mickey Mouse protagonista zuena. ",
+      "date": "1929",
+      "url": ""
+    },
+    {
+      "id": 22,
+      "img": "img22",
+      "title": "Egungo Amerikako bandera batxilergoko ikasle batek diseinatu zuen",
+      "shortDesc": "1958an Bob Heft-en historiako ikasgelarako eskola-proiektu gisa hasi zen, eta B minus bat baino ez zuen lortu.",
+      "desc": "1958an Bob Heft-en historiako ikasgelarako eskola-proiektu gisa hasi zen, eta B minus bat baino ez zuen lortu. ",
+      "date": "1958",
+      "url": "https://en.wikipedia.org/wiki/Flag_of_the_United_States"
+    },
+    {
+      "id": 23,
+      "img": "img23",
+      "title": "Behiek ez dute goiko aurreko hortzrik",
+      "shortDesc": "Gainean molarrak dituzte, ahoaren atzealdean, baina goiko ebakitzaileak espero zenituzkeen lekuetan, behiek, ardiek eta ahuntzek ehun-geruza lodi bat dute hortz-kusxina izenekoa. ",
+      "desc": "Gainean molarrak dituzte, ahoaren atzealdean, baina goiko ebakitzaileak espero zenituzkeen lekuetan, behiek, ardiek eta ahuntzek ehun-geruza lodi bat dute hortz-kusxina izenekoa. ",
+      "date": "",
+      "url": "https://petkeen.com/do-cows-have-top-teeth/"
+    },
+    {
+      "id": 24,
+      "img": "img24",
+      "title": "3D inprimaketari esker, NASAk funtsean tresnak bidali ditzake astronautei",
+      "shortDesc": "Espazio Estaziora ekipamendu berriak heltzeak hilabeteak edo urteak behar izaten zituen, baina teknologia berriak tresnak ordu gutxitan prest daudela esan nahi du.",
+      "desc": "Espazio Estaziora ekipamendu berriak heltzeak hilabeteak edo urteak behar izaten zituen, baina teknologia berriak tresnak ordu gutxitan prest daudela esan nahi du.",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/3D_printing"
+    },
+    {
+      "id": 25,
+      "img": "img25",
+      "title": "Saharako basamortuaren laurdena baino ez da hareatsua",
+      "shortDesc": "Gehiena hartxintxarrez estalita dago, nahiz eta mendiak eta oasiak ere baditu.",
+      "desc": "Gehiena hartxintxarrez estalita dago, nahiz eta mendiak eta oasiak ere baditu. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 26,
+      "img": "img26",
+      "title": "Bananak goitik behera hazten dira",
+      "shortDesc": "Edo teknikoki, goitik behera zuritzen ditugu. ",
+      "desc": "Edo teknikoki, goitik behera zuritzen ditugu. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Banana"
+    },
+    {
+      "id": 27,
+      "img": "img27",
+      "title": "Ilargian sumendi aktiboak zeuden dinosauroak bizirik zeudenean",
+      "shortDesc": "Sumendi gehienek duela mila milioi urte inguru erupzioari utzi zioten ziurrenik, baina NASAren aurkikuntzek iradoki dute oraindik duela 100 milioi urte laba-jario aktiboa egon zitekeela, dinosauroak oraindik ibiltzen zirenean.",
+      "desc": "Sumendi gehienek duela mila milioi urte inguru erupzioari utzi zioten ziurrenik, baina NASAren aurkikuntzek iradoki dute oraindik duela 100 milioi urte laba-jario aktiboa egon zitekeela, dinosauroak oraindik ibiltzen zirenean.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 28,
+      "img": "img28",
+      "title": "Giza sudurrak eta belarriak gero eta handiagoak dira adinean aurrera egin ahala",
+      "shortDesc": "Nahiko ohikoa da gure sudurra eta belarriak adinean aurrera egin ahala hazten jarraitzen duten gure gorputzeko atal bakarrak direla esatea, baina hori ez da guztiz egia. ",
+      "desc": "Nahiko ohikoa da gure sudurra eta belarriak adinean aurrera egin ahala hazten jarraitzen duten gure gorputzeko atal bakarrak direla esatea, baina hori ez da guztiz egia. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 29,
+      "img": "img29",
+      "title": "Mercedesek joystick batek kontrolatutako auto bat asmatu zuen",
+      "shortDesc": "1966ko Mercedes F200 erakusleihoko autoaren joystickak abiadura eta norabidea kontrolatzen zituen, bolantea eta pedalak ordezkatuz.",
+      "desc": "1966ko Mercedes F200 erakusleihoko autoaren joystickak abiadura eta norabidea kontrolatzen zituen, bolantea eta pedalak ordezkatuz. ",
+      "date": "1966",
+      "url": ""
+    },
+    {
+      "id": 30,
+      "img": "img30",
+      "title": "AEBetako gobernuak 2006tik 2017ra bitartean gorde zituen txio publiko guztiak",
+      "shortDesc": "2018an hasita, Kongresuko Liburutegiak txioak \"oso selektiboan\" soilik mantentzea erabaki zuen, hauteskundeak eta nazio-intereseko zerbait jorratzen dutenak barne, politika publikoak esaterako.",
+      "desc": "2018an hasita, Kongresuko Liburutegiak txioak \"oso selektiboan\" soilik mantentzea erabaki zuen, hauteskundeak eta nazio-intereseko zerbait jorratzen dutenak barne, politika publikoak esaterako.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 31,
+      "img": "img31",
+      "title": "CIA eta Starbucks",
+      "shortDesc": "CIAren egoitzak bere Starbucks du, baina tabernariek ez dute izenik idazten edalontzietan",
+      "desc": "Haren ordainagiriek \"Denda Zenbakia 1\" esaten dute \"Starbucks\" beharrean, eta bertako langileek eskolta bat behar dute lan postuak uzteko.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 32,
+      "img": "img32",
+      "title": "AEBetako estatu hiriburu bakarra dago McDonald'sik gabe",
+      "shortDesc": "Montpelier-ek, Vermontek, ez du Urrezko Arku horietako bat. ",
+      "desc": "Montpelier-ek, Vermontek, ez du Urrezko Arku horietako bat. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 33,
+      "img": "img33",
+      "title": "Europarrak tomateak jatearen beldur ziren sartu zirenean",
+      "shortDesc": "Jakintsuen ustez, Hernán Cortések 1519an ekarri zituen haziak, fruituak lorategietan apaingarri erabiltzeko asmoz.",
+      "desc": "Jakintsuen ustez, Hernán Cortések 1519an ekarri zituen haziak, fruituak lorategietan apaingarri erabiltzeko asmoz. ",
+      "date": "1519",
+      "url": "https://en.wikipedia.org/wiki/Tomato"
+    },
+    {
+      "id": 34,
+      "img": "img34",
+      "title": "Mikrouhin-tresnaren asmatzaileak 2 dolar baino ez zituen jaso bere aurkikuntzagatik",
+      "shortDesc": "Percy Spencer American Appliance Company (gaur egun Raytheon) ikertzaile gisa ari zen lanean, uhin elektromagnetikoak erabiltzen zituen radar batek bere poltsikoko gozokiak urtu zituela ohartu zen.",
+      "desc": "Percy Spencer American Appliance Company (gaur egun Raytheon) ikertzaile gisa ari zen lanean, uhin elektromagnetikoak erabiltzen zituen radar batek bere poltsikoko gozokiak urtu zituela ohartu zen. ",
+      "date": "",
+      "url": "url"
+    },
+    {
+      "id": 35,
+      "img": "img35",
+      "title": "Eiffel Dorrea sei hazbete baino gehiago haz daiteke udan",
+      "shortDesc": "Tenperatura altuek burdina zabaltzen dute.",
+      "desc": "Tenperatura altuek burdina zabaltzen dute.",
+      "date": "",
+      "url": "https://techiescientist.com/does-metal-expand-when-heated/"
+    },
+    {
+      "id": 36,
+      "img": "img36",
+      "title": "Akats medikoak heriotza-kausa nagusiak dira",
+      "shortDesc": "Johns Hopkins ikerketa-talde baten arabera, Estatu Batuetan 250.000 heriotza akats medikoek eragiten dituzte urtero.",
+      "desc": "Johns Hopkins ikerketa-talde baten arabera, Estatu Batuetan 250.000 heriotza akats medikoek eragiten dituzte urtero. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 37,
+      "img": "img37",
+      "title": "Nagiek lepoko hezur gehiago dituzte jirafek baino",
+      "shortDesc": "Lepoaren luzera desberdina izan arren, pererraren lepoan jirafa batek baino hezur gehiago daude.",
+      "desc": "Lepoaren luzera desberdina izan arren, pererraren lepoan jirafa batek baino hezur gehiago daude. ",
+      "date": "",
+      "url": "https://www.cam.ac.uk/research/news/how-sloths-got-their-long-neck"
+    },
+    {
+      "id": 38,
+      "img": "img38",
+      "title": "Erleek Everest mendia baino altuago hegan egin dezakete",
+      "shortDesc": "Erleek itsas mailatik 29.525 oinak baino gorago hegan egin dezakete, National Geographic-en arabera.",
+      "desc": "Erleek itsas mailatik 29.525 oinak baino gorago hegan egin dezakete, National Geographic-en arabera. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 39,
+      "img": "img39",
+      "title": "Antzinako egiptoarrek sagu hilak erabiltzen zituzten hortzetako minak arintzeko",
+      "shortDesc": "Antzinako Egipton, jendeak hortzetako mina bazuten hildako sagu bat jartzen zuen ahoan",
+      "desc": "Antzinako Egipton, jendeak sagu hil bat jartzen zuen ahoan hortzetako mina bazuten, Nathan Belofskyren Strange Medicine: A Shocking History of Real Medical Practices Through the Ages liburuaren arabera. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 40,
+      "img": "img40",
+      "title": "Gizakiak zaldiak baino urrunago egin du salto Olinpiar Jokoetan",
+      "shortDesc": "Gizakiaren luzera luzeenaren munduko errekorra zaldi luzeenaren munduko errekorra baino handiagoa da.",
+      "desc": "Gizakiaren luzera luzeenaren munduko errekorra zaldi luzeenaren munduko errekorra baino handiagoa da. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 41,
+      "img": "img41",
+      "title": "Japoniak sushian inspiratutako Kit Kats kaleratu zuen",
+      "shortDesc": "Tokioko Kit Kat Chocolatory dendak sushian inspiratutako hiru txokolate-barra mota egin zituen, baina arrain gordinaren zaporerik ez zutenak.",
+      "desc": "2017an denbora mugatu batez, Tokioko Kit Kat Chocolatory dendak sushian inspiratutako hiru txokolate-barra mota egin zituen, baina arrain gordinaren zaporea ez zutenak. ",
+      "date": "2017",
+      "url": ""
+    },
+    {
+      "id": 42,
+      "img": "img42",
+      "title": "2015ean espresso-makina bat espaziora bidali zuten",
+      "shortDesc": "Kafearen maitaleek espazioko datu interesgarri hau eskertuko dute",
+      "desc": "Kafearen zaleek espazioko datu interesgarri hau eskertuko dute: Samantha Cristoforetti izan zen orbitan zegoen bitartean etxe epel eta atsegin bat bidali zion lehen astronauta. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 43,
+      "img": "img43",
+      "title": "Toy Story 2",
+      "shortDesc": "Pixar-eko langile batek Toy Story 2-ren sekuentzia bat ezabatu zuen ustekabean ekoizpenean",
+      "desc": "Ed Catmull-ek, Pixar-en sortzaileak, bere liburuan idatzi zuen, Creativity Inc., filma atera baino lehen urtebetean, norbaitek '/bin/rm -r -f *' komandoa sartu zuela fitxategiak gorde ziren diskoan, ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 44,
+      "img": "img44",
+      "title": "Steve Jobs, Steve Wozniak eta Ron Waynek Apple Inc. sortu zuten April Fools' Day",
+      "shortDesc": "Hiru teknologia berritzaileek Apple Computer Company sortzeko dokumentuak sinatu zituzten 1976ko apirilaren 1ean.",
+      "desc": "Hiru teknologia berritzaileek Apple Computer Company eratzeko dokumentuak sinatu zituzten 1976ko apirilaren 1ean. Baina konpainia ez zen guztiz sortu 1977ko urtarrilaren 3ra arte. Hogeita hamar urte geroago, konpainia Apple Inc. izena jarri zioten eta ez da txantxa. ",
+      "date": "1976",
+      "url": ""
+    },
+    {
+      "id": 45,
+      "img": "img45",
+      "title": "Trizikloaren asmatzaileak pertsonalki bi entregatu zizkion Victoria erreginari",
+      "shortDesc": "Victoria erregina bira batean zegoen Wight uhartean, bere zaldiak eta kotxeak ezin izan ziotela jarraitu trizikloan zihoan emakume bati.",
+      "desc": "1881ean, Victoria erregina Wight uhartean bira bat egiten ari zen, bere zaldiak eta karroak ezin izan ziotela jarraitu trizikloan zihoan emakume bati. ",
+      "date": "1881",
+      "url": ""
+    },
+    {
+      "id": 46,
+      "img": "img46",
+      "title": "Zure garuneko sinapsiak uzkurtzen dira lo egiten duzun bitartean",
+      "shortDesc": "Wisconsin-Madison Unibertsitateko Loaren eta Kontzientzia Zentroko ikertzaileek saguak aztertu zituzten lo egiten duten bitartean garunean zer gertatzen den behatzeko.",
+      "desc": "Wisconsin-Madison Unibertsitateko Loaren eta Kontzientzia Zentroko ikertzaileek saguak aztertu zituzten lo egiten duten bitartean garunean zer gertatzen den behatzeko. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 47,
+      "img": "img47",
+      "title": "Gofre-plantxa batek Nikes-en lehen bikoteetako bat inspiratu zuen",
+      "shortDesc": "Lehen Cortez oinetakoa sortu zuen, baina are arinagoa zen eta hainbat gainazaltan eraman zitekeen sneakers bat nahi zuen.",
+      "desc": "Bill Bowerman 1950eko hamarkadan atletismoko entrenatzailea izan zen, korrika egiteko oinetakoak nola egiten ziren gustatzen ez zitzaiona. ",
+      "date": "1950eko hamarkada",
+      "url": ""
+    },
+    {
+      "id": 48,
+      "img": "img48",
+      "title": "Munduko lehen eleberria esaldi erdian amaitzen da",
+      "shortDesc": "The Tale of Genji, Murasaki Shikibuk XI. mendean idatzia, munduko lehen eleberritzat hartzen da.",
+      "desc": "The Tale of Genji, Murasaki Shikibuk XI. mendean idatzia, munduko lehen eleberritzat hartzen da. ",
+      "date": "XI.mendea",
+      "url": ""
+    },
+    {
+      "id": 49,
+      "img": "img49",
+      "title": "Frantses hizkuntzako Scrabble Munduko Txapeldunak ez daki frantsesez",
+      "shortDesc": "Nigel Richards zeelandaberritarrak 386.000 hitz dituen frantsesezko Scrabble hiztegi osoa buruz ikasi zuen bederatzi astetan bere titulua lortzeko.",
+      "desc": "Nigel Richards zeelandaberritarrak 386.000 hitz dituen frantsesezko Scrabble hiztegi osoa buruz ikasi zuen bederatzi astetan bere titulua lortzeko. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 50,
+      "img": "img50",
+      "title": "Emakume batek poliziari deitu zion izozkiak nahikoa zipriztintzerik ez zuenean",
+      "shortDesc": "Ingalaterrako West Midlands poliziak 999ra deitu zuen emakume baten grabazioa kaleratu zuen (Erresuma Batuko 911ren bertsioa) \"alde batean eta bestean bat ere ez\" zeudelako, dio grabazioan.",
+      "desc": "Ingalaterrako West Midlands poliziak 999ra deitu zuen emakume baten grabazioa kaleratu zuen (Erresuma Batuko 911ren bertsioa) \"alde batean eta bestean bat ere ez\" zeudelako, dio grabazioan. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 51,
+      "img": "img51",
+      "title": "Osaba Benen arroza airez bota zuten Bigarren Mundu Gerrako tropei",
+      "shortDesc": "Erich Huzenlaub kimikari alemaniarrak arroza irakiteko prozesu bat asmatu zuen arroza mantenugai gehiago mantentzeko eta egosketa denbora murrizteko.",
+      "desc": "Erich Huzenlaub kimikari alemaniarrak arroza irakiteko prozesu bat asmatu zuen arroza mantenugai gehiago mantentzeko eta egosketa denbora murrizteko. ",
+      "date": "1947",
+      "url": ""
+    },
+    {
+      "id": 52,
+      "img": "img52",
+      "title": "Hego Amerikako ibai-dortokak arrautzetan hitz egiten dute",
+      "shortDesc": "Dortokek ez dute ahots kordarik, eta belarriak barnekoak dira, beraz zientzialariek uste zuten dortokak gorrak zirela eta ez zirela soinuen bidez komunikatzen.",
+      "desc": "Dortokek ez dute ahots kordarik, eta belarriak barnekoak dira, beraz zientzialariek uste zuten dortokak gorrak zirela eta ez zirela soinuen bidez komunikatzen. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 53,
+      "img": "img53",
+      "title": "Penizilina lehen aldiz \"molde-zukua\" deitzen zen.",
+      "shortDesc": "1928an, Alexander Fleming bakteriologoak Petri kaxa bat utzi zuen bere laborategian oporretan zegoen bitartean, itzultzeko eta moldearen inguruko likido batek platereko bakterioak hil zituela ikusteko.",
+      "desc": "1928an, Alexander Fleming bakteriologoak Petri kaxa bat utzi zuen bere laborategian oporretan zegoen bitartean, itzultzeko eta moldearen inguruko likido batek platereko bakterioak hil zituela ikusteko. ",
+      "date": "1928",
+      "url": ""
+    },
+    {
+      "id": 54,
+      "img": "img54",
+      "title": "Lehen kotxea ahuntz batek (edo antzeko tamainako animalia) tiratzeko diseinatu zen.",
+      "shortDesc": "laburDesk",
+      "desc": "William Kent paisaia-arkitektoak Devonshireko hirugarren dukearen lehen kotxea asmatu zuen 1733an. Baina goi mailako gurasoek ia ez zuten espero beren seme-alabak garraiatzeko ahaleginik egingo, beraz Kentek bere modeloa diseinatu zuen animalia txiki batek tira zezan. ",
+      "date": "1733",
+      "url": ""
+    },
+    {
+      "id": 55,
+      "img": "img55",
+      "title": "1873ko maiatzaren 20a bakero urdinen \"urtebetetzea\" da",
+      "shortDesc": "Levi Strauss konpainiaren arabera, hau izan zen Levi Strauss eta Jacob Davis, guztiok maite ditugun bakero urdin sendoen atzean dauden berritzaileek, gizonezkoen denim laneko galtzei metalezko errematxeak gehitzeko prozesuari buruzko patentea lortu zuten eguna.",
+      "desc": "Levi Strauss konpainiaren arabera, hau izan zen Levi Strauss eta Jacob Davis, guztiok maite ditugun bakero urdin sendoen atzean dauden berritzaileek, gizonezkoen denim laneko galtzei metalezko errematxeak gehitzeko prozesuari buruzko patentea lortu zuten eguna. ",
+      "date": "1873",
+      "url": ""
+    },
+    {
+      "id": 56,
+      "img": "img56",
+      "title": "MGM lehoi orroa marka erregistratua da",
+      "shortDesc": "Metro-Goldwyn-Mayer estudioak egindako edozein pelikularen hasieran, lehoi ikonikoak orro egiten du ikusleen aurrean.",
+      "desc": "Metro-Goldwyn-Mayer estudioak egindako edozein pelikularen hasieran, lehoi ikonikoak orro egiten du ikusleen aurrean. ",
+      "date": "1980ko hamarkada",
+      "url": ""
+    },
+    {
+      "id": 57,
+      "img": "img57",
+      "title": "Neil Armstrongen ilea 2004an saldu zuten 3.000 dolarren truke",
+      "shortDesc": "Zorioneko erosleak, John Reznikoff, ospetsu historikoen ile-bilduma handienaren Guinness Munduko Errekorra du, NBC-k jakinarazi duenez.",
+      "desc": "Zorioneko erosleak, John Reznikoff, ospetsu historikoen ile-bilduma handienaren Guinness Munduko Errekorra du, NBC-k jakinarazi duenez. ",
+      "date": "2004",
+      "url": ""
+    },
+    {
+      "id": 58,
+      "img": "img58",
+      "title": "Thomas Edison da katuen bideoak maite dituzun arrazoia",
+      "shortDesc": "1892an zinetografoa asmatu ondoren, Edisonek lehen aldiz mugimenduko irudiak grabatu eta ikusi ahal izan zituen.",
+      "desc": "1892an zinetografoa asmatu ondoren, Edisonek lehen aldiz mugimenduko irudiak grabatu eta ikusi ahal izan zituen. ",
+      "date": "1892",
+      "url": ""
+    },
+    {
+      "id": 59,
+      "img": "img59",
+      "title": "Erleek koloretako eztia egin dezakete",
+      "shortDesc": "Frantzian, Marteko txokolate fabrika bateko hondakinak kudeatzen dituen biogas planta bat dago, non M",
+      "desc": "Frantzian, Marteko txokolate fabrika bateko hondakinak kudeatzen dituen biogas planta bat dago, non M",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 60,
+      "img": "img60",
+      "title": "Bananek urdin distira egiten dute argi beltzen azpian",
+      "shortDesc": "Baldintza normaletan eguneroko begiarentzat, platano helduak horia agertzen dira karotenoide izeneko pigmentu organikoengatik. ",
+      "desc": "Baldintza normaletan eguneroko begiarentzat, platano helduak horia agertzen dira karotenoide izeneko pigmentu organikoengatik. ",
+      "date": "",
+      "url": "https://www.nsf.gov/news/news_images.jsp?cntn_id=115564"
+    },
+    {
+      "id": 61,
+      "img": "img61",
+      "title": "Wimbledon teniseko pilotak 68 gradu Fahrenheit-en mantentzen dira",
+      "shortDesc": "Tenis-baloi baten tenperaturak errebote moduan eragiten du.",
+      "desc": "Tenis-baloi baten tenperaturak errebote moduan eragiten du. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 62,
+      "img": "img62",
+      "title": "Beso bakarreko jokalari batek lortu zuen garaipenaren gola lehen Munduko Kopan",
+      "shortDesc": "Uruguaiko futbol selekzioan jokatu zuen 1930eko lehen Munduko Kopan.",
+      "desc": "Héctor Castrok, nerabezaroan zerra elektrikoa erabiltzen ari zela ustekabean eskuineko besoa moztu zuena, Uruguaiko futbol taldean jokatu zuen 1930ean inoizko lehen Munduko Kopan. Uruguai eta Argentinaren arteko azken partidan, Castrok garaipenaren gola sartu zuen. ",
+      "date": "1930",
+      "url": ""
+    },
+    {
+      "id": 63,
+      "img": "img63",
+      "title": "Japoniako makakoek badakite makinako pintxoak erabiltzen.",
+      "shortDesc": "Hori ez da horren ikusgarria. ",
+      "desc": "Hori ez da horren ikusgarria. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 64,
+      "img": "img64",
+      "title": "Izurdeek elkarri izen zehatzak ematen dizkiote.",
+      "shortDesc": "Hala ere, izen hauek ez dira giza izenak bezalakoak.",
+      "desc": "Hala ere, izen hauek ez dira giza izenak bezalakoak. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 65,
+      "img": "img65",
+      "title": "Puffins bizitza osorako bikote.",
+      "shortDesc": "Gainera, etxe ikaragarri erosoak egiten dituzte haurrei",
+      "desc": "Etxe oso erosoak ere egiten dituzte beren haurrei. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 66,
+      "img": "img66",
+      "title": "Quokka inoizko animalirik zoriontsuena da.",
+      "shortDesc": "Beti irribarretsu ez ezik, gizakiekiko animaliarik atseginenetako bat ere bada.",
+      "desc": "Beti irribarretsu ez ezik, gizakiekiko animaliarik atseginenetako bat ere bada.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 67,
+      "img": "img67",
+      "title": "Eguzkia imajina dezakezun baino handiagoa da",
+      "shortDesc": "Zerura gora begiratzen duzunean eta eguzkia argitzen zaituela ikusten duzunean, zaila da jakitea zein handia den.",
+      "desc": "Zerura gora begiratzen duzunean eta eguzkia argitzen zaituela ikusten duzunean, zaila da jakitea zein handia den.  ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 68,
+      "img": "img68",
+      "title": "Izotz beroa gauza bat da",
+      "shortDesc": "33 argi-urtera ingurura Gliese 436 b izeneko exoplaneta dago. ",
+      "desc": "33 argi-urtera ingurura Gliese 436 b izeneko exoplaneta dago. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Gliese_436_b"
+    },
+    {
+      "id": 69,
+      "img": "img69",
+      "title": "Urano bitxia da",
+      "shortDesc": "Alboan biratzen duen planeta bakarra denez, Uranok zientzilariak harrituta ditu.",
+      "desc": "Alboan biratzen duen planeta bakarra denez, Uranok zientzilariak harrituta ditu. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Uranus"
+    },
+    {
+      "id": 70,
+      "img": "img70",
+      "title": "Pisua galdu planeta saltoka",
+      "shortDesc": "Esan, 140 kilo baldin bazara, ba al zenekien Merkurioren gainean 53 kilo inguru izango zinela?",
+      "desc": "Esan, 140 kilo baldin bazara, ba al zenekien Merkurioren gainean 53 kilo inguru izango zinela?  ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 71,
+      "img": "img71",
+      "title": "Mugitu, ilargi harriak",
+      "shortDesc": "Ez duzu Marteraino joan beharrik espaziotik oroigarri bat lortzeko.",
+      "desc": "Ez duzu Marteraino joan beharrik espaziotik oroigarri bat lortzeko. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 72,
+      "img": "img72",
+      "title": "Pluton gizajoa",
+      "shortDesc": "Pluton gure eguzki-sistemaren parte hartzen dugun tamaina osoko planeten taldeari hasiera eman zioten.",
+      "desc": "Pluton gure eguzki-sistemaren parte hartzen dugun tamaina osoko planeten taldeari hasiera eman zioten. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Pluton"
+    },
+    {
+      "id": 73,
+      "img": "img73",
+      "title": "Bidaia luzea",
+      "shortDesc": "Gure eguzki-sistema Esne Bidearen inguruan gaur egungo posizioan egon zen azken aldian, lehen dinosauroak Lurrean ibili ziren.",
+      "desc": "Gure eguzki-sistema Esne Bidearen inguruan gaur egungo posizioan egon zen azken aldian, lehen dinosauroak Lurrean ibili ziren. ",
+      "date": "2018",
+      "url": "url"
+    },
+    {
+      "id": 74,
+      "img": "img74",
+      "title": "Lurra moteltzen ari da",
+      "shortDesc": "Dinosauroaren garaian, egun batek 23 ordu besterik ez zituen.",
+      "desc": "Dinosauroaren garaian, egun batek 23 ordu besterik ez zituen. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 75,
+      "img": "img75",
+      "title": "Ilusio optikoa",
+      "shortDesc": "Eguzkiak eta ilargiak nahiko antzekoak izan daitezke zerura begiratzen dituzunean, baina ez utzi begiek engainatzen.",
+      "desc": "Eguzkiak eta ilargiak nahiko antzekoak izan daitezke zerura begiratzen dituzunean, baina ez utzi begiek engainatzen. ",
+      "date": "2018",
+      "url": "url"
+    },
+    {
+      "id": 76,
+      "img": "img76",
+      "title": "Eguneko ilargia ikustea",
+      "shortDesc": "Ilargiak horizontearen gainean duen posizioaren eta eguzkiaren posizioarekin bat egiten duenaren arabera, egunez ilargia ikusteko gai izan beharko zenuke.",
+      "desc": "Ilargiak horizontearen gainean duen posizioaren eta eguzkiaren posizioarekin bat egiten duenaren arabera, egunez ilargia ikusteko gai izan beharko zenuke. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 77,
+      "img": "img77",
+      "title": "Eguzki sistemaren mapak oker daude",
+      "shortDesc": "Eguzki-sistemaren mapa eskalatzeko sortuko balitz, handiegia litzateke zintzilikatzeko.",
+      "desc": "Eguzki-sistemaren mapa eskalatzeko sortuko balitz, handiegia litzateke zintzilikatzeko. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 78,
+      "img": "img78",
+      "title": "Agur, Polaris",
+      "shortDesc": "Polaris, gure Ipar Izarra, ez gaitu laster utziko, ez behintzat beste 12.000 urtez.",
+      "desc": "Polaris, gure Ipar Izarra, ez gaitu laster utziko, ez behintzat beste 12.000 urtez. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 79,
+      "img": "img79",
+      "title": "Marte pixka bat herdoilduta dago",
+      "shortDesc": "Marten urik ez dagoen arren, bere gainazalean gorri herdoildua da eta bere zerua ere bai.",
+      "desc": "Marten urik ez dagoen arren, bere gainazalean gorri herdoildua da eta bere zerua ere bai. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Mars"
+    },
+    {
+      "id": 80,
+      "img": "img80",
+      "title": "Zure malkoak ere ez dira eroriko",
+      "shortDesc": "Malkoak edo ur arruntak izan, espazioan pisurik gabeko atmosferak likidoa gainazal bati atxikitzea eragiten du, erori beharrean.",
+      "desc": "Malkoak edo ur arruntak izan, espazioan pisurik gabeko atmosferak likidoa gainazal bati atxikitzea eragiten du, erori beharrean. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 81,
+      "img": "img81",
+      "title": "Artizarra beroa eta hotza dabil",
+      "shortDesc": "Ura irakiten baino bost aldiz beroagoa den atmosferaren ospea duen planeta, Artizarrak ere puntu hotza du.",
+      "desc": "Ura irakiten baino bost aldiz beroagoa den atmosferaren ospea duen planeta, Artizarrak ere puntu hotza du. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 82,
+      "img": "img82",
+      "title": "Ilargiko ura egunen batean gauza bat izan daiteke",
+      "shortDesc": "Ikerketa batek aurkitu du ilargia egunen batean urentzako espazio-baliabide bat izan daitekeela, uste baino askoz H2O gehiago baitu.",
+      "desc": "Ikerketa batek aurkitu du ilargia egunen batean urentzako espazio-baliabide bat izan daitekeela, uste baino askoz H2O gehiago baitu. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 83,
+      "img": "img83",
+      "title": "Giza sabelak bizar-xaflak disolbatu ditzake",
+      "shortDesc": "Inoiz bizar-xafla bat irensten baduzu, ez zaitez izutu. ",
+      "desc": "Inoiz bizar-xafla bat irensten baduzu, ez zaitez izutu. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 84,
+      "img": "img84",
+      "title": "Laser bat uretan gera daiteke",
+      "shortDesc": "\"Barne islada osoa\" deitzen den gauza polita gertatzen da laser izpi bat isurtzen duzun ur-zorrotada batera zuzentzen duzunean.",
+      "desc": "\"Barne islada osoa\" deitzen den gauza polita gertatzen da laser izpi bat isurtzen duzun ur-zorrotada batera zuzentzen duzunean. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 85,
+      "img": "img85",
+      "title": "Lurraren oxigenoa ozeanoak sortzen du",
+      "shortDesc": "Inoiz gelditu al zara oxigenoa nondik datorren pentsatzen?",
+      "desc": "Inoiz gelditu al zara oxigenoa nondik datorren pentsatzen? ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 86,
+      "img": "img86",
+      "title": "Animaliek Lurraren eremu magnetikoa erabiltzen dute orientatzeko",
+      "shortDesc": "Galdutako lurreko animaliek ezin izango dute etxerako bidea aurkitu, baina itsasoko animaliek agian.",
+      "desc": "Galdutako lurreko animaliek ezin izango dute etxerako bidea aurkitu, baina itsasoko animaliek agian. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 87,
+      "img": "img87",
+      "title": "Hodei batek milioi bat kilo inguruko pisua izan dezake",
+      "shortDesc": "Batez besteko cumulus hodeiak milioi bat kilo pisatu dezake, USGSren arabera.",
+      "desc": "Zure haurtzaroko ametsek pisurik gabeko hodei batean flotatzen duten ametsek agian ez dute zientziako datu hau jasaten: batez besteko kumulus hodeiak milioi bat kilo pisatu ditzake, USGSren arabera. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 88,
+      "img": "img88",
+      "title": "Lurra bizitzaz beteta dago",
+      "shortDesc": "Lur koilarakada bakarrean, planetan pertsona baino mikroorganismo gehiago daude.",
+      "desc": "Lur koilarakada bakarrean, planetan pertsona baino mikroorganismo gehiago daude. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 89,
+      "img": "img89",
+      "title": "Arratoiek barre egiten dute kilika egiten zaienean",
+      "shortDesc": "Izaki hauek uste baino dinamikoagoak dira. ",
+      "desc": "Izaki hauek uste baino dinamikoagoak dira. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 90,
+      "img": "img90",
+      "title": "Banana erradioaktiboak dira",
+      "shortDesc": " Bananek potasioa dute, eta potasioa desintegratzen denez, horrek fruitu horia apur bat erradioaktibo bihurtzen du.",
+      "desc": "Bananek potasioa dute, eta potasioa desintegratzen denez, horrek fruitu horia apur bat erradioaktibo bihurtzen du. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 91,
+      "img": "img91",
+      "title": "Ur beroa ur hotza baino azkarrago izozten da",
+      "shortDesc": "Intuizio kontrakoa dirudi, baina Mpemba efektua deitzen zaio.",
+      "desc": "Intuizio kontrakoa dirudi, baina Mpemba efektua deitzen zaio. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 92,
+      "img": "img92",
+      "title": "Lurrean zuhaitz gehiago dago gure galaxian izar baino",
+      "shortDesc": "NASAko adituek uste dute Esne Bidean 100.000 mila milioi eta 400.000 mila milioi izar egon daitezkeela.",
+      "desc": "NASAko adituek uste dute Esne Bidean 100.000 mila milioi eta 400.000 mila milioi izar egon daitezkeela. ",
+      "date": "2015",
+      "url": ""
+    },
+    {
+      "id": 93,
+      "img": "img93",
+      "title": "Gizakiak beste espezie batzuen geneak ditu",
+      "shortDesc": "Gustuko dugu gizakiak beste izaki bizidunen gainetik daudela pentsatzea",
+      "desc": "Gustuko dugu gizakiak beste izaki bizidunen gainetik daudela pentsatzea, baina errealitatea da, gure genoma bakterioetatik, onddoetatik, beste organismo zelulabakarrek eta birusetatik jauzi egin duten 145 genek osatzen dute, argitaratutako ikerketa baten arabera. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 94,
+      "img": "img94",
+      "title": "Diamanteak euria egin dezake beste planeta batzuetan",
+      "shortDesc": "Neptuno, Urano eta Saturnoko atmosferak hain muturreko presioa dute, non karbono atomoak kristalizatu eta diamante bihur ditzakete.",
+      "desc": "Neptuno, Urano eta Saturnoko atmosferak hain muturreko presioa dute, non karbono atomoak kristalizatu eta diamante bihur ditzakete, American Scientist-ek jakinarazi duenez. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 95,
+      "img": "img95",
+      "title": "Lurrean 2.500 mila milioi T. rex zeuden gutxi gorabehera, baina ez guztiak aldi berean",
+      "shortDesc": "Gizakiak harrituta egon dira T. rexes-en tamainarekin eskeleto osoa elkartu zutenetik.",
+      "desc": "Gizakiak harrituta egon dira T. rexes-en tamainarekin eskeleto osoa elkartu zutenetik.  ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 96,
+      "img": "img96",
+      "title": "Zure gorputzaren erdia inguru bakterioak dira",
+      "shortDesc": "giza gorputza 39 bilioi bakterioz osatuta dago",
+      "desc": "Adituek kalkulatzen dute giza gorputza 39 bilioi bakterio eta 30 bilioi giza zelulek osatzen dutela, gutxi gorabehera 1:1,3 proportzioa. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 97,
+      "img": "img97",
+      "title": "Gizonezkoak gehiago dira daltonikoak izatea emakumeak baino",
+      "shortDesc": "Daltonismo-mota ohikoenaren erantzule diren geneak X kromosoman aurkitzen dira, National Eye Institute-k azaldu duenez.",
+      "desc": "Daltonismo-mota ohikoenaren erantzule diren geneak X kromosoman aurkitzen dira, National Eye Institute-k azaldu duenez. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 98,
+      "img": "img98",
+      "title": "Saguzarrak ez dira birus gehienetatik gaixotzen",
+      "shortDesc": "Eta bai, horrek koronavirusak barne hartzen ditu.",
+      "desc": "Eta bai, horrek koronavirusak barne hartzen ditu. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 99,
+      "img": "img99",
+      "title": "Gizakiak pozoia sortzeko gai dira",
+      "shortDesc": "Sinetsi ala ez, gizakiok gaur egun pozoia ekoizten ez duten bitartean, teknikoki, genezake",
+      "desc": "Sinetsi ala ez, gizakiok gaur egun pozoia ekoizten ez duten bitartean, teknikoki, genezake. ",
+      "date": "",
+      "url": ""
+    }
+  ],
+  "questions": [
+    {
+      "question": "Zenbat minutu dira aste oso batean?",
+      "option1": "90000",
+      "option2": "10000",
+      "option3": "10080",
+      "option4": "90080",
+      "trueAnswer": "10080"
+    },
+    {
+      "question": "Zenbat elementu daude taula periodikoan?",
+      "option1": "100",
+      "option2": "118",
+      "option3": "99",
+      "option4": "120",
+      "trueAnswer": "118"
+    },
+    {
+      "question": "Zein joko estudiok egiten du Red Dead Redemption seriea?",
+      "option1": "Sony PlayStation",
+      "option2": "Txakur Bihurria",
+      "option3": "RD estudioa",
+      "option4": "Rockstar Jokoak",
+      "trueAnswer": "Rockstar Jokoak"
+    },
+    {
+      "question": "Ayat Al-Kursiren zenbat hitz?",
+      "option1": "42",
+      "option2": "56",
+      "option3": "50",
+      "option4": "52",
+      "trueAnswer": "50"
+    },
+    {
+      "question": "Nor da Jainkoaren Mezularia defendatu zuen laguna, Jainkoaren otoitzak eta bakea izan daitezela Uhudeko guduan bere eskuineko eskua paralizatu arte?",
+      "option1": "Talha bin Obaid",
+      "option2": "Saad bin Moaz",
+      "option3": "Abdullah bin Masood",
+      "option4": "Bilal bin Rabah",
+      "trueAnswer": "Talha bin Obaid"
+    },
+    {
+      "question": "Nork aurkitu zuen lurra eguzkiaren inguruan biratzen dela?",
+      "option1": "Isaac Newton",
+      "option2": "Nikolas Koperniko",
+      "option3": "Sokrates",
+      "option4": "Anonimoa",
+      "trueAnswer": "Nikolas Koperniko"
+    },
+    {
+      "question": "Zein planetak ditu ilargi gehien?",
+      "option1": "Pluton",
+      "option2": "Saturno",
+      "option3": "Lurra",
+      "option4": "Marte",
+      "trueAnswer": "Saturno"
+    },
+    {
+      "question": "Zenbat sura Koran Santuan?",
+      "option1": "112",
+      "option2": "116",
+      "option3": "100",
+      "option4": "114",
+      "trueAnswer": "114"
+    },
+    {
+      "question": "Koran Santuaren zenbat bertso?",
+      "option1": "6246",
+      "option2": "6236",
+      "option3": "6226",
+      "option4": "6216",
+      "trueAnswer": "6236"
+    },
+    {
+      "question": "Zein herrialdek irabazi du Munduko Kopa gehien?",
+      "option1": "Argentina",
+      "option2": "Alemania",
+      "option3": "Brasil",
+      "option4": "Ingalaterra",
+      "trueAnswer": "Brasil"
+    },
+    {
+      "question": "Zenbat hezur ditugu belarri batean?",
+      "option1": "9",
+      "option2": "6",
+      "option3": "3",
+      "option4": "1",
+      "trueAnswer": "3"
+    },
+    {
+      "question": "2021ean Netflix-eko zein saiok izan zituen streaming-ikustaldi gehien?",
+      "option1": "Tronuen jokoa",
+      "option2": "Peaky Blinders",
+      "option3": "Txipiroi Jokoa",
+      "option4": "La Casa De Papel",
+      "trueAnswer": "Txipiroi Jokoa"
+    },
+    {
+      "question": "Zein da arabiar hizkuntzaren letra guztiak elkartzen dituen bertsoa?",
+      "option1": "Surah Al-Fath-en azken bertsoa",
+      "option2": "al-Kursi vrse",
+      "option3": "Surah Al-Baqarah-en azken bertsoa",
+      "option4": "Surah Al-Kahf-en lehen bertsoa",
+      "trueAnswer": "Surah Al-Fath-en azken bertsoa"
+    },
+    {
+      "question": "Zein da basmalah-arekin hasten ez den sura?",
+      "option1": "Sura Al-Jumu'ah",
+      "option2": "Al-Fatihah",
+      "option3": "Sura Tawbah",
+      "option4": "Ez dago erantzunik",
+      "trueAnswer": "Sura Tawbah"
+    },
+    {
+      "question": "Zein da munduko txoririk azkarrena?",
+      "option1": "Belatz handia",
+      "option2": "Corvus",
+      "option3": "Okil",
+      "option4": "Loroa",
+      "trueAnswer": "Belatz handia"
+    },
+    {
+      "question": "Zein da Estatu Islamikoaren historiako lehen txanpona?",
+      "option1": "Dinar",
+      "option2": "Riyal",
+      "option3": "Dirhamak",
+      "option4": "Libra",
+      "trueAnswer": "Dinar"
+    },
+    {
+      "question": "Nola deitzen da Moises Jainkoaren Profeta lagun zihoan zerbitzari zintzoak, bakea berari?",
+      "option1": "Al-Khidr",
+      "option2": "Zulkarnain",
+      "option3": "Abraham, bakea berari",
+      "option4": "Zakariya, bakea izan bedi",
+      "trueAnswer": "Al-Khidr"
+    },
+    {
+      "question": "Itsasoko izakien artean, zientzialariek horietako bat adimendunena bezala sailkatu zuten, beraz, nola du izena?",
+      "option1": "Izurdea",
+      "option2": "Loroa",
+      "option3": "Pinguinoa",
+      "option4": "Txakurra",
+      "trueAnswer": "Izurdea"
+    },
+    {
+      "question": "Zein itsasok bereizten du Europa Afrikatik?",
+      "option1": "Mediterraneo itsasoa",
+      "option2": "Itsaso Gorria",
+      "option3": "Arabiako itsasoa",
+      "option4": "Itsaso Beltza",
+      "trueAnswer": "Mediterraneo itsasoa"
+    },
+    {
+      "question": "Zein koloretakoa da jirafaren mihia?",
+      "option1": "Gorria",
+      "option2": "Berdea",
+      "option3": "Urdina",
+      "option4": "Beltza",
+      "trueAnswer": "Urdina"
+    },
+    {
+      "question": "Zein kolore dago herrialdeetako banderen %75ean?",
+      "option1": "Gorria",
+      "option2": "Berdea",
+      "option3": "Urdina",
+      "option4": "Beltza",
+      "trueAnswer": "Berdea"
+    },
+    {
+      "question": "Zer urtetan gertatu zen Txernobilgo hondamendia?",
+      "option1": "1988",
+      "option2": "1986",
+      "option3": "1886",
+      "option4": "1990",
+      "trueAnswer": "1986"
+    },
+    {
+      "question": "Zein da eremu magnetiko baten neurri-unitatea?",
+      "option1": "Tesla",
+      "option2": "Volt",
+      "option3": "Amperea",
+      "option4": "Bigarrena",
+      "trueAnswer": "Tesla"
+    },
+    {
+      "question": "Soinua airetik uretara joaten denean, zer geratzen da konstante?",
+      "option1": "Abiadura",
+      "option2": "Erabaki ezina",
+      "option3": "Egoera energetikoa",
+      "option4": "Ezer ez",
+      "trueAnswer": "Erabaki ezina"
+    },
+    {
+      "question": "Metalezko bola huts bat baduzu forma zirkularra, bola berotzen denean zein izango da barrunbearen bolumena?",
+      "option1": "jatorrizko tamaina baino handiagoa",
+      "option2": "jatorrizko tamaina baino txikiagoa",
+      "option3": "jatorrizko tamainaren berdina",
+      "option4": "Jatorrizko tamaina bikoiztu",
+      "trueAnswer": "jatorrizko tamaina baino handiagoa"
+    },
+    {
+      "question": "Zein da euri-tanta esferikoen formaren arrazoia?",
+      "option1": "Egoera energetikoa",
+      "option2": "Azaleko tentsioa",
+      "option3": "Grabitatea",
+      "option4": "Euriaren abiadura",
+      "trueAnswer": "Azaleko tentsioa"
+    },
+    {
+      "question": "Zein unitate erabiltzen da presioa neurtzeko?",
+      "option1": "Pascal",
+      "option2": "Tesla",
+      "option3": "KG",
+      "option4": "Newton",
+      "trueAnswer": "Pascal"
+    },
+    {
+      "question": "Zenbat urtean behin egiten dira Olinpiar Jokoak?",
+      "option1": "4 urte",
+      "option2": "3 urte",
+      "option3": "2 urte",
+      "option4": "1 urte",
+      "trueAnswer": "4 urte"
+    },
+    {
+      "question": "Zenbat jokalari ditu beisbol talde batek?",
+      "option1": "3 jokalari",
+      "option2": "6 jokalari",
+      "option3": "9 jokalari",
+      "option4": "12 jokalari",
+      "trueAnswer": "9 jokalari"
+    },
+    {
+      "question": "Zein da 121 11 zatitzearen emaitza?",
+      "option1": "9",
+      "option2": "11",
+      "option3": "12",
+      "option4": "10",
+      "trueAnswer": "11"
+    },
+    {
+      "question": "8 x 60 produktua",
+      "option1": "480",
+      "option2": "490",
+      "option3": "580",
+      "option4": "590",
+      "trueAnswer": "480"
+    },
+    {
+      "question": "Zein da 7ren ondoren hurrengo zenbaki lehena?",
+      "option1": "11",
+      "option2": "18",
+      "option3": "16",
+      "option4": "21",
+      "trueAnswer": "11"
+    },
+    {
+      "question": "131 x 0 x 300 x 4",
+      "option1": "1100",
+      "option2": "0",
+      "option3": "4080",
+      "option4": "2020",
+      "trueAnswer": "0"
+    },
+    {
+      "question": "23 + 3 ÷ 3",
+      "option1": "22",
+      "option2": "23",
+      "option3": "24",
+      "option4": "25",
+      "trueAnswer": "24"
+    },
+    {
+      "question": "Zenbat hilabete dituzte 30 egun?",
+      "option1": "7",
+      "option2": "5",
+      "option3": "4",
+      "option4": "1",
+      "trueAnswer": "4"
+    },
+    {
+      "question": "Zenbaki hauen emaitza: 5,23 8,79",
+      "option1": "14.35",
+      "option2": "14.05",
+      "option3": "14.02",
+      "option4": "14.52",
+      "trueAnswer": "14.02"
+    },
+    {
+      "question": "Zenbat zati da zero edozein zenbakirekin?",
+      "option1": "Zenbakia",
+      "option2": "0",
+      "option3": "1",
+      "option4": "Ezin da zatiketa egin",
+      "trueAnswer": "0"
+    },
+    {
+      "question": "Zein da Libanoko hiriburua?",
+      "option1": "Kairo",
+      "option2": "Tokio",
+      "option3": "Beirut",
+      "option4": "Berlin",
+      "trueAnswer": "Beirut"
+    },
+    {
+      "question": "Zein da Japoniako hiriburua?",
+      "option1": "Beirut",
+      "option2": "Kairo",
+      "option3": "Berlin",
+      "option4": "Tokio",
+      "trueAnswer": "Tokio"
+    },
+    {
+      "question": "Zein da Egiptoko hiriburua?",
+      "option1": "Kairo",
+      "option2": "Tokio",
+      "option3": "Abu Dhabi",
+      "option4": "Riad",
+      "trueAnswer": "Kairo"
+    },
+    {
+      "question": "Zein da Alemaniako hiriburua?",
+      "option1": "Berlin",
+      "option2": "Tokio",
+      "option3": "Kairo",
+      "option4": "Beirut",
+      "trueAnswer": "Berlin"
+    },
+    {
+      "question": "Zein da Saudi Arabiako hiriburua?",
+      "option1": "Berlin",
+      "option2": "Riad",
+      "option3": "Muscat",
+      "option4": "Beirut",
+      "trueAnswer": "Riad"
+    },
+    {
+      "question": "Zein da EAEko hiriburua?",
+      "option1": "Abu Dhabi",
+      "option2": "Beirut",
+      "option3": "Muscat",
+      "option4": "Berlin",
+      "trueAnswer": "Abu Dhabi"
+    },
+    {
+      "question": "Zein da Omango hiriburua?",
+      "option1": "Beirut",
+      "option2": "Riad",
+      "option3": "Muscat",
+      "option4": "Kairo",
+      "trueAnswer": "Muscat"
+    },
+    {
+      "question": "Zein da Arabiar Golkoko herrialderik handiena azalerari dagokionez?",
+      "option1": "Saudi Arabia",
+      "option2": "UAE",
+      "option3": "Irak",
+      "option4": "Bahrain",
+      "trueAnswer": "Saudi Arabia"
+    },
+    {
+      "question": "Zein da Arabiar Golkoko herrialderik txikiena azalerari dagokionez?",
+      "option1": "Saudi Arabia",
+      "option2": "UAE",
+      "option3": "Irak",
+      "option4": "Bahrain",
+      "trueAnswer": "Bahrain"
+    },
+    {
+      "question": "Zein da une honetan dagoen garraiobiderik azkarrena?",
+      "option1": "Hegazkina",
+      "option2": "Trena",
+      "option3": "Kotxea",
+      "option4": "Motozikleta",
+      "trueAnswer": "Hegazkina"
+    },
+    {
+      "question": "Nola du izena Istanbul hiriburutzat hartu zuen estatu islamiarrak?",
+      "option1": "Ayyubid estatua",
+      "option2": "Otomandar Inperioa",
+      "option3": "Omeiatar estatua",
+      "option4": "Fatimida egoera",
+      "trueAnswer": "Otomandar Inperioa"
+    },
+    {
+      "question": "Zenbat kolorez osatuta dago ortzadarra?",
+      "option1": "3",
+      "option2": "5",
+      "option3": "7",
+      "option4": "9",
+      "trueAnswer": "7"
+    },
+    {
+      "question": "Zein da Etiopiako hiriburua?",
+      "option1": "Addis Abeba",
+      "option2": "Kairo",
+      "option3": "Buenos Aires",
+      "option4": "Kanberra",
+      "trueAnswer": "Addis Abeba"
+    },
+    {
+      "question": "Zenbat letra ditu ingelesak?",
+      "option1": "21",
+      "option2": "28",
+      "option3": "32",
+      "option4": "26",
+      "trueAnswer": "26"
+    },
+    {
+      "question": "Zein da munduko goi-ordokirik handiena?",
+      "option1": "Tibeteko goi-ordokia",
+      "option2": "Adrar goi-ordokia",
+      "option3": "Hijaz goi-ordokia",
+      "option4": "Hadramout goi-ordokia",
+      "trueAnswer": "Tibeteko goi-ordokia"
+    },
+    {
+      "question": "Zein da kobrea eta eztainua nahastean sortzen den substantzia?",
+      "option1": "Kobaltoa",
+      "option2": "Zilarrezkoa",
+      "option3": "Brontzea",
+      "option4": "Lata",
+      "trueAnswer": "Brontzea"
+    },
+    {
+      "question": "Zein da paludismoaren kausa nagusia?",
+      "option1": "Katuak",
+      "option2": "Eltxo emea",
+      "option3": "Txakurrak",
+      "option4": "Elefantea",
+      "trueAnswer": "Eltxo emea"
+    },
+    {
+      "question": "zenbat herrialde arabiar daude?",
+      "option1": "20",
+      "option2": "22",
+      "option3": "24",
+      "option4": "26",
+      "trueAnswer": "22"
+    },
+    {
+      "question": "Taghlib eta Bakr tribuen artean 40 urte iraun zuen guda aitzineko garaian, nola du izena?",
+      "option1": "Arabiar gerra",
+      "option2": "Gerra baxua",
+      "option3": "Golkoko Gerra",
+      "option4": "Gerra Tribala",
+      "trueAnswer": "Gerra baxua"
+    },
+    {
+      "question": "Zein animalia dirudi elur-bloke batean bizi dela 33 egunetan?",
+      "option1": "Eskorpioia",
+      "option2": "Eltxo emea",
+      "option3": "Txakurrak",
+      "option4": "Elefantea",
+      "trueAnswer": "Eskorpioia"
+    },
+    {
+      "question": "Nork aurkitu zuen biderketa taula?",
+      "option1": "Sokrates",
+      "option2": "Pitagoras",
+      "option3": "Alkhawarizmi",
+      "option4": "Newton",
+      "trueAnswer": "Pitagoras"
+    },
+    {
+      "question": "Bidelagunen artean gure maisu Muhammad agurtzen lehenetariko bat.",
+      "option1": "Omar bin al-khattab",
+      "option2": "Ali bin Abi Talib",
+      "option3": "Abu Dhar Al-Ghafari",
+      "option4": "Beste pertsona bat",
+      "trueAnswer": "Abu Dhar Al-Ghafari"
+    },
+    {
+      "question": "Erle batek segundoko hegala astintzen duen abiadura.",
+      "option1": "600",
+      "option2": "360",
+      "option3": "540",
+      "option4": "120",
+      "trueAnswer": "360"
+    },
+    {
+      "question": "Abu Bakr al-Razi arabiar mundurako liburu ospetsua, zer da, beraz?",
+      "option1": "Sendagaiak eta gaixotasunak",
+      "option2": "gibelaren irudia",
+      "option3": "Medikuntza espirituala",
+      "option4": "belar sendagaiak",
+      "trueAnswer": "Medikuntza espirituala"
+    },
+    {
+      "question": "Zenbat hilabete ditu elefante eme baten haurdunaldia?",
+      "option1": "9 hilabete",
+      "option2": "11 hilabete",
+      "option3": "22 hilabete",
+      "option4": "32 hilabete",
+      "trueAnswer": "22 hilabete"
+    },
+    {
+      "question": "Zergatik agertzen dira landareak gehienbat berdeak?",
+      "option1": "Ez baitu klorofilarik",
+      "option2": "Klorofila duelako",
+      "option3": "Almidoia duelako",
+      "option4": "Almidoirik ez duelako",
+      "trueAnswer": "Klorofila duelako"
+    },
+    {
+      "question": "Ba al dakizu zenbat litro odol dauden pertsona batek?",
+      "option1": "3",
+      "option2": "6",
+      "option3": "9",
+      "option4": "12",
+      "trueAnswer": "6"
+    },
+    {
+      "question": "Soinuaren neurketa unitatea",
+      "option1": "dB",
+      "option2": "Ω",
+      "option3": "V",
+      "option4": "I",
+      "trueAnswer": "dB"
+    },
+    {
+      "question": "Zenbat zelula daude giza gorputz helduan?",
+      "option1": "23.000 mila milioi zelula",
+      "option2": "32.000 mila milioi zelula",
+      "option3": "46.000 mila milioi zelula",
+      "option4": "64.000 mila milioi zelula",
+      "trueAnswer": "32.000 mila milioi zelula"
+    },
+    {
+      "question": "Ezagutzen al duzu ikusmena indartzeko ardura duen bitamina?",
+      "option1": "A bitamina",
+      "option2": "B bitamina",
+      "option3": "C bitamina",
+      "option4": "D bitamina",
+      "trueAnswer": "A bitamina"
+    },
+    {
+      "question": "Zenbat urtetan jokatu zen taldeen arteko Munduko Kopako partida?",
+      "option1": "1902 ",
+      "option2": "1884",
+      "option3": "1930",
+      "option4": "1963",
+      "trueAnswer": "1930"
+    },
+    {
+      "question": "Bi aldiz jarraian irabazi zuen Munduko Kopa, nor da?",
+      "option1": "Italia",
+      "option2": "Alemania",
+      "option3": "Brasil",
+      "option4": "Ingalaterra",
+      "trueAnswer": "Italia"
+    },
+    {
+      "question": "Zein da Koran Santuan aipatzen diren prostrazio kopurua?",
+      "option1": "12",
+      "option2": "13",
+      "option3": "14",
+      "option4": "15",
+      "trueAnswer": "15"
+    },
+    {
+      "question": "Nor izan zen dominoaren jokoa deskubritu zuen lehena?",
+      "option1": "Babiloniarrak",
+      "option2": "alemaniarrak",
+      "option3": "arabiarrak",
+      "option4": "Japoniarrak",
+      "trueAnswer": "Babiloniarrak"
+    },
+    {
+      "question": "Kaaba inguratzen lehenak dira.",
+      "option1": "Gizakiak",
+      "option2": "Aingeruak",
+      "option3": "Jina",
+      "option4": "Ez dago erantzunik",
+      "trueAnswer": "Aingeruak"
+    },
+    {
+      "question": "Zenbat oin inurri batentzat?",
+      "option1": "4",
+      "option2": "2",
+      "option3": "6",
+      "option4": "8",
+      "trueAnswer": "6"
+    },
+    {
+      "question": "Zein da Egipton eraikitako lehen meskita?",
+      "option1": "Amr Ibn Al-Aas meskita",
+      "option2": "Muhammad Ali meskita",
+      "option3": "Al-Azhar meskita",
+      "option4": "Al-Hussein meskita",
+      "trueAnswer": "Amr Ibn Al-Aas meskita"
+    },
+    {
+      "question": "Zein da katuaren hortz kopurua?",
+      "option1": "30",
+      "option2": "40",
+      "option3": "50",
+      "option4": "60",
+      "trueAnswer": "40"
+    },
+    {
+      "question": "Zein da munduko animaliarik azkarrena?",
+      "option1": "Zaldia",
+      "option2": "Lehoia",
+      "option3": "Gepardoa",
+      "option4": "Tigrea",
+      "trueAnswer": "Gepardoa"
+    },
+    {
+      "question": "Zein da olagarro baten bihotz kopurua?",
+      "option1": "0",
+      "option2": "1",
+      "option3": "2",
+      "option4": "3",
+      "trueAnswer": "3"
+    },
+    {
+      "question": "Zein da planetako animaliarik astunena?",
+      "option1": "Balea urdina",
+      "option2": "Elefantea",
+      "option3": "Marrazoak",
+      "option4": "Hegaluze arraina",
+      "trueAnswer": "Balea urdina"
+    },
+    {
+      "question": "Behin Khudaibiya sinatuta?",
+      "option1": "urtea 1 AH",
+      "option2": "urtea 3 AH",
+      "option3": "urtea 6 AH",
+      "option4": "urtea 9 AH",
+      "trueAnswer": "urtea 6 AH"
+    },
+    {
+      "question": "Zeri egiten dio erreferentzia urre beltza terminoak?",
+      "option1": "karbonoa",
+      "option2": "Itsaso Hila",
+      "option3": "petrolioa",
+      "option4": "ikatza",
+      "trueAnswer": "petrolioa"
+    },
+    {
+      "question": "Mundu osoan ospetsua den Egiptoko zientzialaria, Nobel saria irabazi zuena; ",
+      "option1": "Farouk Zewail",
+      "option2": "Ahmed El-Baz",
+      "option3": "Farouk El-Baz",
+      "option4": "Ahmed Zewail",
+      "trueAnswer": "Ahmed Zewail"
+    },
+    {
+      "question": "Gizako Khufu Piramidea Piramide Handia da, zenbat altu da?",
+      "option1": "99 metro",
+      "option2": "121 metro",
+      "option3": "138 metro",
+      "option4": "142 metro",
+      "trueAnswer": "138 metro"
+    },
+    {
+      "question": "Zein herrialdek du munduko biztanlerik handiena?",
+      "option1": "Txina",
+      "option2": "India",
+      "option3": "Malaysia",
+      "option4": "Japonia",
+      "trueAnswer": "Txina"
+    },
+    {
+      "question": "Munduko golkorik handiena da; ",
+      "option1": "Mexikoko Golkoa",
+      "option2": "Bengalako Golkoa",
+      "option3": "Arabiar Golkoa",
+      "option4": "Persiar Golkoa",
+      "trueAnswer": "Mexikoko Golkoa"
+    },
+    {
+      "question": "Zein da Jerusalem hiria dagoen herrialde arabiarra?",
+      "option1": "Egipto",
+      "option2": "Saudi Arabia",
+      "option3": "Palestina",
+      "option4": "Libano",
+      "trueAnswer": "Palestina"
+    },
+    {
+      "question": "erakarpen grabitatorioaren legea frogatu eta aurkitu zuen zientzialaria; ",
+      "option1": "Addison",
+      "option2": "Newton",
+      "option3": "Marconi",
+      "option4": "Hertz",
+      "trueAnswer": "Newton"
+    },
+    {
+      "question": "Nor da gizakien ama antzinatik?",
+      "option1": "Mariam",
+      "option2": "Bezpera",
+      "option3": "ayishah",
+      "option4": "Fatema",
+      "trueAnswer": "Bezpera"
+    },
+    {
+      "question": "Zein da gizakietatik sortu den lehena?",
+      "option1": "Adam",
+      "option2": "Ibrahim",
+      "option3": "Noe",
+      "option4": "Ismael",
+      "trueAnswer": "Adam"
+    },
+    {
+      "question": "Zein hiri da Turkiako hiriburua?",
+      "option1": "Istanbul",
+      "option2": "Antalya",
+      "option3": "Ankara",
+      "option4": "Qastamoni",
+      "trueAnswer": "Ankara"
+    },
+    {
+      "question": "Zein da lo egiten duen bitartean begiak irekita dituen animalia bakarra?",
+      "option1": "lehoia",
+      "option2": "Balea",
+      "option3": "izurdea",
+      "option4": "Gamelua",
+      "trueAnswer": "izurdea"
+    },
+    {
+      "question": "Zein animalia du munduko memoriarik indartsuena?",
+      "option1": "lehoia",
+      "option2": "Balea",
+      "option3": "izurdea",
+      "option4": "Gamelua",
+      "trueAnswer": "Gamelua"
+    },
+    {
+      "question": "Zein da Lurrean agertu zen lehen txoria?",
+      "option1": "belea",
+      "option2": "belatz",
+      "option3": "Txolarre",
+      "option4": "arranoa",
+      "trueAnswer": "belea"
+    },
+    {
+      "question": "Bada herrialde bat Hiroshima eta Nagasakin eraso nuklearra egin zuena, zer da herri hau?",
+      "option1": "Ingalaterra",
+      "option2": "Ameriketako Estatu Batuak",
+      "option3": "Alemania",
+      "option4": "Frantzia",
+      "trueAnswer": "Ameriketako Estatu Batuak"
+    },
+    {
+      "question": "Zein animalia da mundu osoko animalia ornogaberik adimentsuena?",
+      "option1": "arraina",
+      "option2": "Balea",
+      "option3": "olagarroa",
+      "option4": "izurdea",
+      "trueAnswer": "olagarroa"
+    },
+    {
+      "question": "Zenbat herrialde arabiar daude Afrikako kontinentean?",
+      "option1": "9",
+      "option2": "12",
+      "option3": "6",
+      "option4": "8",
+      "trueAnswer": "9"
+    },
+    {
+      "question": "Munduko ibairik luzeena?",
+      "option1": "Yangtze ibaia",
+      "option2": "Amazonas ibaia",
+      "option3": "Nilo ibaia",
+      "option4": "Hemen ez da ibaia existitzen",
+      "trueAnswer": "Amazonas ibaia"
+    },
+    {
+      "question": "Harri mota indartsuenak, zer dira?",
+      "option1": "Kareharria",
+      "option2": "perlak",
+      "option3": "diamantea",
+      "option4": "urrea",
+      "trueAnswer": "diamantea"
+    },
+    {
+      "question": "Zein hiritan jaio zen Ahmed bin Hanbal imam?",
+      "option1": "Meka",
+      "option2": "Ipar Afrika",
+      "option3": "Ekialdeko Europa",
+      "option4": "Bagdad",
+      "trueAnswer": "Bagdad"
+    },
+    {
+      "question": "Zein kontinentetan dago Palestinako Estatua?",
+      "option1": "Hego Amerika",
+      "option2": "Europa",
+      "option3": "Asia",
+      "option4": "Afrika",
+      "trueAnswer": "Asia"
+    },
+    {
+      "question": "Itsasoko izakirik azkarrena, zer da?",
+      "option1": "hegaluze arraina",
+      "option2": "Marrazoak",
+      "option3": "Balea",
+      "option4": "Itsas zaldia",
+      "trueAnswer": "hegaluze arraina"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Password generator and saver</string>
+    <string name="share">Share app</string>
+    <string name="passwords">Passwords</string>
+    <string name="password_generator">Password generator</string>
+    <string name="support">Support</string>
+    <string name="more_apps">More Apps</string>
+    <string name="chose_any_app">Chose any app :</string>
+    <string name="share_app">Share app</string>
+    <string name="rate_app">Rate app</string>
+    <string name="no_i_want_to_stay">No, I want to stay</string>
+    <string name="yes">Yes</string>
+    <string name="are_you_sure_you_want_exit_app">Are you sure you want exit.</string>
+    <string name="copyDone">Copy done</string>
+    <string name="regenerate">Regenerate</string>
+    <string name="copy">Copy</string>
+    <string name="save_password">Save password</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="del">Remove password</string>
+    <string name="are_you_sure">Are you sure !?</string>
+    <string name="done">Done</string>
+    <string name="title">Title :</string>
+    <string name="password2">Password :</string>
+    <string name="no_passwords_found">No passwords found!</string>
+</resources>

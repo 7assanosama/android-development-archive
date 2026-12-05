@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/appSetting"
+            android:icon="@drawable/ic_custmize"
+            android:onClick="onOptionsItemSelected"
+            android:title="@string/settings" />
+        <item
+            android:id="@+id/rateApp"
+            android:icon="@drawable/ic_rate"
+            android:onClick="onOptionsItemSelected"
+            android:title="@string/rate_app" />
+        <item
+            android:id="@+id/shareApp"
+            android:icon="@drawable/ic_share"
+            android:onClick="onOptionsItemSelected"
+            android:title="@string/share" />
+        <item
+            android:id="@+id/web"
+            android:icon="@drawable/ic_web"
+            android:onClick="onOptionsItemSelected"
+            android:title="7o blog" />
+        <item
+            android:id="@+id/support"
+            android:icon="@drawable/ic_facebook"
+            android:onClick="onOptionsItemSelected"
+            android:title="7o Group" />
+        <item
+            android:id="@+id/moreApps"
+            android:icon="@drawable/ic_logo"
+            android:onClick="onOptionsItemSelected"
+            android:title="7o Apps" />
+    </group>
+</menu>

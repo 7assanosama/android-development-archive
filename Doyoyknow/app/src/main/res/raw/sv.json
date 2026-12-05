@@ -1,0 +1,1697 @@
+{
+  "data": [
+    {
+      "id": 1,
+      "img": "img1",
+      "title": "Världens äldsta trähjul",
+      "shortDesc": "Världens äldsta trähjul har funnits i mer än 5 000 år",
+      "desc": "Den hittades 2002, cirka 12 mil söder om Ljubljana, Sloveniens huvudstad, och är nu inrymd i stadens museum. ",
+      "date": "2002",
+      "url": "https://en.wikipedia.org/wiki/Ljubljana_Marshes_Wheel"
+    },
+    {
+      "id": 2,
+      "img": "img2",
+      "title": "Sudan har 255 pyramider",
+      "shortDesc": "Sudan har fler pyramider än något land i världen",
+      "desc": "Sudan har inte bara fler pyramider än Egypten, men siffrorna är inte ens nära. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Nubian_pyramids"
+    },
+    {
+      "id": 3,
+      "img": "img3",
+      "title": "Afrika på alla fyra halvkloten",
+      "shortDesc": "Det finns delar av Afrika på alla fyra halvkloten",
+      "desc": "För människor vars utbildning till stor del var inriktad på västvärlden kan det vara förvånande att ta reda på exakt hur stor kontinenten Afrika är. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Africa"
+    },
+    {
+      "id": 4,
+      "img": "img4",
+      "title": "Hornhinnan innehåller inga blodkärl",
+      "shortDesc": "Hornhinnan är en av endast två delar av människokroppen utan blodkärl",
+      "desc": "Hornhinnan är den genomskinliga delen av ögat som täcker pupillen och andra delar av ögat. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Cornea"
+    },
+    {
+      "id": 5,
+      "img": "img5",
+      "title": "Världens första animerade långfilm",
+      "shortDesc": "Världens första animerade långfilm gjordes i Argentina",
+      "desc": "Även om du kan en hel del Disney-trivia, kan du anta att äran av den första animerade långfilmen tillhör Walt Disneys film från 1937 Snövit och de sju dvärgarna. ",
+      "date": "1917-09-11",
+      "url": "https://en.wikipedia.org/wiki/El_Ap%C3%B3stol"
+    },
+    {
+      "id": 6,
+      "img": "img6",
+      "title": "Tysk chokladkaka uppfanns i Texas",
+      "shortDesc": "Den \"tyska\" delen av tysk chokladkaka kommer från en amerikansk man - inte ett europeiskt land.",
+      "desc": "Den \"tyska\" delen av tysk chokladkaka kommer från en amerikansk man - inte ett europeiskt land. ",
+      "date": "13 juni 1957",
+      "url": ""
+    },
+    {
+      "id": 7,
+      "img": "img7",
+      "title": "Filippinerna",
+      "shortDesc": "Filippinerna består av 7 641 öar",
+      "desc": "Filippinerna är en skärgård, vilket betyder att den består av en grupp öar – 7 641 öar, för att vara exakt. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Filippinerna"
+    },
+    {
+      "id": 8,
+      "img": "img8",
+      "title": "Transsibiriska järnvägen den längsta i världen",
+      "shortDesc": "En enkel resa på den transsibiriska järnvägen innebär att man korsar 3 901 broar",
+      "desc": "Den transsibiriska järnvägen är inte bara den längsta järnvägen i Ryssland, utan den är också den längsta i världen. ",
+      "date": "21 juni 1904",
+      "url": "https://en.wikipedia.org/wiki/Trans-Siberian_Railway"
+    },
+    {
+      "id": 9,
+      "img": "img9",
+      "title": "Det finns tillräckligt med guld inuti jorden för att täcka planeten",
+      "shortDesc": "Tillräckligt för att täcka hela jordens yta med 1,5 fot guld.",
+      "desc": "Det visar sig att det finns en hel del guld på – eller egentligen, i – vår planet: 99 procent av den ädla metallen finns i jordens kärna, rapporterar Discover Magazine. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 10,
+      "img": "img10",
+      "title": "Människor kan bara använda en liten del av jordens vatten",
+      "shortDesc": "människor kan bara använda 0,007 procent av det vattnet",
+      "desc": "I skolan fick vi lära oss att det mesta (särskilt 71 procent) av planetens yta är täckt av vatten. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Vatten"
+    },
+    {
+      "id": 11,
+      "img": "img11",
+      "title": "Mississippi floden",
+      "shortDesc": "Det tar en droppe vatten 90 dagar att resa hela Mississippifloden",
+      "desc": "Mississippifloden sträcker sig över 2 340 miles och är den tredje största vattendelaren i världen. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Mississippi_River"
+    },
+    {
+      "id": 12,
+      "img": "img12",
+      "title": "Folk åt en gång arsenik",
+      "shortDesc": "Folk åt en gång arsenik för att förbättra sin hud",
+      "desc": "Du har säkert hört talas om hur många av viktorianernas favoritkosmetika var fyllda med arsenik, men det blir värre. ",
+      "date": "1800-talet",
+      "url": "https://en.wikipedia.org/wiki/Arsenik"
+    },
+    {
+      "id": 13,
+      "img": "img13",
+      "title": "Japan har en varuautomat för varje 40:e person",
+      "shortDesc": "Japan tros ha en av de högsta tätheterna av varuautomater i världen",
+      "desc": "Japan tros ha en av de högsta tätheterna av varuautomater i världen, med en för varje 40:e invånare i landet. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 14,
+      "img": "img14",
+      "title": "McDonalds",
+      "shortDesc": "McDonald's gjorde en gång i tiden broccoli med tuggummi",
+      "desc": "Detta galna McDonalds-faktum kommer att få dina smaklökar att krypa. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 15,
+      "img": "img15",
+      "title": "De första apelsinerna var inte orange",
+      "shortDesc": "De ursprungliga apelsinerna från Sydostasien var en mandarin-pomelo-hybrid, och de var faktiskt gröna.",
+      "desc": "De ursprungliga apelsinerna från Sydostasien var en mandarin-pomelo-hybrid, och de var faktiskt gröna. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 16,
+      "img": "img16",
+      "title": "Skottland",
+      "shortDesc": "Skottland har 421 ord för snö",
+      "desc": "Ja, 421! ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 17,
+      "img": "img17",
+      "title": "Samsung testar",
+      "shortDesc": "Samsung testar telefonens hållbarhet med en rumpformad robot",
+      "desc": "Människor förvarar sina telefoner i bakfickorna hela tiden, vilket är anledningen till att Samsung skapade en robot formad som en rumpa för att \"sitta\" på sina telefoner för att se till att de klarar trycket. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 18,
+      "img": "img18",
+      "title": "Brandmän använder vätmedel för att göra vattnet blötare",
+      "shortDesc": "Kemikalierna minskar ytspänningen hos vanligt vatten så att det är lättare att spridas och bättre tränger in i föremål, varför det är känt som \"vått vatten\".",
+      "desc": "Kemikalierna minskar ytspänningen hos vanligt vatten så att det är lättare att spridas och bättre tränger in i föremål, varför det är känt som \"vått vatten\".",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 19,
+      "img": "img19",
+      "title": "Katter",
+      "shortDesc": "Katter har färre tår på baktassarna",
+      "desc": "Liksom de flesta fyrbenta däggdjur har katter fem tår på framsidan, men deras baktassar har bara fyra tår. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 20,
+      "img": "img20",
+      "title": "Den där lilla fickan i jeans var designad för att förvara fickur",
+      "shortDesc": "De ursprungliga jeansen hade bara fyra fickor: den lilla fickan, plus två till på framsidan och bara en bak.",
+      "desc": "De ursprungliga jeansen hade bara fyra fickor: den lilla fickan, plus två till på framsidan och bara en bak.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 21,
+      "img": "img21",
+      "title": "De flesta Disney-karaktärer bär handskar för att göra animationen enkel",
+      "shortDesc": "Walt Disney kan ha varit den första att sätta handskar på sina karaktärer, som man såg i The Opry House från 1929, med Musse Pigg i huvudrollen.",
+      "desc": "Walt Disney kan ha varit den första att sätta handskar på sina karaktärer, som man såg i The Opry House från 1929, med Musse Pigg i huvudrollen. ",
+      "date": "1929",
+      "url": ""
+    },
+    {
+      "id": 22,
+      "img": "img22",
+      "title": "Den nuvarande amerikanska flaggan designades av en gymnasieelev",
+      "shortDesc": "Det började som ett skolprojekt för Bob Hefts ungdomshistoria 1958, och det fick bara ett B-minus.",
+      "desc": "Det började som ett skolprojekt för Bob Hefts ungdomshistoria 1958, och det fick bara ett B-minus. ",
+      "date": "1958",
+      "url": "https://en.wikipedia.org/wiki/Flag_of_the_United_States"
+    },
+    {
+      "id": 23,
+      "img": "img23",
+      "title": "Kor har inga övre framtänder",
+      "shortDesc": "De har molarer på toppen, i baksidan av munnen, men där du kan förvänta dig övre framtänder, har kor, får och getter ett tjockt lager av vävnad som kallas en tandkudde. ",
+      "desc": "De har molarer på toppen, i baksidan av munnen, men där du kan förvänta dig övre framtänder, har kor, får och getter ett tjockt lager av vävnad som kallas en tandkudde. ",
+      "date": "",
+      "url": "https://petkeen.com/do-cows-have-top-teeth/"
+    },
+    {
+      "id": 24,
+      "img": "img24",
+      "title": "Tack vare 3D-utskrift kan NASA i princip e-posta verktyg till astronauter",
+      "shortDesc": "Att få ny utrustning till rymdstationen brukade ta månader eller år, men den nya tekniken innebär att verktygen är klara inom några timmar.",
+      "desc": "Att få ny utrustning till rymdstationen brukade ta månader eller år, men den nya tekniken innebär att verktygen är klara inom några timmar.",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/3D_printing"
+    },
+    {
+      "id": 25,
+      "img": "img25",
+      "title": "Bara en fjärdedel av Saharaöknen är sandig",
+      "shortDesc": "Det mesta är täckt av grus, även om det också innehåller berg och oaser.",
+      "desc": "Det mesta är täckt av grus, även om det också innehåller berg och oaser. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 26,
+      "img": "img26",
+      "title": "Bananer växer upp och ner",
+      "shortDesc": "Eller rent tekniskt så skalar vi dem upp och ner. ",
+      "desc": "Eller rent tekniskt så skalar vi dem upp och ner. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Banana"
+    },
+    {
+      "id": 27,
+      "img": "img27",
+      "title": "Det fanns aktiva vulkaner på månen när dinosaurierna levde",
+      "shortDesc": "De flesta av vulkanerna slutade förmodligen att bryta ut för ungefär en miljard år sedan, men NASA-fynd har antytt att det fortfarande kan ha varit aktivt lavaflöde för 100 miljoner år sedan, när dinosaurier fortfarande strövade omkring.",
+      "desc": "De flesta av vulkanerna slutade förmodligen att bryta ut för ungefär en miljard år sedan, men NASA-fynd har antytt att det fortfarande kan ha varit aktivt lavaflöde för 100 miljoner år sedan, när dinosaurier fortfarande strövade omkring.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 28,
+      "img": "img28",
+      "title": "Människans näsor och öron blir större när vi åldras",
+      "shortDesc": "Det är ganska vanligt att se påståendet att vår näsa och öron är de enda delarna av vår kropp som fortsätter att växa när vi åldras, men det är inte riktigt sant. ",
+      "desc": "Det är ganska vanligt att se påståendet att vår näsa och öron är de enda delarna av vår kropp som fortsätter att växa när vi åldras, men det är inte riktigt sant. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 29,
+      "img": "img29",
+      "title": "Mercedes uppfann en bil som styrdes av en joystick",
+      "shortDesc": "Joysticken i 1966 Mercedes F200 visar upp bilen kontrollerade hastighet och riktning, och ersatte både ratten och pedalerna.",
+      "desc": "Joysticken i 1966 Mercedes F200 visar upp bilen kontrollerade hastighet och riktning, och ersatte både ratten och pedalerna. ",
+      "date": "1966",
+      "url": ""
+    },
+    {
+      "id": 30,
+      "img": "img30",
+      "title": "Den amerikanska regeringen sparade varje offentlig tweet från 2006 till 2017",
+      "shortDesc": "Från och med 2018 beslutade Library of Congress att bara behålla tweets på \"en mycket selektiv basis\", inklusive val och de som handlar om något av nationellt intresse, som offentlig politik.",
+      "desc": "Från och med 2018 beslutade Library of Congress att bara behålla tweets på \"en mycket selektiv basis\", inklusive val och de som handlar om något av nationellt intresse, som offentlig politik.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 31,
+      "img": "img31",
+      "title": "CIA och Starbucks",
+      "shortDesc": "CIA:s högkvarter har sina egna Starbucks, men baristor skriver inga namn på kopparna",
+      "desc": "Dess kvitton säger \"Butik nummer 1\" istället för \"Starbucks\", och dess arbetare behöver en eskort för att lämna sina arbetsplatser.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 32,
+      "img": "img32",
+      "title": "Det finns bara en delstatshuvudstad i USA utan en McDonald's",
+      "shortDesc": "Montpelier, Vermont, har inga av dessa gyllene bågar. ",
+      "desc": "Montpelier, Vermont, har inga av dessa gyllene bågar. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 33,
+      "img": "img33",
+      "title": "Européer var rädda för att äta tomater när de introducerades",
+      "shortDesc": "Forskare tror att Hernán Cortés kom med fröna 1519 med avsikten att frukterna skulle användas som prydnad i trädgårdar.",
+      "desc": "Forskare tror att Hernán Cortés kom med fröna 1519 med avsikten att frukterna skulle användas som prydnad i trädgårdar. ",
+      "date": "1519",
+      "url": "https://en.wikipedia.org/wiki/Tomat"
+    },
+    {
+      "id": 34,
+      "img": "img34",
+      "title": "Uppfinnaren av mikrovågsapparaten fick bara $2 för sin upptäckt",
+      "shortDesc": "Percy Spencer arbetade som forskare för American Appliance Company (nu Raytheon) när han märkte att en radar som använder elektromagnetiska vågor smälte godisbiten i fickan.",
+      "desc": "Percy Spencer arbetade som forskare för American Appliance Company (nu Raytheon) när han märkte att en radar som använder elektromagnetiska vågor smälte godisbiten i fickan. ",
+      "date": "",
+      "url": "url"
+    },
+    {
+      "id": 35,
+      "img": "img35",
+      "title": "Eiffeltornet kan växa mer än sex tum under sommaren",
+      "shortDesc": "De höga temperaturerna gör att järnet expanderar.",
+      "desc": "De höga temperaturerna gör att järnet expanderar.",
+      "date": "",
+      "url": "https://techiescientist.com/does-metal-expand-when-heated/"
+    },
+    {
+      "id": 36,
+      "img": "img36",
+      "title": "Medicinska misstag är den främsta dödsorsaken",
+      "shortDesc": "Enligt en forskargrupp från Johns Hopkins orsakas 250 000 dödsfall i USA av medicinska fel varje år.",
+      "desc": "Enligt en forskargrupp från Johns Hopkins orsakas 250 000 dödsfall i USA av medicinska fel varje år. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 37,
+      "img": "img37",
+      "title": "Sengångare har fler halsben än giraffer",
+      "shortDesc": "Trots skillnaden i nacklängd finns det fler ben i halsen på en sengångare än en giraff.",
+      "desc": "Trots skillnaden i nacklängd finns det fler ben i halsen på en sengångare än en giraff. ",
+      "date": "",
+      "url": "https://www.cam.ac.uk/research/news/how-sloths-got-their-long-neck"
+    },
+    {
+      "id": 38,
+      "img": "img38",
+      "title": "Bin kan flyga högre än Mount Everest",
+      "shortDesc": "Bin kan flyga högre än 29 525 fot över havet, enligt National Geographic.",
+      "desc": "Bin kan flyga högre än 29 525 fot över havet, enligt National Geographic. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 39,
+      "img": "img39",
+      "title": "Forntida egyptier använde döda möss för att lindra tandvärk",
+      "shortDesc": "I det antika Egypten stoppade människor en död mus i munnen om de hade tandvärk",
+      "desc": "I det antika Egypten stoppade människor en död mus i munnen om de hade tandvärk, enligt Nathan Belofskys bok Strange Medicine: A Shocking History of Real Medical Practices Through the Ages. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 40,
+      "img": "img40",
+      "title": "Människor har hoppat längre än hästar i OS",
+      "shortDesc": "Det olympiska världsrekordet för det längsta mänskliga längdhoppet är större än världsrekordet för längsta hästlängdhopp.",
+      "desc": "Det olympiska världsrekordet för det längsta mänskliga längdhoppet är större än världsrekordet för längsta hästlängdhopp. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 41,
+      "img": "img41",
+      "title": "Japan släppte sushi-inspirerade Kit Kats",
+      "shortDesc": "Tokyos Kit Kat Chocolatory-butik gjorde tre typer av chokladkakan som var inspirerade av sushi men som faktiskt inte smakade som rå fisk.",
+      "desc": "Under en begränsad tid 2017 tillverkade Tokyos Kit Kat Chocolatory-butik tre typer av chokladkakan som var inspirerade av sushi men som faktiskt inte smakade som rå fisk. ",
+      "date": "2017",
+      "url": ""
+    },
+    {
+      "id": 42,
+      "img": "img42",
+      "title": "En espressomaskin skickades ut i rymden 2015",
+      "shortDesc": "Kaffeälskare kommer att uppskatta detta intressanta rymdfaktum",
+      "desc": "Kaffeälskare kommer att uppskatta detta intressanta rymdfaktum: Samantha Cristoforetti var den första astronauten som fick ett varmt och mysigt hem skickat till sig när hon var i omloppsbana. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 43,
+      "img": "img43",
+      "title": "Toy Story 2",
+      "shortDesc": "En anställd på Pixar raderade av misstag en sekvens av Toy Story 2 under produktionen",
+      "desc": "Ed Catmull, medgrundare av Pixar, skrev i sin bok, Creativity Inc., att året innan filmen kom ut, skrev någon in kommandot '/bin/rm -r -f *' på enheten där filerna sparades, ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 44,
+      "img": "img44",
+      "title": "Steve Jobs, Steve Wozniak och Ron Wayne startade Apple Inc. på April Fools' Day",
+      "shortDesc": "De tre teknikinnovatörerna undertecknade dokumenten för att bilda Apple Computer Company den 1 april 1976.",
+      "desc": "De tre teknikinnovatörerna undertecknade dokumenten för att bilda Apple Computer Company den 1 april 1976. Men företaget var inte helt införlivat förrän den 3 januari 1977. Trettio år senare döptes företaget om till Apple Inc. och det är inget skämt. ",
+      "date": "1976",
+      "url": ""
+    },
+    {
+      "id": 45,
+      "img": "img45",
+      "title": "Trehjulingens uppfinnare levererade personligen två till drottning Victoria",
+      "shortDesc": "Drottning Victoria var på en turné på Isle of Wight när hennes häst och vagn inte kunde hålla jämna steg med en kvinna som åkte trehjuling.",
+      "desc": "1881 var drottning Victoria på en turné på Isle of Wight när hennes häst och vagn inte kunde hålla jämna steg med en kvinna som åkte trehjuling. ",
+      "date": "1881",
+      "url": ""
+    },
+    {
+      "id": 46,
+      "img": "img46",
+      "title": "Dina hjärnsynapser krymper medan du sover",
+      "shortDesc": "Forskare vid University of Wisconsin-Madison Center for Sleep and Consciousness studerade möss för att observera vad som händer med deras hjärnor medan de sover.",
+      "desc": "Forskare vid University of Wisconsin-Madison Center for Sleep and Consciousness studerade möss för att observera vad som händer med deras hjärnor medan de sover. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 47,
+      "img": "img47",
+      "title": "Ett våffeljärn inspirerade ett av de första paren Nikes",
+      "shortDesc": "Han skapade först Cortez-skon men ville ha en sneaker som var ännu lättare och kunde bäras på en mängd olika ytor.",
+      "desc": "Bill Bowerman var en friidrottstränare på 1950-talet som inte gillade hur löparskor tillverkades. ",
+      "date": "1950-talet",
+      "url": ""
+    },
+    {
+      "id": 48,
+      "img": "img48",
+      "title": "Världens första roman slutar mitt i meningen",
+      "shortDesc": "Sagan om Genji, skriven av Murasaki Shikibu på 1000-talet, anses vara världens första roman.",
+      "desc": "Sagan om Genji, skriven av Murasaki Shikibu på 1000-talet, anses vara världens första roman. ",
+      "date": "1000-talet",
+      "url": ""
+    },
+    {
+      "id": 49,
+      "img": "img49",
+      "title": "Den franskspråkiga Scrabble-världsmästaren talar inte franska",
+      "shortDesc": "Nya Zeelands infödda Nigel Richards memorerade hela den franska Scrabble-ordboken, som har 386 000 ord, på nio veckor för att förtjäna sin titel.",
+      "desc": "Nya Zeelands infödda Nigel Richards memorerade hela den franska Scrabble-ordboken, som har 386 000 ord, på nio veckor för att förtjäna sin titel. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 50,
+      "img": "img50",
+      "title": "En kvinna ringde polisen när hennes glass inte hade tillräckligt med strössel",
+      "shortDesc": "West Midlands-polisen i England släppte en inspelning av en kvinna som ringde 999 (den brittiska versionen av 911) eftersom det fanns \"bitar på ena sidan och inga på den andra\", säger hon i inspelningen.",
+      "desc": "West Midlands-polisen i England släppte en inspelning av en kvinna som ringde 999 (den brittiska versionen av 911) eftersom det fanns \"bitar på ena sidan och inga på den andra\", säger hon i inspelningen. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 51,
+      "img": "img51",
+      "title": "Farbror Bens ris släpptes i luften till trupper från andra världskriget",
+      "shortDesc": "Den tyske kemisten Erich Huzenlaub uppfann en process för förkokning av ris för att behålla mer näringsämnen i riset och förkorta tillagningstiden.",
+      "desc": "Den tyske kemisten Erich Huzenlaub uppfann en process för förkokning av ris för att behålla mer näringsämnen i riset och förkorta tillagningstiden. ",
+      "date": "1947",
+      "url": ""
+    },
+    {
+      "id": 52,
+      "img": "img52",
+      "title": "Sydamerikanska flodsköldpaddor pratar i sina ägg",
+      "shortDesc": "Sköldpaddor har inte stämband, och deras öron är inre, så forskare trodde att sköldpaddor var döva och inte kommunicerade genom ljud.",
+      "desc": "Sköldpaddor har inte stämband, och deras öron är inre, så forskare trodde att sköldpaddor var döva och inte kommunicerade genom ljud. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 53,
+      "img": "img53",
+      "title": "Penicillin kallades först \"mögeljuice\"",
+      "shortDesc": "1928 lämnade bakteriologen Alexander Fleming en petriskål i sitt labb medan han var på semester - bara för att återvända och upptäckte att lite vätska runt mögeln hade dödat bakterierna i skålen.",
+      "desc": "1928 lämnade bakteriologen Alexander Fleming en petriskål i sitt labb medan han var på semester - bara för att återvända och upptäckte att lite vätska runt mögeln hade dödat bakterierna i skålen. ",
+      "date": "1928",
+      "url": ""
+    },
+    {
+      "id": 54,
+      "img": "img54",
+      "title": "Den första barnvagnen konstruerades för att dras av en get (eller djur av liknande storlek)",
+      "shortDesc": "shortDesc",
+      "desc": "William Kent, en landskapsarkitekt, uppfann den första barnvagnen för den tredje hertigen av Devonshire 1733. Men överklassens föräldrar förväntades knappast lägga kraft på att transportera runt sina barn, så Kent designade sin modell för att dras av ett litet djur, ",
+      "date": "1733",
+      "url": ""
+    },
+    {
+      "id": 55,
+      "img": "img55",
+      "title": "Den 20 maj 1873 är \"födelsedagen\" för jeans",
+      "shortDesc": "Enligt Levi Strauss-företaget var detta dagen då Levi Strauss och Jacob Davis, innovatörerna bakom de robusta blå jeansen som vi alla älskar, fick patent på processen att lägga till metallnitar till arbetsbyxor i jeans för män.",
+      "desc": "Enligt Levi Strauss-företaget var detta dagen då Levi Strauss och Jacob Davis, innovatörerna bakom de robusta blå jeansen som vi alla älskar, fick patent på processen att lägga till metallnitar till arbetsbyxor i jeans för män. ",
+      "date": "1873",
+      "url": ""
+    },
+    {
+      "id": 56,
+      "img": "img56",
+      "title": "MGM-lejonvrålet är varumärkesskyddat",
+      "shortDesc": "I början av en film gjord av Metro-Goldwyn-Mayer-studion ryter det ikoniska lejonet mot publiken.",
+      "desc": "I början av en film gjord av Metro-Goldwyn-Mayer-studion ryter det ikoniska lejonet mot publiken. ",
+      "date": "1980-talet",
+      "url": ""
+    },
+    {
+      "id": 57,
+      "img": "img57",
+      "title": "Neil Armstrongs hår såldes 2004 för 3 000 dollar",
+      "shortDesc": "Den lyckliga köparen, John Reznikoff, innehar Guinness världsrekord för den största samlingen av hår från historiska kändisar, rapporterar NBC.",
+      "desc": "Den lyckliga köparen, John Reznikoff, innehar Guinness världsrekord för den största samlingen av hår från historiska kändisar, rapporterar NBC. ",
+      "date": "2004",
+      "url": ""
+    },
+    {
+      "id": 58,
+      "img": "img58",
+      "title": "Thomas Edison är anledningen till att du älskar kattvideor",
+      "shortDesc": "Efter att ha uppfunnit kinetografen 1892 kunde Edison för första gången spela in och titta på rörliga bilder.",
+      "desc": "Efter att ha uppfunnit kinetografen 1892 kunde Edison för första gången spela in och titta på rörliga bilder. ",
+      "date": "1892",
+      "url": ""
+    },
+    {
+      "id": 59,
+      "img": "img59",
+      "title": "Bin kan göra färgad honung",
+      "shortDesc": "I Frankrike finns det en biogasanläggning som hanterar avfall från en chokladfabrik på Mars, där M",
+      "desc": "I Frankrike finns det en biogasanläggning som hanterar avfall från en chokladfabrik på Mars, där M",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 60,
+      "img": "img60",
+      "title": "Bananer lyser blått under svarta ljus",
+      "shortDesc": "För det dagliga ögat under normala förhållanden ser mogna bananer gula ut på grund av organiska pigment som kallas karotenoider. ",
+      "desc": "För det dagliga ögat under normala förhållanden ser mogna bananer gula ut på grund av organiska pigment som kallas karotenoider. ",
+      "date": "",
+      "url": "https://www.nsf.gov/news/news_images.jsp?cntn_id=115564"
+    },
+    {
+      "id": 61,
+      "img": "img61",
+      "title": "Wimbledon tennisbollar hålls vid 68 grader Fahrenheit",
+      "shortDesc": "Temperaturen på en tennisboll påverkar hur den studsar.",
+      "desc": "Temperaturen på en tennisboll påverkar hur den studsar. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 62,
+      "img": "img62",
+      "title": "En enarmad spelare gjorde segermålet i första världscupen",
+      "shortDesc": "spelade i Uruguays fotbollslag under det första världsmästerskapet någonsin 1930.",
+      "desc": "Héctor Castro, som av misstag skar av sin högra underarm när han använde en elektrisk såg som tonåring, spelade i Uruguays fotbollslag under det första världsmästerskapet någonsin 1930. I den senaste matchen mellan Uruguay och Argentina gjorde Castro segermålet i ",
+      "date": "1930",
+      "url": ""
+    },
+    {
+      "id": 63,
+      "img": "img63",
+      "title": "Makaker i Japan vet hur man använder snacks från varuautomater.",
+      "shortDesc": "Det är inte så imponerande. ",
+      "desc": "Det är inte så imponerande. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 64,
+      "img": "img64",
+      "title": "Delfiner ger varandra specifika namn.",
+      "shortDesc": "Dessa namn är dock inte som människonamn.",
+      "desc": "Dessa namn är dock inte som människonamn. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 65,
+      "img": "img65",
+      "title": "Lunnefåglar parar sig för livet.",
+      "shortDesc": "De gör också otroligt mysiga hem för sina bebisar",
+      "desc": "De gör också otroligt mysiga hem för sina bebisar. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 66,
+      "img": "img66",
+      "title": "Quokkan är det lyckligaste djuret någonsin.",
+      "shortDesc": "De ler inte bara alltid, utan de är också ett av de vänligaste djuren mot människor.",
+      "desc": "De ler inte bara alltid, utan de är också ett av de vänligaste djuren mot människor.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 67,
+      "img": "img67",
+      "title": "Solen är större än du ens kan föreställa dig",
+      "shortDesc": "När du tittar upp mot himlen och ser solen stråla ner mot dig är det svårt att säga hur stor den är.",
+      "desc": "När du tittar upp mot himlen och ser solen stråla ner mot dig är det svårt att säga hur stor den är.  ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 68,
+      "img": "img68",
+      "title": "Varm is är en sak",
+      "shortDesc": "Cirka 33 ljusår bort finns en exoplanet som heter Gliese 436 b. ",
+      "desc": "Cirka 33 ljusår bort finns en exoplanet som heter Gliese 436 b. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Gliese_436_b"
+    },
+    {
+      "id": 69,
+      "img": "img69",
+      "title": "Uranus är udda",
+      "shortDesc": "Som den enda planeten som roterar på sin sida har Uranus forskarna förbryllat.",
+      "desc": "Som den enda planeten som roterar på sin sida har Uranus forskarna förbryllat. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Uranus"
+    },
+    {
+      "id": 70,
+      "img": "img70",
+      "title": "Gå ner i vikt genom planethoppning",
+      "shortDesc": "Om du, säg, väger 140 pund, visste du att du skulle väga cirka 53 pund på Mercury?",
+      "desc": "Om du, säg, väger 140 pund, visste du att du skulle väga cirka 53 pund på Mercury?  ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 71,
+      "img": "img71",
+      "title": "Flytta över, månen vaggar",
+      "shortDesc": "Du behöver inte åka hela vägen till Mars för att få en souvenir från rymden.",
+      "desc": "Du behöver inte åka hela vägen till Mars för att få en souvenir från rymden. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 72,
+      "img": "img72",
+      "title": "Stackars Pluto",
+      "shortDesc": "Pluto sparkades utan ceremonier av det team av fullstora planeter som vi betraktar som en del av vårt solsystem.",
+      "desc": "Pluto sparkades utan ceremonier av det team av fullstora planeter som vi betraktar som en del av vårt solsystem. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Pluto"
+    },
+    {
+      "id": 73,
+      "img": "img73",
+      "title": "En lång resa",
+      "shortDesc": "Förra gången vårt solsystem var i sin nuvarande position runt Vintergatan, strövade de tidigaste dinosaurierna först omkring på jorden.",
+      "desc": "Förra gången vårt solsystem var i sin nuvarande position runt Vintergatan, strövade de tidigaste dinosaurierna först omkring på jorden. ",
+      "date": "2018",
+      "url": "url"
+    },
+    {
+      "id": 74,
+      "img": "img74",
+      "title": "Jorden saktar ner",
+      "shortDesc": "På dinosauriens dagar var en dag bara 23 timmar lång.",
+      "desc": "På dinosauriens dagar var en dag bara 23 timmar lång. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 75,
+      "img": "img75",
+      "title": "Optisk illusion",
+      "shortDesc": "Solen och månen kan se ganska lika i storlek när du tittar på himlen, men låt inte dina ögon lura dig.",
+      "desc": "Solen och månen kan se ganska lika i storlek när du tittar på himlen, men låt inte dina ögon lura dig. ",
+      "date": "2018",
+      "url": "url"
+    },
+    {
+      "id": 76,
+      "img": "img76",
+      "title": "Månobservation dagtid",
+      "shortDesc": "Beroende på månens position ovanför horisonten och hur den sammanfaller med solens position bör du kunna se månen under dagtid.",
+      "desc": "Beroende på månens position ovanför horisonten och hur den sammanfaller med solens position bör du kunna se månen under dagtid. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 77,
+      "img": "img77",
+      "title": "Solsystemskartor är fel",
+      "shortDesc": "Om en karta över solsystemet skapades i skalen skulle den vara alldeles för stor för att hänga.",
+      "desc": "Om en karta över solsystemet skapades i skalen skulle den vara alldeles för stor för att hänga. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 78,
+      "img": "img78",
+      "title": "Hejdå, Polaris",
+      "shortDesc": "Polaris, vår polstjärna, kommer inte att lämna oss när som helst snart - åtminstone inte på ytterligare 12 000 år.",
+      "desc": "Polaris, vår polstjärna, kommer inte att lämna oss när som helst snart - åtminstone inte på ytterligare 12 000 år. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 79,
+      "img": "img79",
+      "title": "Mars är lite rostig",
+      "shortDesc": "Även om det inte finns något vatten på Mars, är det rostigt rött på sin yta och det är också dess himmel.",
+      "desc": "Även om det inte finns något vatten på Mars, är det rostigt rött på sin yta och det är också dess himmel. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Mars"
+    },
+    {
+      "id": 80,
+      "img": "img80",
+      "title": "Inte ens dina tårar faller",
+      "shortDesc": "Oavsett om det är tårar eller vanligt gammalt vatten, får den viktlösa atmosfären i rymden vätska att fästa vid en yta snarare än att falla.",
+      "desc": "Oavsett om det är tårar eller vanligt gammalt vatten, får den viktlösa atmosfären i rymden vätska att fästa vid en yta snarare än att falla. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 81,
+      "img": "img81",
+      "title": "Venus går varmt och kallt",
+      "shortDesc": "En planet med rykte om en atmosfär som är fem gånger varmare än kokande vatten, Venus har också en kall plats.",
+      "desc": "En planet med rykte om en atmosfär som är fem gånger varmare än kokande vatten, Venus har också en kall plats. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 82,
+      "img": "img82",
+      "title": "Månvatten kan en dag vara en grej",
+      "shortDesc": "En studie har funnit att månen en dag kan bli en rymdresurs för vatten, eftersom den innehåller mycket mer H2O än man tidigare trott.",
+      "desc": "En studie har funnit att månen en dag kan bli en rymdresurs för vatten, eftersom den innehåller mycket mer H2O än man tidigare trott. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 83,
+      "img": "img83",
+      "title": "Människans mage kan lösa upp rakblad",
+      "shortDesc": "Om du någonsin sväljer ett rakblad, få inte panik. ",
+      "desc": "Om du någonsin sväljer ett rakblad, få inte panik. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 84,
+      "img": "img84",
+      "title": "En laser kan fastna i vatten",
+      "shortDesc": "En cool sak som kallas \"total intern reflektion\" händer när du riktar en laserstråle mot en stråle av strömmande vatten.",
+      "desc": "En cool sak som kallas \"total intern reflektion\" händer när du riktar en laserstråle mot en stråle av strömmande vatten. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 85,
+      "img": "img85",
+      "title": "Jordens syre produceras av havet",
+      "shortDesc": "Har du någonsin slutat tänka var syre kommer ifrån?",
+      "desc": "Har du någonsin slutat tänka var syre kommer ifrån? ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 86,
+      "img": "img86",
+      "title": "Djur använder jordens magnetfält för orientering",
+      "shortDesc": "Försvunna landdjur kanske inte kan hitta hem, men havsdjur kanske.",
+      "desc": "Försvunna landdjur kanske inte kan hitta hem, men havsdjur kanske. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 87,
+      "img": "img87",
+      "title": "Ett moln kan väga runt en miljon pund",
+      "shortDesc": "Det genomsnittliga cumulusmolnet kan väga upp till en miljon pund, enligt USGS.",
+      "desc": "Dina barndomsdrömmar om att flyta på ett viktlöst moln kanske inte tål detta vetenskapliga faktum: Det genomsnittliga cumulusmolnet kan väga upp till en miljon pund, enligt USGS. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 88,
+      "img": "img88",
+      "title": "Jorden är full av liv",
+      "shortDesc": "I bara en tesked jord finns det fler mikroorganismer än människor på planeten.",
+      "desc": "I bara en tesked jord finns det fler mikroorganismer än människor på planeten. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 89,
+      "img": "img89",
+      "title": "Råttor skrattar när de kittlas",
+      "shortDesc": "Dessa varelser är mer dynamiska än vi tror. ",
+      "desc": "Dessa varelser är mer dynamiska än vi tror. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 90,
+      "img": "img90",
+      "title": "Bananer är radioaktiva",
+      "shortDesc": " Bananer innehåller kalium, och eftersom kalium sönderfaller gör det den gula frukten något radioaktiv.",
+      "desc": "Bananer innehåller kalium, och eftersom kalium sönderfaller gör det den gula frukten något radioaktiv. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 91,
+      "img": "img91",
+      "title": "Varmvatten fryser snabbare än kallt vatten",
+      "shortDesc": "Detta kan verka kontraintuitivt, men det kallas Mpemba-effekten.",
+      "desc": "Detta kan verka kontraintuitivt, men det kallas Mpemba-effekten. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 92,
+      "img": "img92",
+      "title": "Det finns fler träd på jorden än stjärnor i vår galax",
+      "shortDesc": "NASA-experter tror att det kan finnas allt från 100 miljarder till 400 miljarder stjärnor i Vintergatan.",
+      "desc": "NASA-experter tror att det kan finnas allt från 100 miljarder till 400 miljarder stjärnor i Vintergatan. ",
+      "date": "2015",
+      "url": ""
+    },
+    {
+      "id": 93,
+      "img": "img93",
+      "title": "Människan har gener från andra arter",
+      "shortDesc": "Vi tycker om att tänka på människor som överlägsna andra levande varelser",
+      "desc": "Vi gillar att tänka på människor som överlägsna andra levande varelser, men verkligheten är att vårt genom består av så många som 145 gener som har hoppat från bakterier, svampar, andra encelliga organismer och virus, enligt en publicerad studie ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 94,
+      "img": "img94",
+      "title": "Det kan regna diamanter på andra planeter",
+      "shortDesc": "Atmosfärerna i Neptunus, Uranus och Saturnus har så extremt tryck att de kan kristallisera kolatomer och förvandla dem till diamanter",
+      "desc": "Atmosfärerna i Neptunus, Uranus och Saturnus har ett så extremt tryck att de kan kristallisera kolatomer och förvandla dem till diamanter, rapporterar American Scientist. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 95,
+      "img": "img95",
+      "title": "Det fanns ungefär 2,5 miljarder T. rexer på jorden, men inte alla samtidigt",
+      "shortDesc": "Människor har förundrats över storleken på T. rexes ända sedan de först satte ihop ett helt skelett.",
+      "desc": "Människor har förundrats över storleken på T. rexes ända sedan de först satte ihop ett helt skelett.  ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 96,
+      "img": "img96",
+      "title": "Ungefär hälften av din kropp är bakterier",
+      "shortDesc": "människokroppen består av 39 biljoner bakterier",
+      "desc": "Experter uppskattar att människokroppen består av 39 biljoner bakterier och 30 biljoner mänskliga celler - ett ungefär 1:1,3 förhållande. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 97,
+      "img": "img97",
+      "title": "Män är mer benägna att vara färgblinda än kvinnor",
+      "shortDesc": "De gener som är ansvariga för den vanligaste typen av färgblindhet finns på X-kromosomen, förklarar National Eye Institute.",
+      "desc": "De gener som är ansvariga för den vanligaste typen av färgblindhet finns på X-kromosomen, förklarar National Eye Institute. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 98,
+      "img": "img98",
+      "title": "Fladdermöss blir inte sjuka av de flesta virus",
+      "shortDesc": "Och japp, det inkluderar coronavirus.",
+      "desc": "Och japp, det inkluderar coronavirus. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 99,
+      "img": "img99",
+      "title": "Människor är kapabla att producera gift",
+      "shortDesc": "Tro det eller ej, medan människor för närvarande inte producerar gift, tekniskt sett kunde vi det",
+      "desc": "Tro det eller ej, medan människor för närvarande inte producerar gift, tekniskt sett kunde vi det. ",
+      "date": "",
+      "url": ""
+    }
+  ],
+  "questions": [
+    {
+      "question": "Hur många minuter tar en hel vecka?",
+      "option1": "90 000",
+      "option2": "10 000",
+      "option3": "10080",
+      "option4": "90080",
+      "trueAnswer": "10080"
+    },
+    {
+      "question": "Hur många grundämnen finns i det periodiska systemet?",
+      "option1": "100",
+      "option2": "118",
+      "option3": "99",
+      "option4": "120",
+      "trueAnswer": "118"
+    },
+    {
+      "question": "Vilken spelstudio gör Red Dead Redemption-serien?",
+      "option1": "Sony PlayStation",
+      "option2": "Stygg hund",
+      "option3": "RD studio",
+      "option4": "Rockstar-spel",
+      "trueAnswer": "Rockstar-spel"
+    },
+    {
+      "question": "Hur många ord av Ayat Al-Kursi?",
+      "option1": "42",
+      "option2": "56",
+      "option3": "50",
+      "option4": "52",
+      "trueAnswer": "50"
+    },
+    {
+      "question": "Vem är följeslagaren som försvarade Guds Sändebud, må Guds böner och frid vara över honom, i slaget vid Uhud tills hans högra hand förlamades?",
+      "option1": "Talha bin Obaid",
+      "option2": "Saad bin Moaz",
+      "option3": "Abdullah bin Masood",
+      "option4": "Bilal bin Rabah",
+      "trueAnswer": "Talha bin Obaid"
+    },
+    {
+      "question": "Vem upptäckte att jorden kretsar runt solen?",
+      "option1": "Isaac Newton",
+      "option2": "Nicolaus Copernicus",
+      "option3": "Sokrates",
+      "option4": "Anonym",
+      "trueAnswer": "Nicolaus Copernicus"
+    },
+    {
+      "question": "Vilken planet har flest månar?",
+      "option1": "Pluto",
+      "option2": "Saturnus",
+      "option3": "Jorden",
+      "option4": "Mars",
+      "trueAnswer": "Saturnus"
+    },
+    {
+      "question": "Hur många suror i den heliga Koranen?",
+      "option1": "112",
+      "option2": "116",
+      "option3": "100",
+      "option4": "114",
+      "trueAnswer": "114"
+    },
+    {
+      "question": "Hur många verser i den heliga Koranen?",
+      "option1": "6246",
+      "option2": "6236",
+      "option3": "6226",
+      "option4": "6216",
+      "trueAnswer": "6236"
+    },
+    {
+      "question": "Vilket land har vunnit flest VM?",
+      "option1": "Argentina",
+      "option2": "Tyskland",
+      "option3": "Brasilien",
+      "option4": "England",
+      "trueAnswer": "Brasilien"
+    },
+    {
+      "question": "Hur många ben har vi i ett öra?",
+      "option1": "9",
+      "option2": "6",
+      "option3": "3",
+      "option4": "1",
+      "trueAnswer": "3"
+    },
+    {
+      "question": "Vilken Netflix-serie hade flest strömmande visningar 2021?",
+      "option1": "Game of Thrones",
+      "option2": "Peaky Blinders",
+      "option3": "Bläckfisk spel",
+      "option4": "La Casa De Papel",
+      "trueAnswer": "Bläckfisk spel"
+    },
+    {
+      "question": "Vilken är versen där alla bokstäverna i det arabiska språket samlas?",
+      "option1": "Den sista versen i Surah Al-Fath",
+      "option2": "al-Kursi vrse",
+      "option3": "Den sista versen av Surah Al-Baqarah",
+      "option4": "Den första versen av Surah Al-Kahf",
+      "trueAnswer": "Den sista versen i Surah Al-Fath"
+    },
+    {
+      "question": "Vad är suran som inte börjar med basmalah?",
+      "option1": "Surah Al-Jumu'ah",
+      "option2": "Al-Fatihah",
+      "option3": "Surah Tawbah",
+      "option4": "Det finns inget svar",
+      "trueAnswer": "Surah Tawbah"
+    },
+    {
+      "question": "Vilken är världens snabbaste fågel?",
+      "option1": "Pilgrimsfalken",
+      "option2": "Corvus",
+      "option3": "Hackspett",
+      "option4": "Papegoja",
+      "trueAnswer": "Pilgrimsfalken"
+    },
+    {
+      "question": "Vilken är den första valutan i den islamiska statens historia?",
+      "option1": "Dinar",
+      "option2": "Riyal",
+      "option3": "Dirhams",
+      "option4": "Pund",
+      "trueAnswer": "Dinar"
+    },
+    {
+      "question": "Vad är namnet på den rättfärdige tjänaren som åtföljdes av Guds profet, Mose, frid vare med honom?",
+      "option1": "Al-Khidr",
+      "option2": "Zulkarnain",
+      "option3": "Abraham, frid vare med honom",
+      "option4": "Zakariya, frid vare med honom",
+      "trueAnswer": "Al-Khidr"
+    },
+    {
+      "question": "Bland de marina varelserna klassificerade forskare en av dem som den mest intelligenta, så vad heter den?",
+      "option1": "Delfin",
+      "option2": "Papegoja",
+      "option3": "Pingvin",
+      "option4": "Hund",
+      "trueAnswer": "Delfin"
+    },
+    {
+      "question": "Vilket hav skiljer Europa från Afrika?",
+      "option1": "Medelhavet",
+      "option2": "Röda havet",
+      "option3": "arabiska havet",
+      "option4": "Svarta havet",
+      "trueAnswer": "Medelhavet"
+    },
+    {
+      "question": "Vilken färg har giraffens tunga?",
+      "option1": "Röd",
+      "option2": "Grön",
+      "option3": "Blå",
+      "option4": "Svart",
+      "trueAnswer": "Blå"
+    },
+    {
+      "question": "Vilken färg har 75 % av länders flaggor?",
+      "option1": "Röd",
+      "option2": "Grön",
+      "option3": "Blå",
+      "option4": "Svart",
+      "trueAnswer": "Grön"
+    },
+    {
+      "question": "Vilket år inträffade Tjernobyl-katastrofen?",
+      "option1": "1988",
+      "option2": "1986",
+      "option3": "1886",
+      "option4": "1990",
+      "trueAnswer": "1986"
+    },
+    {
+      "question": "Vad är måttenheten för ett magnetfält?",
+      "option1": "Tesla",
+      "option2": "Volt",
+      "option3": "Ampere",
+      "option4": "Andra",
+      "trueAnswer": "Tesla"
+    },
+    {
+      "question": "När ljud går från luft till vatten, vad förblir konstant?",
+      "option1": "Fart",
+      "option2": "Obeslutsamhet",
+      "option3": "Energisituation",
+      "option4": "Ingenting",
+      "trueAnswer": "Obeslutsamhet"
+    },
+    {
+      "question": "Om du har en ihålig metallkula i cirkulär form, när kulan är uppvärmd, vad blir hålighetens volym?",
+      "option1": "större än originalstorleken",
+      "option2": "mindre än originalstorleken",
+      "option3": "lika med originalstorleken",
+      "option4": "Dubbla originalstorleken",
+      "trueAnswer": "större än originalstorleken"
+    },
+    {
+      "question": "Vad är anledningen till formen på sfäriska regndroppar?",
+      "option1": "Energisituation",
+      "option2": "Ytspänning",
+      "option3": "Allvar",
+      "option4": "Regnets hastighet",
+      "trueAnswer": "Ytspänning"
+    },
+    {
+      "question": "Vilken enhet används för att mäta tryck?",
+      "option1": "Pascal",
+      "option2": "Tesla",
+      "option3": "KG",
+      "option4": "Newton",
+      "trueAnswer": "Pascal"
+    },
+    {
+      "question": "Hur många år hålls de olympiska spelen?",
+      "option1": "4 år",
+      "option2": "3 år",
+      "option3": "2 år",
+      "option4": "1 år",
+      "trueAnswer": "4 år"
+    },
+    {
+      "question": "Hur många spelare har ett basebolllag?",
+      "option1": "3 spelare",
+      "option2": "6 spelare",
+      "option3": "9 spelare",
+      "option4": "12 spelare",
+      "trueAnswer": "9 spelare"
+    },
+    {
+      "question": "Vad blir resultatet av att dividera 121 med 11?",
+      "option1": "9",
+      "option2": "11",
+      "option3": "12",
+      "option4": "10",
+      "trueAnswer": "11"
+    },
+    {
+      "question": "Produkten av 8 x 60",
+      "option1": "480",
+      "option2": "490",
+      "option3": "580",
+      "option4": "590",
+      "trueAnswer": "480"
+    },
+    {
+      "question": "Vad är nästa primtal efter 7?",
+      "option1": "11",
+      "option2": "18",
+      "option3": "16",
+      "option4": "21",
+      "trueAnswer": "11"
+    },
+    {
+      "question": "131 x 0 x 300 x 4",
+      "option1": "1100",
+      "option2": "0",
+      "option3": "4080",
+      "option4": "2020",
+      "trueAnswer": "0"
+    },
+    {
+      "question": "23 + 3 ÷ 3",
+      "option1": "22",
+      "option2": "23",
+      "option3": "24",
+      "option4": "25",
+      "trueAnswer": "24"
+    },
+    {
+      "question": "Hur många månader har 30 dagar?",
+      "option1": "7",
+      "option2": "5",
+      "option3": "4",
+      "option4": "1",
+      "trueAnswer": "4"
+    },
+    {
+      "question": "Resultat av följande siffror: 5,23 8,79",
+      "option1": "14.35",
+      "option2": "14.05",
+      "option3": "14.02",
+      "option4": "14.52",
+      "trueAnswer": "14.02"
+    },
+    {
+      "question": "Hur mycket delas noll med ett tal?",
+      "option1": "Numret",
+      "option2": "0",
+      "option3": "1",
+      "option4": "Uppdelning kan inte göras",
+      "trueAnswer": "0"
+    },
+    {
+      "question": "Vad är huvudstaden i Libanon?",
+      "option1": "Kairo",
+      "option2": "Tokyo",
+      "option3": "Beirut",
+      "option4": "Berlin",
+      "trueAnswer": "Beirut"
+    },
+    {
+      "question": "Vad är huvudstaden i Japan?",
+      "option1": "Beirut",
+      "option2": "Kairo",
+      "option3": "Berlin",
+      "option4": "Tokyo",
+      "trueAnswer": "Tokyo"
+    },
+    {
+      "question": "Vad är huvudstaden i Egypten?",
+      "option1": "Kairo",
+      "option2": "Tokyo",
+      "option3": "Abu Dhabi",
+      "option4": "Riyadh",
+      "trueAnswer": "Kairo"
+    },
+    {
+      "question": "Vad är Tysklands huvudstad?",
+      "option1": "Berlin",
+      "option2": "Tokyo",
+      "option3": "Kairo",
+      "option4": "Beirut",
+      "trueAnswer": "Berlin"
+    },
+    {
+      "question": "Vad är huvudstaden i Saudiarabien?",
+      "option1": "Berlin",
+      "option2": "Riyadh",
+      "option3": "Muscat",
+      "option4": "Beirut",
+      "trueAnswer": "Riyadh"
+    },
+    {
+      "question": "Vad är huvudstaden i UAE?",
+      "option1": "Abu Dhabi",
+      "option2": "Beirut",
+      "option3": "Muscat",
+      "option4": "Berlin",
+      "trueAnswer": "Abu Dhabi"
+    },
+    {
+      "question": "Vad är huvudstaden i Oman?",
+      "option1": "Beirut",
+      "option2": "Riyadh",
+      "option3": "Muscat",
+      "option4": "Kairo",
+      "trueAnswer": "Muscat"
+    },
+    {
+      "question": "Vilket är det största Arabiska Gulflandet sett till yta?",
+      "option1": "Saudiarabien",
+      "option2": "UAE",
+      "option3": "Irak",
+      "option4": "Bahrain",
+      "trueAnswer": "Saudiarabien"
+    },
+    {
+      "question": "Vilket är det minsta Arabiska Gulflandet sett till yta?",
+      "option1": "Saudiarabien",
+      "option2": "UAE",
+      "option3": "Irak",
+      "option4": "Bahrain",
+      "trueAnswer": "Bahrain"
+    },
+    {
+      "question": "Vilket är det snabbaste transportsättet som finns för tillfället?",
+      "option1": "Planet",
+      "option2": "Tåget",
+      "option3": "Bilen",
+      "option4": "Motorcykeln",
+      "trueAnswer": "Planet"
+    },
+    {
+      "question": "Vad heter den islamiska staten som tog Istanbul som huvudstad?",
+      "option1": "Ayyubid stat",
+      "option2": "ottomanska riket",
+      "option3": "Umayyad staten",
+      "option4": "Fatimid tillstånd",
+      "trueAnswer": "ottomanska riket"
+    },
+    {
+      "question": "Hur många färger består en regnbåge av?",
+      "option1": "3",
+      "option2": "5",
+      "option3": "7",
+      "option4": "9",
+      "trueAnswer": "7"
+    },
+    {
+      "question": "Vad är huvudstaden i Etiopien?",
+      "option1": "Addis Abeba",
+      "option2": "Kairo",
+      "option3": "Buenos Aires",
+      "option4": "canberra",
+      "trueAnswer": "Addis Abeba"
+    },
+    {
+      "question": "Hur många bokstäver har det engelska språket?",
+      "option1": "21",
+      "option2": "28",
+      "option3": "32",
+      "option4": "26",
+      "trueAnswer": "26"
+    },
+    {
+      "question": "Vilken är den största platån i världen?",
+      "option1": "Tibetansk platå",
+      "option2": "Adrar platån",
+      "option3": "Hijaz platå",
+      "option4": "Hadramoutplatån",
+      "trueAnswer": "Tibetansk platå"
+    },
+    {
+      "question": "Vilket ämne framställs genom att blanda koppar och tenn tillsammans?",
+      "option1": "Kobolt",
+      "option2": "Silver",
+      "option3": "Brons",
+      "option4": "Tenn",
+      "trueAnswer": "Brons"
+    },
+    {
+      "question": "Vad är den främsta orsaken till malaria?",
+      "option1": "Katterna",
+      "option2": "Kvinnlig mygga",
+      "option3": "Hundar",
+      "option4": "Elefant",
+      "trueAnswer": "Kvinnlig mygga"
+    },
+    {
+      "question": "hur många arabländer finns det?",
+      "option1": "20",
+      "option2": "22",
+      "option3": "24",
+      "option4": "26",
+      "trueAnswer": "22"
+    },
+    {
+      "question": "Ett krig som varade i 40 år under den förislamiska perioden mellan stammarna Taghlib och Bakr, vad heter det?",
+      "option1": "Arabkrig",
+      "option2": "Bassous krig",
+      "option3": "Gulfkriget",
+      "option4": "Stamkrig",
+      "trueAnswer": "Bassous krig"
+    },
+    {
+      "question": "Vilket djur verkar leva i ett snöblock 33 dagar?",
+      "option1": "Skorpionen",
+      "option2": "Kvinnlig mygga",
+      "option3": "Hundar",
+      "option4": "Elefant",
+      "trueAnswer": "Skorpionen"
+    },
+    {
+      "question": "Vem upptäckte multiplikationstabellen?",
+      "option1": "Sokrates",
+      "option2": "Pythagoras",
+      "option3": "Alkhawarizmi",
+      "option4": "Newton",
+      "trueAnswer": "Pythagoras"
+    },
+    {
+      "question": "En av de första att säga hej till vår mästare Muhammed bland följeslagarna.",
+      "option1": "Omar bin al-khattab",
+      "option2": "Ali bin Abi Talib",
+      "option3": "Abu Dhar Al-Ghafari",
+      "option4": "En annan person",
+      "trueAnswer": "Abu Dhar Al-Ghafari"
+    },
+    {
+      "question": "Den hastighet med vilken ett bi viftar med vingen per sekund.",
+      "option1": "600",
+      "option2": "360",
+      "option3": "540",
+      "option4": "120",
+      "trueAnswer": "360"
+    },
+    {
+      "question": "En berömd bok för arabvärlden, Abu Bakr al-Razi, så vad är det?",
+      "option1": "Läkemedel och sjukdomar",
+      "option2": "bild av levern",
+      "option3": "Andlig medicin",
+      "option4": "örtmedicin",
+      "trueAnswer": "Andlig medicin"
+    },
+    {
+      "question": "Hur många månader är dräktigheten för en elefanthona?",
+      "option1": "9 månader",
+      "option2": "11 månader",
+      "option3": "22 månader",
+      "option4": "32 månader",
+      "trueAnswer": "22 månader"
+    },
+    {
+      "question": "Varför ser växter mestadels gröna ut?",
+      "option1": "Eftersom den inte innehåller klorofyll",
+      "option2": "Eftersom den innehåller klorofyll",
+      "option3": "Eftersom den innehåller stärkelse",
+      "option4": "Eftersom den inte innehåller stärkelse",
+      "trueAnswer": "Eftersom den innehåller klorofyll"
+    },
+    {
+      "question": "Vet du hur många liter blod det finns i en person?",
+      "option1": "3",
+      "option2": "6",
+      "option3": "9",
+      "option4": "12",
+      "trueAnswer": "6"
+    },
+    {
+      "question": "Måttenhet för ljud",
+      "option1": "dB",
+      "option2": "Ω",
+      "option3": "V",
+      "option4": "jag",
+      "trueAnswer": "dB"
+    },
+    {
+      "question": "Hur många celler finns i den vuxna människokroppen?",
+      "option1": "23 miljarder celler",
+      "option2": "32 miljarder celler",
+      "option3": "46 miljarder celler",
+      "option4": "64 miljarder celler",
+      "trueAnswer": "32 miljarder celler"
+    },
+    {
+      "question": "Känner du till vitaminet som ansvarar för att stärka synen?",
+      "option1": "Vitamin A",
+      "option2": "Vitamin B",
+      "option3": "C-vitamin",
+      "option4": "Vitamin D",
+      "trueAnswer": "Vitamin A"
+    },
+    {
+      "question": "På hur många år ägde VM-matchen mellan lagen rum?",
+      "option1": "1902 ",
+      "option2": "1884",
+      "option3": "1930",
+      "option4": "1963",
+      "trueAnswer": "1930"
+    },
+    {
+      "question": "Hon vann VM två gånger i rad, vem är hon?",
+      "option1": "Italien",
+      "option2": "Tyskland",
+      "option3": "Brasilien",
+      "option4": "England",
+      "trueAnswer": "Italien"
+    },
+    {
+      "question": "Hur många prostrationer nämns i den heliga Koranen?",
+      "option1": "12",
+      "option2": "13",
+      "option3": "14",
+      "option4": "15",
+      "trueAnswer": "15"
+    },
+    {
+      "question": "Vem var den första att upptäcka dominospelet?",
+      "option1": "Babyloniernas",
+      "option2": "tyskar",
+      "option3": "araber",
+      "option4": "Japanerna",
+      "trueAnswer": "Babyloniernas"
+    },
+    {
+      "question": "De är de första som går runt Kaba.",
+      "option1": "Människor",
+      "option2": "Änglar",
+      "option3": "Jinn",
+      "option4": "Det finns inget svar",
+      "trueAnswer": "Änglar"
+    },
+    {
+      "question": "Hur många fot för en myra?",
+      "option1": "4",
+      "option2": "2",
+      "option3": "6",
+      "option4": "8",
+      "trueAnswer": "6"
+    },
+    {
+      "question": "Vilken är den första moskén som byggdes i Egypten?",
+      "option1": "Amr Ibn Al-Aas-moskén",
+      "option2": "Muhammad Ali-moskén",
+      "option3": "Al-Azhar-moskén",
+      "option4": "Al-Hussein-moskén",
+      "trueAnswer": "Amr Ibn Al-Aas-moskén"
+    },
+    {
+      "question": "Hur många tänder har katten?",
+      "option1": "30",
+      "option2": "40",
+      "option3": "50",
+      "option4": "60",
+      "trueAnswer": "40"
+    },
+    {
+      "question": "Vilket är det snabbaste djuret i världen?",
+      "option1": "Hästen",
+      "option2": "Lejonet",
+      "option3": "Gepard",
+      "option4": "Tiger",
+      "trueAnswer": "Gepard"
+    },
+    {
+      "question": "Vad är antalet hjärtan i en bläckfisk?",
+      "option1": "0",
+      "option2": "1",
+      "option3": "2",
+      "option4": "3",
+      "trueAnswer": "3"
+    },
+    {
+      "question": "Vilket är det tyngsta djuret på planeten?",
+      "option1": "Blåvalen",
+      "option2": "Elefanten",
+      "option3": "Hajar",
+      "option4": "Tonfisk",
+      "trueAnswer": "Blåvalen"
+    },
+    {
+      "question": "En gång undertecknat Khudaibiya?",
+      "option1": "år 1 AH",
+      "option2": "år 3 AH",
+      "option3": "år 6 AH",
+      "option4": "år 9 AH",
+      "trueAnswer": "år 6 AH"
+    },
+    {
+      "question": "Vad syftar begreppet svart guld på?",
+      "option1": "kol",
+      "option2": "Dött hav",
+      "option3": "petroleum",
+      "option4": "kol",
+      "trueAnswer": "petroleum"
+    },
+    {
+      "question": "En världsberömd egyptisk vetenskapsman som vann Nobelpriset; ",
+      "option1": "Farouk Zewail",
+      "option2": "Ahmed El-Baz",
+      "option3": "Farouk El-Baz",
+      "option4": "Ahmed Zewail",
+      "trueAnswer": "Ahmed Zewail"
+    },
+    {
+      "question": "Pyramiden i Khufu i Giza är den stora pyramiden, hur hög är den?",
+      "option1": "99 meter",
+      "option2": "121 meter",
+      "option3": "138 meter",
+      "option4": "142 meter",
+      "trueAnswer": "138 meter"
+    },
+    {
+      "question": "Vilket land har den största befolkningen i världen?",
+      "option1": "Kina",
+      "option2": "Indien",
+      "option3": "Malaysia",
+      "option4": "Japan",
+      "trueAnswer": "Kina"
+    },
+    {
+      "question": "Det är den största viken i världen; ",
+      "option1": "Mexikanska golfen",
+      "option2": "Bengaliska viken",
+      "option3": "Arabiska viken",
+      "option4": "Persiska viken",
+      "trueAnswer": "Mexikanska golfen"
+    },
+    {
+      "question": "Vilket är det arabiska landet där staden Jerusalem ligger?",
+      "option1": "Egypten",
+      "option2": "Saudiarabien",
+      "option3": "Palestina",
+      "option4": "Libanon",
+      "trueAnswer": "Palestina"
+    },
+    {
+      "question": "en vetenskapsman som bevisade och upptäckte lagen om gravitationell attraktion; ",
+      "option1": "Addison",
+      "option2": "Newton",
+      "option3": "Marconi",
+      "option4": "Hertz",
+      "trueAnswer": "Newton"
+    },
+    {
+      "question": "Vem är människans moder sedan urminnes tider?",
+      "option1": "Mariam",
+      "option2": "Eve",
+      "option3": "ayishah",
+      "option4": "Fatema",
+      "trueAnswer": "Eve"
+    },
+    {
+      "question": "Vad är det första som skapas av människor?",
+      "option1": "Adam",
+      "option2": "Ibrahim",
+      "option3": "Noah",
+      "option4": "Ismael",
+      "trueAnswer": "Adam"
+    },
+    {
+      "question": "Vilken stad är huvudstad i Turkiet?",
+      "option1": "Istanbul",
+      "option2": "Antalya",
+      "option3": "Ankara",
+      "option4": "Qastamoni",
+      "trueAnswer": "Ankara"
+    },
+    {
+      "question": "Vilket är det enda djuret vars ögon är öppna när de sover?",
+      "option1": "Lejonet",
+      "option2": "Val",
+      "option3": "delfin",
+      "option4": "Kamel",
+      "trueAnswer": "delfin"
+    },
+    {
+      "question": "Vilket djur har det starkaste minnet i världen?",
+      "option1": "Lejonet",
+      "option2": "Val",
+      "option3": "delfin",
+      "option4": "Kamel",
+      "trueAnswer": "Kamel"
+    },
+    {
+      "question": "Vilken är den första fågeln som dök upp på jorden?",
+      "option1": "Kråkan",
+      "option2": "falk",
+      "option3": "Sparv",
+      "option4": "Örn",
+      "trueAnswer": "Kråkan"
+    },
+    {
+      "question": "Det finns ett land som inledde en kärnvapenattack mot Hiroshima och Nagasaki, så vad är detta för land?",
+      "option1": "England",
+      "option2": "Amerikas förenta stater",
+      "option3": "Tyskland",
+      "option4": "Frankrike",
+      "trueAnswer": "Amerikas förenta stater"
+    },
+    {
+      "question": "Vilket djur anses vara det smartaste ryggradslösa djuret i hela världen?",
+      "option1": "fisk",
+      "option2": "Val",
+      "option3": "bläckfisk",
+      "option4": "delfin",
+      "trueAnswer": "bläckfisk"
+    },
+    {
+      "question": "Hur många arabländer finns på den afrikanska kontinenten?",
+      "option1": "9",
+      "option2": "12",
+      "option3": "6",
+      "option4": "8",
+      "trueAnswer": "9"
+    },
+    {
+      "question": "Världens längsta flod?",
+      "option1": "Yangtze-floden",
+      "option2": "Amazonfloden",
+      "option3": "Nilen",
+      "option4": "Floden finns inte här",
+      "trueAnswer": "Amazonfloden"
+    },
+    {
+      "question": "De starkaste typerna av stenar, vilka är de?",
+      "option1": "Kalksten",
+      "option2": "pärlor",
+      "option3": "diamant-",
+      "option4": "guld-",
+      "trueAnswer": "diamant-"
+    },
+    {
+      "question": "I vilken stad föddes Imam Ahmed bin Hanbal?",
+      "option1": "Mecka",
+      "option2": "Nordafrika",
+      "option3": "Östeuropa",
+      "option4": "Bagdad",
+      "trueAnswer": "Bagdad"
+    },
+    {
+      "question": "På vilken kontinent ligger staten Palestina?",
+      "option1": "Sydamerika",
+      "option2": "Europa",
+      "option3": "Asien",
+      "option4": "Afrika",
+      "trueAnswer": "Asien"
+    },
+    {
+      "question": "Den snabbaste havsdjuren, vad är det?",
+      "option1": "tonfisk",
+      "option2": "Hajar",
+      "option3": "Val",
+      "option4": "Sjöhäst",
+      "trueAnswer": "tonfisk"
+    }
+  ]
+}
