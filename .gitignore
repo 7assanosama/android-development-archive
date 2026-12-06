@@ -1,33 +1,50 @@
-# Built application files
-*.apk
-*.ap_
+﻿# Android / Gradle build outputs
+**/build/
+**/.gradle/
+**/.cxx/
+**/captures/
+**/.externalNativeBuild/
 
-# Files for the local build
-/local.properties
-/.idea/
-/.gradle/
-/build/
-
-# ProGuard
-/proguard/
-/proguard-project.txt
-
-# Firebase
-google-services.json
-
-# OpenSSL
-*.csr
-*.pem
-
-# Keystore
-*.keystore
-*.jks
-*.ks
-
-# IntelliJ
-.idea/
+# IDE
+**/.idea/
 *.iml
+*.ipr
+*.iws
 
-# OS specific
+# Local configuration
+local.properties
+**/local.properties
+
+# Compiled / generated release artifacts
+*.apk
+*.aab
+*.ap_
+*.dm
+**/release/
+**/debug/
+
+# Keystores / signing (never commit)
+*.jks
+*.keystore
+*.ks
+*.pem
+*.csr
+key.properties
+**/keystore.properties
+
+# Google / Firebase local config
+google-services.json
+**/google-services.json
+
+# Logs / temp
+*.log
+*.tmp
+*.temp
+
+# OS-specific
 .DS_Store
 Thumbs.db
+Desktop.ini
+
+# Misc
+*.hprof

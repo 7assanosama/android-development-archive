@@ -1,125 +1,100 @@
-# android-development-archive
+﻿# Android Development Archive
 
-Repository of legacy Android Studio projects built with Java and Kotlin.
+A curated archive of **18 standalone Android projects** built with Java and/or Kotlin. This repository preserves a collection of learning projects, utility apps, and experimental prototypes in one place for reference, study, and reuse.
 
-## Repository Overview
+> This is a multi-project archive, not a single Gradle project. Open each project folder individually in Android Studio.
 
-This collection represents Android development experiments and practical work spanning several years of learning and development. The projects were built using Android Studio with both Java and Kotlin, targeting various Android API levels and showcasing different aspects of Android development.
+## Repository at a Glance
 
-These projects represent my practical work and experiments in Android development, ranging from simple tutorials to more complex applications involving services, receivers, and custom views.
+- **Projects:** 18 independent Android apps
+- **Languages:** Java, Kotlin, and mixed Kotlin/Java
+- **Build systems:** Gradle (Groovy & Kotlin DSL, depending on project)
+- **Structure:** One top-level folder per project, each with its own source, resources, and Gradle configuration
 
-## Project Catalog
+## Projects
 
-| Project | Description | Technologies |
-|---|---|---|
-| AutoClicks | Automation tool that displays a floating window for click automation and screen position tracking | Java, Android Gradle Plugin 8.0.2, Material Components |
-| Batterylivewallpaper | Live wallpaper project demonstrating battery-aware animation and custom visual effects | Java, Android Gradle Plugin 8.0.2 |
-| Bodyposedetectionapp | Activity and pose detection application using camera input with user authentication system | Kotlin + Java, Android Gradle Plugin 8.2.1, Firebase |
-| CameraBan | System-level app that blocks the camera using DeviceAdmin receiver and overlay service | Java, Android Gradle Plugin 7.4.1 |
-| Doyoyknow | Trivia/quiz game with multiple categories and language support | Java, Android Gradle Plugin 7.4.1 |
-| EasyMoji | Emoji keyboard and symbol app with floating window and various input methods | Java, Android Gradle Plugin 7.4.1 |
-| hodan_lil_motaqueen | Basic Android application with core activities and database handling | Kotlin + Java, Android Gradle Plugin 8.2.1 |
-| Javatutorial | Java-focused Android tutorial project demonstrating fundamental concepts | Java, Android Gradle Plugin 7.4.1 |
-| my_dark_wallpapers | Collection of dark-themed wallpapers with settings and preview | Java, Android Gradle Plugin 7.4.1 |
-| MyDarkWall | Dark wallpaper application with material design interface | Kotlin, Android Gradle Plugin 8.2.2 |
-| Passgeneratorandsaver | Password generation and storage utility with secure storage | Kotlin + Java, Android Gradle Plugin 8.2.2 |
-| Passwordgeneratorandsaver | Alternative password generator and saver with material design | Java, Android Gradle Plugin 8.2.2 |
-| Quran | Quran-related application with prayer times and Islamic features | Kotlin + Java, Android Gradle Plugin 7.4.1, Firebase |
-| tafser | Content display application with multiple language support and raw resource data | Kotlin + Java, Android Gradle Plugin 7.4.1, Firebase |
-| Textfromweb | Android app fetching and displaying text from web sources | Java, Android Gradle Plugin 8.0.2 |
-| texts | Simple text-based application with material design interface | Java, Android Gradle Plugin 8.0.2 |
-| theplatform | Application demonstrating platform-integrated features and services | Kotlin, Android Gradle Plugin with Google Services |
-| WhatsApptools | Utility tools related to WhatsApp integration and features | Kotlin + Java, Android Gradle Plugin 8.0.2 |
+| # | Project | Description | Main Technologies | Directory |
+|---|---------|-------------|-------------------|-----------|
+| 1 | AutoClicks | Floating-window automation tool for screen tap/position assistance and coordinate tracking. | Java, Android SDK, Overlay/Foreground Service | [`AutoClicks/`](./AutoClicks/) |
+| 2 | Batterylivewallpaper | Live wallpaper that adapts its visuals based on device battery state. | Java, Android Live Wallpaper API | [`Batterylivewallpaper/`](./Batterylivewallpaper/) |
+| 3 | Bodyposedetectionapp | Camera-based pose detection demo with local user login/registration and embedded video content. | Kotlin + Java, Camera, SQLite, WebView | [`Bodyposedetectionapp/`](./Bodyposedetectionapp/) |
+| 4 | CameraBan | Device-admin utility that blocks camera access and shows an overlay/foreground service indicator. | Java, DevicePolicyManager, Overlay Service | [`CameraBan/`](./CameraBan/) |
+| 5 | Doyoyknow | Trivia/quiz game with categories, multilingual content, and image-based questions. | Java, RecyclerView, JSON assets, Material Components | [`Doyoyknow/`](./Doyoyknow/) |
+| 6 | EasyMoji | Emoji/symbol utility with categorized content and floating-window input support. | Java, Overlay Window, AndroidX | [`EasyMoji/`](./EasyMoji/) |
+| 7 | hodan_lil_motaqueen | Foundational multi-screen Android app with local SQLite-backed user flows. | Kotlin + Java, SQLite, AndroidX | [`hodan_lil_motaqueen/`](./hodan_lil_motaqueen/) |
+| 8 | Javatutorial | Beginner-oriented Java/Android tutorial app demonstrating core Android concepts. | Java, Android SDK, AndroidX | [`Javatutorial/`](./Javatutorial/) |
+| 9 | MyDarkWall | Dark-themed wallpaper app with a clean Material-style interface. | Java, Material Components, AndroidX | [`MyDarkWall/`](./MyDarkWall/) |
+| 10 | my_dark_wallpapers | Dark wallpaper collection app with preview/settings-style selection flow. | Java, AndroidX | [`my_dark_wallpapers/`](./my_dark_wallpapers/) |
+| 11 | Passgeneratorandsaver | Password generator and local password-saving utility. | Kotlin, AndroidX, Material Components | [`Passgeneratorandsaver/`](./Passgeneratorandsaver/) |
+| 12 | Passwordgeneratorandsaver | Alternative password generator/saver app with a Material interface. | Kotlin, AndroidX, Material Components | [`Passwordgeneratorandsaver/`](./Passwordgeneratorandsaver/) |
+| 13 | Quran | Quran reading/prayer-times oriented Islamic app. | Kotlin, AndroidX, ViewBinding, Material Components | [`Quran/`](./Quran/) |
+| 14 | tafser | Multimedia/content display app with multilingual raw-resource content. | Kotlin, AndroidX, ViewBinding, JSON/raw resources | [`tafser/`](./tafser/) |
+| 15 | Textfromweb | Simple app that fetches and displays text content from the web. | Java, Networking/JSON parsing, AndroidX | [`Textfromweb/`](./Textfromweb/) |
+| 16 | Texts | Minimal text-focused Android app with a simple Material UI. | Java, AndroidX, Material Components | [`Texts/`](./Texts/) |
+| 17 | theplatform | Platform-integration demo app with modern Android/Kotlin setup. | Kotlin + Java, Gradle Kotlin DSL, AndroidX, Material Components | [`theplatform/`](./theplatform/) |
+| 18 | WhatsApptools | Utility app with WhatsApp-related helper features. | Kotlin, AndroidX, Material Components | [`WhatsApptools/`](./WhatsApptools/) |
 
-## Technologies Used Across the Collection
+## How to Use
 
-- **Android Gradle Plugin**: Versions 7.4.1 through 8.2.2
-- **Programming Languages**: Java, Kotlin (mixed usage across projects)
-- **Build Systems**: Gradle with both Groovy DSL and Kotlin DSL (build.gradle.kts)
-- **UI Components**: Material Design, ConstraintLayout, traditional XML layouts
-- **Architecture**: Activity-based approach with some Kotlin-specific patterns
-- **Database**: SQLite (in Bodyposedetectionapp and Passgeneratorandsaver projects)
-- **Network**: Web requests, JSON parsing, Firebase integration (in select projects)
-- **Permissions**: Varies by project from basic Internet to device administration and overlay windows
+### Prerequisites
+- **Android Studio** (latest stable recommended)
+- **Android SDK** matching each project's configured SDK levels
+- **JDK** compatible with the project's Gradle/AGP version (varies by project)
 
-## Historical Context
+### Open a Project
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/7assanosama/android-development-archive.git
+   ```
+2. In Android Studio, choose **Open** (not "Import") and select a specific project folder (for example, `Quran/`).
+3. Let Gradle sync finish.
+4. Build or run on an emulator/device.
 
-These projects represent my journey in Android development, starting from fundamental Java-based Android tutorials to more advanced Kotlin implementations. The collection includes:
+### Notes
+- Projects are independent; dependencies and Gradle versions may differ between them.
+- Some projects are older and may require matching older AGP/Gradle/JDK versions.
+- Firebase/Google services configuration files (such as `google-services.json`) are not included; related features may be disabled or require your own configuration.
+- Release signing keys/certificates are not included.
 
-- **Early experiments** (2020-2021): Projects built with older Android Gradle Plugin versions (7.4.1) and Java
-- **Transition phase** (2021-2022): Migration to Kotlin and newer AGP versions (8.0.x, 8.2.x)
-- **Practical applications**: Apps solving real problems (camera blocking, password generation, automation)
-- **Learning projects**: Tutorials, examples, and demonstrations of specific Android concepts
+## Repository Structure
 
-The repository preserves the evolution of Android development practices, including:
-- Build system evolution from Groovy to Kotlin DSL
-- Permission model changes across Android versions
-- Firebase integration patterns
-- Jetpack and AndroidX adoption
-- Material Design evolution
-
-## Individual Project Links
-
-Each project has its own README.md with detailed information:
-- AutoClicks
-- Batterylivewallpaper
-- Bodyposedetectionapp
-- CameraBan
-- Doyoyknow
-- EasyMoji
-- hodan_lil_motaqueen
-- Javatutorial
-- my_dark_wallpapers
-- MyDarkWall
-- Passgeneratorandsaver
-- Passwordgeneratorandsaver
-- Quran
-- tafser
-- Textfromweb
-- texts
-- theplatform
-- WhatsApptools
-
-## Prerequisites
-
-To build and run these projects:
-
-1. **Android Studio** (latest recommended version, some projects may work with older versions matching their AGP version)
-2. **Android SDK** with platform versions matching each project's `minSdk` and `targetSdk` settings
-3. **Gradle** (included via wrapper `gradlew` in each project)
-4. **Firebase configuration** (`google-services.json`) for projects using Firebase services (see individual project READMEs)
-
-## Installation and Setup
-
-1. Clone this repository
-2. Open any project in Android Studio
-3. Allow Gradle to sync and download dependencies
-4. Ensure `local.properties` points to your Android SDK (generated automatically on first build)
-5. For Firebase projects, place `google-services.json` in the appropriate module
-6. Build and run on a device or emulator
-
-## Build and Run
-
-Each project can be built using Android Studio or from the command line:
-
-```bash
-# From project root
-./gradlew assembleDebug
-
-# Or open in Android Studio and click "Run"
+```text
+android-development-archive/
+├── AutoClicks/
+├── Batterylivewallpaper/
+├── Bodyposedetectionapp/
+├── CameraBan/
+├── Doyoyknow/
+├── EasyMoji/
+├── hodan_lil_motaqueen/
+├── Javatutorial/
+├── MyDarkWall/
+├── my_dark_wallpapers/
+├── Passgeneratorandsaver/
+├── Passwordgeneratorandsaver/
+├── Quran/
+├── tafser/
+├── Textfromweb/
+├── Texts/
+├── theplatform/
+├── WhatsApptools/
+├── .gitignore
+└── README.md
 ```
 
-Configuration instructions vary by project - see individual README.md files for:
-- Minimum SDK version requirements
-- Target SDK version
-- Required dependencies
-- ProGuard/R8 configuration
-- signing configurations (none of these projects have release keystores committed)
+Each project directory contains its own Android app module(s), Gradle files, and project-specific README where available.
+
+## Maintenance / Cleanup Policy
+
+To keep the archive clean and safe to publish:
+- Source code, resources, manifests, Gradle configs, and project documentation are preserved.
+- Generated/local artifacts (such as `build/`, `.gradle/`, `.idea/`, local properties, and compiled release outputs) are excluded from version control.
+- No secrets, keystores, or machine-specific signing credentials are committed.
+
+## Contributing
+
+This repository is primarily an archive. If you spot documentation issues or a safe cleanup improvement, feel free to open an issue or pull request.
 
 ## License
 
-Each project should have its own LICENSE file. See individual project README.md files for license information. If no license is specified, these projects are for educational purposes and can be used as learning references.
-
----
-
-**Note:** These projects represent legacy Android development work using Java and Kotlin. They demonstrate the evolution of Android development practices and may require updates to build with current toolchains. Please review each project individually for suitability and compliance with your intended use."# android-development-archive" 
+License terms may vary by project. Check each project folder for its own `LICENSE` or licensing notes before reuse.
