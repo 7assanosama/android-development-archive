@@ -1,4 +1,4 @@
-﻿# Android / Gradle build outputs
+# Android / Gradle build outputs
 **/build/
 **/.gradle/
 **/.cxx/
@@ -22,6 +22,10 @@ local.properties
 *.dm
 **/release/
 **/debug/
+!**/src/debug/
+!**/src/debug/**
+!**/src/release/
+!**/src/release/**
 
 # Keystores / signing (never commit)
 *.jks

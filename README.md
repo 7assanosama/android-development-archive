@@ -1,38 +1,24 @@
-﻿# Android Development Archive
+# Android Development Archive
 
-A curated archive of **18 standalone Android projects** built with Java and/or Kotlin. This repository preserves a collection of learning projects, utility apps, and experimental prototypes in one place for reference, study, and reuse.
+A curated archive of standalone Android projects built with Java and/or Kotlin. This repository preserves learning projects, utility apps, and experimental prototypes in one place for reference, study, and reuse.
 
 > This is a multi-project archive, not a single Gradle project. Open each project folder individually in Android Studio.
 
 ## Repository at a Glance
 
-- **Projects:** 18 independent Android apps
-- **Languages:** Java, Kotlin, and mixed Kotlin/Java
-- **Build systems:** Gradle (Groovy & Kotlin DSL, depending on project)
-- **Structure:** One top-level folder per project, each with its own source, resources, and Gradle configuration
+- **Projects:** 4 independent Android apps
+- **Languages:** Java and Kotlin (mixed across projects)
+- **Build systems:** Gradle (project-specific configurations)
+- **Structure:** One top-level folder per project, each with its own app module, resources, and Gradle configuration
 
 ## Projects
 
 | # | Project | Description | Main Technologies | Directory |
 |---|---------|-------------|-------------------|-----------|
-| 1 | AutoClicks | Floating-window automation tool for screen tap/position assistance and coordinate tracking. | Java, Android SDK, Overlay/Foreground Service | [`AutoClicks/`](./AutoClicks/) |
-| 2 | Batterylivewallpaper | Live wallpaper that adapts its visuals based on device battery state. | Java, Android Live Wallpaper API | [`Batterylivewallpaper/`](./Batterylivewallpaper/) |
-| 3 | Bodyposedetectionapp | Camera-based pose detection demo with local user login/registration and embedded video content. | Kotlin + Java, Camera, SQLite, WebView | [`Bodyposedetectionapp/`](./Bodyposedetectionapp/) |
-| 4 | CameraBan | Device-admin utility that blocks camera access and shows an overlay/foreground service indicator. | Java, DevicePolicyManager, Overlay Service | [`CameraBan/`](./CameraBan/) |
-| 5 | Doyoyknow | Trivia/quiz game with categories, multilingual content, and image-based questions. | Java, RecyclerView, JSON assets, Material Components | [`Doyoyknow/`](./Doyoyknow/) |
-| 6 | EasyMoji | Emoji/symbol utility with categorized content and floating-window input support. | Java, Overlay Window, AndroidX | [`EasyMoji/`](./EasyMoji/) |
-| 7 | hodan_lil_motaqueen | Foundational multi-screen Android app with local SQLite-backed user flows. | Kotlin + Java, SQLite, AndroidX | [`hodan_lil_motaqueen/`](./hodan_lil_motaqueen/) |
-| 8 | Javatutorial | Beginner-oriented Java/Android tutorial app demonstrating core Android concepts. | Java, Android SDK, AndroidX | [`Javatutorial/`](./Javatutorial/) |
-| 9 | MyDarkWall | Dark-themed wallpaper app with a clean Material-style interface. | Java, Material Components, AndroidX | [`MyDarkWall/`](./MyDarkWall/) |
-| 10 | my_dark_wallpapers | Dark wallpaper collection app with preview/settings-style selection flow. | Java, AndroidX | [`my_dark_wallpapers/`](./my_dark_wallpapers/) |
-| 11 | Passgeneratorandsaver | Password generator and local password-saving utility. | Kotlin, AndroidX, Material Components | [`Passgeneratorandsaver/`](./Passgeneratorandsaver/) |
-| 12 | Passwordgeneratorandsaver | Alternative password generator/saver app with a Material interface. | Kotlin, AndroidX, Material Components | [`Passwordgeneratorandsaver/`](./Passwordgeneratorandsaver/) |
-| 13 | Quran | Quran reading/prayer-times oriented Islamic app. | Kotlin, AndroidX, ViewBinding, Material Components | [`Quran/`](./Quran/) |
-| 14 | tafser | Multimedia/content display app with multilingual raw-resource content. | Kotlin, AndroidX, ViewBinding, JSON/raw resources | [`tafser/`](./tafser/) |
-| 15 | Textfromweb | Simple app that fetches and displays text content from the web. | Java, Networking/JSON parsing, AndroidX | [`Textfromweb/`](./Textfromweb/) |
-| 16 | Texts | Minimal text-focused Android app with a simple Material UI. | Java, AndroidX, Material Components | [`Texts/`](./Texts/) |
-| 17 | theplatform | Platform-integration demo app with modern Android/Kotlin setup. | Kotlin + Java, Gradle Kotlin DSL, AndroidX, Material Components | [`theplatform/`](./theplatform/) |
-| 18 | WhatsApptools | Utility app with WhatsApp-related helper features. | Kotlin, AndroidX, Material Components | [`WhatsApptools/`](./WhatsApptools/) |
+| 1 | Batterylivewallpaper | Live wallpaper app that reflects device battery state, with customization options for wallpaper appearance. | Java, Android Live Wallpaper API, Android Services/Receivers | [`Batterylivewallpaper/`](./Batterylivewallpaper/) |
+| 2 | EasyMoji | Emoji and text-symbol utility with categorized content, text styling/decoration tools, and a floating window for quick access. | Java, Android Overlay/Foreground Service, AndroidX | [`EasyMoji/`](./EasyMoji/) |
+| 3 | my_dark_wallpapers | Wallpaper collection app for browsing and applying dark-themed wallpapers, with favorites and local image handling. | Java, AndroidX, Networking/Image loading | [`my_dark_wallpapers/`](./my_dark_wallpapers/) |
+| 4 | theplatform | Educational/course-platform application featuring courses, lessons, exams, and teacher screens. | Kotlin + Java, AndroidX, Material Components, ViewBinding | [`theplatform/`](./theplatform/) |
 
 ## How to Use
 
@@ -46,7 +32,7 @@ A curated archive of **18 standalone Android projects** built with Java and/or K
    ```bash
    git clone https://github.com/7assanosama/android-development-archive.git
    ```
-2. In Android Studio, choose **Open** (not "Import") and select a specific project folder (for example, `Quran/`).
+2. In Android Studio, choose **Open** (not "Import") and select a specific project folder (for example, `theplatform/`).
 3. Let Gradle sync finish.
 4. Build or run on an emulator/device.
 
@@ -60,35 +46,22 @@ A curated archive of **18 standalone Android projects** built with Java and/or K
 
 ```text
 android-development-archive/
-├── AutoClicks/
-├── Batterylivewallpaper/
-├── Bodyposedetectionapp/
-├── CameraBan/
-├── Doyoyknow/
-├── EasyMoji/
-├── hodan_lil_motaqueen/
-├── Javatutorial/
-├── MyDarkWall/
-├── my_dark_wallpapers/
-├── Passgeneratorandsaver/
-├── Passwordgeneratorandsaver/
-├── Quran/
-├── tafser/
-├── Textfromweb/
-├── Texts/
-├── theplatform/
-├── WhatsApptools/
-├── .gitignore
-└── README.md
++-- Batterylivewallpaper/
++-- EasyMoji/
++-- my_dark_wallpapers/
++-- theplatform/
++-- .gitignore
++-- README.md
 ```
 
-Each project directory contains its own Android app module(s), Gradle files, and project-specific README where available.
+Each project directory contains its own Android app module, Gradle files, and project-specific resources.
 
 ## Maintenance / Cleanup Policy
 
 To keep the archive clean and safe to publish:
 - Source code, resources, manifests, Gradle configs, and project documentation are preserved.
 - Generated/local artifacts (such as `build/`, `.gradle/`, `.idea/`, local properties, and compiled release outputs) are excluded from version control.
+- Android source-set directories under `src/debug/` and `src/release/` are preserved as source code (not treated as generated output folders).
 - No secrets, keystores, or machine-specific signing credentials are committed.
 
 ## Contributing
