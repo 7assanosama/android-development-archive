@@ -16,25 +16,45 @@ local.properties
 **/local.properties
 
 # Compiled / generated release artifacts
+# NOTE: keep these patterns scoped to build output directories. A blanket
+# "**/release/" or "**/debug/" would also ignore source sets such as
+# app/src/release and app/src/debug.
 *.apk
 *.aab
 *.ap_
 *.dm
-**/release/
-**/debug/
+**/app/release/
+**/app/debug/
+**/release/output-metadata.json
+**/release/baselineProfiles/
+**/release/mapping.txt
 
 # Keystores / signing (never commit)
 *.jks
 *.keystore
 *.ks
+*.p12
+*.pfx
 *.pem
 *.csr
 key.properties
+keystore.properties
 **/keystore.properties
+signing.properties
+**/signing.properties
 
 # Google / Firebase local config
 google-services.json
 **/google-services.json
+*firebase-adminsdk*.json
+
+# Environment / secret files
+.env
+.env.*
+secrets.properties
+**/secrets.properties
+secret.properties
+**/secret.properties
 
 # Logs / temp
 *.log
