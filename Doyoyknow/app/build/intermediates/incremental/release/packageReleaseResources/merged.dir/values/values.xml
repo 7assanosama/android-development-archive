@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:ns1="http://schemas.android.com/tools">
+    <color name="black">#000000</color>
+    <color name="colorPrimary">#202020</color>
+    <color name="colorPrimaryDark">#161616</color>
+    <color name="colorSecondary">#00BFA5</color>
+    <color name="ic_launcher_background">#202020</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="app_name">Do yoy know Pro</string>
+    <string name="ask_me_questions_game">Ask me - questions game</string>
+    <string name="chose_any_app">Choose an app to share the link</string>
+    <string name="do_you_really_want_out">Do you really want out?</string>
+    <string name="downloading">You will be able to use the application within a few seconds</string>
+    <string name="exit">Exit</string>
+    <string name="hello_you_have_20_questions_to_answer_and_for_each_question_you_have_9_seconds_your_score_will_appear_at_the_end_of_the_game">Hello, you have 20 questions to answer, and for each question you have 9 seconds, your score will appear at the end of the game</string>
+    <string name="language">Language</string>
+    <string name="more_of_our_apps">More of our apps</string>
+    <string name="play_again">Play again</string>
+    <string name="rate_app">Rate app</string>
+    <string name="read_more">Read more</string>
+    <string name="share_app">Share app</string>
+    <string name="start">Start</string>
+    <string name="the_correct_answer">The correct answer : </string>
+    <string name="welcome">Welcome</string>
+    <string name="welcome_desc">Welcome to \"Do you know\" application We are preparing everything for you. You will be able to use the application within a few seconds</string>
+    <string name="you_chose">you chose : </string>
+    <string name="you_loved">You loved</string>
+    <string name="your_score_is">Your score is</string>
+    <style name="Theme.DoYoyKnow" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
+        <item name="colorAccent">@color/white</item>
+        
+        <item name="android:statusBarColor" ns1:targetApi="l">@color/colorPrimaryDark</item>
+        
+        <item name="android:textAllCaps">false</item>
+    </style>
+    <style name="WideDialog" parent="Theme.Material3.Light.Dialog">
+        
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
+        <item name="colorAccent">@color/white</item>
+
+        <item name="android:hapticFeedbackEnabled">true</item>
+        <item name="android:soundEffectsEnabled">true</item>
+        <item name="android:windowMinWidthMajor">80%</item>
+        <item name="android:windowMinWidthMinor">80%</item>
+    </style>
+</resources>

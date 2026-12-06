@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sabes?</string>
+    <string name="ask_me_questions_game">Pregúntame - xogo de preguntas</string>
+    <string name="chose_any_app">Escolle unha aplicación para compartir a ligazón</string>
+    <string name="do_you_really_want_out">Realmente queres saír?</string>
+    <string name="downloading">Poderás usar a aplicación nuns segundos</string>
+    <string name="exit">Saír</string>
+    <string name="hello_you_have_20_questions_to_answer_and_for_each_question_you_have_9_seconds_your_score_will_appear_at_the_end_of_the_game">Ola, tes 20 preguntas que responder e por cada pregunta tes 9 segundos, a túa puntuación aparecerá ao final do xogo</string>
+    <string name="language">Lingua</string>
+    <string name="more_of_our_apps">Máis das nosas aplicacións</string>
+    <string name="play_again">Xoga de novo</string>
+    <string name="rate_app">Valorar aplicación</string>
+    <string name="read_more">Le máis</string>
+    <string name="share_app">Compartir aplicación</string>
+    <string name="start">Comeza</string>
+    <string name="the_correct_answer">A resposta correcta:</string>
+    <string name="welcome">Benvido</string>
+    <string name="welcome_desc">Benvido á aplicación \"Sabes\" Estamos preparando todo para ti. Poderás usar a aplicación nuns segundos</string>
+    <string name="you_chose">escolleches:</string>
+    <string name="you_loved">Amabas</string>
+    <string name="your_score_is">A túa puntuación é</string>
+</resources>

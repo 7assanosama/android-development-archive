@@ -1,0 +1,382 @@
+[
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/drawable-anydpi-v21_ic_rate.xml.flat",
+        "source": "com.learnjavapro.android.app-pngs-25:/drawable-anydpi-v21/ic_rate.xml"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/layout_activity_lesson.xml.flat",
+        "source": "com.learnjavapro.android.app-main-32:/layout/activity_lesson.xml"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.learnjavapro.android.app-main-32:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/drawable-hdpi_ic_share.png.flat",
+        "source": "com.learnjavapro.android.app-pngs-25:/drawable-hdpi/ic_share.png"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "com.learnjavapro.android.app-main-32:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/mipmap-xxhdpi_ic_launcher_foreground.png.flat",
+        "source": "com.learnjavapro.android.app-main-32:/mipmap-xxhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/drawable-ldpi_ic_java.png.flat",
+        "source": "com.learnjavapro.android.app-pngs-25:/drawable-ldpi/ic_java.png"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/drawable-mdpi_ic_java.png.flat",
+        "source": "com.learnjavapro.android.app-pngs-25:/drawable-mdpi/ic_java.png"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/drawable-hdpi_ic_java.png.flat",
+        "source": "com.learnjavapro.android.app-pngs-25:/drawable-hdpi/ic_java.png"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/drawable-hdpi_ic_more.png.flat",
+        "source": "com.learnjavapro.android.app-pngs-25:/drawable-hdpi/ic_more.png"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/drawable-mdpi_ic_more.png.flat",
+        "source": "com.learnjavapro.android.app-pngs-25:/drawable-mdpi/ic_more.png"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/drawable-xxxhdpi_ic_lang.png.flat",
+        "source": "com.learnjavapro.android.app-pngs-25:/drawable-xxxhdpi/ic_lang.png"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/drawable-xxhdpi_ic_logo.png.flat",
+        "source": "com.learnjavapro.android.app-pngs-25:/drawable-xxhdpi/ic_logo.png"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "com.learnjavapro.android.app-main-32:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/drawable-xhdpi_ic_minus.png.flat",
+        "source": "com.learnjavapro.android.app-pngs-25:/drawable-xhdpi/ic_minus.png"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/drawable-xxxhdpi_ic_rate.png.flat",
+        "source": "com.learnjavapro.android.app-pngs-25:/drawable-xxxhdpi/ic_rate.png"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/drawable-anydpi-v21_ic_plus.xml.flat",
+        "source": "com.learnjavapro.android.app-pngs-25:/drawable-anydpi-v21/ic_plus.xml"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/drawable-anydpi-v21_ic_java.xml.flat",
+        "source": "com.learnjavapro.android.app-pngs-25:/drawable-anydpi-v21/ic_java.xml"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/layout_nav_header_main.xml.flat",
+        "source": "com.learnjavapro.android.app-main-32:/layout/nav_header_main.xml"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/drawable-mdpi_ic_minus.png.flat",
+        "source": "com.learnjavapro.android.app-pngs-25:/drawable-mdpi/ic_minus.png"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/mipmap-xxxhdpi_ic_launcher_foreground.png.flat",
+        "source": "com.learnjavapro.android.app-main-32:/mipmap-xxxhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/drawable-xxhdpi_ic_facebook.png.flat",
+        "source": "com.learnjavapro.android.app-pngs-25:/drawable-xxhdpi/ic_facebook.png"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.learnjavapro.android.app-main-32:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "com.learnjavapro.android.app-main-32:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/drawable-anydpi-v24_ic_share.xml.flat",
+        "source": "com.learnjavapro.android.app-pngs-25:/drawable-anydpi-v24/ic_share.xml"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/drawable-xxxhdpi_ic_logo.png.flat",
+        "source": "com.learnjavapro.android.app-pngs-25:/drawable-xxxhdpi/ic_logo.png"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/drawable-xhdpi_ic_web.png.flat",
+        "source": "com.learnjavapro.android.app-pngs-25:/drawable-xhdpi/ic_web.png"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/drawable-xxhdpi_ic_web.png.flat",
+        "source": "com.learnjavapro.android.app-pngs-25:/drawable-xxhdpi/ic_web.png"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/drawable-hdpi_ic_lang.png.flat",
+        "source": "com.learnjavapro.android.app-pngs-25:/drawable-hdpi/ic_lang.png"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/drawable-xxhdpi_ic_plus.png.flat",
+        "source": "com.learnjavapro.android.app-pngs-25:/drawable-xxhdpi/ic_plus.png"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/drawable-ldpi_ic_minus.png.flat",
+        "source": "com.learnjavapro.android.app-pngs-25:/drawable-ldpi/ic_minus.png"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.learnjavapro.android.app-main-32:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/drawable-hdpi_ic_rate.png.flat",
+        "source": "com.learnjavapro.android.app-pngs-25:/drawable-hdpi/ic_rate.png"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "com.learnjavapro.android.app-main-32:/mipmap-xhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/drawable-xxxhdpi_ic_plus.png.flat",
+        "source": "com.learnjavapro.android.app-pngs-25:/drawable-xxxhdpi/ic_plus.png"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/drawable-mdpi_ic_facebook.png.flat",
+        "source": "com.learnjavapro.android.app-pngs-25:/drawable-mdpi/ic_facebook.png"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/menu_drawer.xml.flat",
+        "source": "com.learnjavapro.android.app-main-32:/menu/drawer.xml"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/drawable-xxhdpi_ic_minus.png.flat",
+        "source": "com.learnjavapro.android.app-pngs-25:/drawable-xxhdpi/ic_minus.png"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/drawable-ldpi_ic_rate.png.flat",
+        "source": "com.learnjavapro.android.app-pngs-25:/drawable-ldpi/ic_rate.png"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/drawable-xhdpi_ic_more.png.flat",
+        "source": "com.learnjavapro.android.app-pngs-25:/drawable-xhdpi/ic_more.png"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/drawable-ldpi_ic_facebook.png.flat",
+        "source": "com.learnjavapro.android.app-pngs-25:/drawable-ldpi/ic_facebook.png"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/drawable-ldpi_ic_lang.png.flat",
+        "source": "com.learnjavapro.android.app-pngs-25:/drawable-ldpi/ic_lang.png"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/drawable-xxxhdpi_ic_minus.png.flat",
+        "source": "com.learnjavapro.android.app-pngs-25:/drawable-xxxhdpi/ic_minus.png"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/drawable-xhdpi_ic_java.png.flat",
+        "source": "com.learnjavapro.android.app-pngs-25:/drawable-xhdpi/ic_java.png"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/drawable-mdpi_ic_plus.png.flat",
+        "source": "com.learnjavapro.android.app-pngs-25:/drawable-mdpi/ic_plus.png"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/drawable-ldpi_ic_logo.png.flat",
+        "source": "com.learnjavapro.android.app-pngs-25:/drawable-ldpi/ic_logo.png"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/drawable-xhdpi_ic_facebook.png.flat",
+        "source": "com.learnjavapro.android.app-pngs-25:/drawable-xhdpi/ic_facebook.png"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/drawable-mdpi_ic_share.png.flat",
+        "source": "com.learnjavapro.android.app-pngs-25:/drawable-mdpi/ic_share.png"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/layout_list_content.xml.flat",
+        "source": "com.learnjavapro.android.app-main-32:/layout/list_content.xml"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "com.learnjavapro.android.app-main-32:/mipmap-mdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/drawable-anydpi-v21_ic_more.xml.flat",
+        "source": "com.learnjavapro.android.app-pngs-25:/drawable-anydpi-v21/ic_more.xml"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/drawable-hdpi_ic_facebook.png.flat",
+        "source": "com.learnjavapro.android.app-pngs-25:/drawable-hdpi/ic_facebook.png"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/drawable-xxhdpi_ic_java.png.flat",
+        "source": "com.learnjavapro.android.app-pngs-25:/drawable-xxhdpi/ic_java.png"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/drawable-mdpi_ic_rate.png.flat",
+        "source": "com.learnjavapro.android.app-pngs-25:/drawable-mdpi/ic_rate.png"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/drawable-xxhdpi_ic_more.png.flat",
+        "source": "com.learnjavapro.android.app-pngs-25:/drawable-xxhdpi/ic_more.png"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/drawable-xhdpi_ic_share.png.flat",
+        "source": "com.learnjavapro.android.app-pngs-25:/drawable-xhdpi/ic_share.png"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "com.learnjavapro.android.app-main-32:/mipmap-xxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "com.learnjavapro.android.app-main-32:/mipmap-xxxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/drawable-mdpi_ic_lang.png.flat",
+        "source": "com.learnjavapro.android.app-pngs-25:/drawable-mdpi/ic_lang.png"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/drawable-xhdpi_ic_rate.png.flat",
+        "source": "com.learnjavapro.android.app-pngs-25:/drawable-xhdpi/ic_rate.png"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/drawable-mdpi_ic_logo.png.flat",
+        "source": "com.learnjavapro.android.app-pngs-25:/drawable-mdpi/ic_logo.png"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/drawable-hdpi_ic_logo.png.flat",
+        "source": "com.learnjavapro.android.app-pngs-25:/drawable-hdpi/ic_logo.png"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/drawable-ldpi_ic_web.png.flat",
+        "source": "com.learnjavapro.android.app-pngs-25:/drawable-ldpi/ic_web.png"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/layout_not_instaled_from_google.xml.flat",
+        "source": "com.learnjavapro.android.app-main-32:/layout/not_instaled_from_google.xml"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "com.learnjavapro.android.app-main-32:/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/drawable-anydpi-v21_ic_minus.xml.flat",
+        "source": "com.learnjavapro.android.app-pngs-25:/drawable-anydpi-v21/ic_minus.xml"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/drawable-ldpi_ic_plus.png.flat",
+        "source": "com.learnjavapro.android.app-pngs-25:/drawable-ldpi/ic_plus.png"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/layout_activity_main.xml.flat",
+        "source": "com.learnjavapro.android.app-main-32:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/mipmap-hdpi_ic_launcher_foreground.png.flat",
+        "source": "com.learnjavapro.android.app-main-32:/mipmap-hdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "com.learnjavapro.android.app-main-32:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/drawable-anydpi-v21_ic_lang.xml.flat",
+        "source": "com.learnjavapro.android.app-pngs-25:/drawable-anydpi-v21/ic_lang.xml"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/drawable-xhdpi_ic_logo.png.flat",
+        "source": "com.learnjavapro.android.app-pngs-25:/drawable-xhdpi/ic_logo.png"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/layout_content_main.xml.flat",
+        "source": "com.learnjavapro.android.app-main-32:/layout/content_main.xml"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/drawable-anydpi-v21_ic_facebook.xml.flat",
+        "source": "com.learnjavapro.android.app-pngs-25:/drawable-anydpi-v21/ic_facebook.xml"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/drawable-anydpi-v21_ic_logo.xml.flat",
+        "source": "com.learnjavapro.android.app-pngs-25:/drawable-anydpi-v21/ic_logo.xml"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/drawable-xhdpi_ic_lang.png.flat",
+        "source": "com.learnjavapro.android.app-pngs-25:/drawable-xhdpi/ic_lang.png"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/drawable-xhdpi_ic_plus.png.flat",
+        "source": "com.learnjavapro.android.app-pngs-25:/drawable-xhdpi/ic_plus.png"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/drawable-hdpi_ic_web.png.flat",
+        "source": "com.learnjavapro.android.app-pngs-25:/drawable-hdpi/ic_web.png"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/mipmap-mdpi_ic_launcher_foreground.png.flat",
+        "source": "com.learnjavapro.android.app-main-32:/mipmap-mdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/drawable-xxxhdpi_ic_web.png.flat",
+        "source": "com.learnjavapro.android.app-pngs-25:/drawable-xxxhdpi/ic_web.png"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/drawable-anydpi-v21_ic_web.xml.flat",
+        "source": "com.learnjavapro.android.app-pngs-25:/drawable-anydpi-v21/ic_web.xml"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/drawable-ldpi_ic_more.png.flat",
+        "source": "com.learnjavapro.android.app-pngs-25:/drawable-ldpi/ic_more.png"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/drawable-xxhdpi_ic_lang.png.flat",
+        "source": "com.learnjavapro.android.app-pngs-25:/drawable-xxhdpi/ic_lang.png"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/drawable-hdpi_ic_plus.png.flat",
+        "source": "com.learnjavapro.android.app-pngs-25:/drawable-hdpi/ic_plus.png"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/drawable-xxhdpi_ic_rate.png.flat",
+        "source": "com.learnjavapro.android.app-pngs-25:/drawable-xxhdpi/ic_rate.png"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/drawable-mdpi_ic_web.png.flat",
+        "source": "com.learnjavapro.android.app-pngs-25:/drawable-mdpi/ic_web.png"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/drawable-xxxhdpi_ic_java.png.flat",
+        "source": "com.learnjavapro.android.app-pngs-25:/drawable-xxxhdpi/ic_java.png"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/drawable-xxxhdpi_ic_share.png.flat",
+        "source": "com.learnjavapro.android.app-pngs-25:/drawable-xxxhdpi/ic_share.png"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/mipmap-xhdpi_ic_launcher_foreground.png.flat",
+        "source": "com.learnjavapro.android.app-main-32:/mipmap-xhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/drawable-xxxhdpi_ic_more.png.flat",
+        "source": "com.learnjavapro.android.app-pngs-25:/drawable-xxxhdpi/ic_more.png"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/drawable-xxxhdpi_ic_facebook.png.flat",
+        "source": "com.learnjavapro.android.app-pngs-25:/drawable-xxxhdpi/ic_facebook.png"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/layout_activity_splash.xml.flat",
+        "source": "com.learnjavapro.android.app-main-32:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/drawable-ldpi_ic_share.png.flat",
+        "source": "com.learnjavapro.android.app-pngs-25:/drawable-ldpi/ic_share.png"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/drawable-hdpi_ic_minus.png.flat",
+        "source": "com.learnjavapro.android.app-pngs-25:/drawable-hdpi/ic_minus.png"
+    },
+    {
+        "merged": "com.learnjavapro.android.app-merged_res-30:/drawable-xxhdpi_ic_share.png.flat",
+        "source": "com.learnjavapro.android.app-pngs-25:/drawable-xxhdpi/ic_share.png"
+    }
+]

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="add_to_favorite">Yongera ku by\'oyagala</string>
+    <string name="add_to_trash">Okwongerako mu kasasiro</string>
+    <string name="added_to_favorite">Yayongedde ku favorite</string>
+    <string name="added_to_trash">Yayongedde mu kasasiro</string>
+    <string name="check_network">Kebera omukutu gwo</string>
+    <string name="chose_any_app">Londa app yonna :</string>
+    <string name="double_click_to_add_to_trash">Nyiga emirundi ebiri okwongera mu kasasiro</string>
+    <string name="downloading">Okuwanula ebikozesebwa. Nsaba mulinde...</string>
+    <string name="no_content_found">Tewali birimu bizuuliddwa</string>
+    <string name="other">Lala</string>
+    <string name="permanently_delete">Okusazaamu enkalakkalira</string>
+    <string name="press_to_start_download">Nywa okutandika okuwanula</string>
+    <string name="rate_app">Rate app</string>
+    <string name="recovery">Okuwona</string>
+    <string name="recycle_bin">Ekibbo ky’ebikozesebwa mu kukola ebintu ebirala</string>
+    <string name="remove_from_favourites">Ggyako ku by’oyagala</string>
+    <string name="save">Okununula</string>
+    <string name="save_done">Teeka kikoleddwa</string>
+    <string name="set_as_wallpaper">Teeka nga wallpaper</string>
+    <string name="share">Omugabo</string>
+    <string name="share_app">Gabana app</string>
+    <string name="wallpaper_set">Wallpaper ebadde eteekeddwawo</string>
+    <string name="welcome_desc">Twetaaga ebikozesebwa mu kuwanula app okusobola okugenda mu maaso.</string>
+    <string name="you_loved">Wayagala nnyo</string>
+</resources>

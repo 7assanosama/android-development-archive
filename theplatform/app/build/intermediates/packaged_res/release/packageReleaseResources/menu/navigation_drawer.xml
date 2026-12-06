@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/main_item"
+        android:title="@string/main">
+        <menu>
+            <item
+                android:id="@+id/starred"
+                android:checkable="true"
+                android:icon="@drawable/ic_starred"
+                android:title="@string/starred"
+                app:showAsAction="ifRoom" />
+            <item
+                android:id="@+id/my_courses"
+                android:checkable="true"
+                android:icon="@drawable/ic_my_courses"
+                android:title="@string/my_courses"
+                app:showAsAction="ifRoom" />
+            <!--<item
+                android:id="@+id/my_tasks"
+                android:checkable="true"
+                android:icon="@drawable/ic_tasks"
+                android:title="@string/my_tasks"
+                app:showAsAction="ifRoom" />
+            <item
+                android:id="@+id/my_reminders"
+                android:checkable="true"
+                android:icon="@drawable/ic_alarm_on"
+                android:title="@string/my_reminders"
+                app:showAsAction="ifRoom" />
+            <item
+                android:id="@+id/study_schedules"
+                android:checkable="true"
+                android:icon="@drawable/ic_table_chart"
+                android:title="@string/study_schedules"
+                app:showAsAction="ifRoom" />
+            <item
+                android:id="@+id/focus_mode"
+                android:checkable="true"
+                android:icon="@drawable/ic_notifications_off"
+                android:title="@string/focus_mode"
+                app:showAsAction="ifRoom" />
+            <item
+                android:id="@+id/our_community"
+                android:checkable="true"
+                android:icon="@drawable/ic_people"
+                android:title="@string/our_community"
+                app:showAsAction="ifRoom" />-->
+            <item
+                android:id="@+id/our_teachers"
+                android:checkable="true"
+                android:icon="@drawable/ic_handshake"
+                android:title="@string/our_teachers_success_partners"
+                app:showAsAction="ifRoom" />
+        </menu>
+    </item>
+    <item
+        android:id="@+id/account_item"
+        android:title="@string/account">
+        <menu>
+            <item
+                android:id="@+id/overview"
+                android:checkable="true"
+                android:icon="@drawable/ic_overview"
+                android:title="@string/overview"
+                app:showAsAction="ifRoom" />
+            <item
+                android:id="@+id/my_account"
+                android:checkable="true"
+                android:icon="@drawable/ic_user"
+                android:title="@string/my_account"
+                app:showAsAction="ifRoom" />
+        </menu>
+    </item>
+    <item
+        android:id="@+id/labels_item"
+        android:title="@string/app_name">
+        <menu>
+            <item
+                android:id="@+id/settings"
+                android:checkable="true"
+                android:icon="@drawable/ic_settings"
+                android:title="@string/settings"
+                app:showAsAction="ifRoom" />
+            <item
+                android:id="@+id/our_goals"
+                android:checkable="true"
+                android:icon="@drawable/ic_goal"
+                android:title="@string/our_goals"
+                app:showAsAction="ifRoom" />
+            <item
+                android:id="@+id/about_us_the_platform"
+                android:checkable="true"
+                android:icon="@drawable/ic_info"
+                android:title="@string/about_us"
+                app:showAsAction="ifRoom" />
+            <item
+                android:id="@+id/technology_used"
+                android:checkable="true"
+                android:icon="@drawable/ic_design"
+                android:title="@string/technology_used"
+                app:showAsAction="ifRoom" />
+            <item
+                android:id="@+id/contact_platform"
+                android:checkable="true"
+                android:icon="@drawable/ic_two_chat"
+                android:title="@string/contact_us_support_amp_help"
+                app:showAsAction="ifRoom" />
+        </menu>
+    </item>
+    <item
+        android:id="@+id/technology_item"
+        android:title="7o technology center">
+        <menu>
+            <item
+                android:id="@+id/about7o"
+                android:checkable="true"
+                android:icon="@drawable/ic_info"
+                android:title="@string/about_us"
+                app:showAsAction="ifRoom" />
+            <item
+                android:id="@+id/services"
+                android:checkable="true"
+                android:icon="@drawable/ic_robot"
+                android:title="@string/our_services"
+                app:showAsAction="ifRoom" />
+            <item
+                android:id="@+id/contact7o"
+                android:checkable="true"
+                android:icon="@drawable/ic_chat"
+                android:title="@string/contact_us_support_amp_help"
+                app:showAsAction="ifRoom" />
+        </menu>
+    </item>
+</menu>

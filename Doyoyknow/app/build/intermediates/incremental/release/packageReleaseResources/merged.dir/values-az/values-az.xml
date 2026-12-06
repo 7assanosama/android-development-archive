@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Bilirsənmi</string>
+    <string name="ask_me_questions_game">Məndən soruş - sual oyunu</string>
+    <string name="chose_any_app">Linki paylaşmaq üçün proqram seçin</string>
+    <string name="do_you_really_want_out">Həqiqətən çıxmaq istəyirsən?</string>
+    <string name="downloading">Tətbiqdən bir neçə saniyə ərzində istifadə edə biləcəksiniz</string>
+    <string name="exit">Çıx</string>
+    <string name="hello_you_have_20_questions_to_answer_and_for_each_question_you_have_9_seconds_your_score_will_appear_at_the_end_of_the_game">Salam, cavab verəcəyiniz 20 sualınız var və hər suala 9 saniyə vaxtınız var, oyunun sonunda xalınız görünəcək</string>
+    <string name="language">Dil</string>
+    <string name="more_of_our_apps">Daha çox proqramlarımız</string>
+    <string name="play_again">Yenidən oynamaq</string>
+    <string name="rate_app">Qiymətləndirmə proqramı</string>
+    <string name="read_more">Daha çox oxu</string>
+    <string name="share_app">Proqramı paylaşın</string>
+    <string name="start">Başlamaq</string>
+    <string name="the_correct_answer">Düzgün cavab:</string>
+    <string name="welcome">Xoş gəldiniz</string>
+    <string name="welcome_desc">\"Bilirsənmi\" tətbiqinə xoş gəlmisiniz. Biz sizin üçün hər şeyi hazırlayırıq. Tətbiqdən bir neçə saniyə ərzində istifadə edə biləcəksiniz</string>
+    <string name="you_chose">siz seçdiniz:</string>
+    <string name="you_loved">Sən sevdin</string>
+    <string name="your_score_is">Hesabınızdır</string>
+</resources>

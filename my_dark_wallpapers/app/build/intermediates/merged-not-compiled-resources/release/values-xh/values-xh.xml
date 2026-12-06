@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="add_to_favorite">Yongeza kwintandokazi</string>
+    <string name="add_to_trash">Yongeza kwinkunkuma</string>
+    <string name="added_to_favorite">Yongezwe kwintandokazi</string>
+    <string name="added_to_trash">Yongezwe kwinkunkuma</string>
+    <string name="check_network">Jonga inethiwekhi yakho</string>
+    <string name="chose_any_app">Khetha naluphi na usetyenziso :</string>
+    <string name="double_click_to_add_to_trash">Cofa kabini ukongeza kwinkunkuma</string>
+    <string name="downloading">Ukukhuphela izixhobo. Nceda linda…</string>
+    <string name="no_content_found">Akukho mxholo ufunyenweyo</string>
+    <string name="other">Okunye</string>
+    <string name="permanently_delete">Cima ngokusisigxina</string>
+    <string name="press_to_start_download">Cofa ukuqalisa ukukhuphela</string>
+    <string name="rate_app">Ixabiso losetyenziso</string>
+    <string name="recovery">Ukuchacha</string>
+    <string name="recycle_bin">Imgqomo wokuphinde kusetyenziswe</string>
+    <string name="remove_from_favourites">Susa kwizinto ozithandayo</string>
+    <string name="save">Gcina</string>
+    <string name="save_done">Gcina kwenziwe</string>
+    <string name="set_as_wallpaper">Seta njengephepha lodonga</string>
+    <string name="share">Yabelana</string>
+    <string name="share_app">Yabelana nge-app</string>
+    <string name="wallpaper_set">Iwallpaper iseti</string>
+    <string name="welcome_desc">Sidinga izixhobo zokukhuphela usetyenziso ukuze siqhubeke.</string>
+    <string name="you_loved">Ubuthanda</string>
+</resources>

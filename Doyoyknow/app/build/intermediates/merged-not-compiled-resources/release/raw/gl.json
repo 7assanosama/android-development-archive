@@ -1,0 +1,1697 @@
+{
+  "data": [
+    {
+      "id": 1,
+      "img": "img1",
+      "title": "A roda de madeira máis antiga do mundo",
+      "shortDesc": "A roda de madeira máis antiga do mundo existe desde hai máis de 5.000 anos",
+      "desc": "Atopouse en 2002, aproximadamente a 12 millas ao sur de Ljubljana, a capital de Eslovenia, e agora atópase no museo da cidade. ",
+      "date": "2002",
+      "url": "https://en.wikipedia.org/wiki/Ljubljana_Marshes_Wheel"
+    },
+    {
+      "id": 2,
+      "img": "img2",
+      "title": "Sudán ten 255 pirámides",
+      "shortDesc": "Sudán ten máis pirámides que calquera país do mundo",
+      "desc": "Non só Sudán ten máis pirámides que Exipto, senón que os números nin sequera están próximos. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Nubian_pyramids"
+    },
+    {
+      "id": 3,
+      "img": "img3",
+      "title": "África nos catro hemisferios",
+      "shortDesc": "Hai partes de África nos catro hemisferios",
+      "desc": "Para as persoas cuxa educación estaba centrada en gran parte no mundo occidental, pode ser sorprendente descubrir exactamente o enorme que é o continente africano. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Africa"
+    },
+    {
+      "id": 4,
+      "img": "img4",
+      "title": "A córnea non contén vasos sanguíneos",
+      "shortDesc": "A córnea é unha das dúas partes do corpo humano sen vasos sanguíneos",
+      "desc": "A córnea é a parte transparente do ollo que cobre a pupila e outras partes do ollo. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Cornea"
+    },
+    {
+      "id": 5,
+      "img": "img5",
+      "title": "A primeira longametraxe de animación do mundo",
+      "shortDesc": "A primeira longametraxe de animación do mundo foi realizada en Arxentina",
+      "desc": "Aínda que coñezas moitas curiosidades de Disney, podes supoñer que a honra da primeira longametraxe de animación pertence á película de 1937 de Walt Disney Brancaneves e os sete ananos. ",
+      "date": "9/11/1917",
+      "url": "https://en.wikipedia.org/wiki/El_Ap%C3%B3stol"
+    },
+    {
+      "id": 6,
+      "img": "img6",
+      "title": "O bolo de chocolate alemán foi inventado en Texas",
+      "shortDesc": "A parte \"alemá\" do bolo de chocolate alemán provén dun home americano, non dun país europeo.",
+      "desc": "A parte \"alemá\" do bolo de chocolate alemán provén dun home americano, non dun país europeo. ",
+      "date": "13 de xuño de 1957",
+      "url": ""
+    },
+    {
+      "id": 7,
+      "img": "img7",
+      "title": "Filipinas",
+      "shortDesc": "Filipinas consta de 7.641 illas",
+      "desc": "Filipinas é un arquipélago, o que significa que está formada por un grupo de illas: 7.641 illas, para ser exactos. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Filipinas"
+    },
+    {
+      "id": 8,
+      "img": "img8",
+      "title": "O Ferrocarril Transiberiano é o máis longo do mundo",
+      "shortDesc": "Unha viaxe de ida no Ferrocarril Transiberiano implica cruzar 3.901 pontes",
+      "desc": "O Ferrocarril Transiberiano non só é o ferrocarril máis longo de Rusia, senón que tamén é o máis longo do mundo. ",
+      "date": "21 de xuño de 1904",
+      "url": "https://en.wikipedia.org/wiki/Transiberian_Railway"
+    },
+    {
+      "id": 9,
+      "img": "img9",
+      "title": "Hai ouro suficiente dentro da Terra para cubrir o planeta",
+      "shortDesc": "O suficiente para cubrir toda a superficie da Terra con 1,5 pés de ouro.",
+      "desc": "Acontece que hai bastante ouro no noso planeta ou, realmente, no noso planeta: o 99 por cento do metal precioso pódese atopar no núcleo da Terra, segundo informa Discover Magazine. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 10,
+      "img": "img10",
+      "title": "Os seres humanos só poden usar unha pequena fracción da auga da Terra",
+      "shortDesc": "os humanos só poden usar o 0,007 por cento desa auga",
+      "desc": "Na escola, ensináronnos que a maior parte (concretamente, o 71 por cento) da superficie do planeta está cuberta de auga. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Water"
+    },
+    {
+      "id": 11,
+      "img": "img11",
+      "title": "Río Mississippi",
+      "shortDesc": "Unha gota de auga leva 90 días percorrer todo o río Mississippi",
+      "desc": "Abarcando 2.340 millas, o río Mississippi é a terceira conca hidrográfica máis grande do mundo. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Mississippi_River"
+    },
+    {
+      "id": 12,
+      "img": "img12",
+      "title": "A xente unha vez comía arsénico",
+      "shortDesc": "A xente unha vez comía arsénico para mellorar a súa pel",
+      "desc": "Probablemente xa escoitou falar de como moitos dos cosméticos favoritos dos vitorianos estaban cheos de arsénico, pero empeora. ",
+      "date": "século XIX",
+      "url": "https://en.wikipedia.org/wiki/Arsénico"
+    },
+    {
+      "id": 13,
+      "img": "img13",
+      "title": "Xapón ten unha máquina expendedora por cada 40 persoas",
+      "shortDesc": "Pénsase que Xapón ten unha das máis altas densidades de máquinas expendedoras do mundo",
+      "desc": "Pénsase que Xapón ten unha das máis altas densidades de máquinas expendedoras do mundo, cunha por cada 40 persoas no país. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 14,
+      "img": "img14",
+      "title": "McDonald's",
+      "shortDesc": "McDonald's fixo unha vez brócoli con sabor a chicle",
+      "desc": "Este feito tolo de McDonald's fará que as túas papilas gustativas se arrastren. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 15,
+      "img": "img15",
+      "title": "As primeiras laranxas non eran laranxas",
+      "shortDesc": "As laranxas orixinais do sueste asiático eran un híbrido mandarina-pomelo, e en realidade eran verdes.",
+      "desc": "As laranxas orixinais do sueste asiático eran un híbrido mandarina-pomelo, e en realidade eran verdes. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 16,
+      "img": "img16",
+      "title": "Escocia",
+      "shortDesc": "Escocia ten 421 palabras para a neve",
+      "desc": "Si, 421! ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 17,
+      "img": "img17",
+      "title": "Probas de Samsung",
+      "shortDesc": "Samsung proba a durabilidade do teléfono cun robot en forma de culata",
+      "desc": "As persoas gardan os seus teléfonos nos petos traseiros todo o tempo, polo que Samsung creou un robot con forma de traseiro para \"sentar\" nos seus teléfonos para asegurarse de que poden soportar a presión. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 18,
+      "img": "img18",
+      "title": "Os bombeiros usan axentes humectantes para mollar a auga",
+      "shortDesc": "Os produtos químicos reducen a tensión superficial da auga simple polo que é máis fácil de espallar e absorbe mellor os obxectos, polo que se coñece como \"auga húmida\".",
+      "desc": "Os produtos químicos reducen a tensión superficial da auga simple polo que é máis fácil de espallar e absorbe mellor os obxectos, polo que se coñece como \"auga húmida\".",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 19,
+      "img": "img19",
+      "title": "Gatos",
+      "shortDesc": "Os gatos teñen menos dedos nas patas traseiras",
+      "desc": "Como a maioría dos mamíferos de catro patas, os gatos teñen cinco dedos na parte dianteira, pero as súas patas traseiras só teñen catro dedos. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 20,
+      "img": "img20",
+      "title": "Ese peto pequeno dos vaqueiros foi deseñado para gardar reloxos de peto",
+      "shortDesc": "Os vaqueiros orixinais tiñan só catro petos: ese peto minúsculo, máis dous máis na parte dianteira e só un na parte traseira.",
+      "desc": "Os vaqueiros orixinais tiñan só catro petos: ese peto minúsculo, máis dous máis na parte dianteira e só un na parte traseira.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 21,
+      "img": "img21",
+      "title": "A maioría dos personaxes de Disney usan luvas para que a animación sexa sinxela",
+      "shortDesc": "Walt Disney puido ser o primeiro en poñer luvas aos seus personaxes, como se viu en The Opry House de 1929, protagonizada por Mickey Mouse.",
+      "desc": "Walt Disney puido ser o primeiro en poñer luvas aos seus personaxes, como se viu en The Opry House de 1929, protagonizada por Mickey Mouse. ",
+      "date": "1929",
+      "url": ""
+    },
+    {
+      "id": 22,
+      "img": "img22",
+      "title": "A actual bandeira americana foi deseñada por un estudante de secundaria",
+      "shortDesc": "Comezou como un proxecto escolar para a clase de historia de Bob Heft en 1958, e só obtivo un B-menos.",
+      "desc": "Comezou como un proxecto escolar para a clase de historia de Bob Heft en 1958, e só obtivo un B-menos. ",
+      "date": "1958",
+      "url": "https://en.wikipedia.org/wiki/Flag_of_the_United_States"
+    },
+    {
+      "id": 23,
+      "img": "img23",
+      "title": "As vacas non teñen dentes dianteiros superiores",
+      "shortDesc": "Teñen molares na parte superior, na parte posterior da boca, pero onde se esperaría que os incisivos superiores, as vacas, as ovellas e as cabras teñen unha grosa capa de tecido chamada almofada dental. ",
+      "desc": "Teñen molares na parte superior, na parte posterior da boca, pero onde se esperaría que os incisivos superiores, as vacas, as ovellas e as cabras teñen unha grosa capa de tecido chamada almofada dental. ",
+      "date": "",
+      "url": "https://petkeen.com/do-cows-have-top-teeth/"
+    },
+    {
+      "id": 24,
+      "img": "img24",
+      "title": "Grazas á impresión 3D, a NASA pode basicamente enviar ferramentas por correo electrónico aos astronautas",
+      "shortDesc": "Levar novos equipos á Estación Espacial adoitaba levar meses ou anos, pero a nova tecnoloxía significa que as ferramentas están listas en poucas horas.",
+      "desc": "Levar novos equipos á Estación Espacial adoitaba levar meses ou anos, pero a nova tecnoloxía significa que as ferramentas están listas en poucas horas.",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/3D_printing"
+    },
+    {
+      "id": 25,
+      "img": "img25",
+      "title": "Só unha cuarta parte do deserto do Sahara é areoso",
+      "shortDesc": "A maior parte está cuberta de grava, aínda que tamén contén montañas e oasis.",
+      "desc": "A maior parte está cuberta de grava, aínda que tamén contén montañas e oasis. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 26,
+      "img": "img26",
+      "title": "As bananas medran boca abaixo",
+      "shortDesc": "Ou tecnicamente, pelámolos boca abaixo. ",
+      "desc": "Ou tecnicamente, pelámolos boca abaixo. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Banana"
+    },
+    {
+      "id": 27,
+      "img": "img27",
+      "title": "Había volcáns activos na lúa cando os dinosauros estaban vivos",
+      "shortDesc": "A maioría dos volcáns probablemente deixaron de entrar en erupción hai uns mil millóns de anos, pero os descubrimentos da NASA suxiren que aínda podería haber un fluxo de lava activo hai 100 millóns de anos, cando os dinosauros aínda estaban vagando.",
+      "desc": "A maioría dos volcáns probablemente deixaron de entrar en erupción hai uns mil millóns de anos, pero os descubrimentos da NASA suxiren que aínda podería haber un fluxo de lava activo hai 100 millóns de anos, cando os dinosauros aínda estaban vagando.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 28,
+      "img": "img28",
+      "title": "Os narices e os oídos humanos fanse máis grandes a medida que envellecemos",
+      "shortDesc": "É bastante común ver a afirmación de que o noso nariz e oídos son as únicas partes do noso corpo que seguen crecendo a medida que envellecemos, pero iso non é exactamente certo. ",
+      "desc": "É bastante común ver a afirmación de que o noso nariz e oídos son as únicas partes do noso corpo que seguen crecendo a medida que envellecemos, pero iso non é exactamente certo. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 29,
+      "img": "img29",
+      "title": "Mercedes inventou un coche controlado por un joystick",
+      "shortDesc": "O joystick do Mercedes F200 de 1966 controlaba a velocidade e a dirección, substituíndo tanto o volante como os pedais.",
+      "desc": "O joystick do Mercedes F200 de 1966 controlaba a velocidade e a dirección, substituíndo tanto o volante como os pedais. ",
+      "date": "1966",
+      "url": ""
+    },
+    {
+      "id": 30,
+      "img": "img30",
+      "title": "O goberno dos Estados Unidos gardou todos os chíos públicos desde 2006 ata 2017",
+      "shortDesc": "A partir de 2018, a Biblioteca do Congreso decidiu manter só os chíos \"de forma moi selectiva\", incluíndo eleccións e aqueles que tratan de algo de interese nacional, como políticas públicas.",
+      "desc": "A partir de 2018, a Biblioteca do Congreso decidiu manter só os chíos \"de forma moi selectiva\", incluíndo eleccións e aqueles que tratan de algo de interese nacional, como políticas públicas.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 31,
+      "img": "img31",
+      "title": "CIA e Starbucks",
+      "shortDesc": "A sede da CIA ten o seu propio Starbucks, pero os baristas non escriben nomes nas cuncas",
+      "desc": "Os seus recibos dicen \"Tenda número 1\" en lugar de \"Starbucks\", e os seus traballadores necesitan unha escolta para abandonar os seus postos de traballo.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 32,
+      "img": "img32",
+      "title": "Só hai unha capital do estado dos Estados Unidos sen McDonald's",
+      "shortDesc": "Montpelier, Vermont, non ten ningún deses arcos dourados. ",
+      "desc": "Montpelier, Vermont, non ten ningún deses arcos dourados. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 33,
+      "img": "img33",
+      "title": "Os europeos tiñan medo de comer tomates cando foron introducidos",
+      "shortDesc": "Os estudosos pensan que Hernán Cortés trouxo as sementes en 1519 coa intención de que os froitos se empregasen ornamentalmente nos xardíns.",
+      "desc": "Os estudosos pensan que Hernán Cortés trouxo as sementes en 1519 coa intención de que os froitos se empregasen ornamentalmente nos xardíns. ",
+      "date": "1519",
+      "url": "https://en.wikipedia.org/wiki/Tomate"
+    },
+    {
+      "id": 34,
+      "img": "img34",
+      "title": "O inventor do electrodoméstico de microondas recibiu só 2 dólares polo seu descubrimento",
+      "shortDesc": "Percy Spencer traballaba como investigador na American Appliance Company (agora Raytheon) cando notou que un radar que usaba ondas electromagnéticas derretía a barra de caramelo no seu peto.",
+      "desc": "Percy Spencer traballaba como investigador na American Appliance Company (agora Raytheon) cando notou que un radar que usaba ondas electromagnéticas derretía a barra de caramelo no seu peto. ",
+      "date": "",
+      "url": "url"
+    },
+    {
+      "id": 35,
+      "img": "img35",
+      "title": "A Torre Eiffel pode medrar máis de seis polgadas durante o verán",
+      "shortDesc": "As altas temperaturas fan que o ferro se expanda.",
+      "desc": "As altas temperaturas fan que o ferro se expanda.",
+      "date": "",
+      "url": "https://techiescientist.com/does-metal-expand-when-heated/"
+    },
+    {
+      "id": 36,
+      "img": "img36",
+      "title": "Os erros médicos son a principal causa de morte",
+      "shortDesc": "Segundo un equipo de investigación de Johns Hopkins, 250.000 mortes nos Estados Unidos son causadas por erros médicos cada ano.",
+      "desc": "Segundo un equipo de investigación de Johns Hopkins, 250.000 mortes nos Estados Unidos son causadas por erros médicos cada ano. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 37,
+      "img": "img37",
+      "title": "Os preguiceiros teñen máis ósos do pescozo que as xirafas",
+      "shortDesc": "A pesar da diferenza na lonxitude do pescozo, hai máis ósos no pescozo dun preguiceiro que dunha xirafa.",
+      "desc": "A pesar da diferenza na lonxitude do pescozo, hai máis ósos no pescozo dun preguiceiro que dunha xirafa. ",
+      "date": "",
+      "url": "https://www.cam.ac.uk/research/news/how-sloths-got-their-long-neck"
+    },
+    {
+      "id": 38,
+      "img": "img38",
+      "title": "As abellas poden voar máis alto que o monte Everest",
+      "shortDesc": "As abellas poden voar a máis de 29.525 pés sobre o nivel do mar, segundo National Geographic.",
+      "desc": "As abellas poden voar a máis de 29.525 pés sobre o nivel do mar, segundo National Geographic. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 39,
+      "img": "img39",
+      "title": "Os antigos exipcios usaban ratos mortos para aliviar as dores de dentes",
+      "shortDesc": "No antigo Exipto, a xente metía na boca un rato morto se tiña dor de dentes",
+      "desc": "No Antigo Exipto, a xente poñía un rato morto na boca se tiña dor de dentes, segundo o libro de Nathan Belofsky Strange Medicine: A Shocking History of Real Medical Practices Through the Ages. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 40,
+      "img": "img40",
+      "title": "Os humanos saltaron máis lonxe que os cabalos nos Xogos Olímpicos",
+      "shortDesc": "O récord mundial olímpico do salto de lonxitude humano máis longo é maior que o récord mundial do salto de lonxitude do cabalo máis longo.",
+      "desc": "O récord mundial olímpico do salto de lonxitude humano máis longo é maior que o récord mundial do salto de lonxitude do cabalo máis longo. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 41,
+      "img": "img41",
+      "title": "Xapón lanzou Kit Kats inspirado no sushi",
+      "shortDesc": "A tenda de chocolate Kit Kat de Tokio fixo tres tipos de barra de chocolate que estaban inspirados no sushi pero que en realidade non sabían a peixe cru.",
+      "desc": "Durante un tempo limitado en 2017, a tenda de chocolate Kit Kat de Tokio fixo tres tipos de barra de chocolate que estaban inspirados no sushi pero que en realidade non sabían a peixe cru. ",
+      "date": "2017",
+      "url": ""
+    },
+    {
+      "id": 42,
+      "img": "img42",
+      "title": "Unha máquina de espresso foi enviada ao espazo en 2015",
+      "shortDesc": "Os amantes do café apreciarán este interesante feito espacial",
+      "desc": "Os amantes do café apreciarán este interesante feito espacial: Samantha Cristoforetti foi a primeira astronauta en recibir un fogar cálido e acolledor mentres estaba en órbita. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 43,
+      "img": "img43",
+      "title": "Toy Story 2",
+      "shortDesc": "Un empregado de Pixar eliminou accidentalmente unha secuencia de Toy Story 2 durante a produción",
+      "desc": "Ed Catmull, o cofundador de Pixar, escribiu no seu libro, Creativity Inc., que o ano antes da saída da película, alguén introduciu o comando '/bin/rm -r -f *' na unidade onde se gardaban os ficheiros. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 44,
+      "img": "img44",
+      "title": "Steve Jobs, Steve Wozniak e Ron Wayne iniciaron Apple Inc. o Día dos Inocentes",
+      "shortDesc": "Os tres innovadores tecnolóxicos asinaron os documentos para formar a Apple Computer Company o 1 de abril de 1976.",
+      "desc": "Os tres innovadores tecnolóxicos asinaron os documentos para formar a Apple Computer Company o 1 de abril de 1976. Pero a empresa non foi totalmente constituída ata o 3 de xaneiro de 1977. Trinta anos despois, a empresa pasou a chamarse Apple Inc. e non é unha broma. ",
+      "date": "1976",
+      "url": ""
+    },
+    {
+      "id": 45,
+      "img": "img45",
+      "title": "O inventor do triciclo entregou persoalmente dous á raíña Vitoria",
+      "shortDesc": "A raíña Vitoria estaba de xira pola illa de Wight cando o seu cabalo e o seu carruaje non podían seguir o ritmo dunha muller que montaba nun triciclo.",
+      "desc": "En 1881, a raíña Vitoria estaba de xira pola illa de Wight cando o seu cabalo e o seu carruaxe non podían seguir o ritmo dunha muller que montaba un triciclo. ",
+      "date": "1881",
+      "url": ""
+    },
+    {
+      "id": 46,
+      "img": "img46",
+      "title": "As túas sinapses cerebrais encóllense mentres dormes",
+      "shortDesc": "Investigadores do Centro para o Soño e a Consciencia da Universidade de Wisconsin-Madison estudaron ratos para observar o que lles pasa ao cerebro mentres dormen.",
+      "desc": "Investigadores do Centro para o Soño e a Consciencia da Universidade de Wisconsin-Madison estudaron ratos para observar o que lles pasa ao cerebro mentres dormen. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 47,
+      "img": "img47",
+      "title": "Unha plancha para gofres inspirou un dos primeiros pares de Nikes",
+      "shortDesc": "Primeiro creou o calzado Cortez, pero quería unha zapatilla de deporte que fose aínda máis lixeira e que se puidese usar en diversas superficies.",
+      "desc": "Bill Bowerman foi un adestrador de atletismo na década de 1950 ao que non lle gustaba como se fabricaban as zapatillas para correr. ",
+      "date": "Década de 1950",
+      "url": ""
+    },
+    {
+      "id": 48,
+      "img": "img48",
+      "title": "A primeira novela do mundo remata a media frase",
+      "shortDesc": "O conto de Genji, escrito por Murasaki Shikibu no século XI, considérase a primeira novela do mundo.",
+      "desc": "O conto de Genji, escrito por Murasaki Shikibu no século XI, considérase a primeira novela do mundo. ",
+      "date": "Século XI",
+      "url": ""
+    },
+    {
+      "id": 49,
+      "img": "img49",
+      "title": "O campión do mundo de Scrabble de lingua francesa non fala francés",
+      "shortDesc": "O neozelandés Nigel Richards memorizou todo o dicionario francés de Scrabble, que ten 386.000 palabras, en nove semanas para conseguir o seu título.",
+      "desc": "O neozelandés Nigel Richards memorizou todo o dicionario francés de Scrabble, que ten 386.000 palabras, en nove semanas para conseguir o seu título. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 50,
+      "img": "img50",
+      "title": "Unha muller chamou á policía cando o seu xeado non tiña suficientes aspersións",
+      "shortDesc": "A policía de West Midlands en Inglaterra publicou unha gravación dunha muller que chamou ao 999 (a versión británica do 911) porque había \"anacos nun lado e ningún no outro\", di na gravación.",
+      "desc": "A policía de West Midlands en Inglaterra publicou unha gravación dunha muller que chamou ao 999 (a versión británica do 911) porque había \"anacos nun lado e ningún no outro\", di na gravación. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 51,
+      "img": "img51",
+      "title": "O arroz do tío Ben foi lanzado por aire ás tropas da Segunda Guerra Mundial",
+      "shortDesc": "O químico alemán Erich Huzenlaub inventou un proceso de cocción do arroz para manter máis nutrientes no arroz e reducir o tempo de cocción.",
+      "desc": "O químico alemán Erich Huzenlaub inventou un proceso de cocción do arroz para manter máis nutrientes no arroz e reducir o tempo de cocción. ",
+      "date": "1947",
+      "url": ""
+    },
+    {
+      "id": 52,
+      "img": "img52",
+      "title": "As tartarugas de río sudamericanas falan nos seus ovos",
+      "shortDesc": "As tartarugas non teñen cordas vocais e os seus oídos son internos, polo que os científicos crían que as tartarugas eran xordas e non se comunicaban a través de sons.",
+      "desc": "As tartarugas non teñen cordas vocais e os seus oídos son internos, polo que os científicos crían que as tartarugas eran xordas e non se comunicaban a través de sons. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 53,
+      "img": "img53",
+      "title": "A penicilina chamábase por primeira vez \"zume de molde\"",
+      "shortDesc": "En 1928, o bacteriólogo Alexander Fleming deixou unha placa de Petri no seu laboratorio mentres estaba de vacacións, só para regresar e descubrir que algún líquido ao redor do molde matara as bacterias do prato.",
+      "desc": "En 1928, o bacteriólogo Alexander Fleming deixou unha placa de Petri no seu laboratorio mentres estaba de vacacións, só para regresar e descubrir que algún líquido ao redor do molde matara as bacterias do prato. ",
+      "date": "1928",
+      "url": ""
+    },
+    {
+      "id": 54,
+      "img": "img54",
+      "title": "O primeiro carriño foi deseñado para ser tirado por unha cabra (ou animal de tamaño similar)",
+      "shortDesc": "curtaDesc",
+      "desc": "William Kent, un arquitecto paisaxista, inventou o primeiro carriño para o terceiro duque de Devonshire en 1733. Pero apenas se esperaba que os pais de clase alta estivesen en esforzo para transportar aos seus fillos, polo que Kent deseñou o seu modelo para que fose tirado por un pequeno animal. ",
+      "date": "1733",
+      "url": ""
+    },
+    {
+      "id": 55,
+      "img": "img55",
+      "title": "O 20 de maio de 1873 é o \"aniversario\" dos vaqueiros azuis",
+      "shortDesc": "Segundo a compañía Levi Strauss, este foi o día en que Levi Strauss e Jacob Davis, os innovadores detrás dos resistentes jeans azuis que a todos amamos, conseguiron unha patente sobre o proceso de engadir remaches metálicos aos pantalóns vaqueiros de traballo masculinos.",
+      "desc": "Segundo a compañía Levi Strauss, este foi o día en que Levi Strauss e Jacob Davis, os innovadores detrás dos resistentes jeans azuis que a todos amamos, conseguiron unha patente sobre o proceso de engadir remaches metálicos aos pantalóns vaqueiros de traballo masculinos. ",
+      "date": "1873",
+      "url": ""
+    },
+    {
+      "id": 56,
+      "img": "img56",
+      "title": "O ruxido do león da MGM é marca rexistrada",
+      "shortDesc": "Ao comezo de calquera película feita polo estudo Metro-Goldwyn-Mayer, o emblemático león ruge ao público.",
+      "desc": "Ao comezo de calquera película feita polo estudo Metro-Goldwyn-Mayer, o emblemático león ruge ao público. ",
+      "date": "Década de 1980",
+      "url": ""
+    },
+    {
+      "id": 57,
+      "img": "img57",
+      "title": "O cabelo de Neil Armstrong foi vendido en 2004 por 3.000 dólares",
+      "shortDesc": "O afortunado comprador, John Reznikoff, posúe o récord mundial Guinness para a maior colección de cabelo de famosos históricos, informa a NBC.",
+      "desc": "O afortunado comprador, John Reznikoff, posúe o récord mundial Guinness para a maior colección de cabelo de famosos históricos, informa a NBC. ",
+      "date": "2004",
+      "url": ""
+    },
+    {
+      "id": 58,
+      "img": "img58",
+      "title": "Thomas Edison é a razón pola que che encantan os vídeos de gatos",
+      "shortDesc": "Despois de inventar o cinetógrafo en 1892, Edison puido gravar e ver imaxes en movemento por primeira vez.",
+      "desc": "Despois de inventar o cinetógrafo en 1892, Edison puido gravar e ver imaxes en movemento por primeira vez. ",
+      "date": "1892",
+      "url": ""
+    },
+    {
+      "id": 59,
+      "img": "img59",
+      "title": "As abellas poden facer mel de cores",
+      "shortDesc": "En Francia, hai unha planta de biogás que xestiona os residuos dunha fábrica de chocolate de Marte, onde M",
+      "desc": "En Francia, hai unha planta de biogás que xestiona os residuos dunha fábrica de chocolate de Marte, onde M",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 60,
+      "img": "img60",
+      "title": "Os plátanos brillan en azul baixo as luces negras",
+      "shortDesc": "Para o ollo cotián en condicións normais, as bananas maduras aparecen amarelas debido a pigmentos orgánicos chamados carotenoides. ",
+      "desc": "Para o ollo cotián en condicións normais, as bananas maduras aparecen amarelas debido a pigmentos orgánicos chamados carotenoides. ",
+      "date": "",
+      "url": "https://www.nsf.gov/news/news_images.jsp?cntn_id=115564"
+    },
+    {
+      "id": 61,
+      "img": "img61",
+      "title": "As pelotas de tenis de Wimbledon mantéñense a 68 graos Fahrenheit",
+      "shortDesc": "A temperatura dunha pelota de tenis afecta a forma en que rebota.",
+      "desc": "A temperatura dunha pelota de tenis afecta a forma en que rebota. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 62,
+      "img": "img62",
+      "title": "Un xogador cun só brazo marcou o gol da vitoria no primeiro Mundial",
+      "shortDesc": "xogou na selección de fútbol de Uruguai durante a primeira Copa do Mundo en 1930.",
+      "desc": "Héctor Castro, que se cortou accidentalmente o antebrazo dereito cando usaba unha serra eléctrica cando era adolescente, xogou na selección de fútbol de Uruguai durante a primeira Copa do Mundo en 1930. No último partido entre Uruguai e Arxentina, Castro marcou o gol da vitoria en ",
+      "date": "1930",
+      "url": ""
+    },
+    {
+      "id": 63,
+      "img": "img63",
+      "title": "Os macacos en Xapón saben como usar snacks de máquinas expendedoras.",
+      "shortDesc": "Iso non é tan impresionante. ",
+      "desc": "Iso non é tan impresionante. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 64,
+      "img": "img64",
+      "title": "Os golfiños danse uns aos outros nomes específicos.",
+      "shortDesc": "Non obstante, estes nomes non son como os nomes humanos.",
+      "desc": "Non obstante, estes nomes non son como os nomes humanos. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 65,
+      "img": "img65",
+      "title": "Os frailecillos son parella de por vida.",
+      "shortDesc": "Tamén fan casas incriblemente acolledoras para os seus bebés",
+      "desc": "Tamén fan casas incriblemente acolledoras para os seus bebés. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 66,
+      "img": "img66",
+      "title": "O quokka é o animal máis feliz de todos os tempos.",
+      "shortDesc": "Non só son sempre sorrindo, senón que tamén son un dos animais máis amigables cos humanos.",
+      "desc": "Non só son sempre sorrindo, senón que tamén son un dos animais máis amigables cos humanos.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 67,
+      "img": "img67",
+      "title": "O sol é máis grande do que podes imaxinar",
+      "shortDesc": "Cando miras para o ceo e ves o sol irradiando cara a ti, é difícil dicir o que é realmente grande.",
+      "desc": "Cando miras para o ceo e ves o sol irradiando cara a ti, é difícil dicir o que é realmente grande.  ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 68,
+      "img": "img68",
+      "title": "O xeo quente é unha cousa",
+      "shortDesc": "A uns 33 anos luz de distancia atópase un exoplaneta chamado Gliese 436 b. ",
+      "desc": "A uns 33 anos luz de distancia atópase un exoplaneta chamado Gliese 436 b. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Gliese_436_b"
+    },
+    {
+      "id": 69,
+      "img": "img69",
+      "title": "Urano é peculiar",
+      "shortDesc": "Como o único planeta que xira de lado, Urano ten desconcertados aos científicos.",
+      "desc": "Como o único planeta que xira de lado, Urano ten desconcertados aos científicos. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Uranus"
+    },
+    {
+      "id": 70,
+      "img": "img70",
+      "title": "Perder peso saltando planetas",
+      "shortDesc": "Se pesas, digamos, 140 libras, sabías que pesarías unhas 53 libras en Mercury?",
+      "desc": "Se pesas, digamos, 140 libras, sabías que pesarías unhas 53 libras en Mercury?  ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 71,
+      "img": "img71",
+      "title": "Móvete, pedras de lúa",
+      "shortDesc": "Non tes que ir ata Marte para conseguir un recordo do espazo.",
+      "desc": "Non tes que ir ata Marte para conseguir un recordo do espazo. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 72,
+      "img": "img72",
+      "title": "Pobre Plutón",
+      "shortDesc": "Plutón foi expulsado sen ceremonios do equipo de planetas de tamaño normal que consideramos parte do noso sistema solar.",
+      "desc": "Plutón foi expulsado sen ceremonios do equipo de planetas de tamaño normal que consideramos parte do noso sistema solar. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Pluto"
+    },
+    {
+      "id": 73,
+      "img": "img73",
+      "title": "Unha longa viaxe",
+      "shortDesc": "A última vez que o noso sistema solar estivo na súa posición actual arredor da Vía Láctea, os primeiros dinosauros deambulaban pola Terra.",
+      "desc": "A última vez que o noso sistema solar estivo na súa posición actual arredor da Vía Láctea, os primeiros dinosauros deambulaban pola Terra. ",
+      "date": "2018",
+      "url": "url"
+    },
+    {
+      "id": 74,
+      "img": "img74",
+      "title": "A Terra está diminuíndo",
+      "shortDesc": "Nos tempos dos dinosauros, un día duraba só 23 horas.",
+      "desc": "Nos tempos dos dinosauros, un día duraba só 23 horas. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 75,
+      "img": "img75",
+      "title": "Ilusión óptica",
+      "shortDesc": "O sol e a lúa poden ter un tamaño bastante semellante cando miras ao ceo, pero non deixes que os teus ollos te enganen.",
+      "desc": "O sol e a lúa poden ter un tamaño bastante semellante cando miras ao ceo, pero non deixes que os teus ollos te enganen. ",
+      "date": "2018",
+      "url": "url"
+    },
+    {
+      "id": 76,
+      "img": "img76",
+      "title": "Avistamento de lúa durante o día",
+      "shortDesc": "Dependendo da posición da lúa sobre o horizonte e de como coincida coa posición do sol, deberías poder ver a lúa durante o día.",
+      "desc": "Dependendo da posición da lúa sobre o horizonte e de como coincida coa posición do sol, deberías poder ver a lúa durante o día. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 77,
+      "img": "img77",
+      "title": "Os mapas do sistema solar son incorrectos",
+      "shortDesc": "Se se crease un mapa do sistema solar a escala, sería demasiado grande para colgarlo.",
+      "desc": "Se se crease un mapa do sistema solar a escala, sería demasiado grande para colgarlo. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 78,
+      "img": "img78",
+      "title": "Adeus, Polaris",
+      "shortDesc": "Polaris, a nosa estrela polar, non nos deixará pronto, polo menos non por outros 12.000 anos.",
+      "desc": "Polaris, a nosa estrela polar, non nos deixará pronto, polo menos non por outros 12.000 anos. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 79,
+      "img": "img79",
+      "title": "Marte está un pouco oxidado",
+      "shortDesc": "Aínda que non hai auga en Marte, a súa superficie é vermella oxidada e o seu ceo tamén.",
+      "desc": "Aínda que non hai auga en Marte, a súa superficie é vermella oxidada e o seu ceo tamén. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Mars"
+    },
+    {
+      "id": 80,
+      "img": "img80",
+      "title": "Incluso as túas bágoas non caerán",
+      "shortDesc": "Xa sexan bágoas ou auga vella, a atmosfera ingrávida do espazo fai que o líquido se adhira a unha superficie en lugar de caer.",
+      "desc": "Xa sexan bágoas ou auga vella, a atmosfera ingrávida do espazo fai que o líquido se adhira a unha superficie en lugar de caer. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 81,
+      "img": "img81",
+      "title": "Venus corre quente e frío",
+      "shortDesc": "Un planeta con reputación de ter unha atmosfera cinco veces máis quente que a auga fervendo, Venus tamén ten un punto frío.",
+      "desc": "Un planeta con reputación de ter unha atmosfera cinco veces máis quente que a auga fervendo, Venus tamén ten un punto frío. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 82,
+      "img": "img82",
+      "title": "A auga da lúa algún día pode ser algo",
+      "shortDesc": "Un estudo descubriu que a lúa podería ser algún día un recurso espacial para a auga, xa que contén moito máis H2O do que se pensaba.",
+      "desc": "Un estudo descubriu que a lúa podería ser algún día un recurso espacial para a auga, xa que contén moito máis H2O do que se pensaba. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 83,
+      "img": "img83",
+      "title": "O estómago humano pode disolver as follas de afeitar",
+      "shortDesc": "Se algunha vez tragas unha folla de afeitar, non te asustes. ",
+      "desc": "Se algunha vez tragas unha folla de afeitar, non te asustes. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 84,
+      "img": "img84",
+      "title": "Un láser pode quedar atrapado na auga",
+      "shortDesc": "Unha cousa xenial chamada \"reflexión interna total\" ocorre cando apuntas un raio láser a un chorro de auga que flúe.",
+      "desc": "Unha cousa xenial chamada \"reflexión interna total\" ocorre cando apuntas un raio láser a un chorro de auga que flúe. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 85,
+      "img": "img85",
+      "title": "O osíxeno da Terra é producido polo océano",
+      "shortDesc": "Algunha vez te paraches a pensar de onde vén o osíxeno?",
+      "desc": "Algunha vez te paraches a pensar de onde vén o osíxeno? ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 86,
+      "img": "img86",
+      "title": "Os animais usan o campo magnético terrestre para orientarse",
+      "shortDesc": "É posible que os animais terrestres perdidos non poidan atopar o camiño de casa, pero si os animais mariños.",
+      "desc": "É posible que os animais terrestres perdidos non poidan atopar o camiño de casa, pero si os animais mariños. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 87,
+      "img": "img87",
+      "title": "Unha nube pode pesar ao redor dun millón de libras",
+      "shortDesc": "A nube cúmulo media pode pesar ata un millón de libras, segundo o USGS.",
+      "desc": "Os teus soños de infancia de flotar nunha nube ingrávida poden non soportar este feito científico: a nube cúmulo media pode pesar ata un millón de libras, segundo o USGS. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 88,
+      "img": "img88",
+      "title": "O chan está cheo de vida",
+      "shortDesc": "Nunha culler de té de solo hai máis microorganismos que persoas no planeta.",
+      "desc": "Nunha culler de té de solo hai máis microorganismos que persoas no planeta. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 89,
+      "img": "img89",
+      "title": "As ratas rin cando lles fan cóxegas",
+      "shortDesc": "Estas criaturas son máis dinámicas do que pensamos. ",
+      "desc": "Estas criaturas son máis dinámicas do que pensamos. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 90,
+      "img": "img90",
+      "title": "Os plátanos son radioactivos",
+      "shortDesc": " Os plátanos conteñen potasio e, dado que o potasio se desintegra, iso fai que a froita amarela sexa lixeiramente radioactiva.",
+      "desc": "Os plátanos conteñen potasio e, dado que o potasio se desintegra, iso fai que a froita amarela sexa lixeiramente radioactiva. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 91,
+      "img": "img91",
+      "title": "A auga quente conxélase máis rápido que a fría",
+      "shortDesc": "Isto pode parecer contra-intuitivo, pero chámase efecto Mpemba.",
+      "desc": "Isto pode parecer contra-intuitivo, pero chámase efecto Mpemba. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 92,
+      "img": "img92",
+      "title": "Hai máis árbores na Terra que estrelas na nosa galaxia",
+      "shortDesc": "Os expertos da NASA cren que podería haber entre 100.000 e 400.000 millóns de estrelas na Vía Láctea.",
+      "desc": "Os expertos da NASA cren que podería haber entre 100.000 e 400.000 millóns de estrelas na Vía Láctea. ",
+      "date": "2015",
+      "url": ""
+    },
+    {
+      "id": 93,
+      "img": "img93",
+      "title": "Os humanos temos xenes doutras especies",
+      "shortDesc": "Gústanos pensar que os humanos son superiores a outros seres vivos",
+      "desc": "Gústanos pensar que os humanos son superiores a outras criaturas vivas, pero a realidade é que o noso xenoma está composto por ata 145 xenes que saltaron de bacterias, fungos, outros organismos unicelulares e virus, segundo un estudo publicado. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 94,
+      "img": "img94",
+      "title": "Pode chover diamantes noutros planetas",
+      "shortDesc": "As atmosferas de Neptuno, Urano e Saturno teñen unha presión tan extrema que poden cristalizar átomos de carbono e convertelos en diamantes.",
+      "desc": "As atmosferas de Neptuno, Urano e Saturno teñen unha presión tan extrema que poden cristalizar átomos de carbono e convertelos en diamantes, informa un científico estadounidense. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 95,
+      "img": "img95",
+      "title": "Había aproximadamente 2.500 millóns de T. rex na Terra, pero non todos ao mesmo tempo",
+      "shortDesc": "Os humanos levan marabillados co tamaño dos T. rexes desde que uniron por primeira vez un esqueleto completo.",
+      "desc": "Os humanos levan marabillados co tamaño dos T. rexes desde que uniron por primeira vez un esqueleto completo.  ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 96,
+      "img": "img96",
+      "title": "Aproximadamente a metade do teu corpo son bacterias",
+      "shortDesc": "O corpo humano está formado por 39 billóns de bacterias",
+      "desc": "Os expertos estiman que o corpo humano está formado por 39 billóns de bacterias e 30 billóns de células humanas, unha proporción de aproximadamente 1:1,3. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 97,
+      "img": "img97",
+      "title": "Os homes son máis propensos a ser daltónicos que as mulleres",
+      "shortDesc": "Os xenes responsables do tipo máis común de daltonismo atópanse no cromosoma X, explica o National Eye Institute.",
+      "desc": "Os xenes responsables do tipo máis común de daltonismo atópanse no cromosoma X, explica o National Eye Institute. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 98,
+      "img": "img98",
+      "title": "Os morcegos non se enferman pola maioría dos virus",
+      "shortDesc": "E si, iso inclúe os coronavirus.",
+      "desc": "E si, iso inclúe os coronavirus. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 99,
+      "img": "img99",
+      "title": "Os humanos somos capaces de producir veleno",
+      "shortDesc": "Créalo ou non, aínda que os humanos non producen veleno na actualidade, tecnicamente poderiamos",
+      "desc": "Créalo ou non, aínda que os humanos non producen veleno na actualidade, tecnicamente poderiamos. ",
+      "date": "",
+      "url": ""
+    }
+  ],
+  "questions": [
+    {
+      "question": "Cantos minutos hai nunha semana completa?",
+      "option1": "90000",
+      "option2": "10000",
+      "option3": "10080",
+      "option4": "90080",
+      "trueAnswer": "10080"
+    },
+    {
+      "question": "Cantos elementos hai na táboa periódica?",
+      "option1": "100",
+      "option2": "118",
+      "option3": "99",
+      "option4": "120",
+      "trueAnswer": "118"
+    },
+    {
+      "question": "Que estudo de xogos fai a serie Red Dead Redemption?",
+      "option1": "Sony PlayStation",
+      "option2": "Can impertinente",
+      "option3": "Estudio RD",
+      "option4": "Xogos Rockstar",
+      "trueAnswer": "Xogos Rockstar"
+    },
+    {
+      "question": "Cantas palabras de Ayat Al-Kursi?",
+      "option1": "42",
+      "option2": "56",
+      "option3": "50",
+      "option4": "52",
+      "trueAnswer": "50"
+    },
+    {
+      "question": "Quen é o compañeiro que defendeu ao Mensaxeiro de Deus, que as oracións e a paz de Deus estean con el, na batalla de Uhud ata que a súa man dereita quedou paralizada?",
+      "option1": "Talha bin Obaid",
+      "option2": "Saad bin Moaz",
+      "option3": "Abdullah bin Masood",
+      "option4": "Bilal bin Rabah",
+      "trueAnswer": "Talha bin Obaid"
+    },
+    {
+      "question": "Quen descubriu que a terra xira arredor do sol?",
+      "option1": "Isaac Newton",
+      "option2": "Nicolás Copérnico",
+      "option3": "Sócrates",
+      "option4": "Anónimo",
+      "trueAnswer": "Nicolás Copérnico"
+    },
+    {
+      "question": "Que planeta ten máis lúas?",
+      "option1": "Plutón",
+      "option2": "Saturno",
+      "option3": "Terra",
+      "option4": "Marte",
+      "trueAnswer": "Saturno"
+    },
+    {
+      "question": "Cantas suras no Sagrado Corán?",
+      "option1": "112",
+      "option2": "116",
+      "option3": "100",
+      "option4": "114",
+      "trueAnswer": "114"
+    },
+    {
+      "question": "Cantos versos do Sagrado Corán?",
+      "option1": "6246",
+      "option2": "6236",
+      "option3": "6226",
+      "option4": "6216",
+      "trueAnswer": "6236"
+    },
+    {
+      "question": "Que país gañou máis Mundial?",
+      "option1": "Arxentina",
+      "option2": "Alemaña",
+      "option3": "Brasil",
+      "option4": "Inglaterra",
+      "trueAnswer": "Brasil"
+    },
+    {
+      "question": "Cantos ósos temos nunha orella?",
+      "option1": "9",
+      "option2": "6",
+      "option3": "3",
+      "option4": "1",
+      "trueAnswer": "3"
+    },
+    {
+      "question": "Que programa de Netflix tivo máis reproducións en streaming en 2021?",
+      "option1": "Xogo de Tronos",
+      "option2": "Peaky Blinders",
+      "option3": "Xogo de luras",
+      "option4": "La Casa De Papel",
+      "trueAnswer": "Xogo de luras"
+    },
+    {
+      "question": "Cal é o verso no que se xuntan todas as letras da lingua árabe?",
+      "option1": "O último verso da Sura Al-Fath",
+      "option2": "al-Kursi vrse",
+      "option3": "O último verso da Sura Al-Baqarah",
+      "option4": "O primeiro verso da Sura Al-Kahf",
+      "trueAnswer": "O último verso da Sura Al-Fath"
+    },
+    {
+      "question": "Cal é a sura que non comeza coa basmalah?",
+      "option1": "Sura Al-Jumu'ah",
+      "option2": "Al-Fatihah",
+      "option3": "Sura Tawbah",
+      "option4": "Non hai resposta",
+      "trueAnswer": "Sura Tawbah"
+    },
+    {
+      "question": "Cal é o paxaro máis rápido do mundo?",
+      "option1": "O Falcón Peregrino",
+      "option2": "Corvus",
+      "option3": "Carpintero",
+      "option4": "Papagaio",
+      "trueAnswer": "O Falcón Peregrino"
+    },
+    {
+      "question": "Cal é a primeira moeda da historia do Estado Islámico?",
+      "option1": "Dinar",
+      "option2": "Riyal",
+      "option3": "Dirhams",
+      "option4": "Libra",
+      "trueAnswer": "Dinar"
+    },
+    {
+      "question": "Como se chama o servo xusto que estaba acompañado polo profeta de Deus, Moisés, a paz estea con el?",
+      "option1": "Al-Khidr",
+      "option2": "Zulkarnain",
+      "option3": "Abraham, a paz estea con el",
+      "option4": "Zakariya, a paz estea con el",
+      "trueAnswer": "Al-Khidr"
+    },
+    {
+      "question": "Entre as criaturas mariñas, os científicos clasificaron a unha delas como a máis intelixente, entón como se chama?",
+      "option1": "Golfiño",
+      "option2": "Papagaio",
+      "option3": "pingüín",
+      "option4": "Can",
+      "trueAnswer": "Golfiño"
+    },
+    {
+      "question": "Que mar separa Europa de África?",
+      "option1": "O mar Mediterráneo",
+      "option2": "O Mar Vermello",
+      "option3": "Mar Arábigo",
+      "option4": "Mar Negro",
+      "trueAnswer": "O mar Mediterráneo"
+    },
+    {
+      "question": "De que cor é a lingua da xirafa?",
+      "option1": "vermello",
+      "option2": "Verde",
+      "option3": "Azul",
+      "option4": "Negro",
+      "trueAnswer": "Azul"
+    },
+    {
+      "question": "Que cor ten o 75% das bandeiras dos países?",
+      "option1": "vermello",
+      "option2": "Verde",
+      "option3": "Azul",
+      "option4": "Negro",
+      "trueAnswer": "Verde"
+    },
+    {
+      "question": "En que ano ocorreu o desastre de Chernobyl?",
+      "option1": "1988",
+      "option2": "1986",
+      "option3": "1886",
+      "option4": "1990",
+      "trueAnswer": "1986"
+    },
+    {
+      "question": "Cal é a unidade de medida dun campo magnético?",
+      "option1": "Tesla",
+      "option2": "Voltios",
+      "option3": "Ampere",
+      "option4": "Segundo",
+      "trueAnswer": "Tesla"
+    },
+    {
+      "question": "Cando o son viaxa do aire á auga, que permanece constante?",
+      "option1": "Velocidade",
+      "option2": "Indecisión",
+      "option3": "Situación enerxética",
+      "option4": "Nada",
+      "trueAnswer": "Indecisión"
+    },
+    {
+      "question": "Se tes unha bola metálica oca de forma circular, cando a bola se quenta cal será o volume da cavidade?",
+      "option1": "maior que o tamaño orixinal",
+      "option2": "menor que o tamaño orixinal",
+      "option3": "igual ao tamaño orixinal",
+      "option4": "Dobra o tamaño orixinal",
+      "trueAnswer": "maior que o tamaño orixinal"
+    },
+    {
+      "question": "Cal é a razón da forma das pingas de choiva esféricas?",
+      "option1": "Situación enerxética",
+      "option2": "Tensión superficial",
+      "option3": "Gravidade",
+      "option4": "A velocidade da choiva",
+      "trueAnswer": "Tensión superficial"
+    },
+    {
+      "question": "Que unidade se usa para medir a presión?",
+      "option1": "Pascal",
+      "option2": "Tesla",
+      "option3": "KG",
+      "option4": "Newton",
+      "trueAnswer": "Pascal"
+    },
+    {
+      "question": "Cada cantos anos se celebran os Xogos Olímpicos?",
+      "option1": "4 anos",
+      "option2": "3 anos",
+      "option3": "2 anos",
+      "option4": "1 ano",
+      "trueAnswer": "4 anos"
+    },
+    {
+      "question": "Cantos xogadores ten un equipo de béisbol?",
+      "option1": "3 xogadores",
+      "option2": "6 xogadores",
+      "option3": "9 xogadores",
+      "option4": "12 xogadores",
+      "trueAnswer": "9 xogadores"
+    },
+    {
+      "question": "Cal é o resultado de dividir 121 entre 11?",
+      "option1": "9",
+      "option2": "11",
+      "option3": "12",
+      "option4": "10",
+      "trueAnswer": "11"
+    },
+    {
+      "question": "O produto de 8 x 60",
+      "option1": "480",
+      "option2": "490",
+      "option3": "580",
+      "option4": "590",
+      "trueAnswer": "480"
+    },
+    {
+      "question": "Cal é o seguinte número primo despois de 7?",
+      "option1": "11",
+      "option2": "18",
+      "option3": "16",
+      "option4": "21",
+      "trueAnswer": "11"
+    },
+    {
+      "question": "131 x 0 x 300 x 4",
+      "option1": "1100",
+      "option2": "0",
+      "option3": "4080",
+      "option4": "2020",
+      "trueAnswer": "0"
+    },
+    {
+      "question": "23 + 3 ÷ 3",
+      "option1": "22",
+      "option2": "23",
+      "option3": "24",
+      "option4": "25",
+      "trueAnswer": "24"
+    },
+    {
+      "question": "Cantos meses teñen 30 días?",
+      "option1": "7",
+      "option2": "5",
+      "option3": "4",
+      "option4": "1",
+      "trueAnswer": "4"
+    },
+    {
+      "question": "Resultado de Os seguintes números: 5,23 8,79",
+      "option1": "14.35",
+      "option2": "14.05",
+      "option3": "14.02",
+      "option4": "14.52",
+      "trueAnswer": "14.02"
+    },
+    {
+      "question": "Canto é o cero dividido por calquera número?",
+      "option1": "O número",
+      "option2": "0",
+      "option3": "1",
+      "option4": "Non se pode facer a división",
+      "trueAnswer": "0"
+    },
+    {
+      "question": "Cal é a capital do Líbano?",
+      "option1": "O Cairo",
+      "option2": "Tokio",
+      "option3": "Beirut",
+      "option4": "Berlín",
+      "trueAnswer": "Beirut"
+    },
+    {
+      "question": "Cal é a capital de Xapón?",
+      "option1": "Beirut",
+      "option2": "O Cairo",
+      "option3": "Berlín",
+      "option4": "Tokio",
+      "trueAnswer": "Tokio"
+    },
+    {
+      "question": "Cal é a capital de Exipto?",
+      "option1": "O Cairo",
+      "option2": "Tokio",
+      "option3": "Abu Dhabi",
+      "option4": "Riad",
+      "trueAnswer": "O Cairo"
+    },
+    {
+      "question": "Cal é a capital de Alemaña?",
+      "option1": "Berlín",
+      "option2": "Tokio",
+      "option3": "O Cairo",
+      "option4": "Beirut",
+      "trueAnswer": "Berlín"
+    },
+    {
+      "question": "Cal é a capital de Arabia Saudita?",
+      "option1": "Berlín",
+      "option2": "Riad",
+      "option3": "Muscat",
+      "option4": "Beirut",
+      "trueAnswer": "Riad"
+    },
+    {
+      "question": "Cal é a capital dos Emiratos Árabes Unidos?",
+      "option1": "Abu Dhabi",
+      "option2": "Beirut",
+      "option3": "Muscat",
+      "option4": "Berlín",
+      "trueAnswer": "Abu Dhabi"
+    },
+    {
+      "question": "Cal é a capital de Omán?",
+      "option1": "Beirut",
+      "option2": "Riad",
+      "option3": "Muscat",
+      "option4": "O Cairo",
+      "trueAnswer": "Muscat"
+    },
+    {
+      "question": "Cal é o país máis grande do Golfo Árabe en termos de superficie?",
+      "option1": "Arabia Saudita",
+      "option2": "Emiratos Árabes Unidos",
+      "option3": "Iraq",
+      "option4": "Bahrein",
+      "trueAnswer": "Arabia Saudita"
+    },
+    {
+      "question": "Cal é o país máis pequeno do Golfo Árabe en termos de superficie?",
+      "option1": "Arabia Saudita",
+      "option2": "Emiratos Árabes Unidos",
+      "option3": "Iraq",
+      "option4": "Bahrein",
+      "trueAnswer": "Bahrein"
+    },
+    {
+      "question": "Cal é o medio de transporte máis rápido dispoñible neste momento?",
+      "option1": "O Avión",
+      "option2": "O tren",
+      "option3": "O coche",
+      "option4": "A moto",
+      "trueAnswer": "O Avión"
+    },
+    {
+      "question": "Como se chama o Estado Islámico que tomou Estambul como capital?",
+      "option1": "Estado Ayyubid",
+      "option2": "Imperio Otomán",
+      "option3": "Estado omeia",
+      "option4": "Estado fatimído",
+      "trueAnswer": "Imperio Otomán"
+    },
+    {
+      "question": "De cantas cores consta un arco da vella?",
+      "option1": "3",
+      "option2": "5",
+      "option3": "7",
+      "option4": "9",
+      "trueAnswer": "7"
+    },
+    {
+      "question": "Cal é a capital de Etiopía?",
+      "option1": "Addis Abeba",
+      "option2": "O Cairo",
+      "option3": "Buenos Aires",
+      "option4": "Canberra",
+      "trueAnswer": "Addis Abeba"
+    },
+    {
+      "question": "Cantas letras ten a lingua inglesa?",
+      "option1": "21",
+      "option2": "28",
+      "option3": "32",
+      "option4": "26",
+      "trueAnswer": "26"
+    },
+    {
+      "question": "Cal é a meseta máis grande do mundo?",
+      "option1": "meseta tibetana",
+      "option2": "Meseta de Adrar",
+      "option3": "Meseta de Hijaz",
+      "option4": "Meseta de Hadramout",
+      "trueAnswer": "meseta tibetana"
+    },
+    {
+      "question": "Cal é a substancia que se produce ao mesturar cobre e estaño?",
+      "option1": "Cobalto",
+      "option2": "Prata",
+      "option3": "Bronce",
+      "option4": "Estaño",
+      "trueAnswer": "Bronce"
+    },
+    {
+      "question": "Cal é a principal causa da malaria?",
+      "option1": "Os gatos",
+      "option2": "Mosquito femia",
+      "option3": "Cans",
+      "option4": "Elefante",
+      "trueAnswer": "Mosquito femia"
+    },
+    {
+      "question": "cantos países árabes hai?",
+      "option1": "20",
+      "option2": "22",
+      "option3": "24",
+      "option4": "26",
+      "trueAnswer": "22"
+    },
+    {
+      "question": "Unha guerra que durou 40 anos no período preislámico entre as tribos de Taghlib e Bakr, como se chama?",
+      "option1": "guerra árabe",
+      "option2": "Guerra baixo",
+      "option3": "Guerra do Golfo",
+      "option4": "Guerra Tribal",
+      "trueAnswer": "Guerra baixo"
+    },
+    {
+      "question": "Que animal parece vivir nun bloque de neve 33 días?",
+      "option1": "O escorpión",
+      "option2": "Mosquito femia",
+      "option3": "Cans",
+      "option4": "Elefante",
+      "trueAnswer": "O escorpión"
+    },
+    {
+      "question": "Quen descubriu a táboa de multiplicar?",
+      "option1": "Sócrates",
+      "option2": "Pitágoras",
+      "option3": "Alkhawarizmi",
+      "option4": "Newton",
+      "trueAnswer": "Pitágoras"
+    },
+    {
+      "question": "Un dos primeiros en saudar ao noso mestre Muhammad entre os compañeiros.",
+      "option1": "Omar bin al-khattab",
+      "option2": "Ali bin Abi Talib",
+      "option3": "Abu Dhar Al-Ghafari",
+      "option4": "Outra persoa",
+      "trueAnswer": "Abu Dhar Al-Ghafari"
+    },
+    {
+      "question": "A velocidade á que unha abella bate as súas ás por segundo.",
+      "option1": "600",
+      "option2": "360",
+      "option3": "540",
+      "option4": "120",
+      "trueAnswer": "360"
+    },
+    {
+      "question": "Un libro famoso para o mundo árabe, Abu Bakr al-Razi, entón que é?",
+      "option1": "Medicamentos e enfermidades",
+      "option2": "imaxe do fígado",
+      "option3": "Medicina espiritual",
+      "option4": "medicina herbal",
+      "trueAnswer": "Medicina espiritual"
+    },
+    {
+      "question": "Cantos meses dura o embarazo dunha elefanta femia?",
+      "option1": "9 meses",
+      "option2": "11 meses",
+      "option3": "22 meses",
+      "option4": "32 meses",
+      "trueAnswer": "22 meses"
+    },
+    {
+      "question": "Por que as plantas aparecen principalmente verdes?",
+      "option1": "Porque non contén clorofila",
+      "option2": "Porque contén clorofila",
+      "option3": "Porque contén amidón",
+      "option4": "Porque non contén amidón",
+      "trueAnswer": "Porque contén clorofila"
+    },
+    {
+      "question": "Sabes cantos litros de sangue hai unha persoa?",
+      "option1": "3",
+      "option2": "6",
+      "option3": "9",
+      "option4": "12",
+      "trueAnswer": "6"
+    },
+    {
+      "question": "Unidade de medida do son",
+      "option1": "dB",
+      "option2": "Ω",
+      "option3": "V",
+      "option4": "eu",
+      "trueAnswer": "dB"
+    },
+    {
+      "question": "Cantas células hai no corpo humano adulto?",
+      "option1": "23 mil millóns de células",
+      "option2": "32 mil millóns de células",
+      "option3": "46 mil millóns de células",
+      "option4": "64 mil millóns de células",
+      "trueAnswer": "32 mil millóns de células"
+    },
+    {
+      "question": "Coñeces a vitamina responsable de fortalecer a vista?",
+      "option1": "Vitamina A",
+      "option2": "Vitamina B",
+      "option3": "vitamina C",
+      "option4": "Vitamina D",
+      "trueAnswer": "Vitamina A"
+    },
+    {
+      "question": "En cantos anos tivo lugar o partido do Mundial entre as seleccións?",
+      "option1": "1902 ",
+      "option2": "1884",
+      "option3": "1930",
+      "option4": "1963",
+      "trueAnswer": "1930"
+    },
+    {
+      "question": "Gañou o Mundial dúas veces seguidas, quen é?",
+      "option1": "Italia",
+      "option2": "Alemaña",
+      "option3": "Brasil",
+      "option4": "Inglaterra",
+      "trueAnswer": "Italia"
+    },
+    {
+      "question": "Cal é o número de postracións mencionadas no Corán?",
+      "option1": "12",
+      "option2": "13",
+      "option3": "14",
+      "option4": "15",
+      "trueAnswer": "15"
+    },
+    {
+      "question": "Quen foi o primeiro en descubrir o xogo do dominó?",
+      "option1": "babilonios",
+      "option2": "alemáns",
+      "option3": "árabes",
+      "option4": "Os xaponeses",
+      "trueAnswer": "babilonios"
+    },
+    {
+      "question": "Son os primeiros en circunvalar a Kaaba.",
+      "option1": "Humanos",
+      "option2": "Anxos",
+      "option3": "xenio",
+      "option4": "Non hai resposta",
+      "trueAnswer": "Anxos"
+    },
+    {
+      "question": "Cantos pés para unha formiga?",
+      "option1": "4",
+      "option2": "2",
+      "option3": "6",
+      "option4": "8",
+      "trueAnswer": "6"
+    },
+    {
+      "question": "Cal é a primeira mesquita construída en Exipto?",
+      "option1": "Mezquita Amr Ibn Al-Aas",
+      "option2": "Mezquita de Muhammad Ali",
+      "option3": "Mesquita Al-Azhar",
+      "option4": "Mesquita Al-Hussein",
+      "trueAnswer": "Mezquita Amr Ibn Al-Aas"
+    },
+    {
+      "question": "Cal é o número de dentes do gato?",
+      "option1": "30",
+      "option2": "40",
+      "option3": "50",
+      "option4": "60",
+      "trueAnswer": "40"
+    },
+    {
+      "question": "Cal é o animal máis rápido do mundo?",
+      "option1": "O cabalo",
+      "option2": "O león",
+      "option3": "Guepardo",
+      "option4": "Tigre",
+      "trueAnswer": "Guepardo"
+    },
+    {
+      "question": "Cal é o número de corazóns nun polbo?",
+      "option1": "0",
+      "option2": "1",
+      "option3": "2",
+      "option4": "3",
+      "trueAnswer": "3"
+    },
+    {
+      "question": "Cal é o animal máis pesado do planeta?",
+      "option1": "A balea azul",
+      "option2": "O elefante",
+      "option3": "Tiburóns",
+      "option4": "Atún",
+      "trueAnswer": "A balea azul"
+    },
+    {
+      "question": "Unha vez asinado Khudaibiya?",
+      "option1": "ano 1 AH",
+      "option2": "ano 3 AH",
+      "option3": "ano 6 AH",
+      "option4": "ano 9 AH",
+      "trueAnswer": "ano 6 AH"
+    },
+    {
+      "question": "A que se refire o termo ouro negro?",
+      "option1": "carbono",
+      "option2": "Mar Morto",
+      "option3": "petróleo",
+      "option4": "carbón",
+      "trueAnswer": "petróleo"
+    },
+    {
+      "question": "Un científico exipcio de fama mundial que gañou o Premio Nobel; ",
+      "option1": "Farouk Zewail",
+      "option2": "Ahmed El-Baz",
+      "option3": "Farouk El-Baz",
+      "option4": "Ahmed Zewail",
+      "trueAnswer": "Ahmed Zewail"
+    },
+    {
+      "question": "A pirámide de Khufu en Giza é a Gran Pirámide, que altura ten?",
+      "option1": "99 metros",
+      "option2": "121 metros",
+      "option3": "138 metros",
+      "option4": "142 metros",
+      "trueAnswer": "138 metros"
+    },
+    {
+      "question": "Que país ten a maior poboación do mundo?",
+      "option1": "China",
+      "option2": "India",
+      "option3": "Malaisia",
+      "option4": "Xapón",
+      "trueAnswer": "China"
+    },
+    {
+      "question": "É o golfo máis grande do mundo; ",
+      "option1": "O Golfo de México",
+      "option2": "Golfo de Bengala",
+      "option3": "Golfo Arábigo",
+      "option4": "Golfo Pérsico",
+      "trueAnswer": "O Golfo de México"
+    },
+    {
+      "question": "Cal é o país árabe no que se atopa a cidade de Xerusalén?",
+      "option1": "Exipto",
+      "option2": "Arabia Saudita",
+      "option3": "Palestina",
+      "option4": "Líbano",
+      "trueAnswer": "Palestina"
+    },
+    {
+      "question": "un científico que probou e descubriu a lei da atracción gravitatoria; ",
+      "option1": "Addison",
+      "option2": "Newton",
+      "option3": "Marconi",
+      "option4": "Hertz",
+      "trueAnswer": "Newton"
+    },
+    {
+      "question": "Quen é a nai dos humanos dende a antigüidade?",
+      "option1": "Mariam",
+      "option2": "Eva",
+      "option3": "aiishah",
+      "option4": "Fatema",
+      "trueAnswer": "Eva"
+    },
+    {
+      "question": "Cal é o primeiro que se crea a partir dos humanos?",
+      "option1": "Adán",
+      "option2": "Ibrahim",
+      "option3": "Noé",
+      "option4": "Ismael",
+      "trueAnswer": "Adán"
+    },
+    {
+      "question": "Que cidade é a capital de Turquía?",
+      "option1": "Istambul",
+      "option2": "Antalya",
+      "option3": "Ankara",
+      "option4": "Qastamoni",
+      "trueAnswer": "Ankara"
+    },
+    {
+      "question": "Cal é o único animal que ten os ollos abertos mentres dorme?",
+      "option1": "o león",
+      "option2": "balea",
+      "option3": "Golfiño",
+      "option4": "Camello",
+      "trueAnswer": "Golfiño"
+    },
+    {
+      "question": "Que animal ten a memoria máis poderosa do mundo?",
+      "option1": "o león",
+      "option2": "balea",
+      "option3": "Golfiño",
+      "option4": "Camello",
+      "trueAnswer": "Camello"
+    },
+    {
+      "question": "Cal é o primeiro paxaro que apareceu na Terra?",
+      "option1": "o corvo",
+      "option2": "falcón",
+      "option3": "Pardal",
+      "option4": "aguia",
+      "trueAnswer": "o corvo"
+    },
+    {
+      "question": "Hai un país que lanzou un ataque nuclear contra Hiroshima e Nagasaki, entón que é este país?",
+      "option1": "Inglaterra",
+      "option2": "Estados Unidos de América",
+      "option3": "Alemaña",
+      "option4": "Francia",
+      "trueAnswer": "Estados Unidos de América"
+    },
+    {
+      "question": "Que animal é considerado o animal invertebrado máis intelixente do mundo?",
+      "option1": "peixe",
+      "option2": "balea",
+      "option3": "polbo",
+      "option4": "Golfiño",
+      "trueAnswer": "polbo"
+    },
+    {
+      "question": "Cantos países árabes hai no continente africano?",
+      "option1": "9",
+      "option2": "12",
+      "option3": "6",
+      "option4": "8",
+      "trueAnswer": "9"
+    },
+    {
+      "question": "O río máis longo do mundo?",
+      "option1": "Río Yangtze",
+      "option2": "Río Amazonas",
+      "option3": "O río Nilo",
+      "option4": "O río non existe aquí",
+      "trueAnswer": "Río Amazonas"
+    },
+    {
+      "question": "Os tipos de pedras máis fortes, cales son?",
+      "option1": "Caliza",
+      "option2": "perlas",
+      "option3": "diamante",
+      "option4": "ouro",
+      "trueAnswer": "diamante"
+    },
+    {
+      "question": "En que cidade naceu o imán Ahmed bin Hanbal?",
+      "option1": "A meca",
+      "option2": "Norte de África",
+      "option3": "Europa do Leste",
+      "option4": "Bagdad",
+      "trueAnswer": "Bagdad"
+    },
+    {
+      "question": "En que continente se atopa o Estado de Palestina?",
+      "option1": "Sudamérica",
+      "option2": "Europa",
+      "option3": "Asia",
+      "option4": "África",
+      "trueAnswer": "Asia"
+    },
+    {
+      "question": "A criatura mariña máis rápida, que é?",
+      "option1": "atún",
+      "option2": "Tiburóns",
+      "option3": "balea",
+      "option4": "cabaliño de mar",
+      "trueAnswer": "atún"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="add_to_favorite">Tinye na ọkacha mmasị</string>
+    <string name="add_to_trash">Tinye na ahịhịa</string>
+    <string name="added_to_favorite">Etinyere na ọkacha mmasị</string>
+    <string name="added_to_trash">Etinyere na ahịhịa</string>
+    <string name="check_network">Lelee netwọk gị</string>
+    <string name="chose_any_app">Họrọ ngwa ọ bụla:</string>
+    <string name="double_click_to_add_to_trash">Pịa ugboro abụọ ka ịgbakwunye na ahịhịa</string>
+    <string name="downloading">Nbudata akụrụngwa. Biko chere…</string>
+    <string name="no_content_found">Ọnweghị ọdịnaya ahụrụ</string>
+    <string name="other">Ndị ọzọ</string>
+    <string name="permanently_delete">Hichapụ kpamkpam</string>
+    <string name="press_to_start_download">Pịa ka ịmalite nbudata</string>
+    <string name="rate_app">Nweta ngwa</string>
+    <string name="recovery">mgbake</string>
+    <string name="recycle_bin">Nrụgharị Bin</string>
+    <string name="remove_from_favourites">Wepụ na ọkacha mmasị</string>
+    <string name="save">Chekwa</string>
+    <string name="save_done">Echekwala</string>
+    <string name="set_as_wallpaper">Tọọ ka akwụkwọ ahụaja</string>
+    <string name="share">Kekọrịta</string>
+    <string name="share_app">Kekọrịta ngwa</string>
+    <string name="wallpaper_set">Edokwala akwụkwọ ahụaja</string>
+    <string name="welcome_desc">Anyị chọrọ akụrụngwa nbudata ngwa iji gaa n\'ihu.</string>
+    <string name="you_loved">Ị hụrụ n\'anya</string>
+</resources>

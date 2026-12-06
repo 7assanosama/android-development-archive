@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="add_to_favorite">Aldonu al plej ŝatataj</string>
+    <string name="add_to_trash">Aldonu al rubujo</string>
+    <string name="added_to_favorite">Aldonita al plej ŝatata</string>
+    <string name="added_to_trash">Aldonita al rubujo</string>
+    <string name="check_network">Kontrolu vian reton</string>
+    <string name="chose_any_app">Elektu ajnan apon:</string>
+    <string name="double_click_to_add_to_trash">Duoble alklaku por aldoni al rubujo</string>
+    <string name="downloading">Elŝutante rimedojn. Bonvolu atendi…</string>
+    <string name="no_content_found">Neniu enhavo trovita</string>
+    <string name="other">Alia</string>
+    <string name="permanently_delete">Konstante forigu</string>
+    <string name="press_to_start_download">Premu por komenci elŝuton</string>
+    <string name="rate_app">Taksi apon</string>
+    <string name="recovery">Retrovo</string>
+    <string name="recycle_bin">Rubujo</string>
+    <string name="remove_from_favourites">Forigi el plej ŝatataj</string>
+    <string name="save">Savi</string>
+    <string name="save_done">Konservu farita</string>
+    <string name="set_as_wallpaper">Agordu kiel tapeton</string>
+    <string name="share">Kunhavigi</string>
+    <string name="share_app">Kunhavigi apon</string>
+    <string name="wallpaper_set">Tapeto estas starigita</string>
+    <string name="welcome_desc">Ni bezonas elŝuti aplikajn rimedojn por daŭrigi.</string>
+    <string name="you_loved">Vi amis</string>
+</resources>

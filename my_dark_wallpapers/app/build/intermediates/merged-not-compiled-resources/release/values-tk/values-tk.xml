@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="add_to_favorite">Halaýanlara goşuň</string>
+    <string name="add_to_trash">Zibil goşuň</string>
+    <string name="added_to_favorite">Halaýanlara goşuldy</string>
+    <string name="added_to_trash">Zibil goşuldy</string>
+    <string name="check_network">Toruňyzy barlaň</string>
+    <string name="chose_any_app">Islendik programmany saýlaň:</string>
+    <string name="double_click_to_add_to_trash">Zibil goşmak üçin iki gezek basyň</string>
+    <string name="downloading">Çeşmeleri göçürip almak. Haýyş ediň ...</string>
+    <string name="no_content_found">Mazmun tapylmady</string>
+    <string name="other">Beýlekiler</string>
+    <string name="permanently_delete">Hemişelik pozuň</string>
+    <string name="press_to_start_download">Göçürip almak üçin basyň</string>
+    <string name="rate_app">Programma bahasy</string>
+    <string name="recovery">Dikeldiş</string>
+    <string name="recycle_bin">Gaýtadan işlemek</string>
+    <string name="remove_from_favourites">Halanýanlardan aýyryň</string>
+    <string name="save">Saklaň</string>
+    <string name="save_done">Saklaň</string>
+    <string name="set_as_wallpaper">Diwar kagyzy hökmünde düzüň</string>
+    <string name="share">Paýlaş</string>
+    <string name="share_app">Programmany paýlaşyň</string>
+    <string name="wallpaper_set">Diwar kagyzy guruldy</string>
+    <string name="welcome_desc">Dowam etmek üçin programma çeşmelerini göçürip almaly.</string>
+    <string name="you_loved">Siz gowy gördüňiz</string>
+</resources>

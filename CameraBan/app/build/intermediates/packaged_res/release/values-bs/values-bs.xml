@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_info">Informacije o aplikaciji</string>
+    <string name="app_name">Zabrana kamere</string>
+    <string name="apps_using_camera_permission">Aplikacije koje koriste dozvolu za kameru</string>
+    <string name="are_you_sure_you_want_exit_app">Jeste li sigurni da želite izlaz.</string>
+    <string name="cameras_are_locked">Kamere su zaključane</string>
+    <string name="cameras_are_unlocked">Kamere su otključane</string>
+    <string name="cant_continue_using_app">Ne mogu nastaviti koristiti aplikaciju.</string>
+    <string name="chose_any_app">Odaberite bilo koju aplikaciju:</string>
+    <string name="device_admin_enabled">Hvala vam administrator uređaja je aktivan.</string>
+    <string name="el_qaiser_apps_in_play_store">El Qaiser aplikacije na play store</string>
+    <string name="launch_camera_app">Pokrenite aplikaciju Camera</string>
+    <string name="lock_cameras">Zaključajte kamere</string>
+    <string name="no_i_want_to_stay">Ne, želim da ostanem</string>
+    <string name="no_prem_desc">Žao nam je, moramo postaviti aplikaciju kao "administratorsko dopuštenje uređaja" da nastavimo.</string>
+    <string name="open_App">Otvorite aplikaciju</string>
+    <string name="package_name">Naziv paketa:</string>
+    <string name="rate_app">Ocijenite aplikaciju</string>
+    <string name="share_app">Dijeli aplikaciju</string>
+    <string name="tap_shield_to_lock_or_unlock">Dodirnite štit za zaključavanje ili otključavanje.</string>
+    <string name="total_apps_count">Ukupno aplikacija:</string>
+    <string name="uninstall_application">Deinstalirajte aplikaciju</string>
+    <string name="uninstall_desc">Uklonjeno je administratorsko dopuštenje uređaja, sada možete deinstalirati aplikaciju.</string>
+    <string name="unlock_cameras">Otključajte kamere</string>
+    <string name="unsupported_device">Vaš uređaj nije podržan, ali budite sigurni, poslali smo izjavu o grešci i radimo na tome da je popravimo. Hvala vam na razumijevanju situacije.</string>
+    <string name="yes">Da</string>
+</resources>

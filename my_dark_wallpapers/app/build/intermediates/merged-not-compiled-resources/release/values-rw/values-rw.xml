@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="add_to_favorite">Ongeraho kubyo ukunda</string>
+    <string name="add_to_trash">Ongeraho imyanda</string>
+    <string name="added_to_favorite">Wongeyeho kubyo ukunda</string>
+    <string name="added_to_trash">Yongewe kumyanda</string>
+    <string name="check_network">Reba urusobe rwawe</string>
+    <string name="chose_any_app">Hitamo porogaramu iyo ari yo yose:</string>
+    <string name="double_click_to_add_to_trash">Kanda inshuro ebyiri kugirango wongere kumyanda</string>
+    <string name="downloading">Gukuramo ibikoresho. Nyamuneka tegereza…</string>
+    <string name="no_content_found">Nta bikubiyemo byabonetse</string>
+    <string name="other">Ibindi</string>
+    <string name="permanently_delete">Siba burundu</string>
+    <string name="press_to_start_download">Kanda kugirango utangire gukuramo</string>
+    <string name="rate_app">Gereranya porogaramu</string>
+    <string name="recovery">Gukira</string>
+    <string name="recycle_bin">Gusubiramo Bin</string>
+    <string name="remove_from_favourites">Kuraho ibyo ukunda</string>
+    <string name="save">Bika</string>
+    <string name="save_done">Bika neza</string>
+    <string name="set_as_wallpaper">Shiraho nk\'igicapo</string>
+    <string name="share">Sangira</string>
+    <string name="share_app">Sangira porogaramu</string>
+    <string name="wallpaper_set">Igicapo cyashyizweho</string>
+    <string name="welcome_desc">Dukeneye gukuramo ibikoresho bya porogaramu kugirango dukomeze.</string>
+    <string name="you_loved">Wakunze</string>
+</resources>

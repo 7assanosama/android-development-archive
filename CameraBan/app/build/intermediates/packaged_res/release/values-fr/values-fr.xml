@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_info">Informations sur l\'application</string>
+    <string name="app_name">Interdiction de caméra</string>
+    <string name="apps_using_camera_permission">Applications utilisant l\'autorisation de l\'appareil photo</string>
+    <string name="are_you_sure_you_want_exit_app">Êtes-vous sûr de vouloir quitter.</string>
+    <string name="cameras_are_locked">Les caméras sont verrouillées</string>
+    <string name="cameras_are_unlocked">Les caméras sont déverrouillées</string>
+    <string name="cant_continue_using_app">Impossible de continuer à utiliser l\'application.</string>
+    <string name="chose_any_app">Choisissez n\'importe quelle application :</string>
+    <string name="device_admin_enabled">Merci l\'administrateur de l\'appareil est actif.</string>
+    <string name="el_qaiser_apps_in_play_store">Applications El Qaiser sur Play Store</string>
+    <string name="launch_camera_app">Lancer l\'application Appareil photo</string>
+    <string name="lock_cameras">Verrouiller les caméras</string>
+    <string name="no_i_want_to_stay">Non, je veux rester</string>
+    <string name="no_prem_desc">Désolé, nous devons définir l\'application comme "autorisation d\'administration de l\'appareil" pour continuer.</string>
+    <string name="open_App">Ouvrir application</string>
+    <string name="package_name">Nom du paquet :</string>
+    <string name="rate_app">Application de taux</string>
+    <string name="share_app">Partager l\'application</string>
+    <string name="tap_shield_to_lock_or_unlock">Appuyez sur le bouclier pour verrouiller ou déverrouiller.</string>
+    <string name="total_apps_count">Nombre total d\'applications :</string>
+    <string name="uninstall_application">Désinstaller l\'application</string>
+    <string name="uninstall_desc">L\'autorisation d\'administration de l\'appareil a été supprimée, vous pouvez désinstaller l\'application maintenant.</string>
+    <string name="unlock_cameras">Déverrouiller les caméras</string>
+    <string name="unsupported_device">Votre appareil n\'est pas pris en charge, mais rassurez-vous, nous avons envoyé une déclaration d\'erreur et nous nous efforçons de la corriger. Merci de comprendre la situation.</string>
+    <string name="yes">Oui</string>
+</resources>

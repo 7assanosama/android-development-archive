@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_info">Informacje o aplikacji</string>
+    <string name="app_name">Zakaz kamery</string>
+    <string name="apps_using_camera_permission">Aplikacje korzystające z uprawnień aparatu</string>
+    <string name="are_you_sure_you_want_exit_app">Czy na pewno chcesz wyjść.</string>
+    <string name="cameras_are_locked">Kamery są zablokowane</string>
+    <string name="cameras_are_unlocked">Kamery są odblokowane</string>
+    <string name="cant_continue_using_app">Nie można dalej korzystać z aplikacji.</string>
+    <string name="chose_any_app">Wybierz dowolną aplikację:</string>
+    <string name="device_admin_enabled">Dziękujemy, administrator urządzenia jest aktywny.</string>
+    <string name="el_qaiser_apps_in_play_store">Aplikacje El Qaiser w sklepie play</string>
+    <string name="launch_camera_app">Uruchom aplikację Aparat</string>
+    <string name="lock_cameras">Zablokuj kamery</string>
+    <string name="no_i_want_to_stay">Nie, chcę zostać</string>
+    <string name="no_prem_desc">Przepraszamy, ale aby kontynuować, musimy ustawić aplikację jako „uprawnienia administratora urządzenia”.</string>
+    <string name="open_App">Otworzyć aplikację</string>
+    <string name="package_name">Nazwa pakietu:</string>
+    <string name="rate_app">Oceń aplikację</string>
+    <string name="share_app">Udostępnij aplikacje</string>
+    <string name="tap_shield_to_lock_or_unlock">Dotknij tarczy, aby zablokować lub odblokować.</string>
+    <string name="total_apps_count">Wszystkie aplikacje:</string>
+    <string name="uninstall_application">Odinstaluj aplikację</string>
+    <string name="uninstall_desc">Usunięto uprawnienia administratora urządzenia, możesz teraz odinstalować aplikację.</string>
+    <string name="unlock_cameras">Odblokuj kamery</string>
+    <string name="unsupported_device">Twoje urządzenie nie jest obsługiwane, ale zapewniamy, wysłaliśmy komunikat o błędzie i pracujemy nad jego naprawieniem. Dziękuję za zrozumienie sytuacji.</string>
+    <string name="yes">tak</string>
+</resources>

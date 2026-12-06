@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Білесің бе</string>
+    <string name="ask_me_questions_game">Менен сұра – сұрақ ойыны</string>
+    <string name="chose_any_app">Сілтемені бөлісу үшін қолданбаны таңдаңыз</string>
+    <string name="do_you_really_want_out">Сіз шынымен шыққыңыз келе ме?</string>
+    <string name="downloading">Сіз бірнеше секунд ішінде қолданбаны пайдалана аласыз</string>
+    <string name="exit">Шығу</string>
+    <string name="hello_you_have_20_questions_to_answer_and_for_each_question_you_have_9_seconds_your_score_will_appear_at_the_end_of_the_game">Сәлеметсіз бе, сізде жауап беру үшін 20 сұрақ бар және сізде 9 секунд бар әр сұраққа сіздің ұпайыңыз ойынның соңында шығады</string>
+    <string name="language">Тіл</string>
+    <string name="more_of_our_apps">Біздің қосымшаларымыз</string>
+    <string name="play_again">Қайта ойнау</string>
+    <string name="rate_app">Қолданбаны бағалаңыз</string>
+    <string name="read_more">Ары қарай оқу</string>
+    <string name="share_app">Қолданбаны бөлісу</string>
+    <string name="start">Бастау</string>
+    <string name="the_correct_answer">Дұрыс жауап:</string>
+    <string name="welcome">Қош келдіңіз</string>
+    <string name="welcome_desc">\"Сен білесің бе\" қолданбасына қош келдіңіз Біз сіз үшін бәрін дайындап жатырмыз. Сіз бірнеше секунд ішінде қолданбаны пайдалана аласыз</string>
+    <string name="you_chose">сіз таңдадыңыз:</string>
+    <string name="you_loved">Сен сүйдің</string>
+    <string name="your_score_is">Сіздің ұпайыңыз</string>
+</resources>

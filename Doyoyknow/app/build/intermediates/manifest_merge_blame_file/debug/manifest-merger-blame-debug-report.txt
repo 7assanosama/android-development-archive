@@ -1,0 +1,142 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.doyoyknow.androidPRO"
+4    android:versionCode="2"
+5    android:versionName="1.1" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="19"
+8-->D:\AndroidStudioProjects\Doyoyknow\app\src\main\AndroidManifest.xml
+9        android:targetSdkVersion="33" />
+9-->D:\AndroidStudioProjects\Doyoyknow\app\src\main\AndroidManifest.xml
+10
+11    <uses-permission android:name="android.permission.VIBRATE" />
+11-->D:\AndroidStudioProjects\Doyoyknow\app\src\main\AndroidManifest.xml:4:5-66
+11-->D:\AndroidStudioProjects\Doyoyknow\app\src\main\AndroidManifest.xml:4:22-63
+12
+13    <permission
+13-->[androidx.core:core:1.9.0] C:\Users\7assa\.gradle\caches\transforms-3\48da4d468f697fb0fb5d56e4c7c822b9\transformed\core-1.9.0\AndroidManifest.xml:22:5-24:47
+14        android:name="com.doyoyknow.androidPRO.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+14-->[androidx.core:core:1.9.0] C:\Users\7assa\.gradle\caches\transforms-3\48da4d468f697fb0fb5d56e4c7c822b9\transformed\core-1.9.0\AndroidManifest.xml:23:9-81
+15        android:protectionLevel="signature" />
+15-->[androidx.core:core:1.9.0] C:\Users\7assa\.gradle\caches\transforms-3\48da4d468f697fb0fb5d56e4c7c822b9\transformed\core-1.9.0\AndroidManifest.xml:24:9-44
+16
+17    <uses-permission android:name="com.doyoyknow.androidPRO.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+17-->[androidx.core:core:1.9.0] C:\Users\7assa\.gradle\caches\transforms-3\48da4d468f697fb0fb5d56e4c7c822b9\transformed\core-1.9.0\AndroidManifest.xml:26:5-97
+17-->[androidx.core:core:1.9.0] C:\Users\7assa\.gradle\caches\transforms-3\48da4d468f697fb0fb5d56e4c7c822b9\transformed\core-1.9.0\AndroidManifest.xml:26:22-94
+18
+19    <application
+19-->D:\AndroidStudioProjects\Doyoyknow\app\src\main\AndroidManifest.xml:6:5-51:19
+20        android:allowBackup="true"
+20-->D:\AndroidStudioProjects\Doyoyknow\app\src\main\AndroidManifest.xml:7:9-35
+21        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+21-->[androidx.core:core:1.9.0] C:\Users\7assa\.gradle\caches\transforms-3\48da4d468f697fb0fb5d56e4c7c822b9\transformed\core-1.9.0\AndroidManifest.xml:28:18-86
+22        android:debuggable="true"
+23        android:icon="@mipmap/ic_launcher"
+23-->D:\AndroidStudioProjects\Doyoyknow\app\src\main\AndroidManifest.xml:8:9-43
+24        android:label="@string/app_name"
+24-->D:\AndroidStudioProjects\Doyoyknow\app\src\main\AndroidManifest.xml:9:9-41
+25        android:roundIcon="@mipmap/ic_launcher_round"
+25-->D:\AndroidStudioProjects\Doyoyknow\app\src\main\AndroidManifest.xml:10:9-54
+26        android:supportsRtl="true"
+26-->D:\AndroidStudioProjects\Doyoyknow\app\src\main\AndroidManifest.xml:11:9-35
+27        android:testOnly="true"
+28        android:theme="@style/Theme.DoYoyKnow" >
+28-->D:\AndroidStudioProjects\Doyoyknow\app\src\main\AndroidManifest.xml:12:9-47
+29        <activity
+29-->D:\AndroidStudioProjects\Doyoyknow\app\src\main\AndroidManifest.xml:13:9-19:20
+30            android:name="com.doyoyknow.androidPRO.LanguageActivity"
+30-->D:\AndroidStudioProjects\Doyoyknow\app\src\main\AndroidManifest.xml:14:13-45
+31            android:exported="false" >
+31-->D:\AndroidStudioProjects\Doyoyknow\app\src\main\AndroidManifest.xml:15:13-37
+32            <meta-data
+32-->D:\AndroidStudioProjects\Doyoyknow\app\src\main\AndroidManifest.xml:16:13-18:36
+33                android:name="android.app.lib_name"
+33-->D:\AndroidStudioProjects\Doyoyknow\app\src\main\AndroidManifest.xml:17:17-52
+34                android:value="" />
+34-->D:\AndroidStudioProjects\Doyoyknow\app\src\main\AndroidManifest.xml:18:17-33
+35        </activity>
+36        <activity
+36-->D:\AndroidStudioProjects\Doyoyknow\app\src\main\AndroidManifest.xml:20:9-26:20
+37            android:name="com.doyoyknow.androidPRO.AskMeActivity"
+37-->D:\AndroidStudioProjects\Doyoyknow\app\src\main\AndroidManifest.xml:21:13-42
+38            android:exported="false" >
+38-->D:\AndroidStudioProjects\Doyoyknow\app\src\main\AndroidManifest.xml:22:13-37
+39            <meta-data
+39-->D:\AndroidStudioProjects\Doyoyknow\app\src\main\AndroidManifest.xml:16:13-18:36
+40                android:name="android.app.lib_name"
+40-->D:\AndroidStudioProjects\Doyoyknow\app\src\main\AndroidManifest.xml:17:17-52
+41                android:value="" />
+41-->D:\AndroidStudioProjects\Doyoyknow\app\src\main\AndroidManifest.xml:18:17-33
+42        </activity>
+43        <activity
+43-->D:\AndroidStudioProjects\Doyoyknow\app\src\main\AndroidManifest.xml:27:9-33:20
+44            android:name="com.doyoyknow.androidPRO.ReadMoreActivity"
+44-->D:\AndroidStudioProjects\Doyoyknow\app\src\main\AndroidManifest.xml:28:13-45
+45            android:exported="false" >
+45-->D:\AndroidStudioProjects\Doyoyknow\app\src\main\AndroidManifest.xml:29:13-37
+46            <meta-data
+46-->D:\AndroidStudioProjects\Doyoyknow\app\src\main\AndroidManifest.xml:16:13-18:36
+47                android:name="android.app.lib_name"
+47-->D:\AndroidStudioProjects\Doyoyknow\app\src\main\AndroidManifest.xml:17:17-52
+48                android:value="" />
+48-->D:\AndroidStudioProjects\Doyoyknow\app\src\main\AndroidManifest.xml:18:17-33
+49        </activity>
+50        <activity
+50-->D:\AndroidStudioProjects\Doyoyknow\app\src\main\AndroidManifest.xml:34:9-40:20
+51            android:name="com.doyoyknow.androidPRO.FavoriteActivity"
+51-->D:\AndroidStudioProjects\Doyoyknow\app\src\main\AndroidManifest.xml:35:13-45
+52            android:exported="false" >
+52-->D:\AndroidStudioProjects\Doyoyknow\app\src\main\AndroidManifest.xml:36:13-37
+53            <meta-data
+53-->D:\AndroidStudioProjects\Doyoyknow\app\src\main\AndroidManifest.xml:16:13-18:36
+54                android:name="android.app.lib_name"
+54-->D:\AndroidStudioProjects\Doyoyknow\app\src\main\AndroidManifest.xml:17:17-52
+55                android:value="" />
+55-->D:\AndroidStudioProjects\Doyoyknow\app\src\main\AndroidManifest.xml:18:17-33
+56        </activity>
+57        <activity android:name="com.doyoyknow.androidPRO.MainActivity" />
+57-->D:\AndroidStudioProjects\Doyoyknow\app\src\main\AndroidManifest.xml:41:9-50
+57-->D:\AndroidStudioProjects\Doyoyknow\app\src\main\AndroidManifest.xml:41:19-47
+58        <activity
+58-->D:\AndroidStudioProjects\Doyoyknow\app\src\main\AndroidManifest.xml:42:9-50:20
+59            android:name="com.doyoyknow.androidPRO.SplashActivity"
+59-->D:\AndroidStudioProjects\Doyoyknow\app\src\main\AndroidManifest.xml:43:13-43
+60            android:exported="true" >
+60-->D:\AndroidStudioProjects\Doyoyknow\app\src\main\AndroidManifest.xml:44:13-36
+61            <intent-filter>
+61-->D:\AndroidStudioProjects\Doyoyknow\app\src\main\AndroidManifest.xml:45:13-49:29
+62                <action android:name="android.intent.action.MAIN" />
+62-->D:\AndroidStudioProjects\Doyoyknow\app\src\main\AndroidManifest.xml:46:17-69
+62-->D:\AndroidStudioProjects\Doyoyknow\app\src\main\AndroidManifest.xml:46:25-66
+63
+64                <category android:name="android.intent.category.LAUNCHER" />
+64-->D:\AndroidStudioProjects\Doyoyknow\app\src\main\AndroidManifest.xml:48:17-77
+64-->D:\AndroidStudioProjects\Doyoyknow\app\src\main\AndroidManifest.xml:48:27-74
+65            </intent-filter>
+66        </activity>
+67
+68        <provider
+68-->[androidx.emoji2:emoji2:1.2.0] C:\Users\7assa\.gradle\caches\transforms-3\b534eca45ae0368be30899d5007a440e\transformed\emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+69            android:name="androidx.startup.InitializationProvider"
+69-->[androidx.emoji2:emoji2:1.2.0] C:\Users\7assa\.gradle\caches\transforms-3\b534eca45ae0368be30899d5007a440e\transformed\emoji2-1.2.0\AndroidManifest.xml:25:13-67
+70            android:authorities="com.doyoyknow.androidPRO.androidx-startup"
+70-->[androidx.emoji2:emoji2:1.2.0] C:\Users\7assa\.gradle\caches\transforms-3\b534eca45ae0368be30899d5007a440e\transformed\emoji2-1.2.0\AndroidManifest.xml:26:13-68
+71            android:exported="false" >
+71-->[androidx.emoji2:emoji2:1.2.0] C:\Users\7assa\.gradle\caches\transforms-3\b534eca45ae0368be30899d5007a440e\transformed\emoji2-1.2.0\AndroidManifest.xml:27:13-37
+72            <meta-data
+72-->[androidx.emoji2:emoji2:1.2.0] C:\Users\7assa\.gradle\caches\transforms-3\b534eca45ae0368be30899d5007a440e\transformed\emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+73                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+73-->[androidx.emoji2:emoji2:1.2.0] C:\Users\7assa\.gradle\caches\transforms-3\b534eca45ae0368be30899d5007a440e\transformed\emoji2-1.2.0\AndroidManifest.xml:30:17-75
+74                android:value="androidx.startup" />
+74-->[androidx.emoji2:emoji2:1.2.0] C:\Users\7assa\.gradle\caches\transforms-3\b534eca45ae0368be30899d5007a440e\transformed\emoji2-1.2.0\AndroidManifest.xml:31:17-49
+75            <meta-data
+75-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\7assa\.gradle\caches\transforms-3\b0761d22b5c86c7f873b7a426ffce717\transformed\lifecycle-process-2.4.1\AndroidManifest.xml:31:13-33:52
+76                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+76-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\7assa\.gradle\caches\transforms-3\b0761d22b5c86c7f873b7a426ffce717\transformed\lifecycle-process-2.4.1\AndroidManifest.xml:32:17-78
+77                android:value="androidx.startup" />
+77-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\7assa\.gradle\caches\transforms-3\b0761d22b5c86c7f873b7a426ffce717\transformed\lifecycle-process-2.4.1\AndroidManifest.xml:33:17-49
+78        </provider>
+79    </application>
+80
+81</manifest>

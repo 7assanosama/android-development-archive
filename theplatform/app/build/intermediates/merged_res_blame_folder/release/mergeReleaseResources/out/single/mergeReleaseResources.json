@@ -1,0 +1,1190 @@
+[
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/layout_activity_contact_us.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/layout/activity_contact_us.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/anim_slide_in_left.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/anim/slide_in_left.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-night_ic_logo.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable-night/ic_logo.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/mipmap-xhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-night-xxhdpi_ic_email.png.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-night-xxhdpi/ic_email.png"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-hdpi_ic_smartphone_update.png.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-hdpi/ic_smartphone_update.png"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-ldpi_ic_telegram.png.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-ldpi/ic_telegram.png"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-mdpi_ic_kotlin.png.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-mdpi/ic_kotlin.png"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-night_ic_g_translate.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable-night/ic_g_translate.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-night-xhdpi_ic_email.png.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-night-xhdpi/ic_email.png"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_circle_unactive.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_circle_unactive.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-night-anydpi-v24_ic_video_library.xml.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-night-anydpi-v24/ic_video_library.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-night_ic_security_user.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable-night/ic_security_user.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_phone_rounded.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_phone_rounded.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/menu_navigation_drawer.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/menu/navigation_drawer.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-xxhdpi_ic_eye_show.png.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-xxhdpi/ic_eye_show.png"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_heart_pulse.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_heart_pulse.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-xxhdpi_ic_smartphone_update.png.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-xxhdpi/ic_smartphone_update.png"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-ldpi_ic_email.png.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-ldpi/ic_email.png"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/xml_data_extraction_rules.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_cpu.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_cpu.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-xxhdpi_ic_video_library.png.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-xxhdpi/ic_video_library.png"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-night-ldpi_ic_email.png.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-night-ldpi/ic_email.png"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-night-xxxhdpi_ic_email.png.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-night-xxxhdpi/ic_email.png"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-night-hdpi_ic_video_library.png.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-night-hdpi/ic_video_library.png"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_our_teachers.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_our_teachers.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-xxxhdpi_ic_smartphone_update.png.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-xxxhdpi/ic_smartphone_update.png"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/layout_activity_coming_soon.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/layout/activity_coming_soon.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_facebook.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_facebook.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_call_chat.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_call_chat.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_mobile_development.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_mobile_development.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/layout_activity_lesson.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/layout/activity_lesson.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_speed_1_25.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_speed_1_25.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/layout_activity_splash.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-hdpi_ic_apple_phone.png.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-hdpi/ic_apple_phone.png"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-night-xxhdpi_ic_video_library.png.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-night-xxhdpi/ic_video_library.png"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_adobe_photoshop.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_adobe_photoshop.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_forward_10s.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_forward_10s.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/mipmap-hdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-night_ic_arrow_warm_up.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable-night/ic_arrow_warm_up.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/layout_lesson_item.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/layout/lesson_item.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/mipmap-hdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_modern_technology.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/modern_technology.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_volume_on.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_volume_on.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/layout_activity_main.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_play_arrow.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_play_arrow.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-night_ic_arrow_cool_down.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable-night/ic_arrow_cool_down.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-night-xxxhdpi_ic_smartphone_update.png.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-night-xxxhdpi/ic_smartphone_update.png"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/layout_teacher_social_link_item.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/layout/teacher_social_link_item.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/layout_activity_exam.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/layout/activity_exam.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-xhdpi_ic_kotlin.png.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-xhdpi/ic_kotlin.png"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-hdpi_ic_email.png.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-hdpi/ic_email.png"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-hdpi_updates.png.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-hdpi/updates.png"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-ldpi_ic_whatsapp_icon.png.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-ldpi/ic_whatsapp_icon.png"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-mdpi_ic_apple_phone.png.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-mdpi/ic_apple_phone.png"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_speed_2x.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_speed_2x.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-night-ldpi_ic_smartphone_update.png.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-night-ldpi/ic_smartphone_update.png"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-xxxhdpi_ic_people.png.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-xxxhdpi/ic_people.png"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_chart.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_chart.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_files.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/files.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_ranking.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_ranking.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-anydpi-v24_ic_people.xml.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-anydpi-v24/ic_people.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_interface_phone.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_interface_phone.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-night-xhdpi_ic_smartphone_update.png.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-night-xhdpi/ic_smartphone_update.png"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_id_card.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_id_card.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_robot.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_robot.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_drawer_icon.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_drawer_icon.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-xhdpi_ic_eye_show.png.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-xhdpi/ic_eye_show.png"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-night_ic_brand.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable-night/ic_brand.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-xxxhdpi_updates.png.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-xxxhdpi/updates.png"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/layout_activity_overview.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/layout/activity_overview.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-night_ic_artificial_intelligence_desgin.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable-night/ic_artificial_intelligence_desgin.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-hdpi_ic_kotlin.png.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-hdpi/ic_kotlin.png"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-night_ic_data_extraction.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable-night/ic_data_extraction.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/font_elmessiri.ttf.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/font/elmessiri.ttf"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_make_it_simple.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/make_it_simple.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_sign_wall.jpg.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_sign_wall.jpg"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-night-ldpi_ic_video_library.png.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-night-ldpi/ic_video_library.png"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_exams.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/exams.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-mdpi_ic_eye_show.png.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-mdpi/ic_eye_show.png"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_notifications_off.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_notifications_off.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-mdpi_ic_smartphone_update.png.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-mdpi/ic_smartphone_update.png"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_overview.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_overview.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-night_ic_heart_pulse.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable-night/ic_heart_pulse.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_upload.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_upload.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/anim_slide_out_left.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/anim/slide_out_left.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_scan_qr_code.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_scan_qr_code.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-xhdpi_ic_video_library.png.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-xhdpi/ic_video_library.png"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_dark_mode.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_dark_mode.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_vector_graphic_design.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_vector_graphic_design.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/layout_course_item.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/layout/course_item.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-xxhdpi_ic_kotlin.png.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-xxhdpi/ic_kotlin.png"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_alarm_on.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_alarm_on.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-ldpi_ic_smartphone_update.png.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-ldpi/ic_smartphone_update.png"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/layout_technology_used_dialog.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/layout/technology_used_dialog.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/layout_content_main.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/layout/content_main.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-mdpi_ic_whatsapp_icon.png.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-mdpi/ic_whatsapp_icon.png"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_checklist.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_checklist.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-anydpi-v24_updates.xml.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-anydpi-v24/updates.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-anydpi-v24_ic_video_library.xml.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-anydpi-v24/ic_video_library.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-xhdpi_ic_email.png.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-xhdpi/ic_email.png"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-night_ic_person_name.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable-night/ic_person_name.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-night_ic_interface_phone.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable-night/ic_interface_phone.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-ldpi_ic_video_library.png.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-ldpi/ic_video_library.png"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/layout_activity_our_goals.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/layout/activity_our_goals.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_star.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_star.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/layout_activity_teacher.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/layout/activity_teacher.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_user_vector.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_user_vector.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/layout_activity_intro.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/layout/activity_intro.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_education_tools.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_education_tools.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-night_ic_cpu.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable-night/ic_cpu.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-xxxhdpi_ic_whatsapp_icon.png.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-xxxhdpi/ic_whatsapp_icon.png"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_user.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_user.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-xxxhdpi_ic_email.png.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-xxxhdpi/ic_email.png"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_person.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_person.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_start.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_start.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_js.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_js.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_downloading.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_downloading.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_settings.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_settings.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_id.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_id.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_sign_shape.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_sign_shape.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_app_icon.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_app_icon.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-night_ic_illustrationmajor.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable-night/ic_illustrationmajor.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_side_nav_bar.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/side_nav_bar.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_speed_1_75.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_speed_1_75.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-night_ic_vector_graphic_design.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable-night/ic_vector_graphic_design.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-ldpi_ic_people.png.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-ldpi/ic_people.png"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-night-xxhdpi_ic_smartphone_update.png.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-night-xxhdpi/ic_smartphone_update.png"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-xxhdpi_ic_whatsapp_icon.png.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-xxhdpi/ic_whatsapp_icon.png"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/layout_our_teachers_item.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/layout/our_teachers_item.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/layout_activity_starred.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/layout/activity_starred.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_school.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_school.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-night_ic_work_time.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable-night/ic_work_time.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-night_ic_adobe_photoshop.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable-night/ic_adobe_photoshop.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_speed.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_speed.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-night_ic_profile_tick.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable-night/ic_profile_tick.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-night_ic_downloading.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable-night/ic_downloading.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/layout_activity_my_account.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/layout/activity_my_account.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-xxxhdpi_ic_apple_phone.png.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-xxxhdpi/ic_apple_phone.png"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-ldpi_updates.png.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-ldpi/updates.png"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-night-hdpi_ic_smartphone_update.png.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-night-hdpi/ic_smartphone_update.png"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-hdpi_ic_whatsapp_icon.png.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-hdpi/ic_whatsapp_icon.png"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-xxhdpi_ic_telegram.png.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-xxhdpi/ic_telegram.png"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_all_in_one.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/all_in_one.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/mipmap-xxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_telephone_icon.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_telephone_icon.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_false.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_false.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_beautiful_design.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/beautiful_design.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/layout_activity_settings.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/layout/activity_settings.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-night_ic_location.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable-night/ic_location.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/xml_backup_rules.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_table_chart.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_table_chart.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/layout_activity_the7o_services.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/layout/activity_the7o_services.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/layout_activity_our_teachers.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/layout/activity_our_teachers.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-night-mdpi_ic_email.png.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-night-mdpi/ic_email.png"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_blackboard.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_blackboard.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-night_ic_open_link.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable-night/ic_open_link.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-night_ic_scan_qr_code.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable-night/ic_scan_qr_code.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_brand.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_brand.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-ldpi_ic_apple_phone.png.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-ldpi/ic_apple_phone.png"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_screen_rotation.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_screen_rotation.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-night_ic_landscape.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable-night/ic_landscape.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_sign_out.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_sign_out.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/anim_slide_in_right.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/anim/slide_in_right.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_starred.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_starred.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-night_ic_dark_mode.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable-night/ic_dark_mode.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/layout_activity_course.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/layout/activity_course.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_circle_active.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_circle_active.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-night_ic_phone_rounded.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable-night/ic_phone_rounded.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/mipmap-mdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_support.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/support.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-night_ic_id_card.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable-night/ic_id_card.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_data_extraction.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_data_extraction.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_gmail_icon.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_gmail_icon.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_my_courses.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_my_courses.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_tasks.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_tasks.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-night_ic_ranking.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable-night/ic_ranking.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-night_ic_drawer_icon.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable-night/ic_drawer_icon.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/layout_activity_sign.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/layout/activity_sign.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_replay_10s.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_replay_10s.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/layout_activity_my_courses.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/layout/activity_my_courses.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-night_ic_video_play.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable-night/ic_video_play.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_profile_tick.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_profile_tick.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-hdpi_ic_telegram.png.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-hdpi/ic_telegram.png"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-xhdpi_updates.png.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-xhdpi/updates.png"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/mipmap-xxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_alternate_email.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_alternate_email.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/mipmap-xxxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_back.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_back.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_pause.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_pause.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_arrow_cool_down.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_arrow_cool_down.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_logo.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_logo.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_firebase.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_firebase.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-night_ic_chart.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable-night/ic_chart.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-xxxhdpi_ic_kotlin.png.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-xxxhdpi/ic_kotlin.png"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_previous.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_previous.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_artificial_intelligence_desgin.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_artificial_intelligence_desgin.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_terminal.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_terminal.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-xhdpi_ic_people.png.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-xhdpi/ic_people.png"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/mipmap-xxxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-hdpi_ic_people.png.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-hdpi/ic_people.png"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-night-mdpi_ic_video_library.png.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-night-mdpi/ic_video_library.png"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_code.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_code.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-xxxhdpi_ic_eye_show.png.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-xxxhdpi/ic_eye_show.png"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_fullscreen.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_fullscreen.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-mdpi_ic_telegram.png.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-mdpi/ic_telegram.png"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-xxhdpi_ic_email.png.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-xxhdpi/ic_email.png"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-anydpi-v24_ic_email.xml.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-anydpi-v24/ic_email.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_two_chat.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_two_chat.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_next_js.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_next_js.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_person_name.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_person_name.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-anydpi-v24_ic_telegram.xml.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-anydpi-v24/ic_telegram.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-night-xhdpi_ic_video_library.png.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-night-xhdpi/ic_video_library.png"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-mdpi_ic_email.png.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-mdpi/ic_email.png"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-anydpi-v24_ic_smartphone_update.xml.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-anydpi-v24/ic_smartphone_update.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_design.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_design.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_arrow_warm_up.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_arrow_warm_up.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-night_ic_chat_bot.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable-night/ic_chat_bot.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_scan_and_play.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/scan_and_play.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/mipmap-mdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/mipmap-xhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-anydpi-v24_ic_kotlin.xml.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-anydpi-v24/ic_kotlin.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/anim_slide_out_right.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/anim/slide_out_right.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-night_ic_code.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable-night/ic_code.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-xxxhdpi_ic_video_library.png.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-xxxhdpi/ic_video_library.png"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_landscape.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_landscape.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-xxxhdpi_ic_telegram.png.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-xxxhdpi/ic_telegram.png"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-night_ic_web_shop.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable-night/ic_web_shop.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/layout_support_dialog.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/layout/support_dialog.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_handshake.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_handshake.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_pass.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_pass.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_work_time.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_work_time.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-night-xxxhdpi_ic_video_library.png.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-night-xxxhdpi/ic_video_library.png"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-xxhdpi_updates.png.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-xxhdpi/updates.png"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_bookmark_star.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_bookmark_star.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-night_ic_back.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable-night/ic_back.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/layout_activity_about7o.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/layout/activity_about7o.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-night_ic_calendar_date.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable-night/ic_calendar_date.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_chat_bot.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_chat_bot.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-xhdpi_ic_smartphone_update.png.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-xhdpi/ic_smartphone_update.png"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_groups.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_groups.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/layout_true_and_false_q_item.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/layout/true_and_false_q_item.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-xhdpi_ic_whatsapp_icon.png.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-xhdpi/ic_whatsapp_icon.png"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_why_us.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_why_us.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-night-anydpi-v24_ic_email.xml.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-night-anydpi-v24/ic_email.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-xhdpi_ic_apple_phone.png.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-xhdpi/ic_apple_phone.png"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-anydpi-v24_ic_eye_show.xml.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-anydpi-v24/ic_eye_show.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_open_link.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_open_link.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_volume_off.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_volume_off.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-xhdpi_ic_telegram.png.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-xhdpi/ic_telegram.png"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-night_ic_school.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable-night/ic_school.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-night-anydpi-v24_ic_smartphone_update.xml.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-night-anydpi-v24/ic_smartphone_update.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/layout_loading_dialog.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/layout/loading_dialog.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-anydpi-v24_ic_apple_phone.xml.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-anydpi-v24/ic_apple_phone.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-ldpi_ic_eye_show.png.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-ldpi/ic_eye_show.png"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/layout_teacher_location_item.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/layout/teacher_location_item.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-night_ic_terminal.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable-night/ic_terminal.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/layout_choosing_q_item.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/layout/choosing_q_item.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-xxhdpi_ic_apple_phone.png.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-xxhdpi/ic_apple_phone.png"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_chat.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_chat.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-anydpi-v24_ic_whatsapp_icon.xml.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-anydpi-v24/ic_whatsapp_icon.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_info.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_info.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-hdpi_ic_eye_show.png.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-hdpi/ic_eye_show.png"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/layout_activity_about_the_platform.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/layout/activity_about_the_platform.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_speed_1_5.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_speed_1_5.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-night_ic_id.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable-night/ic_id.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-night_ic_code_manually.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable-night/ic_code_manually.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_eye_hide.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_eye_hide.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_next.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_next.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-mdpi_updates.png.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-mdpi/updates.png"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_calendar_date.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_calendar_date.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-hdpi_ic_video_library.png.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-hdpi/ic_video_library.png"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-ldpi_ic_kotlin.png.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-ldpi/ic_kotlin.png"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_code_manually.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_code_manually.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-night_ic_call_chat.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable-night/ic_call_chat.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_true.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_true.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-night_ic_blackboard.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable-night/ic_blackboard.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_web_shop.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_web_shop.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-night-hdpi_ic_email.png.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-night-hdpi/ic_email.png"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_security_user.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_security_user.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-xxhdpi_ic_people.png.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-xxhdpi/ic_people.png"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_goal.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_goal.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/layout_header_navigation_drawer.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/layout/header_navigation_drawer.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-mdpi_ic_video_library.png.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-mdpi/ic_video_library.png"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_location.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_location.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_7o.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_7o.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_g_translate.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_g_translate.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_illustrationmajor.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_illustrationmajor.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-night-mdpi_ic_smartphone_update.png.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-night-mdpi/ic_smartphone_update.png"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_fullscreen_exit.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_fullscreen_exit.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable_ic_video_play.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable/ic_video_play.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-mdpi_ic_people.png.flat",
+        "source": "com.the7otech.theplatform.app-pngs-68:/drawable-mdpi/ic_people.png"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-night_ic_checklist.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable-night/ic_checklist.xml"
+    },
+    {
+        "merged": "com.the7otech.theplatform.app-release-73:/drawable-night_ic_mobile_development.xml.flat",
+        "source": "com.the7otech.theplatform.app-main-74:/drawable-night/ic_mobile_development.xml"
+    }
+]

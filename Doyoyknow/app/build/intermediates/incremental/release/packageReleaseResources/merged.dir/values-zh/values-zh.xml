@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">你知道吗</string>
+    <string name="ask_me_questions_game">问我 - 问题游戏</string>
+    <string name="chose_any_app">选择一个应用来分享链接</string>
+    <string name="do_you_really_want_out">你真的要出去吗？</string>
+    <string name="downloading">您将能够在几秒钟内使用该应用程序</string>
+    <string name="exit">出口</string>
+    <string name="hello_you_have_20_questions_to_answer_and_for_each_question_you_have_9_seconds_your_score_will_appear_at_the_end_of_the_game">您好，您有 20 个问题要回答，每个问题您有 9 秒的时间，您的分数将在游戏结束时显示</string>
+    <string name="language">语言</string>
+    <string name="more_of_our_apps">我们的更多应用</string>
+    <string name="play_again">再玩一遍</string>
+    <string name="rate_app">评价应用</string>
+    <string name="read_more">阅读更多</string>
+    <string name="share_app">分享应用</string>
+    <string name="start">开始</string>
+    <string name="the_correct_answer">正确答案 ：</string>
+    <string name="welcome">欢迎</string>
+    <string name="welcome_desc">欢迎来到“你知道吗”应用程序我们正在为您准备好一切。您将能够在几秒钟内使用该应用程序</string>
+    <string name="you_chose">你选择了：</string>
+    <string name="you_loved">你爱过</string>
+    <string name="your_score_is">你的分数是</string>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_info">アプリ情報</string>
+    <string name="app_name">カメラ禁止</string>
+    <string name="apps_using_camera_permission">カメラ権限を使用するアプリ</string>
+    <string name="are_you_sure_you_want_exit_app">本当に終了しますか。</string>
+    <string name="cameras_are_locked">カメラがロックされています</string>
+    <string name="cameras_are_unlocked">カメラのロックが解除されました</string>
+    <string name="cant_continue_using_app">アプリの使用を続行できません。</string>
+    <string name="chose_any_app">任意のアプリを選択:</string>
+    <string name="device_admin_enabled">デバイス管理者がアクティブであることに感謝します。</string>
+    <string name="el_qaiser_apps_in_play_store">Play ストアの El Qaiser アプリ</string>
+    <string name="launch_camera_app">カメラアプリを起動</string>
+    <string name="lock_cameras">カメラをロックする</string>
+    <string name="no_i_want_to_stay">いいえ、私は滞在したいです</string>
+    <string name="no_prem_desc">続行するには、アプリを「デバイス管理者権限」として設定する必要があります。</string>
+    <string name="open_App">アプリを開く</string>
+    <string name="package_name">パッケージ名 ：</string>
+    <string name="rate_app">アプリを評価</string>
+    <string name="share_app">アプリを共有</string>
+    <string name="tap_shield_to_lock_or_unlock">シールドをタップしてロックまたはロック解除します。</string>
+    <string name="total_apps_count">アプリの総数:</string>
+    <string name="uninstall_application">アプリをアンインストールする</string>
+    <string name="uninstall_desc">デバイス管理者権限が削除されました。今すぐアプリをアンインストールできます。</string>
+    <string name="unlock_cameras">カメラのロックを解除</string>
+    <string name="unsupported_device">お使いのデバイスはサポートされていませんが、ご安心ください。エラー ステートメントを送信し、修正に取り組んでいます。状況をご理解いただきありがとうございます。</string>
+    <string name="yes">はい</string>
+</resources>

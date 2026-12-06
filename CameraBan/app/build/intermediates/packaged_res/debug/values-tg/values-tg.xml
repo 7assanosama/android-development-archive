@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_info">Маълумоти барнома</string>
+    <string name="app_name">Манъи камера</string>
+    <string name="apps_using_camera_permission">Барномаҳо бо истифода аз иҷозати камера</string>
+    <string name="are_you_sure_you_want_exit_app">Шумо мутмаин ҳастед, ки баромадан мехоҳед.</string>
+    <string name="cameras_are_locked">Камераҳо баста шудаанд</string>
+    <string name="cameras_are_unlocked">Камераҳо кушода шудаанд</string>
+    <string name="cant_continue_using_app">Истифодаи барномаро идома додан мумкин нест.</string>
+    <string name="chose_any_app">Ягон барномаро интихоб кунед:</string>
+    <string name="device_admin_enabled">Ташаккур ба шумо администратори дастгоҳ фаъол аст.</string>
+    <string name="el_qaiser_apps_in_play_store">Барномаҳои El Qaiser дар мағозаи бозӣ</string>
+    <string name="launch_camera_app">Барномаи камераро оғоз кунед</string>
+    <string name="lock_cameras">Қулф кардани камераҳо</string>
+    <string name="no_i_want_to_stay">Не, ман мехоҳам бимонам</string>
+    <string name="no_prem_desc">Бубахшед, мо бояд барномаро ҳамчун "иҷозати маъмури дастгоҳ" таъин кунем, то идома диҳем.</string>
+    <string name="open_App">Барномаро кушоед</string>
+    <string name="package_name">Номи баста:</string>
+    <string name="rate_app">Барномаи нархгузорӣ</string>
+    <string name="share_app">Мубодилаи барнома</string>
+    <string name="tap_shield_to_lock_or_unlock">Барои қулф кардан ё кушодан сипарро клик кунед.</string>
+    <string name="total_apps_count">Ҳама барномаҳо:</string>
+    <string name="uninstall_application">Барномаро нест кунед</string>
+    <string name="uninstall_desc">Иҷозати маъмури дастгоҳ хориҷ карда шуд, шумо метавонед ҳоло барномаро нест кунед.</string>
+    <string name="unlock_cameras">Қулфи камераҳоро кушоед</string>
+    <string name="unsupported_device">Дастгоҳи шумо дастгирӣ намешавад, аммо мутмаин бошед, мо изҳороти хато фиристодем ва мо барои ислоҳи он кор карда истодаем. Ташаккур барои фаҳмидани вазъият.</string>
+    <string name="yes">Бале</string>
+</resources>

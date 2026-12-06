@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">A sapete</string>
+    <string name="ask_me_questions_game">Ask me - question game</string>
+    <string name="chose_any_app">Sceglite una app per sparte u ligame</string>
+    <string name="do_you_really_want_out">Vulete veramente fora?</string>
+    <string name="downloading">Puderete aduprà l\'applicazione in pochi seconde</string>
+    <string name="exit">Esci</string>
+    <string name="hello_you_have_20_questions_to_answer_and_for_each_question_you_have_9_seconds_your_score_will_appear_at_the_end_of_the_game">Hola, avete 20 dumande per risponde, è per ogni dumanda avete 9 seconde, u vostru puntuazione apparirà à a fine di u ghjocu.</string>
+    <string name="language">Lingua</string>
+    <string name="more_of_our_apps">Più di e nostre app</string>
+    <string name="play_again">Ghjucà di novu</string>
+    <string name="rate_app">App di valuta</string>
+    <string name="read_more">Leghjite più</string>
+    <string name="share_app">Condividi l\'app</string>
+    <string name="start">Principià</string>
+    <string name="the_correct_answer">A risposta curretta:</string>
+    <string name="welcome">Benvenuti</string>
+    <string name="welcome_desc">Benvenuti à l\'applicazione \"Sapete\" Preparemu tuttu per voi. Puderete aduprà l\'applicazione in pochi seconde</string>
+    <string name="you_chose">avete sceltu:</string>
+    <string name="you_loved">Avete amatu</string>
+    <string name="your_score_is">U vostru puntuatu hè</string>
+</resources>

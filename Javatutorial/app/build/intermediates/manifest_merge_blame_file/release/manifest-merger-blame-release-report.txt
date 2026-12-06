@@ -1,0 +1,87 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.learnjavapro.android"
+4    android:versionCode="3"
+5    android:versionName="3.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="19"
+8-->D:\AndroidStudioProjects\Javatutorial\app\src\main\AndroidManifest.xml
+9        android:targetSdkVersion="33" />
+9-->D:\AndroidStudioProjects\Javatutorial\app\src\main\AndroidManifest.xml
+10
+11    <permission
+11-->[androidx.core:core:1.9.0] C:\Users\7assa\.gradle\caches\transforms-3\48da4d468f697fb0fb5d56e4c7c822b9\transformed\core-1.9.0\AndroidManifest.xml:22:5-24:47
+12        android:name="com.learnjavapro.android.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+12-->[androidx.core:core:1.9.0] C:\Users\7assa\.gradle\caches\transforms-3\48da4d468f697fb0fb5d56e4c7c822b9\transformed\core-1.9.0\AndroidManifest.xml:23:9-81
+13        android:protectionLevel="signature" />
+13-->[androidx.core:core:1.9.0] C:\Users\7assa\.gradle\caches\transforms-3\48da4d468f697fb0fb5d56e4c7c822b9\transformed\core-1.9.0\AndroidManifest.xml:24:9-44
+14
+15    <uses-permission android:name="com.learnjavapro.android.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+15-->[androidx.core:core:1.9.0] C:\Users\7assa\.gradle\caches\transforms-3\48da4d468f697fb0fb5d56e4c7c822b9\transformed\core-1.9.0\AndroidManifest.xml:26:5-97
+15-->[androidx.core:core:1.9.0] C:\Users\7assa\.gradle\caches\transforms-3\48da4d468f697fb0fb5d56e4c7c822b9\transformed\core-1.9.0\AndroidManifest.xml:26:22-94
+16
+17    <application
+17-->D:\AndroidStudioProjects\Javatutorial\app\src\main\AndroidManifest.xml:5:5-23:19
+18        android:allowBackup="true"
+18-->D:\AndroidStudioProjects\Javatutorial\app\src\main\AndroidManifest.xml:6:9-35
+19        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+19-->[androidx.core:core:1.9.0] C:\Users\7assa\.gradle\caches\transforms-3\48da4d468f697fb0fb5d56e4c7c822b9\transformed\core-1.9.0\AndroidManifest.xml:28:18-86
+20        android:icon="@mipmap/ic_launcher"
+20-->D:\AndroidStudioProjects\Javatutorial\app\src\main\AndroidManifest.xml:7:9-43
+21        android:label="@string/app_name"
+21-->D:\AndroidStudioProjects\Javatutorial\app\src\main\AndroidManifest.xml:8:9-41
+22        android:roundIcon="@mipmap/ic_launcher_round"
+22-->D:\AndroidStudioProjects\Javatutorial\app\src\main\AndroidManifest.xml:9:9-54
+23        android:supportsRtl="true"
+23-->D:\AndroidStudioProjects\Javatutorial\app\src\main\AndroidManifest.xml:10:9-35
+24        android:theme="@style/Theme.java" >
+24-->D:\AndroidStudioProjects\Javatutorial\app\src\main\AndroidManifest.xml:11:9-42
+25        <activity
+25-->D:\AndroidStudioProjects\Javatutorial\app\src\main\AndroidManifest.xml:12:9-20:20
+26            android:name="com.learnjavapro.android.SplashActivity"
+26-->D:\AndroidStudioProjects\Javatutorial\app\src\main\AndroidManifest.xml:13:13-67
+27            android:exported="true" >
+27-->D:\AndroidStudioProjects\Javatutorial\app\src\main\AndroidManifest.xml:14:13-36
+28            <intent-filter>
+28-->D:\AndroidStudioProjects\Javatutorial\app\src\main\AndroidManifest.xml:15:13-19:29
+29                <action android:name="android.intent.action.MAIN" />
+29-->D:\AndroidStudioProjects\Javatutorial\app\src\main\AndroidManifest.xml:16:17-69
+29-->D:\AndroidStudioProjects\Javatutorial\app\src\main\AndroidManifest.xml:16:25-66
+30
+31                <category android:name="android.intent.category.LAUNCHER" />
+31-->D:\AndroidStudioProjects\Javatutorial\app\src\main\AndroidManifest.xml:18:17-77
+31-->D:\AndroidStudioProjects\Javatutorial\app\src\main\AndroidManifest.xml:18:27-74
+32            </intent-filter>
+33        </activity>
+34        <activity android:name="com.learnjavapro.android.Lesson" />
+34-->D:\AndroidStudioProjects\Javatutorial\app\src\main\AndroidManifest.xml:21:9-68
+34-->D:\AndroidStudioProjects\Javatutorial\app\src\main\AndroidManifest.xml:21:19-65
+35        <activity android:name="com.learnjavapro.android.MainActivity" />
+35-->D:\AndroidStudioProjects\Javatutorial\app\src\main\AndroidManifest.xml:22:9-74
+35-->D:\AndroidStudioProjects\Javatutorial\app\src\main\AndroidManifest.xml:22:19-71
+36
+37        <provider
+37-->[androidx.emoji2:emoji2:1.2.0] C:\Users\7assa\.gradle\caches\transforms-3\b534eca45ae0368be30899d5007a440e\transformed\emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+38            android:name="androidx.startup.InitializationProvider"
+38-->[androidx.emoji2:emoji2:1.2.0] C:\Users\7assa\.gradle\caches\transforms-3\b534eca45ae0368be30899d5007a440e\transformed\emoji2-1.2.0\AndroidManifest.xml:25:13-67
+39            android:authorities="com.learnjavapro.android.androidx-startup"
+39-->[androidx.emoji2:emoji2:1.2.0] C:\Users\7assa\.gradle\caches\transforms-3\b534eca45ae0368be30899d5007a440e\transformed\emoji2-1.2.0\AndroidManifest.xml:26:13-68
+40            android:exported="false" >
+40-->[androidx.emoji2:emoji2:1.2.0] C:\Users\7assa\.gradle\caches\transforms-3\b534eca45ae0368be30899d5007a440e\transformed\emoji2-1.2.0\AndroidManifest.xml:27:13-37
+41            <meta-data
+41-->[androidx.emoji2:emoji2:1.2.0] C:\Users\7assa\.gradle\caches\transforms-3\b534eca45ae0368be30899d5007a440e\transformed\emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+42                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+42-->[androidx.emoji2:emoji2:1.2.0] C:\Users\7assa\.gradle\caches\transforms-3\b534eca45ae0368be30899d5007a440e\transformed\emoji2-1.2.0\AndroidManifest.xml:30:17-75
+43                android:value="androidx.startup" />
+43-->[androidx.emoji2:emoji2:1.2.0] C:\Users\7assa\.gradle\caches\transforms-3\b534eca45ae0368be30899d5007a440e\transformed\emoji2-1.2.0\AndroidManifest.xml:31:17-49
+44            <meta-data
+44-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\7assa\.gradle\caches\transforms-3\b0761d22b5c86c7f873b7a426ffce717\transformed\lifecycle-process-2.4.1\AndroidManifest.xml:31:13-33:52
+45                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+45-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\7assa\.gradle\caches\transforms-3\b0761d22b5c86c7f873b7a426ffce717\transformed\lifecycle-process-2.4.1\AndroidManifest.xml:32:17-78
+46                android:value="androidx.startup" />
+46-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\7assa\.gradle\caches\transforms-3\b0761d22b5c86c7f873b7a426ffce717\transformed\lifecycle-process-2.4.1\AndroidManifest.xml:33:17-49
+47        </provider>
+48    </application>
+49
+50</manifest>

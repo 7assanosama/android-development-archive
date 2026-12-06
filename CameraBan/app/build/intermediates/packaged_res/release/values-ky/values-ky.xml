@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_info">Колдонмо маалыматы</string>
+    <string name="app_name">Камерага тыюу салуу</string>
+    <string name="apps_using_camera_permission">Камеранын уруксатын колдонгон колдонмолор</string>
+    <string name="are_you_sure_you_want_exit_app">Чын эле чыгууну каалайсызбы.</string>
+    <string name="cameras_are_locked">Камералар кулпуланган</string>
+    <string name="cameras_are_unlocked">Камералардын кулпусу ачылды</string>
+    <string name="cant_continue_using_app">Колдонмону колдонууну улантуу мүмкүн эмес.</string>
+    <string name="chose_any_app">Каалаган колдонмону тандаңыз:</string>
+    <string name="device_admin_enabled">Рахмат түзмөк администратору активдүү.</string>
+    <string name="el_qaiser_apps_in_play_store">Play дүкөнүндөгү El Qaiser колдонмолору</string>
+    <string name="launch_camera_app">Камера колдонмосун ишке киргизиңиз</string>
+    <string name="lock_cameras">Камераларды кулпулоо</string>
+    <string name="no_i_want_to_stay">Жок, мен калгым келет</string>
+    <string name="no_prem_desc">Кечиресиз, улантуу үчүн колдонмону "түзмөктүн администраторунун уруксаты" катары коюшубуз керек.</string>
+    <string name="open_App">Колдонмону ачуу</string>
+    <string name="package_name">Пакеттин аты:</string>
+    <string name="rate_app">Колдонмого баа берүү</string>
+    <string name="share_app">Колдонмону бөлүшүү</string>
+    <string name="tap_shield_to_lock_or_unlock">Кулпулоо же кулпусун ачуу үчүн калканды таптаңыз.</string>
+    <string name="total_apps_count">Жалпы колдонмолор:</string>
+    <string name="uninstall_application">Колдонмону алып салуу</string>
+    <string name="uninstall_desc">Түзмөктүн администраторунун уруксаты алынып салынды, сиз азыр колдонмону чыгарып салсаңыз болот.</string>
+    <string name="unlock_cameras">Камералардын кулпусун ачуу</string>
+    <string name="unsupported_device">Түзмөгүңүз колдоого алынбайт, бирок биз ката билдирүү жөнөттүк жана аны оңдоонун үстүндө иштеп жатабыз. Кырдаалды түшүнгөнүңүз үчүн рахмат.</string>
+    <string name="yes">Ооба</string>
+</resources>

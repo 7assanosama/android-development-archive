@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Vieš ty</string>
+    <string name="ask_me_questions_game">Hra opýtajte sa ma - otázky</string>
+    <string name="chose_any_app">Vyberte aplikáciu na zdieľanie odkazu</string>
+    <string name="do_you_really_want_out">Naozaj chceš von?</string>
+    <string name="downloading">Aplikáciu budete môcť používať v priebehu niekoľkých sekúnd</string>
+    <string name="exit">VÝCHOD</string>
+    <string name="hello_you_have_20_questions_to_answer_and_for_each_question_you_have_9_seconds_your_score_will_appear_at_the_end_of_the_game">Dobrý deň, máte na zodpovedanie 20 otázok a na každú otázku máte 9 sekúnd, vaše skóre sa zobrazí na konci hry</string>
+    <string name="language">Jazyk</string>
+    <string name="more_of_our_apps">Viac našich aplikácií</string>
+    <string name="play_again">Hrať znova</string>
+    <string name="rate_app">Ohodnoťte aplikáciu</string>
+    <string name="read_more">Čítaj viac</string>
+    <string name="share_app">Zdieľať aplikáciu</string>
+    <string name="start">Štart</string>
+    <string name="the_correct_answer">Správna odpoveď :</string>
+    <string name="welcome">Vitajte</string>
+    <string name="welcome_desc">Vitajte v aplikácii \"Viete\" Všetko pre vás pripravujeme. Aplikáciu budete môcť používať v priebehu niekoľkých sekúnd</string>
+    <string name="you_chose">vybral si si :</string>
+    <string name="you_loved">Miloval si</string>
+    <string name="your_score_is">Vaše skóre je</string>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_info">Информация за приложението</string>
+    <string name="app_name">Забрана на камерата</string>
+    <string name="apps_using_camera_permission">Приложения, използващи разрешение за камера</string>
+    <string name="are_you_sure_you_want_exit_app">Сигурни ли сте, че искате изход.</string>
+    <string name="cameras_are_locked">Камерите са заключени</string>
+    <string name="cameras_are_unlocked">Камерите са отключени</string>
+    <string name="cant_continue_using_app">Не може да продължи да използва приложението.</string>
+    <string name="chose_any_app">Изберете произволно приложение:</string>
+    <string name="device_admin_enabled">Благодаря, администраторът на устройството е активен.</string>
+    <string name="el_qaiser_apps_in_play_store">Приложения на El Qaiser в Play Store</string>
+    <string name="launch_camera_app">Стартирайте приложението Камера</string>
+    <string name="lock_cameras">Заключване на камерите</string>
+    <string name="no_i_want_to_stay">Не, искам да остана</string>
+    <string name="no_prem_desc">За съжаление трябва да зададем приложението като „разрешение на администратор на устройството“, за да продължим.</string>
+    <string name="open_App">Отворете приложението</string>
+    <string name="package_name">Име на пакета:</string>
+    <string name="rate_app">Оценете приложението</string>
+    <string name="share_app">Споделяне на приложение</string>
+    <string name="tap_shield_to_lock_or_unlock">Докоснете щита, за да заключите или отключите.</string>
+    <string name="total_apps_count">Общо приложения:</string>
+    <string name="uninstall_application">Деинсталирайте приложението</string>
+    <string name="uninstall_desc">Разрешението за администратор на устройството е премахнато, сега можете да деинсталирате приложението.</string>
+    <string name="unlock_cameras">Отключване на камери</string>
+    <string name="unsupported_device">Вашето устройство не се поддържа, но бъдете сигурни, изпратихме съобщение за грешка и работим по отстраняването й. Благодаря ви, че разбирате ситуацията.</string>
+    <string name="yes">да</string>
+</resources>

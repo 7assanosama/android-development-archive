@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_info">Info Aplikasi</string>
+    <string name="app_name">Larangan kamera</string>
+    <string name="apps_using_camera_permission">Aplikasi Menggunakan Izin Kamera</string>
+    <string name="are_you_sure_you_want_exit_app">Apakah Anda yakin ingin keluar.</string>
+    <string name="cameras_are_locked">Kamera terkunci</string>
+    <string name="cameras_are_unlocked">Kamera tidak terkunci</string>
+    <string name="cant_continue_using_app">Tidak dapat terus menggunakan aplikasi.</string>
+    <string name="chose_any_app">Pilih aplikasi apa saja:</string>
+    <string name="device_admin_enabled">Terima kasih admin perangkat aktif.</string>
+    <string name="el_qaiser_apps_in_play_store">Aplikasi El Qaiser di play store</string>
+    <string name="launch_camera_app">Luncurkan Aplikasi Kamera</string>
+    <string name="lock_cameras">Kunci Kamera</string>
+    <string name="no_i_want_to_stay">Tidak, saya ingin tinggal</string>
+    <string name="no_prem_desc">Maaf kami perlu menyetel aplikasi sebagai "izin admin perangkat" untuk melanjutkan.</string>
+    <string name="open_App">Buka Aplikasi</string>
+    <string name="package_name">Nama paket :</string>
+    <string name="rate_app">Beri peringkat aplikasi</string>
+    <string name="share_app">Bagikan aplikasi</string>
+    <string name="tap_shield_to_lock_or_unlock">Ketuk pelindung untuk mengunci atau membuka kunci.</string>
+    <string name="total_apps_count">Jumlah aplikasi:</string>
+    <string name="uninstall_application">Copot pemasangan aplikasi</string>
+    <string name="uninstall_desc">Izin admin perangkat dihapus, Anda dapat menghapus aplikasi sekarang.</string>
+    <string name="unlock_cameras">Buka Kunci Kamera</string>
+    <string name="unsupported_device">Perangkat Anda tidak didukung, tetapi yakinlah, kami mengirimkan pernyataan kesalahan dan kami sedang berupaya memperbaikinya. Terima kasih telah memahami situasinya.</string>
+    <string name="yes">Ya</string>
+</resources>

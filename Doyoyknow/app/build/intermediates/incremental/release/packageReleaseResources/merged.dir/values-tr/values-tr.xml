@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">biliyor musun</string>
+    <string name="ask_me_questions_game">Bana sor - soru oyunu</string>
+    <string name="chose_any_app">Bağlantıyı paylaşmak için bir uygulama seçin</string>
+    <string name="do_you_really_want_out">Gerçekten çıkmak istiyor musun?</string>
+    <string name="downloading">Uygulamayı birkaç saniye içinde kullanabileceksiniz.</string>
+    <string name="exit">çıkış</string>
+    <string name="hello_you_have_20_questions_to_answer_and_for_each_question_you_have_9_seconds_your_score_will_appear_at_the_end_of_the_game">Merhaba, cevaplamanız gereken 20 sorunuz var ve 9 saniyeniz olan her soru için puanınız oyun sonunda görünecek.</string>
+    <string name="language">Dil</string>
+    <string name="more_of_our_apps">Uygulamalarımızdan daha fazlası</string>
+    <string name="play_again">Tekrar oyna</string>
+    <string name="rate_app">Uygulamayı derecelendir</string>
+    <string name="read_more">Daha fazla oku</string>
+    <string name="share_app">Uygulamayı Paylaş</string>
+    <string name="start">Başlangıç</string>
+    <string name="the_correct_answer">Doğru cevap :</string>
+    <string name="welcome">Hoş geldin</string>
+    <string name="welcome_desc">\"Biliyor musunuz\" uygulamasına hoş geldiniz. Her şeyi sizin için hazırlıyoruz. Uygulamayı birkaç saniye içinde kullanabileceksiniz.</string>
+    <string name="you_chose">sen seçtin :</string>
+    <string name="you_loved">Sevdin</string>
+    <string name="your_score_is">skorunuz</string>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_info">Aplikazioari buruzko informazioa</string>
+    <string name="app_name">Kameraren debekua</string>
+    <string name="apps_using_camera_permission">Kameraren baimena erabiltzen duten aplikazioak</string>
+    <string name="are_you_sure_you_want_exit_app">Ziur al zaude irteera nahi duzula.</string>
+    <string name="cameras_are_locked">Kamerak blokeatuta daude</string>
+    <string name="cameras_are_unlocked">Kamerak desblokeatuta daude</string>
+    <string name="cant_continue_using_app">Ezin da jarraitu aplikazioa erabiltzen.</string>
+    <string name="chose_any_app">Aukeratu edozein aplikazio:</string>
+    <string name="device_admin_enabled">Eskerrik asko gailuko administratzailea aktibo dagoela.</string>
+    <string name="el_qaiser_apps_in_play_store">El Qaiser aplikazioak play dendan</string>
+    <string name="launch_camera_app">Abiarazi Kamera aplikazioa</string>
+    <string name="lock_cameras">Blokeatu kamerak</string>
+    <string name="no_i_want_to_stay">Ez, geratu nahi dut</string>
+    <string name="no_prem_desc">Sentitzen dugu aplikazioa "gailuaren administratzaile-baimen" gisa ezarri behar dugula jarraitzeko.</string>
+    <string name="open_App">Ireki aplikazioa</string>
+    <string name="package_name">Paketearen izena:</string>
+    <string name="rate_app">Baloratu aplikazioa</string>
+    <string name="share_app">Partekatu aplikazioa</string>
+    <string name="tap_shield_to_lock_or_unlock">Sakatu ezkutua blokeatzeko edo desblokeatzeko.</string>
+    <string name="total_apps_count">Aplikazioak guztira:</string>
+    <string name="uninstall_application">Desinstalatu aplikazioa</string>
+    <string name="uninstall_desc">Gailuaren administratzailearen baimena kendu da, aplikazioa desinstala dezakezu orain.</string>
+    <string name="unlock_cameras">Desblokeatu kamerak</string>
+    <string name="unsupported_device">Zure gailua ez da onartzen, baina egon lasai, errore-adierazpena bidali dugu eta konpontzen ari gara. Eskerrik asko egoera ulertzeagatik.</string>
+    <string name="yes">Bai</string>
+</resources>

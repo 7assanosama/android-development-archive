@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:ns1="http://schemas.android.com/tools">
+    <color name="black">#FF000000</color>
+    <color name="colorAccent">#80CBC4</color>
+    <color name="colorPrimary">#292D32</color>
+    <color name="colorPrimaryDark">#1F2328</color>
+    <color name="ic_launcher_background">#FFFFFF</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="app_info">App Info</string>
+    <string name="app_name">Camera ban</string>
+    <string name="apps_using_camera_permission">Apps Using Camera Permission</string>
+    <string name="are_you_sure_you_want_exit_app">Are you sure you want exit.</string>
+    <string name="cameras_are_locked">Cameras are locked</string>
+    <string name="cameras_are_unlocked">Cameras are unlocked</string>
+    <string name="cant_continue_using_app">Can\'t continue using app.</string>
+    <string name="chose_any_app">Chose any app :</string>
+    <string name="device_admin_enabled">Thank you the device admin is active.</string>
+    <string name="el_qaiser_apps_in_play_store">El Qaiser apps on play store</string>
+    <string name="launch_camera_app">Launch Camera App</string>
+    <string name="lock_cameras">Lock Cameras</string>
+    <string name="no_i_want_to_stay">No, I want to stay</string>
+    <string name="no_prem_desc">Sorry we need to set app as "device admin permission" to continue.</string>
+    <string name="open_App">Open App</string>
+    <string name="package_name">Package name : </string>
+    <string name="rate_app">Rate app</string>
+    <string name="share_app">Share app</string>
+    <string name="tap_shield_to_lock_or_unlock">Tap shield to lock or unlock.</string>
+    <string name="total_apps_count">Total apps:</string>
+    <string name="uninstall_application">Uninstall app</string>
+    <string name="uninstall_desc">Device admin permission removed you can uninstall app now.</string>
+    <string name="unlock_cameras">Unlock Cameras</string>
+    <string name="unsupported_device">Your device is not supported, but rest assured, we sent an error statement and we are working to fix it. Thank you for understanding the situation.</string>
+    <string name="yes">Yes</string>
+    <style name="Theme.AppTheme" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
+        <item name="colorAccent">@color/white</item>
+        
+        <item name="android:statusBarColor" ns1:targetApi="l">@color/colorPrimaryDark</item>
+        
+        <item name="android:textAllCaps">false</item>
+    </style>
+    <style name="WideDialog" parent="Theme.Material3.Light.Dialog">
+        
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
+        <item name="colorAccent">@color/colorAccent</item>
+
+        <item name="android:hapticFeedbackEnabled">true</item>
+        <item name="android:soundEffectsEnabled">true</item>
+        <item name="android:windowMinWidthMajor">80%</item>
+        <item name="android:windowMinWidthMinor">80%</item>
+    </style>
+</resources>

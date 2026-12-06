@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="add_to_favorite">Cuir le is fearr leat</string>
+    <string name="add_to_trash">Cuir leis an mbruscar</string>
+    <string name="added_to_favorite">Curtha le is fearr leat</string>
+    <string name="added_to_trash">Curtha leis an mbruscar</string>
+    <string name="check_network">Seiceáil do líonra</string>
+    <string name="chose_any_app">Roghnaigh aon aip:</string>
+    <string name="double_click_to_add_to_trash">Cliceáil faoi dhó le cur leis an mbruscar</string>
+    <string name="downloading">Acmhainní a íoslódáil. Fán le do thoil…</string>
+    <string name="no_content_found">Níor aimsíodh aon ábhar</string>
+    <string name="other">Eile</string>
+    <string name="permanently_delete">Scrios go buan</string>
+    <string name="press_to_start_download">Brúigh chun tús a íoslódáil</string>
+    <string name="rate_app">App rátáil</string>
+    <string name="recovery">Aisghabháil</string>
+    <string name="recycle_bin">Bosca Athchúrsála</string>
+    <string name="remove_from_favourites">Bain ó cheanáin</string>
+    <string name="save">Sábháil</string>
+    <string name="save_done">Sábháil déanta</string>
+    <string name="set_as_wallpaper">Socraigh mar ballapháipéir</string>
+    <string name="share">Comhroinn</string>
+    <string name="share_app">Roinn app</string>
+    <string name="wallpaper_set">Tá páipéar balla socraithe</string>
+    <string name="welcome_desc">Ní mór dúinn acmhainní aip a íoslódáil le leanúint ar aghaidh.</string>
+    <string name="you_loved">Bhí grá agat</string>
+</resources>

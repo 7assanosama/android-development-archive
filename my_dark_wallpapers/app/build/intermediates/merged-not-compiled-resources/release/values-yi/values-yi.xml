@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="add_to_favorite">לייג צו דיין באַליבסטע</string>
+    <string name="add_to_trash">לייג צו אָפּפאַל</string>
+    <string name="added_to_favorite">צוגעגעבן צו באַליבט</string>
+    <string name="added_to_trash">צוגעגעבן צו אָפּפאַל</string>
+    <string name="check_network">קוק דיין נעץ</string>
+    <string name="chose_any_app">קלייַבן קיין אַפּ:</string>
+    <string name="double_click_to_add_to_trash">טאָפּל גיט צו לייגן צו אָפּפאַל</string>
+    <string name="downloading">דאַונלאָודינג רעסורסן. ביטע ווארט…</string>
+    <string name="no_content_found">קיין אינהאַלט געפֿונען</string>
+    <string name="other">אנדערע</string>
+    <string name="permanently_delete">פּערמאַנאַנטלי ויסמעקן</string>
+    <string name="press_to_start_download">דרוק צו אָנהייבן אראפקאפיע</string>
+    <string name="rate_app">קורס אַפּ</string>
+    <string name="recovery">אָפּזוך</string>
+    <string name="recycle_bin">איבערניצען קאסטן</string>
+    <string name="remove_from_favourites">אַראָפּנעמען פון פאַוואָריטעס</string>
+    <string name="save">היט</string>
+    <string name="save_done">היט געטאן</string>
+    <string name="set_as_wallpaper">שטעלן ווי טאַפּעטן</string>
+    <string name="share">ייַנטיילן</string>
+    <string name="share_app">ייַנטיילן אַפּ</string>
+    <string name="wallpaper_set">טאַפּעטן איז באַשטימט</string>
+    <string name="welcome_desc">מיר דאַרפֿן אראפקאפיע אַפּ רעסורסן צו פאָרזעצן.</string>
+    <string name="you_loved">האסט ליב געהאט</string>
+</resources>

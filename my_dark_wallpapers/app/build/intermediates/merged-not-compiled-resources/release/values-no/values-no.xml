@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="add_to_favorite">Legg til i favoritter</string>
+    <string name="add_to_trash">Legg til papirkurven</string>
+    <string name="added_to_favorite">Lagt til favoritt</string>
+    <string name="added_to_trash">Lagt til papirkurven</string>
+    <string name="check_network">Sjekk nettverket ditt</string>
+    <string name="chose_any_app">Velg hvilken som helst app:</string>
+    <string name="double_click_to_add_to_trash">Dobbeltklikk for å legge til papirkurven</string>
+    <string name="downloading">Laster ned ressurser. Vennligst vent…</string>
+    <string name="no_content_found">Finner ikke noe innhold</string>
+    <string name="other">Annen</string>
+    <string name="permanently_delete">Slett permanent</string>
+    <string name="press_to_start_download">Trykk for å starte nedlastingen</string>
+    <string name="rate_app">Vurder app</string>
+    <string name="recovery">Gjenoppretting</string>
+    <string name="recycle_bin">Papirkurv</string>
+    <string name="remove_from_favourites">Fjern fra favoritter</string>
+    <string name="save">Lagre</string>
+    <string name="save_done">Lagre ferdig</string>
+    <string name="set_as_wallpaper">Sett som bakgrunn</string>
+    <string name="share">Dele</string>
+    <string name="share_app">Del app</string>
+    <string name="wallpaper_set">Bakgrunn er satt</string>
+    <string name="welcome_desc">Vi trenger nedlastingsressurser for å fortsette.</string>
+    <string name="you_loved">Du elsket</string>
+</resources>

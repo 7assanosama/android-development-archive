@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_info">App Ho Nsɛm</string>
+    <string name="app_name">Mfoninitwa mfiri a wɔbara</string>
+    <string name="apps_using_camera_permission">Apps a Wɔde Kamera Ho Kwan Di Dwuma</string>
+    <string name="are_you_sure_you_want_exit_app">So wugye di sɛ wopɛ sɛ wufi adi.</string>
+    <string name="cameras_are_locked">Wɔato mfoninitwa mfiri ahorow mu</string>
+    <string name="cameras_are_unlocked">Wɔabue mfoninitwa mfiri ahorow no mu</string>
+    <string name="cant_continue_using_app">Can\'t nkɔ so de app nni dwuma.</string>
+    <string name="chose_any_app">Paw app biara :</string>
+    <string name="device_admin_enabled">Meda wo ase sɛ device admin no yɛ active.</string>
+    <string name="el_qaiser_apps_in_play_store">El Qaiser apps wɔ play store so</string>
+    <string name="launch_camera_app">Fi ase Camera App no ​​ase</string>
+    <string name="lock_cameras">Lock Cameras a Wɔde Tow Nneɛma Mu</string>
+    <string name="no_i_want_to_stay">Dabi, mepɛ sɛ metra hɔ</string>
+    <string name="no_prem_desc">Yɛpa wo kyɛw ɛhia sɛ yɛde app no ​​si hɔ sɛ "device admin permission" na yɛatoa so.</string>
+    <string name="open_App">Bue App no</string>
+    <string name="package_name">Package no din : .</string>
+    <string name="rate_app">Rate app no ​​ho</string>
+    <string name="share_app">Kyɛ app</string>
+    <string name="tap_shield_to_lock_or_unlock">Tap shield na to anaa bue.</string>
+    <string name="total_apps_count">Apps nyinaa nyinaa:</string>
+    <string name="uninstall_application">Yi app no ​​fi so</string>
+    <string name="uninstall_desc">Device admin kwan a wɔayi afiri hɔ wobɛtumi ayi app no ​​afiri hɔ seesei.</string>
+    <string name="unlock_cameras">Bue Kamera ahorow no</string>
+    <string name="unsupported_device">Wo device no ntumi mmoa, nanso nya awerɛhyem, yɛde mfomso asɛm bi kɔmaa na yɛreyɛ adwuma de asiesie. Yɛda mo ase sɛ moate tebea no ase.</string>
+    <string name="yes">Aane</string>
+</resources>

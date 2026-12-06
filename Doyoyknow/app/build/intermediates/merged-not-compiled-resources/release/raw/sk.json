@@ -1,0 +1,1697 @@
+{
+  "data": [
+    {
+      "id": 1,
+      "img": "img1",
+      "title": "Najstaršie drevené koleso na svete",
+      "shortDesc": "Najstaršie drevené koleso na svete existuje už viac ako 5000 rokov",
+      "desc": "Bolo nájdené v roku 2002, približne 12 míľ južne od Ľubľany, hlavného mesta Slovinska, a teraz sa nachádza v mestskom múzeu. ",
+      "date": "2002",
+      "url": "https://en.wikipedia.org/wiki/Ljubljana_Marshes_Wheel"
+    },
+    {
+      "id": 2,
+      "img": "img2",
+      "title": "Sudán má 255 pyramíd",
+      "shortDesc": "Sudán má viac pyramíd ako ktorákoľvek krajina na svete",
+      "desc": "Sudán má nielen viac pyramíd ako Egypt, ale čísla sa ani zďaleka nepribližujú. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Nubian_pyramids"
+    },
+    {
+      "id": 3,
+      "img": "img3",
+      "title": "Afrika na všetkých štyroch pologuliach",
+      "shortDesc": "Na všetkých štyroch pologuliach sú časti Afriky",
+      "desc": "Pre ľudí, ktorých vzdelanie bolo z veľkej časti zamerané na západný svet, môže byť prekvapivé zistenie, aký obrovský je africký kontinent. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Afrika"
+    },
+    {
+      "id": 4,
+      "img": "img4",
+      "title": "Rohovka neobsahuje krvné cievy",
+      "shortDesc": "Rohovka je jednou z dvoch častí ľudského tela bez krvných ciev",
+      "desc": "Rohovka je číra časť oka, ktorá pokrýva zrenicu a ostatné časti oka. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Cornea"
+    },
+    {
+      "id": 5,
+      "img": "img5",
+      "title": "Prvý celovečerný animovaný film na svete",
+      "shortDesc": "Prvý celovečerný animovaný film na svete vznikol v Argentíne",
+      "desc": "Aj keď poznáte veľa Disneyho drobností, môžete predpokladať, že česť prvého animovaného celovečerného filmu patrí filmu Walta Disneyho z roku 1937 Snehulienka a sedem trpaslíkov. ",
+      "date": "11.9.1917",
+      "url": "https://en.wikipedia.org/wiki/El_Ap%C3%B3stol"
+    },
+    {
+      "id": 6,
+      "img": "img6",
+      "title": "Nemecká čokoládová torta bola vynájdená v Texase",
+      "shortDesc": "„Nemecká“ časť nemeckého čokoládového koláča pochádza od Američana – nie z európskej krajiny.",
+      "desc": "„Nemecká“ časť nemeckého čokoládového koláča pochádza od Američana – nie z európskej krajiny. ",
+      "date": "13. júna 1957",
+      "url": ""
+    },
+    {
+      "id": 7,
+      "img": "img7",
+      "title": "Filipíny",
+      "shortDesc": "Filipíny tvoria 7 641 ostrovov",
+      "desc": "Filipíny sú súostrovím, čo znamená, že sa skladá zo skupiny ostrovov – presnejšie 7 641 ostrovov. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Philippines"
+    },
+    {
+      "id": 8,
+      "img": "img8",
+      "title": "Transsibírska magistrála je najdlhšia na svete",
+      "shortDesc": "Jednosmerná cesta po Transsibírskej magistrále zahŕňa prekročenie 3 901 mostov",
+      "desc": "Transsibírska magistrála je nielen najdlhšou železnicou v Rusku, ale je aj najdlhšou na svete. ",
+      "date": "21. júna 1904",
+      "url": "https://en.wikipedia.org/wiki/Trans-Siberian_Railway"
+    },
+    {
+      "id": 9,
+      "img": "img9",
+      "title": "Vo vnútri Zeme je dosť zlata na to, aby pokrylo planétu",
+      "shortDesc": "Dosť na pokrytie celého povrchu Zeme 1,5 stopou zlata.",
+      "desc": "Ukázalo sa, že na našej planéte je pomerne dosť zlata: 99 percent vzácneho kovu možno nájsť v jadre Zeme, uvádza Discover Magazine. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 10,
+      "img": "img10",
+      "title": "Ľudské bytosti dokážu využiť len malý zlomok vody na Zemi",
+      "shortDesc": "ľudia dokážu využiť len 0,007 percent tejto vody",
+      "desc": "V škole nás učili, že väčšina (konkrétne 71 percent) povrchu planéty je pokrytá vodou. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Water"
+    },
+    {
+      "id": 11,
+      "img": "img11",
+      "title": "Rieka Mississippi",
+      "shortDesc": "Precestovanie celej rieky Mississippi trvá kvapke vody 90 dní",
+      "desc": "Rieka Mississippi s dĺžkou 2 340 míľ je tretím najväčším povodím na svete. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Mississippi_River"
+    },
+    {
+      "id": 12,
+      "img": "img12",
+      "title": "Ľudia kedysi jedli arzén",
+      "shortDesc": "Ľudia kedysi jedli arzén, aby si zlepšili pleť",
+      "desc": "Pravdepodobne ste už počuli o tom, ako veľa viktoriánskej obľúbenej kozmetiky bolo prešpikovaných arzénom, ale je to ešte horšie. ",
+      "date": "19. storočie",
+      "url": "https://en.wikipedia.org/wiki/Arsenic"
+    },
+    {
+      "id": 13,
+      "img": "img13",
+      "title": "Japonsko má jeden automat na každých 40 ľudí",
+      "shortDesc": "Predpokladá sa, že Japonsko má jednu z najvyšších hustot predajných automatov na svete",
+      "desc": "Predpokladá sa, že Japonsko má jednu z najvyšších hustot predajných automatov na svete, jeden na každých 40 ľudí v krajine. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 14,
+      "img": "img14",
+      "title": "McDonald's",
+      "shortDesc": "McDonald’s kedysi vyrábal brokolicu s príchuťou žuvačky",
+      "desc": "Tento bláznivý fakt McDonald’s rozpáli vaše chuťové poháriky. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 15,
+      "img": "img15",
+      "title": "Prvé pomaranče neboli oranžové",
+      "shortDesc": "Pôvodné pomaranče z juhovýchodnej Ázie boli hybridom mandarínky a pomela a v skutočnosti boli zelené.",
+      "desc": "Pôvodné pomaranče z juhovýchodnej Ázie boli hybridom mandarínky a pomela a v skutočnosti boli zelené. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 16,
+      "img": "img16",
+      "title": "Škótsko",
+      "shortDesc": "Škótsko má 421 slov pre sneh",
+      "desc": "Áno, 421! ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 17,
+      "img": "img17",
+      "title": "Testy Samsungu",
+      "shortDesc": "Samsung testuje odolnosť telefónu pomocou robota v tvare zadku",
+      "desc": "Ľudia neustále ukladajú svoje telefóny do zadných vreciek, a preto spoločnosť Samsung vytvorila robota v tvare zadku, ktorý „sedí“ na ich telefónoch, aby sa ubezpečil, že dokážu zvládnuť tlak. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 18,
+      "img": "img18",
+      "title": "Na zmáčanie vody používajú hasiči zmáčadlá",
+      "shortDesc": "Chemikálie znižujú povrchové napätie obyčajnej vody, takže sa ľahšie šíri a lepšie vsakuje do predmetov, a preto je známa ako „vlhká voda“.",
+      "desc": "Chemikálie znižujú povrchové napätie obyčajnej vody, takže sa ľahšie šíri a lepšie vsakuje do predmetov, a preto je známa ako „vlhká voda“.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 19,
+      "img": "img19",
+      "title": "Mačky",
+      "shortDesc": "Mačky majú na zadných labkách menej prstov",
+      "desc": "Rovnako ako väčšina štvornohých cicavcov, mačky majú päť prstov na prednej strane, ale ich zadné labky majú iba štyri prsty. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 20,
+      "img": "img20",
+      "title": "Toto malé vrecko v džínsoch bolo navrhnuté na uloženie vreckových hodiniek",
+      "shortDesc": "Pôvodné džínsy mali iba štyri vrecká: to malé vrecko plus dve ďalšie vpredu a len jedno vzadu.",
+      "desc": "Pôvodné džínsy mali iba štyri vrecká: to malé vrecko plus dve ďalšie vpredu a len jedno vzadu.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 21,
+      "img": "img21",
+      "title": "Väčšina postáv Disney nosí rukavice, aby bola animácia jednoduchá",
+      "shortDesc": "Walt Disney mohol byť prvý, kto nasadil rukavice na svoje postavy, ako to bolo vidieť v The Opry House z roku 1929 s Mickey Mouseom v hlavnej úlohe.",
+      "desc": "Walt Disney mohol byť prvý, kto nasadil rukavice na svoje postavy, ako to bolo vidieť v The Opry House z roku 1929 s Mickey Mouseom v hlavnej úlohe. ",
+      "date": "1929",
+      "url": ""
+    },
+    {
+      "id": 22,
+      "img": "img22",
+      "title": "Súčasnú americkú vlajku navrhol študent strednej školy",
+      "shortDesc": "Začalo to ako školský projekt pre prvú triedu dejepisu Boba Hefta v roku 1958 a získalo to len B-mínus.",
+      "desc": "Začalo to ako školský projekt pre prvú triedu dejepisu Boba Hefta v roku 1958 a získalo to len B-mínus. ",
+      "date": "1958",
+      "url": "https://en.wikipedia.org/wiki/Flag_of_the_United_States"
+    },
+    {
+      "id": 23,
+      "img": "img23",
+      "title": "Kravy nemajú horné predné zuby",
+      "shortDesc": "Majú stoličky na vrchu, v zadnej časti úst, ale tam, kde by ste očakávali horné rezáky, majú kravy, ovce a kozy hrubú vrstvu tkaniva nazývanú zubná vložka. ",
+      "desc": "Majú stoličky na vrchu, v zadnej časti úst, ale tam, kde by ste očakávali horné rezáky, majú kravy, ovce a kozy hrubú vrstvu tkaniva nazývanú zubná vložka. ",
+      "date": "",
+      "url": "https://petkeen.com/do-cows-have-top-teeth/"
+    },
+    {
+      "id": 24,
+      "img": "img24",
+      "title": "Vďaka 3D tlači môže NASA v podstate posielať nástroje e-mailom astronautom",
+      "shortDesc": "Dostať nové vybavenie na vesmírnu stanicu trvalo mesiace alebo roky, ale nová technológia znamená, že nástroje sú pripravené v priebehu niekoľkých hodín.",
+      "desc": "Dostať nové vybavenie na vesmírnu stanicu trvalo mesiace alebo roky, ale nová technológia znamená, že nástroje sú pripravené v priebehu niekoľkých hodín.",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/3D_printing"
+    },
+    {
+      "id": 25,
+      "img": "img25",
+      "title": "Iba štvrtina saharskej púšte je piesočnatá",
+      "shortDesc": "Väčšina z nich je pokrytá štrkom, ale obsahuje aj hory a oázy.",
+      "desc": "Väčšina z nich je pokrytá štrkom, ale obsahuje aj hory a oázy. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 26,
+      "img": "img26",
+      "title": "Banány rastú hore nohami",
+      "shortDesc": "Alebo ich technicky ošúpeme hore nohami. ",
+      "desc": "Alebo ich technicky ošúpeme hore nohami. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Banana"
+    },
+    {
+      "id": 27,
+      "img": "img27",
+      "title": "Na Mesiaci boli aktívne sopky, keď žili dinosaury",
+      "shortDesc": "Väčšina sopiek pravdepodobne prestala vybuchovať asi pred miliardou rokov, ale zistenia NASA naznačujú, že pred 100 miliónmi rokov, keď sa dinosaury ešte potulovali, mohol existovať aktívny prúd lávy.",
+      "desc": "Väčšina sopiek pravdepodobne prestala vybuchovať asi pred miliardou rokov, ale zistenia NASA naznačujú, že pred 100 miliónmi rokov, keď sa dinosaury ešte potulovali, mohol existovať aktívny prúd lávy.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 28,
+      "img": "img28",
+      "title": "Ľudské nosy a uši sa s pribúdajúcim vekom zväčšujú",
+      "shortDesc": "Je celkom bežné vidieť tvrdenie, že náš nos a uši sú jediné časti nášho tela, ktoré s pribúdajúcim vekom neustále rastú, ale nie je to celkom pravda. ",
+      "desc": "Je celkom bežné vidieť tvrdenie, že náš nos a uši sú jediné časti nášho tela, ktoré s pribúdajúcim vekom neustále rastú, ale nie je to celkom pravda. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 29,
+      "img": "img29",
+      "title": "Mercedes vynašiel auto ovládané joystickom",
+      "shortDesc": "Joystick v Mercedese F200 z roku 1966 predvádza auto ovládanú rýchlosť a smer, pričom nahradil volant aj pedále.",
+      "desc": "Joystick v Mercedese F200 z roku 1966 predvádza auto ovládanú rýchlosť a smer, pričom nahradil volant aj pedále. ",
+      "date": "1966",
+      "url": ""
+    },
+    {
+      "id": 30,
+      "img": "img30",
+      "title": "Vláda USA uložila každý verejný tweet od roku 2006 do roku 2017",
+      "shortDesc": "Počnúc rokom 2018 sa Kongresová knižnica rozhodla uchovávať tweety iba na „veľmi selektívnom základe“ vrátane volieb a tých, ktoré sa zaoberajú niečím národným záujmom, ako je verejná politika.",
+      "desc": "Počnúc rokom 2018 sa Kongresová knižnica rozhodla uchovávať tweety iba na „veľmi selektívnom základe“ vrátane volieb a tých, ktoré sa zaoberajú niečím národným záujmom, ako je verejná politika.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 31,
+      "img": "img31",
+      "title": "CIA a Starbucks",
+      "shortDesc": "Ústredie CIA má svoj vlastný Starbucks, ale baristi nepíšu mená na poháre",
+      "desc": "Na jej účtenkách je uvedené „Obchod číslo 1“ namiesto „Starbucks“ a jej pracovníci potrebujú sprievod, aby opustili svoje pracovné miesta.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 32,
+      "img": "img32",
+      "title": "Existuje len jedno hlavné mesto štátu USA bez McDonald's",
+      "shortDesc": "Montpelier, Vermont, nemá žiadne z týchto Zlatých oblúkov. ",
+      "desc": "Montpelier, Vermont, nemá žiadne z týchto Zlatých oblúkov. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 33,
+      "img": "img33",
+      "title": "Európania sa báli jesť paradajky, keď boli predstavené",
+      "shortDesc": "Vedci si myslia, že Hernán Cortés priniesol semená v roku 1519 s úmyslom použiť ovocie na okrasné účely v záhradách.",
+      "desc": "Vedci si myslia, že Hernán Cortés priniesol semená v roku 1519 s úmyslom použiť ovocie na okrasné účely v záhradách. ",
+      "date": "1519",
+      "url": "https://en.wikipedia.org/wiki/Tomato"
+    },
+    {
+      "id": 34,
+      "img": "img34",
+      "title": "Vynálezca mikrovlnného zariadenia dostal za svoj objav len 2 doláre",
+      "shortDesc": "Percy Spencer pracoval ako výskumník pre American Appliance Company (teraz Raytheon), keď si všimol, že radarová súprava využívajúca elektromagnetické vlny roztopila tyčinku vo vrecku.",
+      "desc": "Percy Spencer pracoval ako výskumník pre American Appliance Company (teraz Raytheon), keď si všimol, že radarová súprava využívajúca elektromagnetické vlny roztopila tyčinku vo vrecku. ",
+      "date": "",
+      "url": "url"
+    },
+    {
+      "id": 35,
+      "img": "img35",
+      "title": "Eiffelova veža môže počas leta narásť o viac ako šesť palcov",
+      "shortDesc": "Vysoké teploty spôsobujú expanziu žehličky.",
+      "desc": "Vysoké teploty spôsobujú expanziu žehličky.",
+      "date": "",
+      "url": "https://techiescientist.com/does-metal-expand-when-heated/"
+    },
+    {
+      "id": 36,
+      "img": "img36",
+      "title": "Lekárske chyby sú najčastejšou príčinou smrti",
+      "shortDesc": "Podľa výskumného tímu Johnsa Hopkinsa je 250 000 úmrtí v Spojených štátoch ročne spôsobených medicínskou chybou.",
+      "desc": "Podľa výskumného tímu Johnsa Hopkinsa je 250 000 úmrtí v Spojených štátoch ročne spôsobených medicínskou chybou. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 37,
+      "img": "img37",
+      "title": "Leňochy majú viac krčných kostí ako žirafy",
+      "shortDesc": "Napriek rozdielu v dĺžke krku je na krku leňocha viac kostí ako žirafy.",
+      "desc": "Napriek rozdielu v dĺžke krku je na krku leňocha viac kostí ako žirafy. ",
+      "date": "",
+      "url": "https://www.cam.ac.uk/research/news/how-sloths-got-their-long-neck"
+    },
+    {
+      "id": 38,
+      "img": "img38",
+      "title": "Včely môžu lietať vyššie ako Mount Everest",
+      "shortDesc": "Podľa National Geographic môžu včely lietať vyššie ako 29 525 stôp nad morom.",
+      "desc": "Podľa National Geographic môžu včely lietať vyššie ako 29 525 stôp nad morom. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 39,
+      "img": "img39",
+      "title": "Starovekí Egypťania používali mŕtve myši na zmiernenie bolesti zubov",
+      "shortDesc": "V starovekom Egypte si ľudia dávali do úst mŕtvu myš, ak ich bolel zub",
+      "desc": "V starovekom Egypte si ľudia dávali do úst mŕtvu myš, ak ich bolel zub, podľa knihy Nathana Belofského Strange Medicine: A Shocking History of Real Medical Practices Through the Ages. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 40,
+      "img": "img40",
+      "title": "Ľudia skočili na olympijských hrách ďalej ako kone",
+      "shortDesc": "Svetový olympijský rekord v najdlhšom skoku do diaľky človeka je väčší ako svetový rekord v najdlhšom skoku do diaľky na koni.",
+      "desc": "Svetový olympijský rekord v najdlhšom skoku do diaľky človeka je väčší ako svetový rekord v najdlhšom skoku do diaľky na koni. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 41,
+      "img": "img41",
+      "title": "Japonsko vydalo Kit Kats inšpirované sushi",
+      "shortDesc": "Tokijský obchod Kit Kat Chocolatory vyrobil tri druhy čokoládových tyčiniek, ktoré boli inšpirované sushi, ale v skutočnosti nechutili ako surové ryby.",
+      "desc": "Tokijský obchod Kit Kat Chocolatory na obmedzený čas v roku 2017 vyrábal tri druhy čokoládových tyčiniek, ktoré boli inšpirované sushi, ale v skutočnosti nechutili ako surové ryby. ",
+      "date": "2017",
+      "url": ""
+    },
+    {
+      "id": 42,
+      "img": "img42",
+      "title": "Výrobník espressa bol vyslaný do vesmíru v roku 2015",
+      "shortDesc": "Tento zaujímavý vesmírny fakt ocenia milovníci kávy",
+      "desc": "Milovníci kávy ocenia tento zaujímavý vesmírny fakt: Samantha Cristoforetti bola prvou astronautkou, ktorej bol na obežnej dráhe zaslaný teplý a útulný kúsok domova. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 43,
+      "img": "img43",
+      "title": "Príbeh hračiek 2",
+      "shortDesc": "Zamestnanec spoločnosti Pixar počas výroby omylom vymazal sekvenciu Toy Story 2",
+      "desc": "Ed Catmull, spoluzakladateľ Pixaru, napísal vo svojej knihe Creativity Inc., že rok pred vydaním filmu niekto zadal príkaz '/bin/rm -r -f *' na disk, kde boli uložené súbory, ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 44,
+      "img": "img44",
+      "title": "Steve Jobs, Steve Wozniak a Ron Wayne založili Apple Inc. na 1. apríla",
+      "shortDesc": "Traja technologickí inovátori podpísali 1. apríla 1976 dokumenty na vytvorenie spoločnosti Apple Computer Company.",
+      "desc": "Traja technologickí inovátori podpísali dokumenty na vytvorenie Apple Computer Company 1. apríla 1976. Ale spoločnosť bola plne začlenená až 3. januára 1977. O tridsať rokov neskôr bola spoločnosť premenovaná na Apple Inc. a nie je to žiadny vtip. ",
+      "date": "1976",
+      "url": ""
+    },
+    {
+      "id": 45,
+      "img": "img45",
+      "title": "Vynálezca trojkolky dve osobne doručil kráľovnej Viktórii",
+      "shortDesc": "Kráľovná Viktória bola na výlete na ostrove Wight, keď jej kôň a koč nedokázali držať krok so ženou na trojkolke.",
+      "desc": "V roku 1881 bola kráľovná Viktória na výlete na ostrove Wight, keď jej kôň a kočiar nedokázali držať krok so ženou na trojkolke. ",
+      "date": "1881",
+      "url": ""
+    },
+    {
+      "id": 46,
+      "img": "img46",
+      "title": "Vaše mozgové synapsie sa počas spánku zmenšujú",
+      "shortDesc": "Vedci z University of Wisconsin-Madison Center for Sleep and Consciousness študovali myši, aby pozorovali, čo sa deje s ich mozgom počas spánku.",
+      "desc": "Vedci z University of Wisconsin-Madison Center for Sleep and Consciousness študovali myši, aby pozorovali, čo sa deje s ich mozgom počas spánku. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 47,
+      "img": "img47",
+      "title": "Vaflovač inšpiroval jeden z prvých párov Nikes",
+      "shortDesc": "Najprv vytvoril topánku Cortez, ale chcel tenisku, ktorá by bola ešte ľahšia a dala by sa nosiť na rôznych povrchoch.",
+      "desc": "Bill Bowerman bol atletický tréner v päťdesiatych rokoch, ktorému sa nepáčilo, ako sa vyrábali bežecké topánky. ",
+      "date": "50. roky 20. storočia",
+      "url": ""
+    },
+    {
+      "id": 48,
+      "img": "img48",
+      "title": "Prvý román na svete končí v polovici vety",
+      "shortDesc": "Príbeh Genjiho, ktorý napísal Murasaki Shikibu v 11. storočí, sa považuje za prvý román na svete.",
+      "desc": "Príbeh Genjiho, ktorý napísal Murasaki Shikibu v 11. storočí, sa považuje za prvý román na svete. ",
+      "date": "11. storočia",
+      "url": ""
+    },
+    {
+      "id": 49,
+      "img": "img49",
+      "title": "Majster sveta v hre Scrabble vo francúzskom jazyku nehovorí po francúzsky",
+      "shortDesc": "Novozélandský rodák Nigel Richards sa za deväť týždňov naučil naspamäť celý francúzsky slovník Scrabble, ktorý má 386 000 slov, aby získal svoj titul.",
+      "desc": "Novozélandský rodák Nigel Richards sa za deväť týždňov naučil naspamäť celý francúzsky slovník Scrabble, ktorý má 386 000 slov, aby získal svoj titul. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 50,
+      "img": "img50",
+      "title": "Žena zavolala políciu, keď jej zmrzlina nemala dostatok postrekovačov",
+      "shortDesc": "Polícia vo West Midlands v Anglicku zverejnila nahrávku ženy, ktorá volala 999 (britská verzia 911), pretože na jednej strane boli „úlomky a na druhej žiadne,“ hovorí v nahrávke.",
+      "desc": "Polícia vo West Midlands v Anglicku zverejnila nahrávku ženy, ktorá volala 999 (britská verzia 911), pretože na jednej strane boli „úlomky a na druhej žiadne,“ hovorí v nahrávke. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 51,
+      "img": "img51",
+      "title": "Ryžu strýka Bena zhodili vzduchom jednotky z druhej svetovej vojny",
+      "shortDesc": "Nemecký chemik Erich Huzenlaub vynašiel proces predvarenia ryže, aby v ryži zostalo viac živín a skrátil sa čas varenia.",
+      "desc": "Nemecký chemik Erich Huzenlaub vynašiel proces predvarenia ryže, aby v ryži zostalo viac živín a skrátil sa čas varenia. ",
+      "date": "1947",
+      "url": ""
+    },
+    {
+      "id": 52,
+      "img": "img52",
+      "title": "Juhoamerické riečne korytnačky hovoria vo svojich vajciach",
+      "shortDesc": "Korytnačky nemajú hlasivky a ich uši sú vnútorné, takže vedci verili, že korytnačky sú hluché a nekomunikujú prostredníctvom zvukov.",
+      "desc": "Korytnačky nemajú hlasivky a ich uši sú vnútorné, takže vedci verili, že korytnačky sú hluché a nekomunikujú prostredníctvom zvukov. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 53,
+      "img": "img53",
+      "title": "Penicilín sa prvýkrát nazýval „šťava z plesní“",
+      "shortDesc": "V roku 1928 nechal bakteriológ Alexander Fleming Petriho misku vo svojom laboratóriu, keď bol na dovolenke – len aby sa vrátil a zistil, že nejaká tekutina okolo plesne zabila baktérie v miske.",
+      "desc": "V roku 1928 nechal bakteriológ Alexander Fleming Petriho misku vo svojom laboratóriu, keď bol na dovolenke – len aby sa vrátil a zistil, že nejaká tekutina okolo plesne zabila baktérie v miske. ",
+      "date": "1928",
+      "url": ""
+    },
+    {
+      "id": 54,
+      "img": "img54",
+      "title": "Prvý kočík bol navrhnutý tak, aby ho ťahala koza (alebo zviera podobnej veľkosti)",
+      "shortDesc": "shortDesc",
+      "desc": "William Kent, záhradný architekt, vynašiel prvý kočík pre tretieho vojvodu z Devonshire v roku 1733. Od rodičov vyššej triedy sa však len ťažko očakávalo, že vynaložia úsilie na prepravu svojich detí, a tak Kent navrhol svoj model tak, aby ho ťahalo malé zviera. ",
+      "date": "1733",
+      "url": ""
+    },
+    {
+      "id": 55,
+      "img": "img55",
+      "title": "20. máj 1873 je „narodeninami“ modrých džínsov",
+      "shortDesc": "Podľa spoločnosti Levi Strauss to bol deň, keď Levi Strauss a Jacob Davis, inovátori stojaci za robustnými modrými džínsami, ktoré všetci milujeme, získali patent na proces pridávania kovových nitov do pánskych džínsových pracovných nohavíc.",
+      "desc": "Podľa spoločnosti Levi Strauss to bol deň, keď Levi Strauss a Jacob Davis, inovátori stojaci za robustnými modrými džínsami, ktoré všetci milujeme, získali patent na proces pridávania kovových nitov do pánskych džínsových pracovných nohavíc. ",
+      "date": "1873",
+      "url": ""
+    },
+    {
+      "id": 56,
+      "img": "img56",
+      "title": "Leví rev MGM je ochrannou známkou",
+      "shortDesc": "Na začiatku akéhokoľvek filmu natočeného štúdiom Metro-Goldwyn-Mayer ikonický lev zareve na divákov.",
+      "desc": "Na začiatku akéhokoľvek filmu natočeného štúdiom Metro-Goldwyn-Mayer ikonický lev zareve na divákov. ",
+      "date": "80. roky 20. storočia",
+      "url": ""
+    },
+    {
+      "id": 57,
+      "img": "img57",
+      "title": "Vlasy Neila Armstronga sa predali v roku 2004 za 3 000 dolárov",
+      "shortDesc": "Šťastný kupec John Reznikoff je držiteľom Guinessovej knihy rekordov za najväčšiu zbierku vlasov od historických celebrít, informuje NBC.",
+      "desc": "Šťastný kupec John Reznikoff je držiteľom Guinessovej knihy rekordov za najväčšiu zbierku vlasov od historických celebrít, informuje NBC. ",
+      "date": "2004",
+      "url": ""
+    },
+    {
+      "id": 58,
+      "img": "img58",
+      "title": "Thomas Edison je dôvod, prečo máte radi videá s mačkami",
+      "shortDesc": "Po vynájdení kinetografu v roku 1892 bol Edison prvýkrát schopný nahrávať a sledovať pohyblivé obrázky.",
+      "desc": "Po vynájdení kinetografu v roku 1892 bol Edison prvýkrát schopný nahrávať a sledovať pohyblivé obrázky. ",
+      "date": "1892",
+      "url": ""
+    },
+    {
+      "id": 59,
+      "img": "img59",
+      "title": "Včely dokážu vyrobiť farebný med",
+      "shortDesc": "Vo Francúzsku je bioplynová stanica, ktorá spravuje odpad z čokoládovne Mars, kde M",
+      "desc": "Vo Francúzsku je bioplynová stanica, ktorá spravuje odpad z čokoládovne Mars, kde M",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 60,
+      "img": "img60",
+      "title": "Banány žiaria na modro pod čiernymi svetlami",
+      "shortDesc": "Každodennému oku sa za normálnych podmienok javia zrelé banány žlté kvôli organickým pigmentom nazývaným karotenoidy. ",
+      "desc": "Každodennému oku sa za normálnych podmienok javia zrelé banány žlté kvôli organickým pigmentom nazývaným karotenoidy. ",
+      "date": "",
+      "url": "https://www.nsf.gov/news/news_images.jsp?cntn_id=115564"
+    },
+    {
+      "id": 61,
+      "img": "img61",
+      "title": "Tenisové loptičky Wimbledon sa uchovávajú pri teplote 68 stupňov Fahrenheita",
+      "shortDesc": "Teplota tenisovej loptičky ovplyvňuje jej odraz.",
+      "desc": "Teplota tenisovej loptičky ovplyvňuje jej odraz. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 62,
+      "img": "img62",
+      "title": "Víťazný gól na prvých majstrovstvách sveta strelil jednoruký hráč",
+      "shortDesc": "hral za uruguajský futbalový tím počas vôbec prvých majstrovstiev sveta v roku 1930.",
+      "desc": "Héctor Castro, ktorý si ako tínedžer nešťastne odrezal pravé predlaktie pri použití elektrickej píly, hral za uruguajský futbalový tím počas vôbec prvých majstrovstiev sveta v roku 1930. V poslednom zápase medzi Uruguajom a Argentínou Castro strelil víťazný gól v r. ",
+      "date": "1930",
+      "url": ""
+    },
+    {
+      "id": 63,
+      "img": "img63",
+      "title": "Makaky v Japonsku vedia, ako používať občerstvenie z automatov.",
+      "shortDesc": "To nie je také pôsobivé. ",
+      "desc": "To nie je také pôsobivé. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 64,
+      "img": "img64",
+      "title": "Delfíny si dávajú konkrétne mená.",
+      "shortDesc": "Tieto mená však nie sú ako ľudské mená.",
+      "desc": "Tieto mená však nie sú ako ľudské mená. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 65,
+      "img": "img65",
+      "title": "Puffiny sa pária na celý život.",
+      "shortDesc": "Svojim bábätkám robia tiež neskutočne útulné domovy",
+      "desc": "Svojim bábätkám robia tiež neskutočne útulné domovy. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 66,
+      "img": "img66",
+      "title": "quokka je najšťastnejšie zviera vôbec.",
+      "shortDesc": "Nielenže sa vždy usmievajú, ale sú tiež jedným z najpriateľskejších zvierat k ľuďom.",
+      "desc": "Nielenže sa vždy usmievajú, ale sú tiež jedným z najpriateľskejších zvierat k ľuďom.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 67,
+      "img": "img67",
+      "title": "Slnko je väčšie, ako si vôbec dokážete predstaviť",
+      "shortDesc": "Keď sa pozriete na oblohu a uvidíte, ako na vás žiari slnko, je ťažké povedať, aké je skutočne veľké.",
+      "desc": "Keď sa pozriete na oblohu a uvidíte, ako na vás žiari slnko, je ťažké povedať, aké je skutočne veľké.  ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 68,
+      "img": "img68",
+      "title": "Horúci ľad je vec",
+      "shortDesc": "Asi 33 svetelných rokov od nás je exoplanéta s názvom Gliese 436 b. ",
+      "desc": "Asi 33 svetelných rokov od nás je exoplanéta s názvom Gliese 436 b. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Gliese_436_b"
+    },
+    {
+      "id": 69,
+      "img": "img69",
+      "title": "Urán je svojrázny",
+      "shortDesc": "Ako jediná planéta, ktorá rotuje na svojej strane, Urán vedcov zmiatol.",
+      "desc": "Ako jediná planéta, ktorá rotuje na svojej strane, Urán vedcov zmiatol. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Urán"
+    },
+    {
+      "id": 70,
+      "img": "img70",
+      "title": "Schudnite planétovým skákaním",
+      "shortDesc": "Ak máte povedzme 140 libier, vedeli ste, že na Merkúre budete mať okolo 53 libier?",
+      "desc": "Ak máte povedzme 140 libier, vedeli ste, že na Merkúre budete mať okolo 53 libier?  ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 71,
+      "img": "img71",
+      "title": "Presuňte sa, mesačné skaly",
+      "shortDesc": "Aby ste získali suvenír z vesmíru, nemusíte ísť až na Mars.",
+      "desc": "Aby ste získali suvenír z vesmíru, nemusíte ísť až na Mars. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 72,
+      "img": "img72",
+      "title": "Chudák Pluto",
+      "shortDesc": "Pluto bolo bez slávnosti vyhodené z tímu planét plnej veľkosti, ktoré považujeme za súčasť našej slnečnej sústavy.",
+      "desc": "Pluto bolo bez slávnosti vyhodené z tímu planét plnej veľkosti, ktoré považujeme za súčasť našej slnečnej sústavy. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Pluto"
+    },
+    {
+      "id": 73,
+      "img": "img73",
+      "title": "Dlhý výlet",
+      "shortDesc": "Keď bola naša slnečná sústava naposledy vo svojej súčasnej polohe okolo Mliečnej dráhy, po Zemi sa prvýkrát pohybovali najskoršie dinosaury.",
+      "desc": "Keď bola naša slnečná sústava naposledy vo svojej súčasnej polohe okolo Mliečnej dráhy, po Zemi sa prvýkrát pohybovali najskoršie dinosaury. ",
+      "date": "2018",
+      "url": "url"
+    },
+    {
+      "id": 74,
+      "img": "img74",
+      "title": "Zem sa spomaľuje",
+      "shortDesc": "V časoch dinosaurov mal deň len 23 hodín.",
+      "desc": "V časoch dinosaurov mal deň len 23 hodín. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 75,
+      "img": "img75",
+      "title": "Optická ilúzia",
+      "shortDesc": "Slnko a mesiac môžu vyzerať pomerne podobne, keď sa pozriete na oblohu, ale nenechajte sa oklamať očami.",
+      "desc": "Slnko a mesiac môžu vyzerať pomerne podobne, keď sa pozriete na oblohu, ale nenechajte sa oklamať očami. ",
+      "date": "2018",
+      "url": "url"
+    },
+    {
+      "id": 76,
+      "img": "img76",
+      "title": "Denné pozorovanie Mesiaca",
+      "shortDesc": "V závislosti od polohy mesiaca nad horizontom a toho, ako sa zhoduje s polohou slnka, by ste mali byť schopní vidieť mesiac počas dňa.",
+      "desc": "V závislosti od polohy mesiaca nad horizontom a toho, ako sa zhoduje s polohou slnka, by ste mali byť schopní vidieť mesiac počas dňa. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 77,
+      "img": "img77",
+      "title": "Mapy slnečnej sústavy sú nesprávne",
+      "shortDesc": "Ak by bola mapa slnečnej sústavy vytvorená v mierke, bola by príliš veľká na zavesenie.",
+      "desc": "Ak by bola mapa slnečnej sústavy vytvorená v mierke, bola by príliš veľká na zavesenie. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 78,
+      "img": "img78",
+      "title": "Zbohom, Polaris",
+      "shortDesc": "Polárka, naša Polárka, nás tak skoro neopustí – aspoň nie ďalších 12 000 rokov.",
+      "desc": "Polárka, naša Polárka, nás tak skoro neopustí – aspoň nie ďalších 12 000 rokov. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 79,
+      "img": "img79",
+      "title": "Mars je trochu hrdzavý",
+      "shortDesc": "Hoci na Marse nie je žiadna voda, jeho povrch je hrdzavo červený a jeho obloha tiež.",
+      "desc": "Hoci na Marse nie je žiadna voda, jeho povrch je hrdzavo červený a jeho obloha tiež. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Mars"
+    },
+    {
+      "id": 80,
+      "img": "img80",
+      "title": "Ani tvoje slzy nebudú tiecť",
+      "shortDesc": "Či už sú to slzy alebo obyčajná stará voda, beztiažová atmosféra vo vesmíre spôsobuje, že kvapalina priľne k povrchu, a nie spadne.",
+      "desc": "Či už sú to slzy alebo obyčajná stará voda, beztiažová atmosféra vo vesmíre spôsobuje, že kvapalina priľne k povrchu, a nie spadne. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 81,
+      "img": "img81",
+      "title": "Venuša beží teplo a zima",
+      "shortDesc": "Planéta s povesťou atmosféry päťkrát teplejšej ako vriaca voda, Venuša má tiež chladné miesto.",
+      "desc": "Planéta s povesťou atmosféry päťkrát teplejšej ako vriaca voda, Venuša má tiež chladné miesto. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 82,
+      "img": "img82",
+      "title": "Mesačná voda môže byť jedného dňa vecou",
+      "shortDesc": "Štúdia zistila, že Mesiac by jedného dňa mohol byť vesmírnym zdrojom vody, pretože obsahuje oveľa viac H2O, ako sa doteraz predpokladalo.",
+      "desc": "Štúdia zistila, že Mesiac by jedného dňa mohol byť vesmírnym zdrojom vody, pretože obsahuje oveľa viac H2O, ako sa doteraz predpokladalo. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 83,
+      "img": "img83",
+      "title": "Ľudský žalúdok dokáže rozpustiť žiletky",
+      "shortDesc": "Ak niekedy prehltnete žiletku, neprepadajte panike. ",
+      "desc": "Ak niekedy prehltnete žiletku, neprepadajte panike. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 84,
+      "img": "img84",
+      "title": "Laser sa môže zachytiť vo vode",
+      "shortDesc": "Skvelá vec nazývaná „úplný vnútorný odraz“ sa stane, keď namierite laserový lúč na prúd tečúcej vody.",
+      "desc": "Skvelá vec nazývaná „úplný vnútorný odraz“ sa stane, keď namierite laserový lúč na prúd tečúcej vody. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 85,
+      "img": "img85",
+      "title": "Zemský kyslík je produkovaný oceánom",
+      "shortDesc": "Zamysleli ste sa niekedy nad tým, odkiaľ sa berie kyslík?",
+      "desc": "Zamysleli ste sa niekedy nad tým, odkiaľ sa berie kyslík? ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 86,
+      "img": "img86",
+      "title": "Zvieratá využívajú na orientáciu magnetické pole Zeme",
+      "shortDesc": "Stratené suchozemské zvieratá nemusia nájsť cestu domov, ale morské zvieratá áno.",
+      "desc": "Stratené suchozemské zvieratá nemusia nájsť cestu domov, ale morské zvieratá áno. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 87,
+      "img": "img87",
+      "title": "Oblak môže vážiť okolo milióna libier",
+      "shortDesc": "Priemerný kupovitý oblak môže podľa USGS vážiť až milión libier.",
+      "desc": "Vaše detské sny o plávaní na beztiažovom oblaku nemusia odolať tomuto vedeckému faktu: Priemerný kupovitý oblak môže podľa USGS vážiť až milión libier. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 88,
+      "img": "img88",
+      "title": "Pôda je plná života",
+      "shortDesc": "Len v jednej čajovej lyžičke pôdy je viac mikroorganizmov ako ľudí na planéte.",
+      "desc": "Len v jednej čajovej lyžičke pôdy je viac mikroorganizmov ako ľudí na planéte. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 89,
+      "img": "img89",
+      "title": "Potkany sa smejú, keď ich šteklia",
+      "shortDesc": "Tieto stvorenia sú dynamickejšie, ako si myslíme. ",
+      "desc": "Tieto stvorenia sú dynamickejšie, ako si myslíme. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 90,
+      "img": "img90",
+      "title": "Banány sú rádioaktívne",
+      "shortDesc": " Banány obsahujú draslík a keďže sa draslík rozkladá, žlté ovocie je mierne rádioaktívne.",
+      "desc": "Banány obsahujú draslík a keďže sa draslík rozkladá, žlté ovocie je mierne rádioaktívne. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 91,
+      "img": "img91",
+      "title": "Horúca voda zamrzne rýchlejšie ako studená",
+      "shortDesc": "Môže sa to zdať neintuitívne, ale nazýva sa to Mpemba efekt.",
+      "desc": "Môže sa to zdať neintuitívne, ale nazýva sa to Mpemba efekt. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 92,
+      "img": "img92",
+      "title": "V našej galaxii je na Zemi viac stromov ako hviezd",
+      "shortDesc": "Odborníci z NASA sa domnievajú, že v Mliečnej dráhe môže byť 100 až 400 miliárd hviezd.",
+      "desc": "Odborníci z NASA sa domnievajú, že v Mliečnej dráhe môže byť 100 až 400 miliárd hviezd. ",
+      "date": "2015",
+      "url": ""
+    },
+    {
+      "id": 93,
+      "img": "img93",
+      "title": "Ľudia majú gény z iných druhov",
+      "shortDesc": "Radi si myslíme, že ľudia sú nadradení ostatným živým tvorom",
+      "desc": "Radi si o ľuďoch myslíme, že sú nadradení iným živým tvorom, ale realita je taká, že náš genóm pozostáva z až 145 génov, ktoré preskočili z baktérií, húb, iných jednobunkových organizmov a vírusov, uvádza štúdia. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 94,
+      "img": "img94",
+      "title": "Na iných planétach môže pršať diamantmi",
+      "shortDesc": "Atmosféry v Neptúne, Uráne a Saturne majú taký extrémny tlak, že dokážu kryštalizovať atómy uhlíka a premeniť ich na diamanty.",
+      "desc": "Atmosféra Neptúna, Uránu a Saturna má taký extrémny tlak, že môžu kryštalizovať atómy uhlíka a premeniť ich na diamanty, uvádza American Scientist. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 95,
+      "img": "img95",
+      "title": "Na Zemi bolo zhruba 2,5 miliardy T. rexov, ale nie všetci v rovnakom čase",
+      "shortDesc": "Ľudia žasli nad veľkosťou T. rexes už od prvého poskladania celej kostry.",
+      "desc": "Ľudia žasli nad veľkosťou T. rexes už od prvého poskladania celej kostry.  ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 96,
+      "img": "img96",
+      "title": "Približne polovicu vášho tela tvoria baktérie",
+      "shortDesc": "ľudské telo pozostáva z 39 biliónov baktérií",
+      "desc": "Odborníci odhadujú, že ľudské telo pozostáva z 39 biliónov baktérií a 30 biliónov ľudských buniek – v pomere zhruba 1:1,3. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 97,
+      "img": "img97",
+      "title": "Muži sú častejšie farboslepí ako ženy",
+      "shortDesc": "Gény zodpovedné za najbežnejší typ farbosleposti sa nachádzajú na chromozóme X, vysvetľuje National Eye Institute.",
+      "desc": "Gény zodpovedné za najbežnejší typ farbosleposti sa nachádzajú na chromozóme X, vysvetľuje National Eye Institute. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 98,
+      "img": "img98",
+      "title": "Netopiere neochorejú na väčšinu vírusov",
+      "shortDesc": "A áno, zahŕňa to aj koronavírusy.",
+      "desc": "A áno, zahŕňa to aj koronavírusy. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 99,
+      "img": "img99",
+      "title": "Ľudia sú schopní produkovať jed",
+      "shortDesc": "Verte tomu alebo nie, zatiaľ čo ľudia v súčasnosti neprodukujú jed, technicky by sme mohli",
+      "desc": "Verte tomu alebo nie, zatiaľ čo ľudia v súčasnosti neprodukujú jed, technicky by sme mohli. ",
+      "date": "",
+      "url": ""
+    }
+  ],
+  "questions": [
+    {
+      "question": "Koľko minút má celý týždeň?",
+      "option1": "90 000",
+      "option2": "10 000",
+      "option3": "10080",
+      "option4": "90080",
+      "trueAnswer": "10080"
+    },
+    {
+      "question": "Koľko prvkov je v periodickej tabuľke?",
+      "option1": "100",
+      "option2": "118",
+      "option3": "99",
+      "option4": "120",
+      "trueAnswer": "118"
+    },
+    {
+      "question": "Ktoré herné štúdio tvorí sériu Red Dead Redemption?",
+      "option1": "Sony PlayStation",
+      "option2": "Nezbedný pes",
+      "option3": "RD štúdio",
+      "option4": "Rockstar Games",
+      "trueAnswer": "Rockstar Games"
+    },
+    {
+      "question": "Koľko slov Ayat Al-Kursi?",
+      "option1": "42",
+      "option2": "56",
+      "option3": "50",
+      "option4": "52",
+      "trueAnswer": "50"
+    },
+    {
+      "question": "Kto je spoločníkom, ktorý bránil Posla Božieho, nech sú s ním Božie modlitby a pokoj v bitke pri Uhude, až kým nebude ochrnutá jeho pravá ruka?",
+      "option1": "Talha bin Obaid",
+      "option2": "Saad bin Moaz",
+      "option3": "Abdullah bin Masood",
+      "option4": "Bilal bin Rabah",
+      "trueAnswer": "Talha bin Obaid"
+    },
+    {
+      "question": "Kto zistil, že Zem sa točí okolo Slnka?",
+      "option1": "Isaac Newton",
+      "option2": "Mikuláš Koperník",
+      "option3": "Sokrates",
+      "option4": "Anonymný",
+      "trueAnswer": "Mikuláš Koperník"
+    },
+    {
+      "question": "Ktorá planéta má najviac mesiacov?",
+      "option1": "Pluto",
+      "option2": "Saturn",
+      "option3": "Zem",
+      "option4": "Mars",
+      "trueAnswer": "Saturn"
+    },
+    {
+      "question": "Koľko súr vo Svätom Koráne?",
+      "option1": "112",
+      "option2": "116",
+      "option3": "100",
+      "option4": "114",
+      "trueAnswer": "114"
+    },
+    {
+      "question": "Koľko veršov Koránu?",
+      "option1": "6246",
+      "option2": "6236",
+      "option3": "6226",
+      "option4": "6216",
+      "trueAnswer": "6236"
+    },
+    {
+      "question": "Ktorá krajina vyhrala najviac majstrovstiev sveta?",
+      "option1": "Argentína",
+      "option2": "Nemecko",
+      "option3": "Brazília",
+      "option4": "Anglicko",
+      "trueAnswer": "Brazília"
+    },
+    {
+      "question": "Koľko kostí máme v uchu?",
+      "option1": "9",
+      "option2": "6",
+      "option3": "3",
+      "option4": "1",
+      "trueAnswer": "3"
+    },
+    {
+      "question": "Ktorá relácia Netflix mala v roku 2021 najviac zhliadnutí?",
+      "option1": "Hra o tróny",
+      "option2": "Peaky Blinders",
+      "option3": "Squid Game",
+      "option4": "La Casa De Papel",
+      "trueAnswer": "Squid Game"
+    },
+    {
+      "question": "Aký je verš, v ktorom sa spájajú všetky písmená arabského jazyka?",
+      "option1": "Posledný verš v súre Al-Fath",
+      "option2": "al-Kursi vrse",
+      "option3": "Posledný verš súry Al-Baqarah",
+      "option4": "Prvý verš súry Al-Kahf",
+      "trueAnswer": "Posledný verš v súre Al-Fath"
+    },
+    {
+      "question": "Čo je to súra, ktorá nezačína basmalou?",
+      "option1": "Súra Al-Jumu'ah",
+      "option2": "Al-Fatihah",
+      "option3": "Súra Tawbah",
+      "option4": "Neexistuje žiadna odpoveď",
+      "trueAnswer": "Súra Tawbah"
+    },
+    {
+      "question": "Aký je najrýchlejší vták na svete?",
+      "option1": "Sokol sťahovavý",
+      "option2": "Corvus",
+      "option3": "Ďateľ",
+      "option4": "Papagáj",
+      "trueAnswer": "Sokol sťahovavý"
+    },
+    {
+      "question": "Aká je prvá mena v histórii Islamského štátu?",
+      "option1": "dinár",
+      "option2": "Riyal",
+      "option3": "Dirhamy",
+      "option4": "Pound",
+      "trueAnswer": "dinár"
+    },
+    {
+      "question": "Ako sa volá spravodlivý služobník, ktorého sprevádzal Boží prorok, Mojžiš, mier s ním?",
+      "option1": "Al-Khidr",
+      "option2": "Zulkarnain",
+      "option3": "Abrahám, pokoj s ním",
+      "option4": "Zakariya, mier s ním",
+      "trueAnswer": "Al-Khidr"
+    },
+    {
+      "question": "Medzi morskými tvormi vedci zaradili jedného z nich medzi najinteligentnejšie, ako sa teda volá?",
+      "option1": "Delfín",
+      "option2": "Papagáj",
+      "option3": "Tučniak",
+      "option4": "pes",
+      "trueAnswer": "Delfín"
+    },
+    {
+      "question": "Aké more oddeľuje Európu od Afriky?",
+      "option1": "Stredozemné more",
+      "option2": "Červené more",
+      "option3": "Arabské more",
+      "option4": "Čierne more",
+      "trueAnswer": "Stredozemné more"
+    },
+    {
+      "question": "Akú farbu má jazyk žirafy?",
+      "option1": "Červená",
+      "option2": "zelená",
+      "option3": "Modrá",
+      "option4": "čierna",
+      "trueAnswer": "Modrá"
+    },
+    {
+      "question": "Akú farbu má 75 % vlajok krajín?",
+      "option1": "Červená",
+      "option2": "zelená",
+      "option3": "Modrá",
+      "option4": "čierna",
+      "trueAnswer": "zelená"
+    },
+    {
+      "question": "V ktorom roku došlo k černobyľskej katastrofe?",
+      "option1": "1988",
+      "option2": "1986",
+      "option3": "1886",
+      "option4": "1990",
+      "trueAnswer": "1986"
+    },
+    {
+      "question": "Aká je merná jednotka pre magnetické pole?",
+      "option1": "Tesla",
+      "option2": "Volt",
+      "option3": "Ampere",
+      "option4": "Po druhé",
+      "trueAnswer": "Tesla"
+    },
+    {
+      "question": "Keď zvuk prechádza zo vzduchu do vody, čo zostáva konštantné?",
+      "option1": "Rýchlosť",
+      "option2": "Nerozhodnosť",
+      "option3": "Energetická situácia",
+      "option4": "Nič",
+      "trueAnswer": "Nerozhodnosť"
+    },
+    {
+      "question": "Ak máte dutú kovovú guľu v kruhovom tvare, aký bude objem dutiny, keď sa guľa zahreje?",
+      "option1": "väčšia ako pôvodná veľkosť",
+      "option2": "menšia ako pôvodná veľkosť",
+      "option3": "rovná pôvodnej veľkosti",
+      "option4": "Zdvojnásobte pôvodnú veľkosť",
+      "trueAnswer": "väčšia ako pôvodná veľkosť"
+    },
+    {
+      "question": "Aký je dôvod tvaru guľovitých dažďových kvapiek?",
+      "option1": "Energetická situácia",
+      "option2": "Povrchové napätie",
+      "option3": "Gravitácia",
+      "option4": "Rýchlosť dažďa",
+      "trueAnswer": "Povrchové napätie"
+    },
+    {
+      "question": "Aká jednotka sa používa na meranie tlaku?",
+      "option1": "Pascal",
+      "option2": "Tesla",
+      "option3": "KG",
+      "option4": "Newton",
+      "trueAnswer": "Pascal"
+    },
+    {
+      "question": "Každých koľko rokov sa konajú olympiády?",
+      "option1": "4 roky",
+      "option2": "3 roky",
+      "option3": "2 roky",
+      "option4": "1 rok",
+      "trueAnswer": "4 roky"
+    },
+    {
+      "question": "Koľko hráčov má bejzbalový tím?",
+      "option1": "3 hráčov",
+      "option2": "6 hráčov",
+      "option3": "9 hráčov",
+      "option4": "12 hráčov",
+      "trueAnswer": "9 hráčov"
+    },
+    {
+      "question": "Aký je výsledok delenia 121 číslom 11?",
+      "option1": "9",
+      "option2": "11",
+      "option3": "12",
+      "option4": "10",
+      "trueAnswer": "11"
+    },
+    {
+      "question": "Produkt 8 x 60",
+      "option1": "480",
+      "option2": "490",
+      "option3": "580",
+      "option4": "590",
+      "trueAnswer": "480"
+    },
+    {
+      "question": "Aké je ďalšie prvočíslo po 7?",
+      "option1": "11",
+      "option2": "18",
+      "option3": "16",
+      "option4": "21",
+      "trueAnswer": "11"
+    },
+    {
+      "question": "131 x 0 x 300 x 4",
+      "option1": "1100",
+      "option2": "0",
+      "option3": "4080",
+      "option4": "2020",
+      "trueAnswer": "0"
+    },
+    {
+      "question": "23 + 3 ÷ 3",
+      "option1": "22",
+      "option2": "23",
+      "option3": "24",
+      "option4": "25",
+      "trueAnswer": "24"
+    },
+    {
+      "question": "Koľko mesiacov má 30 dní?",
+      "option1": "7",
+      "option2": "5",
+      "option3": "4",
+      "option4": "1",
+      "trueAnswer": "4"
+    },
+    {
+      "question": "Výsledok z nasledujúcich čísel: 5,23 8,79",
+      "option1": "14:35",
+      "option2": "14.05",
+      "option3": "14.02",
+      "option4": "14,52",
+      "trueAnswer": "14.02"
+    },
+    {
+      "question": "Koľko je nula delená ľubovoľným číslom?",
+      "option1": "Číslo",
+      "option2": "0",
+      "option3": "1",
+      "option4": "Rozdelenie nie je možné vykonať",
+      "trueAnswer": "0"
+    },
+    {
+      "question": "Aké je hlavné mesto Libanonu?",
+      "option1": "Káhira",
+      "option2": "Tokio",
+      "option3": "Bejrút",
+      "option4": "Berlín",
+      "trueAnswer": "Bejrút"
+    },
+    {
+      "question": "Aké je hlavné mesto Japonska?",
+      "option1": "Bejrút",
+      "option2": "Káhira",
+      "option3": "Berlín",
+      "option4": "Tokio",
+      "trueAnswer": "Tokio"
+    },
+    {
+      "question": "Aké je hlavné mesto Egypta?",
+      "option1": "Káhira",
+      "option2": "Tokio",
+      "option3": "Abu Dhabi",
+      "option4": "Rijád",
+      "trueAnswer": "Káhira"
+    },
+    {
+      "question": "Aké je hlavné mesto Nemecka?",
+      "option1": "Berlín",
+      "option2": "Tokio",
+      "option3": "Káhira",
+      "option4": "Bejrút",
+      "trueAnswer": "Berlín"
+    },
+    {
+      "question": "Aké je hlavné mesto Saudskej Arábie?",
+      "option1": "Berlín",
+      "option2": "Rijád",
+      "option3": "Muscat",
+      "option4": "Bejrút",
+      "trueAnswer": "Rijád"
+    },
+    {
+      "question": "Aké je hlavné mesto SAE?",
+      "option1": "Abu Dhabi",
+      "option2": "Bejrút",
+      "option3": "Muscat",
+      "option4": "Berlín",
+      "trueAnswer": "Abu Dhabi"
+    },
+    {
+      "question": "Aké je hlavné mesto Ománu?",
+      "option1": "Bejrút",
+      "option2": "Rijád",
+      "option3": "Muscat",
+      "option4": "Káhira",
+      "trueAnswer": "Muscat"
+    },
+    {
+      "question": "Aká je najväčšia krajina Arabského zálivu z hľadiska rozlohy?",
+      "option1": "Saudská Arábia",
+      "option2": "SAE",
+      "option3": "Iraku",
+      "option4": "Bahrajn",
+      "trueAnswer": "Saudská Arábia"
+    },
+    {
+      "question": "Aká je rozlohou najmenšia krajina Arabského zálivu?",
+      "option1": "Saudská Arábia",
+      "option2": "SAE",
+      "option3": "Iraku",
+      "option4": "Bahrajn",
+      "trueAnswer": "Bahrajn"
+    },
+    {
+      "question": "Aký je momentálne najrýchlejší spôsob dopravy?",
+      "option1": "Lietadlo",
+      "option2": "Vlak",
+      "option3": "Auto",
+      "option4": "Motocykel",
+      "trueAnswer": "Lietadlo"
+    },
+    {
+      "question": "Ako sa volá islamský štát, ktorý si zvolil Istanbul za svoje hlavné mesto?",
+      "option1": "Ajjúbovský štát",
+      "option2": "Osmanská ríša",
+      "option3": "Umajjovský štát",
+      "option4": "Fatimidský štát",
+      "trueAnswer": "Osmanská ríša"
+    },
+    {
+      "question": "Z koľkých farieb sa skladá dúha?",
+      "option1": "3",
+      "option2": "5",
+      "option3": "7",
+      "option4": "9",
+      "trueAnswer": "7"
+    },
+    {
+      "question": "Aké je hlavné mesto Etiópie?",
+      "option1": "Addis Abeba",
+      "option2": "Káhira",
+      "option3": "Buenos Aires",
+      "option4": "Canberra",
+      "trueAnswer": "Addis Abeba"
+    },
+    {
+      "question": "Koľko písmen má anglický jazyk?",
+      "option1": "21",
+      "option2": "28",
+      "option3": "32",
+      "option4": "26",
+      "trueAnswer": "26"
+    },
+    {
+      "question": "Aká je najväčšia náhorná plošina na svete?",
+      "option1": "Tibetská náhorná plošina",
+      "option2": "Plošina Adrar",
+      "option3": "náhorná plošina Hijaz",
+      "option4": "Náhorná plošina Hadramout",
+      "trueAnswer": "Tibetská náhorná plošina"
+    },
+    {
+      "question": "Aká látka vzniká zmiešaním medi a cínu?",
+      "option1": "kobalt",
+      "option2": "Strieborná",
+      "option3": "Bronzová",
+      "option4": "Cín",
+      "trueAnswer": "Bronzová"
+    },
+    {
+      "question": "Čo je hlavnou príčinou malárie?",
+      "option1": "Mačky",
+      "option2": "Samička komára",
+      "option3": "Psy",
+      "option4": "Slon",
+      "trueAnswer": "Samička komára"
+    },
+    {
+      "question": "koľko je arabských krajín?",
+      "option1": "20",
+      "option2": "22",
+      "option3": "24",
+      "option4": "26",
+      "trueAnswer": "22"
+    },
+    {
+      "question": "Vojna, ktorá v predislamskom období trvala 40 rokov medzi kmeňmi Taghlib a Bakr, ako sa volá?",
+      "option1": "Arabská vojna",
+      "option2": "Bassousova vojna",
+      "option3": "vojna v Zálive",
+      "option4": "Kmeňová vojna",
+      "trueAnswer": "Bassousova vojna"
+    },
+    {
+      "question": "Ktoré zviera žije v snehovom bloku 33 dní?",
+      "option1": "Škorpión",
+      "option2": "Samička komára",
+      "option3": "Psy",
+      "option4": "Slon",
+      "trueAnswer": "Škorpión"
+    },
+    {
+      "question": "Kto objavil násobilku?",
+      "option1": "Sokrates",
+      "option2": "Pytagoras",
+      "option3": "Alkhawarizmi",
+      "option4": "Newton",
+      "trueAnswer": "Pytagoras"
+    },
+    {
+      "question": "Jeden z prvých, ktorý pozdravil nášho majstra Mohameda medzi spoločníkmi.",
+      "option1": "Omar bin al-Khattab",
+      "option2": "Ali bin Abi Talib",
+      "option3": "Abu Dhar Al-Ghafari",
+      "option4": "Iná osoba",
+      "trueAnswer": "Abu Dhar Al-Ghafari"
+    },
+    {
+      "question": "Rýchlosť, akou včela mávne krídlom za sekundu.",
+      "option1": "600",
+      "option2": "360",
+      "option3": "540",
+      "option4": "120",
+      "trueAnswer": "360"
+    },
+    {
+      "question": "Slávna kniha pre arabský svet, Abu Bakr al-Razi, tak čo to je?",
+      "option1": "Lieky a choroby",
+      "option2": "obraz pečene",
+      "option3": "Duchovná medicína",
+      "option4": "bylinková medicína",
+      "trueAnswer": "Duchovná medicína"
+    },
+    {
+      "question": "Koľko mesiacov trvá tehotenstvo slonej samice?",
+      "option1": "9 mesiacov",
+      "option2": "11 mesiacov",
+      "option3": "22 mesiacov",
+      "option4": "32 mesiacov",
+      "trueAnswer": "22 mesiacov"
+    },
+    {
+      "question": "Prečo sa rastliny javia väčšinou zelené?",
+      "option1": "Pretože neobsahuje chlorofyl",
+      "option2": "Pretože obsahuje chlorofyl",
+      "option3": "Pretože obsahuje škrob",
+      "option4": "Pretože neobsahuje škrob",
+      "trueAnswer": "Pretože obsahuje chlorofyl"
+    },
+    {
+      "question": "Viete, koľko litrov krvi má človek?",
+      "option1": "3",
+      "option2": "6",
+      "option3": "9",
+      "option4": "12",
+      "trueAnswer": "6"
+    },
+    {
+      "question": "Jednotka merania zvuku",
+      "option1": "dB",
+      "option2": "Ω",
+      "option3": "V",
+      "option4": "ja",
+      "trueAnswer": "dB"
+    },
+    {
+      "question": "Koľko buniek je v tele dospelého človeka?",
+      "option1": "23 miliárd buniek",
+      "option2": "32 miliárd buniek",
+      "option3": "46 miliárd buniek",
+      "option4": "64 miliárd buniek",
+      "trueAnswer": "32 miliárd buniek"
+    },
+    {
+      "question": "Poznáte vitamín zodpovedný za posilnenie zraku?",
+      "option1": "Vitamín A",
+      "option2": "Vitamín B",
+      "option3": "vitamín C",
+      "option4": "Vitamín D",
+      "trueAnswer": "Vitamín A"
+    },
+    {
+      "question": "V koľkých rokoch sa odohral zápas majstrovstiev sveta medzi tímami?",
+      "option1": "1902 ",
+      "option2": "1884",
+      "option3": "1930",
+      "option4": "1963",
+      "trueAnswer": "1930"
+    },
+    {
+      "question": "Dvakrát za sebou vyhrala Svetový pohár, kto to je?",
+      "option1": "Taliansko",
+      "option2": "Nemecko",
+      "option3": "Brazília",
+      "option4": "Anglicko",
+      "trueAnswer": "Taliansko"
+    },
+    {
+      "question": "Aký je počet poklonení spomínaných vo Svätom Koráne?",
+      "option1": "12",
+      "option2": "13",
+      "option3": "14",
+      "option4": "15",
+      "trueAnswer": "15"
+    },
+    {
+      "question": "Kto ako prvý objavil hru domino?",
+      "option1": "Babylončania",
+      "option2": "Nemci",
+      "option3": "Arabi",
+      "option4": "Japonci",
+      "trueAnswer": "Babylončania"
+    },
+    {
+      "question": "Ako prví obchádzajú Kaabu.",
+      "option1": "Ľudia",
+      "option2": "Anjeli",
+      "option3": "Jinn",
+      "option4": "Neexistuje žiadna odpoveď",
+      "trueAnswer": "Anjeli"
+    },
+    {
+      "question": "Koľko stôp má mravec?",
+      "option1": "4",
+      "option2": "2",
+      "option3": "6",
+      "option4": "8",
+      "trueAnswer": "6"
+    },
+    {
+      "question": "Aká je prvá mešita postavená v Egypte?",
+      "option1": "Mešita Amr Ibn Al-Aas",
+      "option2": "Mešita Muhammada Aliho",
+      "option3": "Mešita Al-Azhar",
+      "option4": "Mešita Al-Hussein",
+      "trueAnswer": "Mešita Amr Ibn Al-Aas"
+    },
+    {
+      "question": "Aký je počet zubov u mačky?",
+      "option1": "30",
+      "option2": "40",
+      "option3": "50",
+      "option4": "60",
+      "trueAnswer": "40"
+    },
+    {
+      "question": "Aké je najrýchlejšie zviera na svete?",
+      "option1": "Kôň",
+      "option2": "Lev",
+      "option3": "Gepard",
+      "option4": "Tiger",
+      "trueAnswer": "Gepard"
+    },
+    {
+      "question": "Aký je počet sŕdc v chobotnici?",
+      "option1": "0",
+      "option2": "1",
+      "option3": "2",
+      "option4": "3",
+      "trueAnswer": "3"
+    },
+    {
+      "question": "Aké je najťažšie zviera na planéte?",
+      "option1": "Modrá veľryba",
+      "option2": "Slon",
+      "option3": "Žraloky",
+      "option4": "Tuniak",
+      "trueAnswer": "Modrá veľryba"
+    },
+    {
+      "question": "Raz podpísal Khudaibiya?",
+      "option1": "rok 1 AH",
+      "option2": "rok 3 AH",
+      "option3": "rok 6 AH",
+      "option4": "rok 9 AH",
+      "trueAnswer": "rok 6 AH"
+    },
+    {
+      "question": "Čo znamená pojem čierne zlato?",
+      "option1": "uhlíka",
+      "option2": "Mŕtve more",
+      "option3": "ropa",
+      "option4": "uhlia",
+      "trueAnswer": "ropa"
+    },
+    {
+      "question": "Svetoznámy egyptský vedec, ktorý získal Nobelovu cenu; ",
+      "option1": "Farouk Zewail",
+      "option2": "Ahmed El-Baz",
+      "option3": "Farouk El-Baz",
+      "option4": "Ahmed Zewail",
+      "trueAnswer": "Ahmed Zewail"
+    },
+    {
+      "question": "Chufuova pyramída v Gíze je Veľká pyramída, aká je vysoká?",
+      "option1": "99 metrov",
+      "option2": "121 metrov",
+      "option3": "138 metrov",
+      "option4": "142 metrov",
+      "trueAnswer": "138 metrov"
+    },
+    {
+      "question": "Ktorá krajina má najväčšiu populáciu na svete?",
+      "option1": "Čína",
+      "option2": "India",
+      "option3": "Malajzia",
+      "option4": "Japonsko",
+      "trueAnswer": "Čína"
+    },
+    {
+      "question": "Je to najväčší záliv na svete; ",
+      "option1": "Mexický záliv",
+      "option2": "Bengálsky záliv",
+      "option3": "Arabský záliv",
+      "option4": "Perzský záliv",
+      "trueAnswer": "Mexický záliv"
+    },
+    {
+      "question": "Aká je arabská krajina, v ktorej sa nachádza mesto Jeruzalem?",
+      "option1": "Egypt",
+      "option2": "Saudská Arábia",
+      "option3": "Palestíne",
+      "option4": "Libanon",
+      "trueAnswer": "Palestíne"
+    },
+    {
+      "question": "vedec, ktorý dokázal a objavil zákon gravitačnej príťažlivosti; ",
+      "option1": "Addison",
+      "option2": "Newton",
+      "option3": "Marconi",
+      "option4": "Hertz",
+      "trueAnswer": "Newton"
+    },
+    {
+      "question": "Kto je matkou ľudí od pradávna?",
+      "option1": "Mariam",
+      "option2": "Eva",
+      "option3": "ayishah",
+      "option4": "Fatema",
+      "trueAnswer": "Eva"
+    },
+    {
+      "question": "Čo je prvé vytvorené z ľudí?",
+      "option1": "Adam",
+      "option2": "Ibrahim",
+      "option3": "Noah",
+      "option4": "Ismael",
+      "trueAnswer": "Adam"
+    },
+    {
+      "question": "Aké mesto je hlavným mestom Turecka?",
+      "option1": "Istanbul",
+      "option2": "Antalya",
+      "option3": "Ankara",
+      "option4": "Qastamoni",
+      "trueAnswer": "Ankara"
+    },
+    {
+      "question": "Aké jediné zviera má počas spánku otvorené oči?",
+      "option1": "Lev",
+      "option2": "Veľryba",
+      "option3": "delfín",
+      "option4": "Camel",
+      "trueAnswer": "delfín"
+    },
+    {
+      "question": "Ktoré zviera má najsilnejšiu pamäť na svete?",
+      "option1": "Lev",
+      "option2": "Veľryba",
+      "option3": "delfín",
+      "option4": "Camel",
+      "trueAnswer": "Camel"
+    },
+    {
+      "question": "Aký je prvý vták, ktorý sa objavil na Zemi?",
+      "option1": "vrana",
+      "option2": "sokol",
+      "option3": "Vrabec",
+      "option4": "orol",
+      "trueAnswer": "vrana"
+    },
+    {
+      "question": "Existuje krajina, ktorá spustila jadrový útok na Hirošimu a Nagasaki, aká je teda táto krajina?",
+      "option1": "Anglicko",
+      "option2": "Spojené štáty americké",
+      "option3": "Nemecko",
+      "option4": "Francúzsko",
+      "trueAnswer": "Spojené štáty americké"
+    },
+    {
+      "question": "Ktoré zviera je považované za najinteligentnejšie bezstavovce na celom svete?",
+      "option1": "ryby",
+      "option2": "Veľryba",
+      "option3": "Chobotnica",
+      "option4": "delfín",
+      "trueAnswer": "Chobotnica"
+    },
+    {
+      "question": "Koľko arabských krajín je na africkom kontinente?",
+      "option1": "9",
+      "option2": "12",
+      "option3": "6",
+      "option4": "8",
+      "trueAnswer": "9"
+    },
+    {
+      "question": "Najdlhšia rieka na svete?",
+      "option1": "Rieka Yangtze",
+      "option2": "amazonská rieka",
+      "option3": "Rieka Níl",
+      "option4": "Rieka tu neexistuje",
+      "trueAnswer": "amazonská rieka"
+    },
+    {
+      "question": "Najsilnejšie typy kameňov, aké sú?",
+      "option1": "Vápenec",
+      "option2": "perly",
+      "option3": "diamant",
+      "option4": "zlato",
+      "trueAnswer": "diamant"
+    },
+    {
+      "question": "V ktorom meste sa narodil imám Ahmed bin Hanbal?",
+      "option1": "Mekka",
+      "option2": "severná Afrika",
+      "option3": "Východná Európa",
+      "option4": "Bagdad",
+      "trueAnswer": "Bagdad"
+    },
+    {
+      "question": "Na ktorom kontinente sa nachádza štát Palestína?",
+      "option1": "Južná Amerika",
+      "option2": "Európe",
+      "option3": "Ázie",
+      "option4": "Afriky",
+      "trueAnswer": "Ázie"
+    },
+    {
+      "question": "Najrýchlejší morský tvor, čo to je?",
+      "option1": "tuniak",
+      "option2": "Žraloky",
+      "option3": "Veľryba",
+      "option4": "Morský koník",
+      "trueAnswer": "tuniak"
+    }
+  ]
+}

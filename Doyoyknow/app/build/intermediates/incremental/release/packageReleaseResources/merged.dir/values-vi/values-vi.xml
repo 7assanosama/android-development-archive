@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">bạn có biết không</string>
+    <string name="ask_me_questions_game">Hỏi tôi - trò chơi câu hỏi</string>
+    <string name="chose_any_app">Chọn một ứng dụng để chia sẻ liên kết</string>
+    <string name="do_you_really_want_out">Bạn có thực sự muốn ra ngoài?</string>
+    <string name="downloading">Bạn sẽ có thể sử dụng ứng dụng trong vòng vài giây</string>
+    <string name="exit">Lối ra</string>
+    <string name="hello_you_have_20_questions_to_answer_and_for_each_question_you_have_9_seconds_your_score_will_appear_at_the_end_of_the_game">Xin chào, bạn có 20 câu hỏi để trả lời và với mỗi câu hỏi bạn có 9 giây, điểm của bạn sẽ xuất hiện khi kết thúc trò chơi</string>
+    <string name="language">Ngôn ngữ</string>
+    <string name="more_of_our_apps">Thêm các ứng dụng của chúng tôi</string>
+    <string name="play_again">Chơi lại</string>
+    <string name="rate_app">Đánh giá ứng dụng</string>
+    <string name="read_more">Đọc thêm</string>
+    <string name="share_app">Chia sẻ ứng dụng</string>
+    <string name="start">Bắt đầu</string>
+    <string name="the_correct_answer">Câu trả lời đúng :</string>
+    <string name="welcome">Chào mừng</string>
+    <string name="welcome_desc">Chào mừng bạn đến với ứng dụng \"Bạn có biết\" Chúng tôi đang chuẩn bị mọi thứ cho bạn. Bạn sẽ có thể sử dụng ứng dụng trong vòng vài giây</string>
+    <string name="you_chose">bạn đã chọn:</string>
+    <string name="you_loved">Bạn đã yêu</string>
+    <string name="your_score_is">Điểm số của bạn là</string>
+</resources>

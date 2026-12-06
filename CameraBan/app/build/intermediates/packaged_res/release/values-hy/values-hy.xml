@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_info">Հավելվածի տեղեկատվությունը</string>
+    <string name="app_name">Տեսախցիկի արգելք</string>
+    <string name="apps_using_camera_permission">Հավելվածներ, որոնք օգտագործում են տեսախցիկի թույլտվությունը</string>
+    <string name="are_you_sure_you_want_exit_app">Վստա՞հ եք, որ ուզում եք դուրս գալ:</string>
+    <string name="cameras_are_locked">Տեսախցիկները կողպված են</string>
+    <string name="cameras_are_unlocked">Տեսախցիկները ապակողպված են</string>
+    <string name="cant_continue_using_app">Հնարավոր չէ շարունակել օգտագործել հավելվածը:</string>
+    <string name="chose_any_app">Ընտրեք ցանկացած հավելված.</string>
+    <string name="device_admin_enabled">Շնորհակալություն սարքի ադմինիստրատորն ակտիվ է:</string>
+    <string name="el_qaiser_apps_in_play_store">El Qaiser հավելվածները Play Store-ում</string>
+    <string name="launch_camera_app">Գործարկեք Camera հավելվածը</string>
+    <string name="lock_cameras">Կողպեք տեսախցիկները</string>
+    <string name="no_i_want_to_stay">Ոչ, ես ուզում եմ մնալ</string>
+    <string name="no_prem_desc">Ներեցեք, մենք պետք է հավելվածը սահմանենք որպես «սարքի ադմինիստրատորի թույլտվություն»՝ շարունակելու համար:</string>
+    <string name="open_App">Բացեք հավելվածը</string>
+    <string name="package_name">Փաթեթի անվանումը.</string>
+    <string name="rate_app">Գնահատեք հավելվածը</string>
+    <string name="share_app">Կիսվեք հավելվածով</string>
+    <string name="tap_shield_to_lock_or_unlock">Հպեք վահանին՝ կողպելու կամ բացելու համար:</string>
+    <string name="total_apps_count">Ընդհանուր հավելվածներ.</string>
+    <string name="uninstall_application">Տեղահանել հավելվածը</string>
+    <string name="uninstall_desc">Սարքի ադմինիստրատորի թույլտվությունը հեռացվել է, այժմ կարող եք հեռացնել հավելվածը:</string>
+    <string name="unlock_cameras">Ապակողպեք տեսախցիկները</string>
+    <string name="unsupported_device">Ձեր սարքը չի աջակցվում, բայց վստահ եղեք, մենք սխալի մասին հայտարարություն ենք ուղարկել և աշխատում ենք այն շտկելու ուղղությամբ: Շնորհակալություն իրավիճակը հասկանալու համար։</string>
+    <string name="yes">Այո՛</string>
+</resources>

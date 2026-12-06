@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_info">Програмын мэдээлэл</string>
+    <string name="app_name">Камерыг хориглох</string>
+    <string name="apps_using_camera_permission">Камерын зөвшөөрөл ашигладаг програмууд</string>
+    <string name="are_you_sure_you_want_exit_app">Та гарцыг хүсэж байгаадаа итгэлтэй байна уу.</string>
+    <string name="cameras_are_locked">Камерууд түгжигдсэн байна</string>
+    <string name="cameras_are_unlocked">Камеруудын түгжээг тайлсан</string>
+    <string name="cant_continue_using_app">Аппыг үргэлжлүүлэн ашиглах боломжгүй.</string>
+    <string name="chose_any_app">Ямар ч програмыг сонгоно уу:</string>
+    <string name="device_admin_enabled">Төхөөрөмжийн админ идэвхтэй байна баярлалаа.</string>
+    <string name="el_qaiser_apps_in_play_store">Play Store дээрх El Qayser програмууд</string>
+    <string name="launch_camera_app">Камерын програмыг ажиллуул</string>
+    <string name="lock_cameras">Камеруудыг түгжих</string>
+    <string name="no_i_want_to_stay">Үгүй ээ, би үлдэхийг хүсч байна</string>
+    <string name="no_prem_desc">Уучлаарай, бид үргэлжлүүлэхийн тулд програмыг "төхөөрөмжийн админы зөвшөөрөл"-ээр тохируулах шаардлагатай байна.</string>
+    <string name="open_App">Програмыг нээнэ үү</string>
+    <string name="package_name">Багцын нэр:</string>
+    <string name="rate_app">Аппликейшнийг үнэлэх</string>
+    <string name="share_app">Аппликешн хуваалцах</string>
+    <string name="tap_shield_to_lock_or_unlock">Түгжих эсвэл тайлахын тулд бамбайг товш.</string>
+    <string name="total_apps_count">Нийт програмууд:</string>
+    <string name="uninstall_application">Програмыг устгах</string>
+    <string name="uninstall_desc">Төхөөрөмжийн админы зөвшөөрлийг хассан тул та одоо програмыг устгах боломжтой.</string>
+    <string name="unlock_cameras">Камерын түгжээг тайлах</string>
+    <string name="unsupported_device">Таны төхөөрөмж дэмжигдээгүй байна, гэхдээ бид алдааны мэдэгдэл илгээсэн бөгөөд бид үүнийг засахаар ажиллаж байна. Нөхцөл байдлыг ойлгосонд баярлалаа.</string>
+    <string name="yes">Тиймээ</string>
+</resources>

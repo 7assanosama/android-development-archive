@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Da li znate</string>
+    <string name="ask_me_questions_game">Pitajte me - igra pitanja</string>
+    <string name="chose_any_app">Odaberite aplikaciju da podijelite vezu</string>
+    <string name="do_you_really_want_out">Da li stvarno želiš da izađeš?</string>
+    <string name="downloading">Aplikaciju ćete moći koristiti u roku od nekoliko sekundi</string>
+    <string name="exit">Izlaz</string>
+    <string name="hello_you_have_20_questions_to_answer_and_for_each_question_you_have_9_seconds_your_score_will_appear_at_the_end_of_the_game">Zdravo, imate 20 pitanja za odgovor, a za svako pitanje koje imate 9 sekundi, vaš rezultat će se pojaviti na kraju igre</string>
+    <string name="language">Jezik</string>
+    <string name="more_of_our_apps">Više naših aplikacija</string>
+    <string name="play_again">Igraj ponovo</string>
+    <string name="rate_app">Ocijenite aplikaciju</string>
+    <string name="read_more">Čitaj više</string>
+    <string name="share_app">Dijeli aplikaciju</string>
+    <string name="start">Počni</string>
+    <string name="the_correct_answer">Tačan odgovor:</string>
+    <string name="welcome">Dobrodošli</string>
+    <string name="welcome_desc">Dobrodošli u aplikaciju \"Da li znate\" Sve pripremamo za vas. Aplikaciju ćete moći koristiti u roku od nekoliko sekundi</string>
+    <string name="you_chose">ti si izabrao:</string>
+    <string name="you_loved">Voleo si</string>
+    <string name="your_score_is">Tvoj rezultat je</string>
+</resources>

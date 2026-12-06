@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_info">ایپ کی معلومات</string>
+    <string name="app_name">کیمرے پر پابندی</string>
+    <string name="apps_using_camera_permission">کیمرے کی اجازت استعمال کرنے والی ایپس</string>
+    <string name="are_you_sure_you_want_exit_app">کیا آپ واقعی باہر نکلنا چاہتے ہیں؟</string>
+    <string name="cameras_are_locked">کیمرے بند ہیں۔</string>
+    <string name="cameras_are_unlocked">کیمرے غیر مقفل ہیں۔</string>
+    <string name="cant_continue_using_app">ایپ کا استعمال جاری نہیں رکھ سکتے۔</string>
+    <string name="chose_any_app">کسی بھی ایپ کا انتخاب کریں:</string>
+    <string name="device_admin_enabled">شکریہ ڈیوائس ایڈمن فعال ہے۔</string>
+    <string name="el_qaiser_apps_in_play_store">پلے اسٹور پر ال قیصر ایپس</string>
+    <string name="launch_camera_app">کیمرہ ایپ لانچ کریں۔</string>
+    <string name="lock_cameras">کیمروں کو لاک کریں۔</string>
+    <string name="no_i_want_to_stay">نہیں، میں رہنا چاہتا ہوں۔</string>
+    <string name="no_prem_desc">معذرت ہمیں جاری رکھنے کے لیے ایپ کو "ڈیوائس ایڈمن کی اجازت" کے طور پر سیٹ کرنا ہوگا۔</string>
+    <string name="open_App">ایپ کھولیں۔</string>
+    <string name="package_name">پیکیج کا نام:</string>
+    <string name="rate_app">ایپ کی درجہ بندی کریں۔</string>
+    <string name="share_app">ایپ شیئر کریں۔</string>
+    <string name="tap_shield_to_lock_or_unlock">لاک یا غیر مقفل کرنے کے لیے شیلڈ کو تھپتھپائیں۔</string>
+    <string name="total_apps_count">کل ایپس:</string>
+    <string name="uninstall_application">ایپ ان انسٹال کریں۔</string>
+    <string name="uninstall_desc">ڈیوائس ایڈمن کی اجازت ہٹا دی گئی ہے اب آپ ایپ کو ان انسٹال کر سکتے ہیں۔</string>
+    <string name="unlock_cameras">کیمروں کو غیر مقفل کریں۔</string>
+    <string name="unsupported_device">آپ کا آلہ تعاون یافتہ نہیں ہے، لیکن یقین رکھیں، ہم نے غلطی کا بیان بھیجا ہے اور ہم اسے ٹھیک کرنے کے لیے کام کر رہے ہیں۔ صورتحال کو سمجھنے کے لیے آپ کا شکریہ۔</string>
+    <string name="yes">جی ہاں</string>
+</resources>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="add_to_favorite">ናብ ፍቱው ውሰድ</string>
+    <string name="add_to_trash">ኣብ ጓሓፍ ወስኹሉ።</string>
+    <string name="added_to_favorite">ናብ ፍቱው ተወሰኸ</string>
+    <string name="added_to_trash">ኣብ ጓሓፍ ተወሰኸ</string>
+    <string name="check_network">ኔትወርክካ መርምር</string>
+    <string name="chose_any_app">ዝኾነ ኣፕ ምረጹ :</string>
+    <string name="double_click_to_add_to_trash">ኣብ ጓሓፍ ንምውሳኽ ድርብ ጠውቕ</string>
+    <string name="downloading">ጸጋታት ምውራድ። በጃኹም ተጸበዩ...</string>
+    <string name="no_content_found">ዝኾነ ትሕዝቶ ኣይተረኽበን።</string>
+    <string name="other">ካልእ</string>
+    <string name="permanently_delete">ንሓዋሩ ምድምሳስ</string>
+    <string name="press_to_start_download">ምውራድ ንምጅማር ንጽቀጥ</string>
+    <string name="rate_app">ደረጃ ምሃብ ኣፕ</string>
+    <string name="recovery">ምሕዋይ</string>
+    <string name="recycle_bin">ሪሳይክል ቢን</string>
+    <string name="remove_from_favourites">ካብ ፍቱዋት ኣውጽእዎ።</string>
+    <string name="save">ምቑጣብ</string>
+    <string name="save_done">ዕቋር ተፈጺሙ</string>
+    <string name="set_as_wallpaper">ከም ልጣፍ ኣቐምጥ</string>
+    <string name="share">ናይ ሓባር</string>
+    <string name="share_app">ሼር ኣፕ</string>
+    <string name="wallpaper_set">ልጣፍ ተቐሚጡ ኣሎ።</string>
+    <string name="welcome_desc">ንኽንቅጽል ናይ ምውራድ ኣፕ ጸጋታት የድልየና።</string>
+    <string name="you_loved">ኣፍቂርካ</string>
+</resources>

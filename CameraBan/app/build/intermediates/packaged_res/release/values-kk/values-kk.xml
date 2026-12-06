@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_info">Қолданба туралы ақпарат</string>
+    <string name="app_name">Камераға тыйым салу</string>
+    <string name="apps_using_camera_permission">Камера рұқсатын пайдаланатын қолданбалар</string>
+    <string name="are_you_sure_you_want_exit_app">Шығыңыз келетініне сенімдісіз бе.</string>
+    <string name="cameras_are_locked">Камералар құлыпталған</string>
+    <string name="cameras_are_unlocked">Камералардың құлпы ашылған</string>
+    <string name="cant_continue_using_app">Қолданбаны пайдалануды жалғастыру мүмкін емес.</string>
+    <string name="chose_any_app">Кез келген қолданбаны таңдаңыз:</string>
+    <string name="device_admin_enabled">Құрылғы әкімшісі белсенді.</string>
+    <string name="el_qaiser_apps_in_play_store">Ойын дүкеніндегі El Qaiser қолданбалары</string>
+    <string name="launch_camera_app">Камера қолданбасын іске қосыңыз</string>
+    <string name="lock_cameras">Камераларды құлыптау</string>
+    <string name="no_i_want_to_stay">Жоқ, қалғым келеді</string>
+    <string name="no_prem_desc">Жалғастыру үшін қолданбаны "құрылғы әкімшісінің рұқсаты" ретінде орнатуымыз керек.</string>
+    <string name="open_App">Қолданбаны ашыңыз</string>
+    <string name="package_name">Пакет атауы:</string>
+    <string name="rate_app">Қолданбаны бағалаңыз</string>
+    <string name="share_app">Қолданбаны бөлісу</string>
+    <string name="tap_shield_to_lock_or_unlock">Құлыптау немесе құлпын ашу үшін қалқанды түртіңіз.</string>
+    <string name="total_apps_count">Жалпы қолданбалар:</string>
+    <string name="uninstall_application">Қолданбаны жою</string>
+    <string name="uninstall_desc">Құрылғы әкімшісінің рұқсаты жойылды, қолданбаны қазір жоюға болады.</string>
+    <string name="unlock_cameras">Камералардың құлпын ашыңыз</string>
+    <string name="unsupported_device">Құрылғыңызға қолдау көрсетілмейді, бірақ сенімді болыңыз, біз қате туралы мәлімдеме жібердік және оны түзету үшін жұмыс істеп жатырмыз. Жағдайды түсінгеніңіз үшін рахмет.</string>
+    <string name="yes">Иә</string>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_info">යෙදුම් තොරතුරු</string>
+    <string name="app_name">කැමරා තහනම</string>
+    <string name="apps_using_camera_permission">කැමරා අවසරය භාවිතා කරන යෙදුම්</string>
+    <string name="are_you_sure_you_want_exit_app">ඔබට පිටවීමට අවශ්‍ය බව විශ්වාසද.</string>
+    <string name="cameras_are_locked">කැමරා අගුළු දමා ඇත</string>
+    <string name="cameras_are_unlocked">කැමරා අගුළු හැර ඇත</string>
+    <string name="cant_continue_using_app">යෙදුම දිගටම භාවිතා කළ නොහැක.</string>
+    <string name="chose_any_app">ඕනෑම යෙදුමක් තෝරන්න:</string>
+    <string name="device_admin_enabled">ඔබට ස්තුතියි උපාංග පරිපාලක සක්‍රීයයි.</string>
+    <string name="el_qaiser_apps_in_play_store">Play store මත El Qaiser යෙදුම්</string>
+    <string name="launch_camera_app">කැමරා යෙදුම දියත් කරන්න</string>
+    <string name="lock_cameras">අගුළු කැමරා</string>
+    <string name="no_i_want_to_stay">නෑ මට ඉන්න ඕන</string>
+    <string name="no_prem_desc">සමාවන්න අපට ඉදිරියට යාමට යෙදුම "උපාංග පරිපාලක අවසරය" ලෙස සැකසීමට අවශ්‍යයි.</string>
+    <string name="open_App">යෙදුම විවෘත කරන්න</string>
+    <string name="package_name">පැකේජයේ නම:</string>
+    <string name="rate_app">යෙදුම අගයන්න</string>
+    <string name="share_app">යෙදුම බෙදාගන්න</string>
+    <string name="tap_shield_to_lock_or_unlock">අගුලු දැමීමට හෝ අගුලු හැරීමට පලිහ තට්ටු කරන්න.</string>
+    <string name="total_apps_count">මුළු යෙදුම්:</string>
+    <string name="uninstall_application">යෙදුම අස්ථාපනය කරන්න</string>
+    <string name="uninstall_desc">උපාංග පරිපාලක අවසරය ඉවත් කර ඇත. ඔබට දැන් යෙදුම අස්ථාපනය කළ හැක.</string>
+    <string name="unlock_cameras">කැමරා අගුළු හරින්න</string>
+    <string name="unsupported_device">ඔබගේ උපාංගයට සහය නොදක්වයි, නමුත් සහතිකයි, අපි දෝෂ ප්‍රකාශයක් යවා එය නිවැරදි කිරීමට අපි කටයුතු කරමින් සිටිමු. තත්ත්වය තේරුම් ගැනීම ගැන ඔබට ස්තුතියි.</string>
+    <string name="yes">ඔව්</string>
+</resources>

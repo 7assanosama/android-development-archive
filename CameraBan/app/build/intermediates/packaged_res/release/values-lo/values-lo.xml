@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_info">ຂໍ້ມູນແອັບ</string>
+    <string name="app_name">ຫ້າມກ້ອງຖ່າຍຮູບ</string>
+    <string name="apps_using_camera_permission">ແອັບທີ່ໃຊ້ການອະນຸຍາດກ້ອງຖ່າຍຮູບ</string>
+    <string name="are_you_sure_you_want_exit_app">ທ່ານແນ່ໃຈບໍ່ວ່າຕ້ອງການອອກ.</string>
+    <string name="cameras_are_locked">ກ້ອງຖືກລັອກ</string>
+    <string name="cameras_are_unlocked">ກ້ອງຖືກປົດລັອກແລ້ວ</string>
+    <string name="cant_continue_using_app">ບໍ່ສາມາດສືບຕໍ່ນຳໃຊ້ແອັບໄດ້.</string>
+    <string name="chose_any_app">ເລືອກແອັບໃດກໍໄດ້:</string>
+    <string name="device_admin_enabled">ຂໍ​ຂອບ​ໃຈ​ທ່ານ​ຜູ້​ບໍ​ລິ​ຫານ​ອຸ​ປະ​ກອນ​ແມ່ນ​ມີ​ການ​ເຄື່ອນ​ໄຫວ​.</string>
+    <string name="el_qaiser_apps_in_play_store">ແອັບ El Qaiser ໃນຮ້ານຫຼິ້ນ</string>
+    <string name="launch_camera_app">ເປີດໃຊ້ແອັບກ້ອງຖ່າຍຮູບ</string>
+    <string name="lock_cameras">ລັອກກ້ອງຖ່າຍຮູບ</string>
+    <string name="no_i_want_to_stay">ບໍ່, ຂ້ອຍຢາກຢູ່</string>
+    <string name="no_prem_desc">ຂໍ​ອະ​ໄພ​ພວກ​ເຮົາ​ຈໍາ​ເປັນ​ຕ້ອງ​ຕັ້ງ app ເປັນ "ການ​ອະ​ນຸ​ຍາດ​ຜູ້​ບໍ​ລິ​ຫານ​ອຸ​ປະ​ກອນ​" ເພື່ອ​ສືບ​ຕໍ່​.</string>
+    <string name="open_App">ເປີດ App</string>
+    <string name="package_name">ຊື່ແພັກເກດ:</string>
+    <string name="rate_app">ໃຫ້ຄະແນນແອັບ</string>
+    <string name="share_app">ແບ່ງປັນແອັບ</string>
+    <string name="tap_shield_to_lock_or_unlock">ແຕະໃສ່ໄສ້ເພື່ອລັອກ ຫຼືປົດລັອກ.</string>
+    <string name="total_apps_count">ແອັບທັງໝົດ:</string>
+    <string name="uninstall_application">ຖອນການຕິດຕັ້ງແອັບຯ</string>
+    <string name="uninstall_desc">ການອະນຸຍາດຜູ້ເບິ່ງແຍງອຸປະກອນໄດ້ລຶບອອກແລ້ວ ທ່ານສາມາດຖອນການຕິດຕັ້ງແອັບໄດ້ດຽວນີ້.</string>
+    <string name="unlock_cameras">ປົດລັອກກ້ອງຖ່າຍຮູບ</string>
+    <string name="unsupported_device">ອຸ​ປະ​ກອນ​ຂອງ​ທ່ານ​ບໍ່​ໄດ້​ສະ​ຫນັບ​ສະ​ຫນູນ​, ແຕ່​ໃຫ້​ແນ່​ໃຈວ່​າ​, ພວກ​ເຮົາ​ໄດ້​ສົ່ງ​ຄໍາ​ບັນ​ຍາຍ​ຄວາມ​ຜິດ​ພາດ​ແລະ​ພວກ​ເຮົາ​ກໍາ​ລັງ​ເຮັດ​ວຽກ​ເພື່ອ​ແກ້​ໄຂ​ມັນ​. ຂອບໃຈທີ່ເຂົ້າໃຈສະຖານະການ.</string>
+    <string name="yes">ແມ່ນແລ້ວ</string>
+</resources>

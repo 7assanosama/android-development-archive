@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_info">App info</string>
+    <string name="app_name">Kameraforbud</string>
+    <string name="apps_using_camera_permission">Apper som bruker kameratillatelse</string>
+    <string name="are_you_sure_you_want_exit_app">Er du sikker på at du vil avslutte.</string>
+    <string name="cameras_are_locked">Kameraene er låst</string>
+    <string name="cameras_are_unlocked">Kameraene låses opp</string>
+    <string name="cant_continue_using_app">Kan ikke fortsette å bruke appen.</string>
+    <string name="chose_any_app">Velg hvilken som helst app:</string>
+    <string name="device_admin_enabled">Takk, enhetsadministratoren er aktiv.</string>
+    <string name="el_qaiser_apps_in_play_store">El Qaiser-apper på Play Store</string>
+    <string name="launch_camera_app">Start Kamera-appen</string>
+    <string name="lock_cameras">Lås kameraer</string>
+    <string name="no_i_want_to_stay">Nei, jeg vil bli</string>
+    <string name="no_prem_desc">Beklager, vi må angi appen som «enhetsadministratortillatelse» for å fortsette.</string>
+    <string name="open_App">Åpne appen</string>
+    <string name="package_name">Pakkenavn:</string>
+    <string name="rate_app">Vurder app</string>
+    <string name="share_app">Del app</string>
+    <string name="tap_shield_to_lock_or_unlock">Trykk på skjoldet for å låse eller låse opp.</string>
+    <string name="total_apps_count">Totalt antall apper:</string>
+    <string name="uninstall_application">Avinstaller appen</string>
+    <string name="uninstall_desc">Enhetsadministratortillatelsen er fjernet. Du kan avinstallere appen nå.</string>
+    <string name="unlock_cameras">Lås opp kameraer</string>
+    <string name="unsupported_device">Enheten din støttes ikke, men vær trygg, vi sendte en feilmelding og vi jobber med å fikse den. Takk for at du forstår situasjonen.</string>
+    <string name="yes">Ja</string>
+</resources>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ξέρετε εσείς</string>
+    <string name="ask_me_questions_game">Ρωτήστε με - παιχνίδι ερωτήσεων</string>
+    <string name="chose_any_app">Επιλέξτε μια εφαρμογή για κοινή χρήση του συνδέσμου</string>
+    <string name="do_you_really_want_out">Θέλετε πραγματικά έξω;</string>
+    <string name="downloading">Θα μπορείτε να χρησιμοποιήσετε την εφαρμογή μέσα σε λίγα δευτερόλεπτα</string>
+    <string name="exit">Εξοδος</string>
+    <string name="hello_you_have_20_questions_to_answer_and_for_each_question_you_have_9_seconds_your_score_will_appear_at_the_end_of_the_game">Γεια, έχετε 20 ερωτήσεις να απαντήσετε και για κάθε ερώτηση που έχετε 9 δευτερόλεπτα, η βαθμολογία σας θα εμφανίζεται στο τέλος του παιχνιδιού</string>
+    <string name="language">Γλώσσα</string>
+    <string name="more_of_our_apps">Περισσότερες από τις εφαρμογές μας</string>
+    <string name="play_again">Παιζω ξανα</string>
+    <string name="rate_app">Βαθμολόγησε την εφαρμογη</string>
+    <string name="read_more">Διαβάστε περισσότερα</string>
+    <string name="share_app">Κοινή χρήση εφαρμογής</string>
+    <string name="start">Αρχή</string>
+    <string name="the_correct_answer">Η σωστή απάντηση :</string>
+    <string name="welcome">καλως ΗΡΘΑΤΕ</string>
+    <string name="welcome_desc">Καλώς ήρθατε στην εφαρμογή \"Do you know\" Ετοιμάζουμε τα πάντα για εσάς. Θα μπορείτε να χρησιμοποιήσετε την εφαρμογή μέσα σε λίγα δευτερόλεπτα</string>
+    <string name="you_chose">επέλεξες :</string>
+    <string name="you_loved">Αγάπησες</string>
+    <string name="your_score_is">το σκορ σου είναι</string>
+</resources>

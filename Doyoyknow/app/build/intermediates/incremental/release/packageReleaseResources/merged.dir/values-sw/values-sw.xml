@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Je! unajua</string>
+    <string name="ask_me_questions_game">Niulize - mchezo wa maswali</string>
+    <string name="chose_any_app">Chagua programu ili kushiriki kiungo</string>
+    <string name="do_you_really_want_out">Je, kweli unataka kutoka?</string>
+    <string name="downloading">Utaweza kutumia programu ndani ya sekunde chache</string>
+    <string name="exit">Utgång</string>
+    <string name="hello_you_have_20_questions_to_answer_and_for_each_question_you_have_9_seconds_your_score_will_appear_at_the_end_of_the_game">Hujambo, una maswali 20 ya kujibu, na kwa kila swali una sekunde 9, alama zako zitaonekana mwishoni mwa mchezo.</string>
+    <string name="language">Lugha</string>
+    <string name="more_of_our_apps">Programu zetu zaidi</string>
+    <string name="play_again">Cheza tena</string>
+    <string name="rate_app">Kadiria programu</string>
+    <string name="read_more">Soma zaidi</string>
+    <string name="share_app">Shiriki programu</string>
+    <string name="start">Anza</string>
+    <string name="the_correct_answer">Jibu sahihi:</string>
+    <string name="welcome">Karibu</string>
+    <string name="welcome_desc">Karibu kwenye programu ya \"Je, unajua\" Tunakuandalia kila kitu. Utaweza kutumia programu ndani ya sekunde chache</string>
+    <string name="you_chose">ulichagua:</string>
+    <string name="you_loved">Ulipenda</string>
+    <string name="your_score_is">Alama yako ni</string>
+</resources>

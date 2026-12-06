@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="add_to_favorite">پسنديده ۾ شامل ڪريو</string>
+    <string name="add_to_trash">ردي ۾ شامل ڪريو</string>
+    <string name="added_to_favorite">پسنديده ۾ شامل ڪيو ويو</string>
+    <string name="added_to_trash">ردي ۾ شامل ڪيو ويو</string>
+    <string name="check_network">پنھنجي نيٽ ورڪ چيڪ ڪريو</string>
+    <string name="chose_any_app">ڪنهن به ائپ کي چونڊيو:</string>
+    <string name="double_click_to_add_to_trash">ڊبل ڪلڪ ڪريو ڪچري ۾ شامل ڪرڻ لاءِ</string>
+    <string name="downloading">ڊائون لوڊنگ وسيلن. مهرباني ڪري انتظار ڪريو…</string>
+    <string name="no_content_found">ڪوبه مواد نه مليو</string>
+    <string name="other">ٻيو</string>
+    <string name="permanently_delete">مستقل طور ختم ڪريو</string>
+    <string name="press_to_start_download">ڊائون لوڊ شروع ڪرڻ لاءِ دٻايو</string>
+    <string name="rate_app">شرح ايپ</string>
+    <string name="recovery">بحالي</string>
+    <string name="recycle_bin">ريسائيڪل بن</string>
+    <string name="remove_from_favourites">پسنديده مان هٽايو</string>
+    <string name="save">بچايو</string>
+    <string name="save_done">محفوظ ڪيو ويو</string>
+    <string name="set_as_wallpaper">وال پيپر طور سيٽ ڪريو</string>
+    <string name="share">حصيداري ڪريو</string>
+    <string name="share_app">ايپ حصيداري ڪريو</string>
+    <string name="wallpaper_set">وال پيپر مقرر ڪيو ويو آهي</string>
+    <string name="welcome_desc">جاري رکڻ لاءِ اسان کي ايپ ڊائون لوڊ ڪرڻ جي ضرورت آهي.</string>
+    <string name="you_loved">تو پيار ڪيو</string>
+</resources>

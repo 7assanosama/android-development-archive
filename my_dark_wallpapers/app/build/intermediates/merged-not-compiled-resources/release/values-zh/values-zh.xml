@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="add_to_favorite">加入收藏</string>
+    <string name="add_to_trash">添加到回收站</string>
+    <string name="added_to_favorite">已添加到收藏夾</string>
+    <string name="added_to_trash">已添加到回收站</string>
+    <string name="check_network">檢查您的網絡</string>
+    <string name="chose_any_app">選擇任何應用程序：</string>
+    <string name="double_click_to_add_to_trash">雙擊添加到垃圾箱</string>
+    <string name="downloading">下載資源。請稍等…</string>
+    <string name="no_content_found">沒有找到內容</string>
+    <string name="other">其他</string>
+    <string name="permanently_delete">永久刪除</string>
+    <string name="press_to_start_download">按開始下載</string>
+    <string name="rate_app">評價應用</string>
+    <string name="recovery">恢復</string>
+    <string name="recycle_bin">回收站</string>
+    <string name="remove_from_favourites">從收藏夾中刪除</string>
+    <string name="save">節省</string>
+    <string name="save_done">保存完成</string>
+    <string name="set_as_wallpaper">設置為牆紙</string>
+    <string name="share">分享</string>
+    <string name="share_app">分享應用</string>
+    <string name="wallpaper_set">壁紙已設置</string>
+    <string name="welcome_desc">我們需要下載應用程序資源才能繼續。</string>
+    <string name="you_loved">你愛過</string>
+</resources>

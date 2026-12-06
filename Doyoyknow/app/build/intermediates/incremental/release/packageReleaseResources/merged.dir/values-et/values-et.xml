@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kas sa tead</string>
+    <string name="ask_me_questions_game">Mäng küsi minult – küsimused</string>
+    <string name="chose_any_app">Valige lingi jagamiseks rakendus</string>
+    <string name="do_you_really_want_out">Kas sa tõesti tahad välja?</string>
+    <string name="downloading">Saate rakendust mõne sekundi jooksul kasutada</string>
+    <string name="exit">Välju</string>
+    <string name="hello_you_have_20_questions_to_answer_and_for_each_question_you_have_9_seconds_your_score_will_appear_at_the_end_of_the_game">Tere, teil on vastamiseks 20 küsimust ja iga küsimuse jaoks on teil 9 sekundit aega, kuvatakse teie skoor mängu lõpus</string>
+    <string name="language">Keel</string>
+    <string name="more_of_our_apps">Rohkem meie rakendusi</string>
+    <string name="play_again">Mängi uuesti</string>
+    <string name="rate_app">Hinda rakendust</string>
+    <string name="read_more">Loe rohkem</string>
+    <string name="share_app">Jaga rakendust</string>
+    <string name="start">Alusta</string>
+    <string name="the_correct_answer">Õige vastus:</string>
+    <string name="welcome">Tere tulemast</string>
+    <string name="welcome_desc">Tere tulemast rakendusse \"Kas tead\" Valmistame kõik teie jaoks ette. Saate rakendust mõne sekundi jooksul kasutada</string>
+    <string name="you_chose">sa valisid:</string>
+    <string name="you_loved">Sa armastasid</string>
+    <string name="your_score_is">Teie skoor on</string>
+</resources>

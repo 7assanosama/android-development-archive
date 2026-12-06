@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_info">अनुप्रयोग की जानकारी</string>
+    <string name="app_name">कैमरा बैन</string>
+    <string name="apps_using_camera_permission">कैमरा अनुमति का उपयोग करने वाले ऐप्स</string>
+    <string name="are_you_sure_you_want_exit_app">क्या आप सुनिश्चित हैं कि आप बाहर निकलना चाहते हैं।</string>
+    <string name="cameras_are_locked">कैमरे बंद हैं</string>
+    <string name="cameras_are_unlocked">कैमरे अनलॉक हैं</string>
+    <string name="cant_continue_using_app">ऐप्लिकेशन का इस्तेमाल जारी नहीं रख सकते.</string>
+    <string name="chose_any_app">कोई भी ऐप चुनें:</string>
+    <string name="device_admin_enabled">धन्यवाद डिवाइस व्यवस्थापक सक्रिय है।</string>
+    <string name="el_qaiser_apps_in_play_store">प्ले स्टोर पर एल कैसर ऐप</string>
+    <string name="launch_camera_app">कैमरा ऐप लॉन्च करें</string>
+    <string name="lock_cameras">लॉक कैमरे</string>
+    <string name="no_i_want_to_stay">नहीं, मैं रहना चाहता हूँ</string>
+    <string name="no_prem_desc">क्षमा करें, हमें जारी रखने के लिए ऐप को "डिवाइस व्यवस्थापक अनुमति" के रूप में सेट करना होगा।</string>
+    <string name="open_App">ऐप खोलो</string>
+    <string name="package_name">पैकेज का नाम :</string>
+    <string name="rate_app">एप्प का मूल्यांकन</string>
+    <string name="share_app">ऐप शेयर करें</string>
+    <string name="tap_shield_to_lock_or_unlock">लॉक या अनलॉक करने के लिए शील्ड पर टैप करें।</string>
+    <string name="total_apps_count">कुल ऐप्स:</string>
+    <string name="uninstall_application">ऐप अनइंस्टॉल करें</string>
+    <string name="uninstall_desc">डिवाइस व्यवस्थापक अनुमति हटा दी गई है अब आप ऐप को अनइंस्टॉल कर सकते हैं।</string>
+    <string name="unlock_cameras">कैमरे अनलॉक करें</string>
+    <string name="unsupported_device">आपका उपकरण समर्थित नहीं है, लेकिन निश्चिंत रहें, हमने एक त्रुटि विवरण भेजा है और हम इसे ठीक करने के लिए काम कर रहे हैं। स्थिति को समझने के लिए धन्यवाद।</string>
+    <string name="yes">हाँ</string>
+</resources>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Билесиңби</string>
+    <string name="ask_me_questions_game">Мага суроо - суроо оюну</string>
+    <string name="chose_any_app">Шилтемени бөлүшүү үчүн колдонмону тандаңыз</string>
+    <string name="do_you_really_want_out">Сиз чындап эле чыккыңыз келеби?</string>
+    <string name="downloading">Сиз бир нече секунданын ичинде колдонмону колдоно аласыз</string>
+    <string name="exit">Чыгыңыз</string>
+    <string name="hello_you_have_20_questions_to_answer_and_for_each_question_you_have_9_seconds_your_score_will_appear_at_the_end_of_the_game">Саламатсызбы, сизде жооп бере турган 20 суроо бар жана ар бир суроого 9 секунд убакытыңыз бар, сиздин упайыңыз оюндун аягында көрүнөт</string>
+    <string name="language">Тил</string>
+    <string name="more_of_our_apps">Биздин колдонмолордун көбү</string>
+    <string name="play_again">Кайра ойноо</string>
+    <string name="rate_app">Колдонмого баа берүү</string>
+    <string name="read_more">Кененирээк окуу</string>
+    <string name="share_app">Колдонмону бөлүшүү</string>
+    <string name="start">Баштоо</string>
+    <string name="the_correct_answer">Туура жооп :</string>
+    <string name="welcome">Кош келдиңиз</string>
+    <string name="welcome_desc">\"Билесиңби\" тиркемесине кош келиңиз Биз сиз үчүн бардыгын даярдап жатабыз. Сиз бир нече секунданын ичинде колдонмону колдоно аласыз</string>
+    <string name="you_chose">сиз тандадыңыз:</string>
+    <string name="you_loved">Сен сүйдүң</string>
+    <string name="your_score_is">Сиздин упайыңыз</string>
+</resources>

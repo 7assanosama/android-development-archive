@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_info">აპლიკაციის ინფორმაცია</string>
+    <string name="app_name">კამერის აკრძალვა</string>
+    <string name="apps_using_camera_permission">აპები კამერის ნებართვის გამოყენებით</string>
+    <string name="are_you_sure_you_want_exit_app">დარწმუნებული ხართ, რომ გსურთ გასვლა.</string>
+    <string name="cameras_are_locked">კამერები დაკეტილია</string>
+    <string name="cameras_are_unlocked">კამერები განბლოკილია</string>
+    <string name="cant_continue_using_app">აპის გამოყენების გაგრძელება შეუძლებელია.</string>
+    <string name="chose_any_app">აირჩიეთ ნებისმიერი აპლიკაცია:</string>
+    <string name="device_admin_enabled">გმადლობთ, რომ მოწყობილობის ადმინისტრატორი აქტიურია.</string>
+    <string name="el_qaiser_apps_in_play_store">El Qaiser აპლიკაციები play store-ზე</string>
+    <string name="launch_camera_app">გაუშვით კამერის აპლიკაცია</string>
+    <string name="lock_cameras">კამერების ჩაკეტვა</string>
+    <string name="no_i_want_to_stay">არა, დარჩენა მინდა</string>
+    <string name="no_prem_desc">უკაცრავად, გასაგრძელებლად აპი უნდა დავაყენოთ როგორც „მოწყობილობის ადმინისტრატორის ნებართვა“.</string>
+    <string name="open_App">გახსენით აპლიკაცია</string>
+    <string name="package_name">პაკეტის სახელი:</string>
+    <string name="rate_app">Შეაფასე აპლიკაცია</string>
+    <string name="share_app">აპლიკაციის გაზიარება</string>
+    <string name="tap_shield_to_lock_or_unlock">შეეხეთ ფარს ჩასაკეტად ან განსაბლოკად.</string>
+    <string name="total_apps_count">სულ აპლიკაციები:</string>
+    <string name="uninstall_application">აპის დეინსტალაცია</string>
+    <string name="uninstall_desc">მოწყობილობის ადმინისტრატორის ნებართვა წაშლილია, შეგიძლიათ აპის დეინსტალაცია ახლავე.</string>
+    <string name="unlock_cameras">განბლოკეთ კამერები</string>
+    <string name="unsupported_device">თქვენი მოწყობილობა არ არის მხარდაჭერილი, მაგრამ დარწმუნებული იყავით, რომ ჩვენ გამოვგზავნეთ შეცდომის განცხადება და ვმუშაობთ მის გამოსწორებაზე. გმადლობთ სიტუაციის გაგებისთვის.</string>
+    <string name="yes">დიახ</string>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_info">Informace o aplikaci</string>
+    <string name="app_name">Zákaz focení</string>
+    <string name="apps_using_camera_permission">Aplikace využívající oprávnění k fotoaparátu</string>
+    <string name="are_you_sure_you_want_exit_app">Jste si jisti, že chcete odejít?</string>
+    <string name="cameras_are_locked">Kamery jsou zamčené</string>
+    <string name="cameras_are_unlocked">Kamery jsou odemčené</string>
+    <string name="cant_continue_using_app">Aplikaci nelze nadále používat.</string>
+    <string name="chose_any_app">Vyberte libovolnou aplikaci:</string>
+    <string name="device_admin_enabled">Děkujeme, že správce zařízení je aktivní.</string>
+    <string name="el_qaiser_apps_in_play_store">Aplikace El Qaiser v obchodě Play</string>
+    <string name="launch_camera_app">Spusťte aplikaci Fotoaparát</string>
+    <string name="lock_cameras">Zamknout kamery</string>
+    <string name="no_i_want_to_stay">Ne, chci zůstat</string>
+    <string name="no_prem_desc">Je nám líto, ale abychom mohli pokračovat, musíme aplikaci nastavit jako „oprávnění správce zařízení“.</string>
+    <string name="open_App">Otevřete aplikaci</string>
+    <string name="package_name">Název balíčku:</string>
+    <string name="rate_app">Ohodnoťte aplikaci</string>
+    <string name="share_app">Sdílet aplikaci</string>
+    <string name="tap_shield_to_lock_or_unlock">Klepnutím na štít uzamknete nebo odemknete.</string>
+    <string name="total_apps_count">Celkový počet aplikací:</string>
+    <string name="uninstall_application">Odinstalujte aplikaci</string>
+    <string name="uninstall_desc">Oprávnění správce zařízení bylo odebráno, aplikaci můžete nyní odinstalovat.</string>
+    <string name="unlock_cameras">Odemknout fotoaparáty</string>
+    <string name="unsupported_device">Vaše zařízení není podporováno, ale buďte ujištěni, odeslali jsme chybové hlášení a pracujeme na jeho odstranění. Děkujeme za pochopení situace.</string>
+    <string name="yes">Ano</string>
+</resources>

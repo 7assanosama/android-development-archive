@@ -1,0 +1,1697 @@
+{
+  "data": [
+    {
+      "id": 1,
+      "img": "img1",
+      "title": "Bánh xe gỗ lâu đời nhất thế giới",
+      "shortDesc": "Bánh xe gỗ lâu đời nhất thế giới đã tồn tại hơn 5.000 năm",
+      "desc": "Nó được tìm thấy vào năm 2002, cách Ljubljana, thủ đô của Slovenia, khoảng 12 dặm về phía nam và hiện được lưu giữ trong bảo tàng của thành phố. ",
+      "date": "2002",
+      "url": "https://en.wikipedia.org/wiki/Ljubljana_Marshes_Wheel"
+    },
+    {
+      "id": 2,
+      "img": "img2",
+      "title": "Sudan có 255 kim tự tháp",
+      "shortDesc": "Sudan có nhiều kim tự tháp hơn bất kỳ quốc gia nào trên thế giới",
+      "desc": "Sudan không chỉ có nhiều kim tự tháp hơn Ai Cập mà con số thậm chí còn không bằng. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Nubian_pyramids"
+    },
+    {
+      "id": 3,
+      "img": "img3",
+      "title": "Châu Phi ở cả bốn bán cầu",
+      "shortDesc": "Có một phần của châu Phi ở cả bốn bán cầu",
+      "desc": "Đối với những người có nền giáo dục chủ yếu tập trung vào thế giới phương Tây, có thể ngạc nhiên khi biết chính xác lục địa Châu Phi rộng lớn như thế nào. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Châu Phi"
+    },
+    {
+      "id": 4,
+      "img": "img4",
+      "title": "Giác mạc không có mạch máu",
+      "shortDesc": "Giác mạc là một trong hai bộ phận duy nhất của cơ thể con người không có mạch máu",
+      "desc": "Giác mạc là phần trong suốt của mắt bao phủ con ngươi và các phần khác của mắt. ",
+      "date": "",
+      "url": "https://vi.wikipedia.org/wiki/Giác mạc"
+    },
+    {
+      "id": 5,
+      "img": "img5",
+      "title": "Phim hoạt hình đầu tiên trên thế giới",
+      "shortDesc": "Bộ phim hoạt hình đầu tiên trên thế giới được thực hiện ở Argentina",
+      "desc": "Ngay cả khi bạn biết nhiều câu đố của Disney, bạn có thể cho rằng vinh dự của bộ phim hoạt hình đầu tiên thuộc về bộ phim năm 1937 của Walt Disney Nàng Bạch Tuyết và bảy chú lùn. ",
+      "date": "11/9/1917",
+      "url": "https://en.wikipedia.org/wiki/El_Ap%C3%B3stol"
+    },
+    {
+      "id": 6,
+      "img": "img6",
+      "title": "Bánh sô cô la Đức được phát minh ở Texas",
+      "shortDesc": "Phần \"Đức\" của bánh sô cô la Đức đến từ một người đàn ông Mỹ chứ không phải một quốc gia châu Âu.",
+      "desc": "Phần \"Đức\" của bánh sô cô la Đức đến từ một người đàn ông Mỹ chứ không phải một quốc gia châu Âu. ",
+      "date": "13 tháng 6 năm 1957",
+      "url": ""
+    },
+    {
+      "id": 7,
+      "img": "img7",
+      "title": "philippines",
+      "shortDesc": "Philippines bao gồm 7.641 hòn đảo",
+      "desc": "Philippines là một quần đảo, có nghĩa là nó được tạo thành từ một nhóm đảo—chính xác là 7.641 đảo. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Philippines"
+    },
+    {
+      "id": 8,
+      "img": "img8",
+      "title": "Đường sắt xuyên Siberia dài nhất thế giới",
+      "shortDesc": "Chuyến đi một chiều trên Đường sắt xuyên Siberia bao gồm việc băng qua 3.901 cây cầu",
+      "desc": "Tuyến đường sắt xuyên Siberia không chỉ là tuyến đường sắt dài nhất ở Nga mà còn là tuyến đường sắt dài nhất thế giới. ",
+      "date": "21 tháng 6 năm 1904",
+      "url": "https://en.wikipedia.org/wiki/Trans-Siberian_Railway"
+    },
+    {
+      "id": 9,
+      "img": "img9",
+      "title": "Có đủ vàng bên trong Trái đất để bao phủ hành tinh",
+      "shortDesc": "Đủ để bao phủ toàn bộ bề mặt Trái đất bằng 1,5 feet vàng.",
+      "desc": "Hóa ra, có khá nhiều vàng trên—hoặc thực sự là trong—hành tinh của chúng ta: 99% kim loại quý này có thể được tìm thấy trong lõi Trái đất, Tạp chí Discover đưa tin. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 10,
+      "img": "img10",
+      "title": "Con người chỉ có thể sử dụng một phần nhỏ nước trên Trái đất",
+      "shortDesc": "con người chỉ có thể sử dụng 0,007 phần trăm lượng nước đó",
+      "desc": "Ở trường, chúng ta được dạy rằng hầu hết (cụ thể là 71%) bề mặt hành tinh được bao phủ bởi nước. ",
+      "date": "",
+      "url": "https://vi.wikipedia.org/wiki/Nước"
+    },
+    {
+      "id": 11,
+      "img": "img11",
+      "title": "sông Mississippi",
+      "shortDesc": "Một giọt nước mất 90 ngày để đi hết sông Mississippi",
+      "desc": "Trải dài 2.340 dặm, sông Mississippi là lưu vực sông lớn thứ ba trên thế giới. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Mississippi_River"
+    },
+    {
+      "id": 12,
+      "img": "img12",
+      "title": "Con người đã từng ăn thạch tín",
+      "shortDesc": "Con người từng ăn thạch tín để cải thiện làn da",
+      "desc": "Bạn có thể đã nghe nói về việc rất nhiều loại mỹ phẩm yêu thích của người Victoria đã bị nhiễm thạch tín, nhưng nó còn tồi tệ hơn. ",
+      "date": "thế kỉ 19",
+      "url": "https://en.wikipedia.org/wiki/Arsenic"
+    },
+    {
+      "id": 13,
+      "img": "img13",
+      "title": "Nhật Bản cứ 40 người thì có một máy bán hàng tự động",
+      "shortDesc": "Nhật Bản được cho là có mật độ máy bán hàng tự động cao nhất thế giới",
+      "desc": "Nhật Bản được cho là có mật độ máy bán hàng tự động cao nhất thế giới, cứ 40 người thì có một máy. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 14,
+      "img": "img14",
+      "title": "McDonald's",
+      "shortDesc": "McDonald's đã từng làm bông cải xanh có hương vị kẹo cao su",
+      "desc": "Sự thật điên rồ này của McDonald sẽ khiến vị giác của bạn phải thu thập dữ liệu. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 15,
+      "img": "img15",
+      "title": "Những quả cam đầu tiên không phải màu cam",
+      "shortDesc": "Những quả cam ban đầu từ Đông Nam Á là giống lai quýt-bưởi và chúng thực sự có màu xanh.",
+      "desc": "Những quả cam ban đầu từ Đông Nam Á là giống lai quýt-bưởi và chúng thực sự có màu xanh. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 16,
+      "img": "img16",
+      "title": "Scotland",
+      "shortDesc": "Scotland có 421 từ chỉ tuyết",
+      "desc": "Vâng, 421! ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 17,
+      "img": "img17",
+      "title": "thử nghiệm của Samsung",
+      "shortDesc": "Samsung thử độ bền điện thoại bằng robot hình mông",
+      "desc": "Mọi người luôn cất điện thoại trong túi sau, đó là lý do tại sao Samsung tạo ra một con rô-bốt có hình dạng giống như cái mông để “ngồi” trên điện thoại của họ để đảm bảo rằng họ có thể chịu được áp lực. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 18,
+      "img": "img18",
+      "title": "Lính cứu hỏa sử dụng chất làm ướt để làm cho nước ướt hơn",
+      "shortDesc": "Các hóa chất làm giảm sức căng bề mặt của nước thường để nó dễ lan rộng hơn và ngấm tốt hơn vào các vật thể, đó là lý do tại sao nó được gọi là “nước ướt”.",
+      "desc": "Các hóa chất làm giảm sức căng bề mặt của nước thường để nó dễ lan rộng hơn và ngấm tốt hơn vào các vật thể, đó là lý do tại sao nó được gọi là “nước ướt”.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 19,
+      "img": "img19",
+      "title": "Những con mèo",
+      "shortDesc": "Mèo có ít ngón chân trên bàn chân sau",
+      "desc": "Giống như hầu hết các động vật có vú bốn chân, mèo có năm ngón chân ở phía trước, nhưng chân sau của chúng chỉ có bốn ngón chân. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 20,
+      "img": "img20",
+      "title": "Chiếc túi nhỏ trong quần jean được thiết kế để đựng đồng hồ bỏ túi",
+      "shortDesc": "Chiếc quần jean ban đầu chỉ có bốn túi: túi nhỏ đó, thêm hai túi nữa ở phía trước và chỉ một ở phía sau.",
+      "desc": "Chiếc quần jean ban đầu chỉ có bốn túi: túi nhỏ đó, thêm hai túi nữa ở phía trước và chỉ một ở phía sau.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 21,
+      "img": "img21",
+      "title": "Hầu hết các nhân vật Disney đều đeo găng tay để giữ cho hoạt hình đơn giản",
+      "shortDesc": "Walt Disney có thể là người đầu tiên đeo găng tay cho các nhân vật của mình, như đã thấy trong The Opry House năm 1929, với sự tham gia của chuột Mickey.",
+      "desc": "Walt Disney có thể là người đầu tiên đeo găng tay cho các nhân vật của mình, như đã thấy trong The Opry House năm 1929, với sự tham gia của chuột Mickey. ",
+      "date": "1929",
+      "url": ""
+    },
+    {
+      "id": 22,
+      "img": "img22",
+      "title": "Lá cờ Mỹ hiện tại được thiết kế bởi một học sinh trung học",
+      "shortDesc": "Nó bắt đầu như một dự án trường học cho lớp lịch sử năm thứ hai của Bob Heft vào năm 1958, và nó chỉ bị điểm B-.",
+      "desc": "Nó bắt đầu như một dự án trường học cho lớp lịch sử năm thứ hai của Bob Heft vào năm 1958, và nó chỉ bị điểm B-. ",
+      "date": "1958",
+      "url": "https://en.wikipedia.org/wiki/Flag_of_the_United_States"
+    },
+    {
+      "id": 23,
+      "img": "img23",
+      "title": "Bò không có răng cửa trên",
+      "shortDesc": "Chúng có răng hàm ở phía trên, ở phía sau miệng, nhưng ở vị trí mà bạn mong đợi răng cửa trên, bò, cừu và dê có một lớp mô dày gọi là miếng đệm răng. ",
+      "desc": "Chúng có răng hàm ở phía trên, ở phía sau miệng, nhưng ở vị trí mà bạn mong đợi răng cửa trên, bò, cừu và dê có một lớp mô dày gọi là miếng đệm răng. ",
+      "date": "",
+      "url": "https://petkeen.com/do-cows-have-top-teeth/"
+    },
+    {
+      "id": 24,
+      "img": "img24",
+      "title": "Nhờ in 3D, NASA về cơ bản có thể gửi các công cụ qua email cho các phi hành gia",
+      "shortDesc": "Việc đưa thiết bị mới lên Trạm vũ trụ thường mất hàng tháng hoặc hàng năm, nhưng công nghệ mới có nghĩa là các công cụ sẵn sàng trong vòng vài giờ.",
+      "desc": "Việc đưa thiết bị mới lên Trạm vũ trụ thường mất hàng tháng hoặc hàng năm, nhưng công nghệ mới có nghĩa là các công cụ sẵn sàng trong vòng vài giờ.",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/3D_printing"
+    },
+    {
+      "id": 25,
+      "img": "img25",
+      "title": "Chỉ một phần tư sa mạc Sahara là cát",
+      "shortDesc": "Hầu hết nó được bao phủ bởi sỏi, mặc dù nó cũng có núi và ốc đảo.",
+      "desc": "Hầu hết nó được bao phủ bởi sỏi, mặc dù nó cũng có núi và ốc đảo. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 26,
+      "img": "img26",
+      "title": "chuối mọc ngược",
+      "shortDesc": "Hoặc về mặt kỹ thuật, chúng tôi bóc ngược chúng. ",
+      "desc": "Hoặc về mặt kỹ thuật, chúng tôi bóc ngược chúng. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Banana"
+    },
+    {
+      "id": 27,
+      "img": "img27",
+      "title": "Có những ngọn núi lửa đang hoạt động trên mặt trăng khi khủng long còn sống",
+      "shortDesc": "Hầu hết các núi lửa có lẽ đã ngừng phun trào khoảng một tỷ năm trước, nhưng những phát hiện của NASA cho thấy có thể vẫn còn dòng dung nham hoạt động cách đây 100 triệu năm, khi khủng long vẫn còn lang thang.",
+      "desc": "Hầu hết các núi lửa có lẽ đã ngừng phun trào khoảng một tỷ năm trước, nhưng những phát hiện của NASA cho thấy có thể vẫn còn dòng dung nham hoạt động cách đây 100 triệu năm, khi khủng long vẫn còn lang thang.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 28,
+      "img": "img28",
+      "title": "Mũi và tai của con người trở nên to hơn khi chúng ta già đi",
+      "shortDesc": "Khá phổ biến khi cho rằng mũi và tai là những bộ phận duy nhất trên cơ thể chúng ta tiếp tục phát triển khi chúng ta già đi, nhưng điều đó không hoàn toàn đúng. ",
+      "desc": "Khá phổ biến khi cho rằng mũi và tai là những bộ phận duy nhất trên cơ thể chúng ta tiếp tục phát triển khi chúng ta già đi, nhưng điều đó không hoàn toàn đúng. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 29,
+      "img": "img29",
+      "title": "Mercedes phát minh xe điều khiển bằng cần điều khiển",
+      "shortDesc": "Cần điều khiển trong chiếc xe trưng bày Mercedes F200 năm 1966 được điều khiển tốc độ và hướng, thay thế cả vô lăng và bàn đạp.",
+      "desc": "Cần điều khiển trong chiếc xe trưng bày Mercedes F200 năm 1966 được điều khiển tốc độ và hướng, thay thế cả vô lăng và bàn đạp. ",
+      "date": "1966",
+      "url": ""
+    },
+    {
+      "id": 30,
+      "img": "img30",
+      "title": "Chính phủ Hoa Kỳ đã lưu mọi tweet công khai từ năm 2006 đến năm 2017",
+      "shortDesc": "Bắt đầu từ năm 2018, Thư viện Quốc hội đã quyết định chỉ lưu giữ các tweet trên “cơ sở rất chọn lọc”, bao gồm các cuộc bầu cử và những nội dung liên quan đến lợi ích quốc gia, chẳng hạn như chính sách công.",
+      "desc": "Bắt đầu từ năm 2018, Thư viện Quốc hội đã quyết định chỉ lưu giữ các tweet trên “cơ sở rất chọn lọc”, bao gồm các cuộc bầu cử và những nội dung liên quan đến lợi ích quốc gia, chẳng hạn như chính sách công.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 31,
+      "img": "img31",
+      "title": "CIA và Starbucks",
+      "shortDesc": "Trụ sở CIA có quán cà phê Starbucks riêng nhưng nhân viên pha chế không viết tên lên cốc",
+      "desc": "Biên lai của nó ghi “Cửa hàng số 1” thay vì “Starbucks” và công nhân của nó cần có người hộ tống rời vị trí làm việc của họ.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 32,
+      "img": "img32",
+      "title": "Chỉ có một thủ phủ tiểu bang của Hoa Kỳ không có McDonald's",
+      "shortDesc": "Montpelier, Vermont, không có bất kỳ Cổng vòm Vàng nào. ",
+      "desc": "Montpelier, Vermont, không có bất kỳ Cổng vòm Vàng nào. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 33,
+      "img": "img33",
+      "title": "Người châu Âu sợ ăn cà chua khi chúng được giới thiệu",
+      "shortDesc": "Các học giả cho rằng Hernán Cortés đã mang hạt giống vào năm 1519 với ý định dùng trái cây làm cảnh trong vườn.",
+      "desc": "Các học giả cho rằng Hernán Cortés đã mang hạt giống vào năm 1519 với ý định dùng trái cây làm cảnh trong vườn. ",
+      "date": "1519",
+      "url": "https://en.wikipedia.org/wiki/Tomato"
+    },
+    {
+      "id": 34,
+      "img": "img34",
+      "title": "Người phát minh ra thiết bị vi sóng chỉ nhận được 2 đô la cho khám phá của mình",
+      "shortDesc": "Percy Spencer đang làm việc với tư cách là nhà nghiên cứu cho American Appliance Company (nay là Raytheon) thì anh nhận thấy rằng một bộ radar sử dụng sóng điện từ đã làm tan chảy thanh kẹo trong túi của anh.",
+      "desc": "Percy Spencer đang làm việc với tư cách là nhà nghiên cứu cho American Appliance Company (nay là Raytheon) thì anh nhận thấy rằng một bộ radar sử dụng sóng điện từ đã làm tan chảy thanh kẹo trong túi của anh. ",
+      "date": "",
+      "url": "url"
+    },
+    {
+      "id": 35,
+      "img": "img35",
+      "title": "Tháp Eiffel có thể cao hơn sáu inch trong mùa hè",
+      "shortDesc": "Nhiệt độ cao làm cho bàn ủi nở ra.",
+      "desc": "Nhiệt độ cao làm cho bàn ủi nở ra.",
+      "date": "",
+      "url": "https://techiescientist.com/does-metal-expand-when-heated/"
+    },
+    {
+      "id": 36,
+      "img": "img36",
+      "title": "Sai sót y khoa là nguyên nhân gây tử vong hàng đầu",
+      "shortDesc": "Theo một nhóm nghiên cứu của Johns Hopkins, 250.000 ca tử vong ở Hoa Kỳ là do lỗi y tế mỗi năm.",
+      "desc": "Theo một nhóm nghiên cứu của Johns Hopkins, 250.000 ca tử vong ở Hoa Kỳ là do lỗi y tế mỗi năm. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 37,
+      "img": "img37",
+      "title": "Lười có nhiều xương cổ hơn hươu cao cổ",
+      "shortDesc": "Mặc dù có sự khác biệt về chiều dài cổ, nhưng có nhiều xương ở cổ của con lười hơn so với hươu cao cổ.",
+      "desc": "Mặc dù có sự khác biệt về chiều dài cổ, nhưng có nhiều xương ở cổ của con lười hơn so với hươu cao cổ. ",
+      "date": "",
+      "url": "https://www.cam.ac.uk/research/news/how-sloths-got-their-long-neck"
+    },
+    {
+      "id": 38,
+      "img": "img38",
+      "title": "Ong có thể bay cao hơn đỉnh Everest",
+      "shortDesc": "Theo National Geographic, ong có thể bay cao hơn 29.525 feet so với mực nước biển.",
+      "desc": "Theo National Geographic, ong có thể bay cao hơn 29.525 feet so với mực nước biển. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 39,
+      "img": "img39",
+      "title": "Người Ai Cập cổ đại dùng chuột chết để giảm đau răng",
+      "shortDesc": "Ở Ai Cập cổ đại, người ta cho một con chuột chết vào miệng nếu họ bị đau răng",
+      "desc": "Ở Ai Cập cổ đại, người ta cho một con chuột chết vào miệng nếu họ bị đau răng, theo cuốn sách Strange Medicine: A Shocking History of Real Medical Practices Through the Ages của Nathan Belofsky. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 40,
+      "img": "img40",
+      "title": "Con người đã nhảy xa hơn ngựa trong Thế vận hội",
+      "shortDesc": "Kỷ lục thế giới Olympic về cú nhảy xa của con người dài nhất lớn hơn kỷ lục thế giới về cú nhảy xa của ngựa dài nhất.",
+      "desc": "Kỷ lục thế giới Olympic về cú nhảy xa của con người dài nhất lớn hơn kỷ lục thế giới về cú nhảy xa của ngựa dài nhất. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 41,
+      "img": "img41",
+      "title": "Nhật Bản phát hành Kit Kats lấy cảm hứng từ sushi",
+      "shortDesc": "Cửa hàng sô cô la Kit Kat ở Tokyo đã sản xuất ba loại thanh sô cô la lấy cảm hứng từ sushi nhưng không thực sự có vị như cá sống.",
+      "desc": "Trong một thời gian giới hạn vào năm 2017, cửa hàng Kit Kat Chocolatory ở Tokyo đã sản xuất ba loại thanh sô cô la lấy cảm hứng từ sushi nhưng không thực sự có vị như cá sống. ",
+      "date": "2017",
+      "url": ""
+    },
+    {
+      "id": 42,
+      "img": "img42",
+      "title": "Một máy pha cà phê espresso đã được gửi vào vũ trụ vào năm 2015",
+      "shortDesc": "Những người yêu thích cà phê sẽ đánh giá cao thực tế không gian thú vị này",
+      "desc": "Những người yêu thích cà phê sẽ đánh giá cao sự thật thú vị về không gian này: Samantha Cristoforetti là phi hành gia đầu tiên nhận được một mảnh đất ấm áp và ấm cúng được gửi đến cho cô ấy khi ở trên quỹ đạo. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 43,
+      "img": "img43",
+      "title": "Câu chuyện đồ chơi 2",
+      "shortDesc": "Một nhân viên tại Pixar đã vô tình xóa một chuỗi Toy Story 2 trong quá trình sản xuất",
+      "desc": "Ed Catmull, người đồng sáng lập của Pixar, đã viết trong cuốn sách của mình, Creativity Inc., rằng một năm trước khi bộ phim ra mắt, ai đó đã nhập lệnh '/bin/rm -r -f *' trên ổ đĩa lưu các tệp, ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 44,
+      "img": "img44",
+      "title": "Steve Jobs, Steve Wozniak và Ron Wayne thành lập Apple Inc. vào ngày Cá tháng Tư",
+      "shortDesc": "Ba nhà đổi mới công nghệ đã ký các văn bản thành lập Công ty Máy tính Apple vào ngày 1 tháng 4 năm 1976.",
+      "desc": "Ba nhà đổi mới công nghệ đã ký các văn bản để thành lập Công ty Máy tính Apple vào ngày 1 tháng 4 năm 1976. Nhưng công ty đã không được hợp nhất hoàn toàn cho đến ngày 3 tháng 1 năm 1977. Ba mươi năm sau, công ty được đổi tên thành Apple Inc. ",
+      "date": "1976",
+      "url": ""
+    },
+    {
+      "id": 45,
+      "img": "img45",
+      "title": "Đích thân người phát minh ra xe ba bánh đã giao hai chiếc cho Nữ hoàng Victoria",
+      "shortDesc": "Nữ hoàng Victoria đang trong chuyến công du trên Isle of Wight thì ngựa và xe ngựa của bà không thể theo kịp một người phụ nữ đi xe ba bánh.",
+      "desc": "Năm 1881, Nữ hoàng Victoria đang trong chuyến công du trên Isle of Wight thì ngựa và xe ngựa của bà không thể theo kịp một phụ nữ đi xe ba bánh. ",
+      "date": "1881",
+      "url": ""
+    },
+    {
+      "id": 46,
+      "img": "img46",
+      "title": "Các khớp thần kinh não của bạn co lại khi bạn ngủ",
+      "shortDesc": "Các nhà nghiên cứu tại Trung tâm Giấc ngủ và Ý thức của Đại học Wisconsin-Madison đã nghiên cứu chuột để quan sát điều gì xảy ra với não của chúng khi chúng ngủ.",
+      "desc": "Các nhà nghiên cứu tại Trung tâm Giấc ngủ và Ý thức của Đại học Wisconsin-Madison đã nghiên cứu chuột để quan sát điều gì xảy ra với não của chúng khi chúng ngủ. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 47,
+      "img": "img47",
+      "title": "Một chiếc bánh quế lấy cảm hứng từ một trong những đôi giày Nike đầu tiên",
+      "shortDesc": "Lần đầu tiên anh ấy tạo ra giày Cortez nhưng lại muốn một đôi giày thể thao thậm chí còn nhẹ hơn và có thể đi được trên nhiều loại bề mặt.",
+      "desc": "Bill Bowerman là một huấn luyện viên điền kinh vào những năm 1950, người không thích cách sản xuất giày chạy bộ. ",
+      "date": "những năm 1950",
+      "url": ""
+    },
+    {
+      "id": 48,
+      "img": "img48",
+      "title": "Cuốn tiểu thuyết đầu tiên trên thế giới kết thúc giữa chừng",
+      "shortDesc": "Truyện kể Genji, được viết bởi Murasaki Shikibu vào thế kỷ 11, được coi là cuốn tiểu thuyết đầu tiên của thế giới.",
+      "desc": "Truyện kể Genji, được viết bởi Murasaki Shikibu vào thế kỷ 11, được coi là cuốn tiểu thuyết đầu tiên của thế giới. ",
+      "date": "Thế kỷ thứ 11",
+      "url": ""
+    },
+    {
+      "id": 49,
+      "img": "img49",
+      "title": "Nhà vô địch thế giới Scrabble nói tiếng Pháp không nói được tiếng Pháp",
+      "shortDesc": "Nigel Richards, người New Zealand, đã ghi nhớ toàn bộ từ điển tiếng Pháp Scrabble, có 386.000 từ, trong 9 tuần để giành được danh hiệu của mình.",
+      "desc": "Nigel Richards, người New Zealand, đã ghi nhớ toàn bộ từ điển tiếng Pháp Scrabble, có 386.000 từ, trong 9 tuần để giành được danh hiệu của mình. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 50,
+      "img": "img50",
+      "title": "Một người phụ nữ gọi cảnh sát khi kem của cô không đủ rắc",
+      "shortDesc": "Cảnh sát West Midlands ở Anh đã công bố đoạn ghi âm của một người phụ nữ gọi 999 (phiên bản 911 của Vương quốc Anh) vì có “bit ở một bên và không có bit ở bên kia,” cô ấy nói trong đoạn ghi âm.",
+      "desc": "Cảnh sát West Midlands ở Anh đã công bố đoạn ghi âm của một người phụ nữ gọi 999 (phiên bản 911 của Vương quốc Anh) vì có “bit ở một bên và không có bit ở bên kia,” cô ấy nói trong đoạn ghi âm. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 51,
+      "img": "img51",
+      "title": "Gạo của Uncle Ben được thả bằng máy bay cho quân đội Thế chiến II",
+      "shortDesc": "Nhà hóa học người Đức Erich Huzenlaub đã phát minh ra quy trình đun sôi gạo để giữ được nhiều chất dinh dưỡng hơn trong gạo và rút ngắn thời gian nấu.",
+      "desc": "Nhà hóa học người Đức Erich Huzenlaub đã phát minh ra quy trình đun sôi gạo để giữ được nhiều chất dinh dưỡng hơn trong gạo và rút ngắn thời gian nấu. ",
+      "date": "1947",
+      "url": ""
+    },
+    {
+      "id": 52,
+      "img": "img52",
+      "title": "Rùa sông Nam Mỹ nói chuyện trong trứng",
+      "shortDesc": "Rùa không có dây thanh âm và tai của chúng nằm bên trong nên các nhà khoa học tin rằng rùa bị điếc và không giao tiếp bằng âm thanh.",
+      "desc": "Rùa không có dây thanh âm và tai của chúng nằm bên trong nên các nhà khoa học tin rằng rùa bị điếc và không giao tiếp bằng âm thanh. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 53,
+      "img": "img53",
+      "title": "Penicillin lần đầu tiên được gọi là “nước nấm mốc”",
+      "shortDesc": "Năm 1928, nhà vi khuẩn học Alexander Fleming để lại một đĩa petri trong phòng thí nghiệm của mình khi ông đang đi nghỉ—chỉ để quay lại và phát hiện ra rằng một số chất lỏng xung quanh nấm mốc đã giết chết vi khuẩn trong đĩa.",
+      "desc": "Năm 1928, nhà vi khuẩn học Alexander Fleming để lại một đĩa petri trong phòng thí nghiệm của mình khi ông đang đi nghỉ—chỉ để quay lại và phát hiện ra rằng một số chất lỏng xung quanh nấm mốc đã giết chết vi khuẩn trong đĩa. ",
+      "date": "1928",
+      "url": ""
+    },
+    {
+      "id": 54,
+      "img": "img54",
+      "title": "Xe đẩy đầu tiên được thiết kế để được kéo bởi một con dê (hoặc động vật có kích thước tương tự)",
+      "shortDesc": "shortDesc",
+      "desc": "William Kent, một kiến ​​trúc sư cảnh quan, đã phát minh ra chiếc xe đẩy đầu tiên cho Công tước thứ ba của Devonshire vào năm 1733. Nhưng các bậc cha mẹ thuộc tầng lớp thượng lưu khó có thể bỏ công sức đưa đón con cái của họ, vì vậy Kent đã thiết kế mô hình của mình để được kéo bởi một con vật nhỏ. ",
+      "date": "1733",
+      "url": ""
+    },
+    {
+      "id": 55,
+      "img": "img55",
+      "title": "Ngày 20 tháng 5 năm 1873, là “sinh nhật” của quần jean xanh",
+      "shortDesc": "Theo công ty Levi Strauss, đây là ngày mà Levi Strauss và Jacob Davis, những nhà sáng tạo đằng sau chiếc quần jean xanh chắc chắn mà tất cả chúng ta đều yêu thích, đã nhận được bằng sáng chế về quy trình thêm đinh tán kim loại vào quần công sở denim của nam giới.",
+      "desc": "Theo công ty Levi Strauss, đây là ngày mà Levi Strauss và Jacob Davis, những nhà sáng tạo đằng sau chiếc quần jean xanh chắc chắn mà tất cả chúng ta đều yêu thích, đã nhận được bằng sáng chế về quy trình thêm đinh tán kim loại vào quần công sở denim của nam giới. ",
+      "date": "1873",
+      "url": ""
+    },
+    {
+      "id": 56,
+      "img": "img56",
+      "title": "Tiếng gầm sư tử MGM được đăng ký nhãn hiệu",
+      "shortDesc": "Khi bắt đầu bất kỳ bộ phim nào do hãng phim Metro-Goldwyn-Mayer thực hiện, con sư tử mang tính biểu tượng gầm lên với khán giả.",
+      "desc": "Khi bắt đầu bất kỳ bộ phim nào do hãng phim Metro-Goldwyn-Mayer thực hiện, con sư tử mang tính biểu tượng gầm lên với khán giả. ",
+      "date": "những năm 1980",
+      "url": ""
+    },
+    {
+      "id": 57,
+      "img": "img57",
+      "title": "Tóc của Neil Armstrong được bán năm 2004 với giá 3.000 USD",
+      "shortDesc": "Người mua may mắn, John Reznikoff, đang giữ kỷ lục Guinness thế giới về bộ sưu tập tóc lớn nhất của các nhân vật nổi tiếng trong lịch sử, NBC đưa tin.",
+      "desc": "Người mua may mắn, John Reznikoff, đang giữ kỷ lục Guinness thế giới về bộ sưu tập tóc lớn nhất của các nhân vật nổi tiếng trong lịch sử, NBC đưa tin. ",
+      "date": "2004",
+      "url": ""
+    },
+    {
+      "id": 58,
+      "img": "img58",
+      "title": "Thomas Edison là lý do bạn yêu thích các video về mèo",
+      "shortDesc": "Sau khi phát minh ra máy ghi động học vào năm 1892, lần đầu tiên Edison có thể ghi và xem các hình ảnh chuyển động.",
+      "desc": "Sau khi phát minh ra máy ghi động học vào năm 1892, lần đầu tiên Edison có thể ghi và xem các hình ảnh chuyển động. ",
+      "date": "1892",
+      "url": ""
+    },
+    {
+      "id": 59,
+      "img": "img59",
+      "title": "Ong có thể tạo ra mật ong có màu",
+      "shortDesc": "Ở Pháp, có một nhà máy khí sinh học quản lý chất thải từ nhà máy sô cô la Mars, nơi M",
+      "desc": "Ở Pháp, có một nhà máy khí sinh học quản lý chất thải từ nhà máy sô cô la Mars, nơi M",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 60,
+      "img": "img60",
+      "title": "Chuối phát sáng màu xanh dưới ánh đèn đen",
+      "shortDesc": "Bằng mắt thường, ở điều kiện bình thường, chuối chín có màu vàng do sắc tố hữu cơ có tên là carotenoid. ",
+      "desc": "Bằng mắt thường, ở điều kiện bình thường, chuối chín có màu vàng do sắc tố hữu cơ có tên là carotenoid. ",
+      "date": "",
+      "url": "https://www.nsf.gov/news/news_images.jsp?cntn_id=115564"
+    },
+    {
+      "id": 61,
+      "img": "img61",
+      "title": "Bóng tennis Wimbledon được giữ ở nhiệt độ 68 độ F",
+      "shortDesc": "Nhiệt độ của một quả bóng tennis ảnh hưởng đến cách nó nảy lên.",
+      "desc": "Nhiệt độ của một quả bóng tennis ảnh hưởng đến cách nó nảy lên. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 62,
+      "img": "img62",
+      "title": "Cầu thủ một tay ghi bàn quyết định tại World Cup đầu tiên",
+      "shortDesc": "chơi trong đội tuyển bóng đá Uruguay trong kỳ World Cup đầu tiên vào năm 1930.",
+      "desc": "Héctor Castro, người đã vô tình cắt đứt cẳng tay phải của mình khi sử dụng cưa điện khi còn là một thiếu niên, đã chơi cho đội tuyển bóng đá Uruguay trong kỳ World Cup đầu tiên vào năm 1930. Trong trận đấu cuối cùng giữa Uruguay và Argentina, Castro đã ghi bàn thắng quyết định trong trận chung kết. ",
+      "date": "1930",
+      "url": ""
+    },
+    {
+      "id": 63,
+      "img": "img63",
+      "title": "Khỉ ở Nhật Bản biết cách sử dụng máy bán đồ ăn nhẹ tự động.",
+      "shortDesc": "Đó không phải là ấn tượng. ",
+      "desc": "Đó không phải là ấn tượng. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 64,
+      "img": "img64",
+      "title": "Cá heo đặt cho nhau những cái tên cụ thể.",
+      "shortDesc": "Tuy nhiên, những cái tên này không giống tên con người.",
+      "desc": "Tuy nhiên, những cái tên này không giống tên con người. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 65,
+      "img": "img65",
+      "title": "Puffins giao phối cho cuộc sống.",
+      "shortDesc": "Họ cũng làm những ngôi nhà vô cùng ấm cúng cho em bé của họ",
+      "desc": "Họ cũng làm những ngôi nhà vô cùng ấm cúng cho em bé của họ. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 66,
+      "img": "img66",
+      "title": "Quokka là loài động vật hạnh phúc nhất từ ​​trước đến nay.",
+      "shortDesc": "Chúng không chỉ luôn tươi cười mà còn là một trong những loài động vật thân thiện nhất với con người.",
+      "desc": "Chúng không chỉ luôn tươi cười mà còn là một trong những loài động vật thân thiện nhất với con người.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 67,
+      "img": "img67",
+      "title": "Mặt trời lớn hơn bạn có thể tưởng tượng",
+      "shortDesc": "Khi bạn nhìn lên bầu trời và thấy mặt trời chiếu xuống bạn, thật khó để biết nó thực sự lớn như thế nào.",
+      "desc": "Khi bạn nhìn lên bầu trời và thấy mặt trời chiếu xuống bạn, thật khó để biết nó thực sự lớn như thế nào.  ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 68,
+      "img": "img68",
+      "title": "Đá nóng là một thứ",
+      "shortDesc": "Cách chúng ta khoảng 33 năm ánh sáng là một ngoại hành tinh tên là Gliese 436 b. ",
+      "desc": "Cách chúng ta khoảng 33 năm ánh sáng là một ngoại hành tinh tên là Gliese 436 b. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Gliese_436_b"
+    },
+    {
+      "id": 69,
+      "img": "img69",
+      "title": "Sao Thiên Vương là kỳ quặc",
+      "shortDesc": "Là hành tinh duy nhất tự quay về một phía, sao Thiên Vương khiến các nhà khoa học bối rối.",
+      "desc": "Là hành tinh duy nhất tự quay về một phía, sao Thiên Vương khiến các nhà khoa học bối rối. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Uranus"
+    },
+    {
+      "id": 70,
+      "img": "img70",
+      "title": "Giảm cân bằng cách nhảy hành tinh",
+      "shortDesc": "Ví dụ, nếu bạn nặng 140 pound, bạn có biết bạn sẽ nặng khoảng 53 pound trên Sao Thủy không?",
+      "desc": "Ví dụ, nếu bạn nặng 140 pound, bạn có biết bạn sẽ nặng khoảng 53 pound trên Sao Thủy không?  ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 71,
+      "img": "img71",
+      "title": "Di chuyển qua, đá mặt trăng",
+      "shortDesc": "Bạn không cần phải tìm mọi cách đến sao Hỏa để có được một món quà lưu niệm từ không gian.",
+      "desc": "Bạn không cần phải tìm mọi cách đến sao Hỏa để có được một món quà lưu niệm từ không gian. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 72,
+      "img": "img72",
+      "title": "sao Diêm Vương tội nghiệp",
+      "shortDesc": "Sao Diêm Vương đã bất ngờ khởi động nhóm các hành tinh có kích thước đầy đủ mà chúng ta coi là một phần của hệ mặt trời.",
+      "desc": "Sao Diêm Vương đã bất ngờ khởi động nhóm các hành tinh có kích thước đầy đủ mà chúng ta coi là một phần của hệ mặt trời. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Pluto"
+    },
+    {
+      "id": 73,
+      "img": "img73",
+      "title": "Một chuyến đi dài",
+      "shortDesc": "Lần cuối cùng hệ mặt trời của chúng ta ở vị trí hiện tại xung quanh Dải Ngân hà, những con khủng long đầu tiên đã lần đầu tiên đi lang thang trên Trái đất.",
+      "desc": "Lần cuối cùng hệ mặt trời của chúng ta ở vị trí hiện tại xung quanh Dải Ngân hà, những con khủng long đầu tiên đã lần đầu tiên đi lang thang trên Trái đất. ",
+      "date": "2018",
+      "url": "url"
+    },
+    {
+      "id": 74,
+      "img": "img74",
+      "title": "trái đất đang chậm lại",
+      "shortDesc": "Vào thời khủng long, một ngày chỉ dài 23 giờ.",
+      "desc": "Vào thời khủng long, một ngày chỉ dài 23 giờ. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 75,
+      "img": "img75",
+      "title": "Ảo ảnh quang học",
+      "shortDesc": "Mặt trời và mặt trăng có thể trông khá giống nhau về kích thước khi bạn nhìn lên bầu trời, nhưng đừng để đôi mắt đánh lừa bạn.",
+      "desc": "Mặt trời và mặt trăng có thể trông khá giống nhau về kích thước khi bạn nhìn lên bầu trời, nhưng đừng để đôi mắt đánh lừa bạn. ",
+      "date": "2018",
+      "url": "url"
+    },
+    {
+      "id": 76,
+      "img": "img76",
+      "title": "Ngắm trăng ban ngày",
+      "shortDesc": "Tùy thuộc vào vị trí của mặt trăng phía trên đường chân trời và cách nó trùng khớp với vị trí của mặt trời, bạn có thể nhìn thấy mặt trăng vào ban ngày.",
+      "desc": "Tùy thuộc vào vị trí của mặt trăng phía trên đường chân trời và cách nó trùng khớp với vị trí của mặt trời, bạn có thể nhìn thấy mặt trăng vào ban ngày. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 77,
+      "img": "img77",
+      "title": "Bản đồ hệ mặt trời bị sai",
+      "shortDesc": "Nếu một bản đồ của hệ mặt trời được tạo ra theo tỷ lệ, nó sẽ quá lớn để treo.",
+      "desc": "Nếu một bản đồ của hệ mặt trời được tạo ra theo tỷ lệ, nó sẽ quá lớn để treo. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 78,
+      "img": "img78",
+      "title": "Tạm biệt, Polaris",
+      "shortDesc": "Polaris, Sao Bắc Đẩu của chúng ta, sẽ không sớm rời bỏ chúng ta—ít nhất là trong 12.000 năm nữa.",
+      "desc": "Polaris, Sao Bắc Đẩu của chúng ta, sẽ không sớm rời bỏ chúng ta—ít nhất là trong 12.000 năm nữa. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 79,
+      "img": "img79",
+      "title": "Sao Hỏa hơi gỉ",
+      "shortDesc": "Mặc dù không có nước trên sao Hỏa, nhưng nó có màu đỏ gỉ trên bề mặt và bầu trời của nó cũng vậy.",
+      "desc": "Mặc dù không có nước trên sao Hỏa, nhưng nó có màu đỏ gỉ trên bề mặt và bầu trời của nó cũng vậy. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Mars"
+    },
+    {
+      "id": 80,
+      "img": "img80",
+      "title": "Ngay cả nước mắt của bạn cũng sẽ không rơi",
+      "shortDesc": "Cho dù đó là nước mắt hay nước cũ, bầu không khí không trọng lượng trong không gian khiến chất lỏng dính vào bề mặt thay vì rơi xuống.",
+      "desc": "Cho dù đó là nước mắt hay nước cũ, bầu không khí không trọng lượng trong không gian khiến chất lỏng dính vào bề mặt thay vì rơi xuống. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 81,
+      "img": "img81",
+      "title": "Venus chạy nóng và lạnh",
+      "shortDesc": "Là một hành tinh nổi tiếng với bầu khí quyển nóng hơn nước sôi gấp 5 lần, sao Kim cũng có một điểm lạnh.",
+      "desc": "Là một hành tinh nổi tiếng với bầu khí quyển nóng hơn nước sôi gấp 5 lần, sao Kim cũng có một điểm lạnh. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 82,
+      "img": "img82",
+      "title": "Nước mặt trăng một ngày nào đó có thể là một thứ",
+      "shortDesc": "Một nghiên cứu đã phát hiện ra rằng một ngày nào đó, mặt trăng có thể trở thành nguồn cung cấp nước trong không gian, vì nó chứa nhiều H2O hơn so với suy nghĩ trước đây.",
+      "desc": "Một nghiên cứu đã phát hiện ra rằng một ngày nào đó, mặt trăng có thể trở thành nguồn cung cấp nước trong không gian, vì nó chứa nhiều H2O hơn so với suy nghĩ trước đây. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 83,
+      "img": "img83",
+      "title": "Dạ dày con người có thể phân hủy lưỡi dao cạo",
+      "shortDesc": "Nếu bạn từng nuốt một lưỡi dao cạo, đừng hoảng sợ. ",
+      "desc": "Nếu bạn từng nuốt một lưỡi dao cạo, đừng hoảng sợ. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 84,
+      "img": "img84",
+      "title": "Một tia laser có thể bị mắc kẹt trong nước",
+      "shortDesc": "Một điều thú vị gọi là \"phản xạ toàn phần\" xảy ra khi bạn chiếu tia laze vào một tia nước đang chảy.",
+      "desc": "Một điều thú vị gọi là \"phản xạ toàn phần\" xảy ra khi bạn chiếu tia laze vào một tia nước đang chảy. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 85,
+      "img": "img85",
+      "title": "Oxy của trái đất được sản xuất bởi đại dương",
+      "shortDesc": "Bạn đã bao giờ dừng lại để nghĩ oxy đến từ đâu chưa?",
+      "desc": "Bạn đã bao giờ dừng lại để nghĩ oxy đến từ đâu chưa? ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 86,
+      "img": "img86",
+      "title": "Động vật sử dụng từ trường Trái đất để định hướng",
+      "shortDesc": "Động vật trên cạn có thể không tìm được đường về nhà, nhưng động vật biển thì có thể.",
+      "desc": "Động vật trên cạn có thể không tìm được đường về nhà, nhưng động vật biển thì có thể. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 87,
+      "img": "img87",
+      "title": "Một đám mây có thể nặng khoảng một triệu bảng",
+      "shortDesc": "Theo USGS, đám mây tích trung bình có thể nặng tới một triệu pound.",
+      "desc": "Giấc mơ thời thơ ấu của bạn được lơ lửng trên một đám mây không trọng lượng có thể không phù hợp với thực tế khoa học này: Theo USGS, một đám mây tích trung bình có thể nặng tới một triệu pound. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 88,
+      "img": "img88",
+      "title": "Đất đầy sức sống",
+      "shortDesc": "Chỉ trong một thìa cà phê đất, có nhiều vi sinh vật hơn số người trên hành tinh.",
+      "desc": "Chỉ trong một thìa cà phê đất, có nhiều vi sinh vật hơn số người trên hành tinh. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 89,
+      "img": "img89",
+      "title": "Chuột cười khi bị cù lét",
+      "shortDesc": "Những sinh vật này năng động hơn chúng ta nghĩ. ",
+      "desc": "Những sinh vật này năng động hơn chúng ta nghĩ. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 90,
+      "img": "img90",
+      "title": "chuối nhiễm phóng xạ",
+      "shortDesc": " Chuối có chứa kali, và vì kali bị phân rã nên quả có màu vàng hơi phóng xạ.",
+      "desc": "Chuối có chứa kali, và vì kali bị phân rã nên quả có màu vàng hơi phóng xạ. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 91,
+      "img": "img91",
+      "title": "Nước nóng đóng băng nhanh hơn nước lạnh",
+      "shortDesc": "Điều này có vẻ phản trực giác, nhưng nó được gọi là hiệu ứng Mpemba.",
+      "desc": "Điều này có vẻ phản trực giác, nhưng nó được gọi là hiệu ứng Mpemba. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 92,
+      "img": "img92",
+      "title": "Có nhiều cây trên Trái đất hơn các ngôi sao trong thiên hà của chúng ta",
+      "shortDesc": "Các chuyên gia của NASA tin rằng có thể có từ 100 tỷ đến 400 tỷ ngôi sao trong Dải Ngân hà.",
+      "desc": "Các chuyên gia của NASA tin rằng có thể có từ 100 tỷ đến 400 tỷ ngôi sao trong Dải Ngân hà. ",
+      "date": "2015",
+      "url": ""
+    },
+    {
+      "id": 93,
+      "img": "img93",
+      "title": "Con người có gen từ các loài khác",
+      "shortDesc": "Chúng ta thích nghĩ về con người vượt trội hơn các sinh vật sống khác",
+      "desc": "Theo một nghiên cứu được công bố, chúng ta thích nghĩ con người vượt trội hơn các sinh vật sống khác, nhưng thực tế là bộ gen của chúng ta bao gồm tới 145 gen được truyền từ vi khuẩn, nấm, các sinh vật đơn bào khác và vi rút. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 94,
+      "img": "img94",
+      "title": "Nó có thể mưa kim cương trên các hành tinh khác",
+      "shortDesc": "Bầu khí quyển ở Sao Hải Vương, Sao Thiên Vương và Sao Thổ có áp suất cực lớn đến mức chúng có thể kết tinh các nguyên tử carbon và biến chúng thành kim cương",
+      "desc": "Các bầu khí quyển ở Sao Hải Vương, Sao Thiên Vương và Sao Thổ có áp suất cực lớn đến mức chúng có thể kết tinh các nguyên tử carbon và biến chúng thành kim cương, American Scientist đưa tin. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 95,
+      "img": "img95",
+      "title": "Có khoảng 2,5 tỷ T. rexes trên Trái đất, nhưng không phải tất cả cùng một lúc",
+      "shortDesc": "Con người đã kinh ngạc về kích thước của T. rexes kể từ lần đầu tiên ghép một bộ xương hoàn chỉnh lại với nhau.",
+      "desc": "Con người đã kinh ngạc về kích thước của T. rexes kể từ lần đầu tiên ghép một bộ xương hoàn chỉnh lại với nhau.  ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 96,
+      "img": "img96",
+      "title": "Khoảng một nửa cơ thể bạn là vi khuẩn",
+      "shortDesc": "cơ thể con người bao gồm 39 nghìn tỷ vi khuẩn",
+      "desc": "Các chuyên gia ước tính rằng cơ thể con người bao gồm 39 nghìn tỷ vi khuẩn và 30 nghìn tỷ tế bào người—tỷ lệ khoảng 1:1,3. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 97,
+      "img": "img97",
+      "title": "Đàn ông có nhiều khả năng bị mù màu hơn phụ nữ",
+      "shortDesc": "Viện Mắt Quốc gia giải thích rằng các gen chịu trách nhiệm cho loại mù màu phổ biến nhất được tìm thấy trên nhiễm sắc thể X.",
+      "desc": "Viện Mắt Quốc gia giải thích rằng các gen chịu trách nhiệm cho loại mù màu phổ biến nhất được tìm thấy trên nhiễm sắc thể X. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 98,
+      "img": "img98",
+      "title": "Dơi không bị bệnh do hầu hết các loại vi-rút",
+      "shortDesc": "Và yup, bao gồm cả coronavirus.",
+      "desc": "Và yup, bao gồm cả coronavirus. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 99,
+      "img": "img99",
+      "title": "Con người có khả năng tạo ra nọc độc",
+      "shortDesc": "Dù bạn có tin hay không, mặc dù con người hiện không tạo ra nọc độc, nhưng về mặt kỹ thuật, chúng ta có thể",
+      "desc": "Dù bạn có tin hay không, mặc dù con người hiện không sản xuất nọc độc, nhưng về mặt kỹ thuật, chúng ta có thể. ",
+      "date": "",
+      "url": ""
+    }
+  ],
+  "questions": [
+    {
+      "question": "Có bao nhiêu phút trong một tuần?",
+      "option1": "90000",
+      "option2": "10000",
+      "option3": "10080",
+      "option4": "90080",
+      "trueAnswer": "10080"
+    },
+    {
+      "question": "Có bao nhiêu nguyên tố trong bảng tuần hoàn?",
+      "option1": "100",
+      "option2": "118",
+      "option3": "99",
+      "option4": "120",
+      "trueAnswer": "118"
+    },
+    {
+      "question": "Studio trò chơi nào tạo ra sê-ri Red Dead Redemption?",
+      "option1": "máy chơi game Sony",
+      "option2": "Con chó nghịch ngợm",
+      "option3": "phòng thu RD",
+      "option4": "trò chơi ngôi sao nhạc rock",
+      "trueAnswer": "trò chơi ngôi sao nhạc rock"
+    },
+    {
+      "question": "Có bao nhiêu từ của Ayat Al-Kursi?",
+      "option1": "42",
+      "option2": "56",
+      "option3": "50",
+      "option4": "52",
+      "trueAnswer": "50"
+    },
+    {
+      "question": "Ai là người bạn đồng hành đã bảo vệ Sứ giả của Chúa, cầu Chúa cầu nguyện và bình an cho anh ấy, trong Trận chiến Uhud cho đến khi tay phải của anh ấy bị liệt?",
+      "option1": "Talha bin Obaid",
+      "option2": "Saad bin Moaz",
+      "option3": "Abdullah bin Masood",
+      "option4": "Bilal bin Rabah",
+      "trueAnswer": "Talha bin Obaid"
+    },
+    {
+      "question": "Ai là người phát hiện ra trái đất quay quanh mặt trời?",
+      "option1": "Isaac Newton",
+      "option2": "Nicolaus Copernicus",
+      "option3": "Socrates",
+      "option4": "Vô danh",
+      "trueAnswer": "Nicolaus Copernicus"
+    },
+    {
+      "question": "Hành tinh nào có nhiều mặt trăng nhất?",
+      "option1": "Sao Diêm Vương",
+      "option2": "sao Thổ",
+      "option3": "Trái đất",
+      "option4": "Sao Hoả",
+      "trueAnswer": "sao Thổ"
+    },
+    {
+      "question": "Có bao nhiêu surah trong Kinh Qur'an Thánh?",
+      "option1": "112",
+      "option2": "116",
+      "option3": "100",
+      "option4": "114",
+      "trueAnswer": "114"
+    },
+    {
+      "question": "Có bao nhiêu câu Kinh Qur'an?",
+      "option1": "6246",
+      "option2": "6236",
+      "option3": "6226",
+      "option4": "6216",
+      "trueAnswer": "6236"
+    },
+    {
+      "question": "Quốc gia nào vô địch nhiều kỳ World Cup nhất?",
+      "option1": "Ác-hen-ti-na",
+      "option2": "nước Đức",
+      "option3": "Brazil",
+      "option4": "nước Anh",
+      "trueAnswer": "Brazil"
+    },
+    {
+      "question": "Chúng ta có bao nhiêu xương trong tai?",
+      "option1": "9",
+      "option2": "6",
+      "option3": "3",
+      "option4": "1",
+      "trueAnswer": "3"
+    },
+    {
+      "question": "Chương trình Netflix nào có nhiều lượt xem trực tuyến nhất vào năm 2021?",
+      "option1": "Trò chơi vương quyền",
+      "option2": "Người mù đỉnh cao",
+      "option3": "Trò chơi con mực",
+      "option4": "La Casa De Papel",
+      "trueAnswer": "Trò chơi con mực"
+    },
+    {
+      "question": "Câu thơ trong đó tất cả các chữ cái của ngôn ngữ Ả Rập kết hợp với nhau là gì?",
+      "option1": "Câu cuối cùng trong Surah Al-Fath",
+      "option2": "al-Kursi vrse",
+      "option3": "Câu cuối cùng của Surah Al-Baqarah",
+      "option4": "Câu đầu tiên của Surah Al-Kahf",
+      "trueAnswer": "Câu cuối cùng trong Surah Al-Fath"
+    },
+    {
+      "question": "Surah không bắt đầu bằng basmalah là gì?",
+      "option1": "Surah Al-Jumu'ah",
+      "option2": "Al-Fatihah",
+      "option3": "Surah Tawbah",
+      "option4": "Không có câu trả lời",
+      "trueAnswer": "Surah Tawbah"
+    },
+    {
+      "question": "loài chim nhanh nhất thế giới là gì?",
+      "option1": "Chim ưng Peregrine",
+      "option2": "Corvus",
+      "option3": "chim gõ kiến",
+      "option4": "Con vẹt",
+      "trueAnswer": "Chim ưng Peregrine"
+    },
+    {
+      "question": "Loại tiền tệ đầu tiên trong lịch sử của nhà nước Hồi giáo là gì?",
+      "option1": "dinar",
+      "option2": "riyal",
+      "option3": "dirham",
+      "option4": "Pao",
+      "trueAnswer": "dinar"
+    },
+    {
+      "question": "Tên của người đầy tớ ngay chính được đi cùng với Vị Tiên Tri của Đức Chúa Trời, Môi-se, bình an cho anh ta là gì?",
+      "option1": "Al-Khidr",
+      "option2": "Zulkarnain",
+      "option3": "Áp-ra-ham, bình an cho anh ấy",
+      "option4": "Zakariya, bình an cho anh ấy",
+      "trueAnswer": "Al-Khidr"
+    },
+    {
+      "question": "Trong số các loài sinh vật biển, các nhà khoa học đã xếp loại một trong số chúng là loài thông minh nhất, vậy tên của nó là gì?",
+      "option1": "cá heo",
+      "option2": "Con vẹt",
+      "option3": "chim cánh cụt",
+      "option4": "Chú chó",
+      "trueAnswer": "cá heo"
+    },
+    {
+      "question": "Biển nào ngăn cách châu Âu với châu Phi?",
+      "option1": "Biển Địa Trung Hải",
+      "option2": "Biển Đỏ",
+      "option3": "biển Ả Rập",
+      "option4": "Biển Đen",
+      "trueAnswer": "Biển Địa Trung Hải"
+    },
+    {
+      "question": "Lưỡi hươu cao cổ có màu gì?",
+      "option1": "Màu đỏ",
+      "option2": "Màu xanh lá",
+      "option3": "Màu xanh da trời",
+      "option4": "Màu đen",
+      "trueAnswer": "Màu xanh da trời"
+    },
+    {
+      "question": "75% quốc kỳ của các nước có màu gì?",
+      "option1": "Màu đỏ",
+      "option2": "Màu xanh lá",
+      "option3": "Màu xanh da trời",
+      "option4": "Màu đen",
+      "trueAnswer": "Màu xanh lá"
+    },
+    {
+      "question": "Thảm họa Chernobyl xảy ra vào năm nào?",
+      "option1": "1988",
+      "option2": "1986",
+      "option3": "1886",
+      "option4": "1990",
+      "trueAnswer": "1986"
+    },
+    {
+      "question": "Đơn vị đo của từ trường là gì?",
+      "option1": "Tesla",
+      "option2": "vôn",
+      "option3": "Ampe",
+      "option4": "Thứ hai",
+      "trueAnswer": "Tesla"
+    },
+    {
+      "question": "Khi âm thanh truyền từ không khí sang nước, cái gì không đổi?",
+      "option1": "Tốc độ",
+      "option2": "do dự",
+      "option3": "tình hình năng lượng",
+      "option4": "Không",
+      "trueAnswer": "do dự"
+    },
+    {
+      "question": "Nếu bạn có một quả bóng kim loại rỗng hình tròn, khi quả bóng được nung nóng thì thể tích của khoang sẽ là bao nhiêu?",
+      "option1": "lớn hơn so với kích thước ban đầu",
+      "option2": "nhỏ hơn kích thước ban đầu",
+      "option3": "bằng với kích thước ban đầu",
+      "option4": "Nhân đôi kích thước ban đầu",
+      "trueAnswer": "lớn hơn so với kích thước ban đầu"
+    },
+    {
+      "question": "Lý do cho hình dạng của các hạt mưa hình cầu là gì?",
+      "option1": "tình hình năng lượng",
+      "option2": "Sức căng bề mặt",
+      "option3": "Trọng lực",
+      "option4": "Tốc độ của mưa",
+      "trueAnswer": "Sức căng bề mặt"
+    },
+    {
+      "question": "Đơn vị nào dùng để đo áp suất?",
+      "option1": "pascal",
+      "option2": "Tesla",
+      "option3": "KILÔGAM",
+      "option4": "Newton",
+      "trueAnswer": "pascal"
+    },
+    {
+      "question": "Thế vận hội được tổ chức mấy năm một lần?",
+      "option1": "4 năm",
+      "option2": "3 năm",
+      "option3": "2 năm",
+      "option4": "1 năm",
+      "trueAnswer": "4 năm"
+    },
+    {
+      "question": "Một đội bóng chày có bao nhiêu cầu thủ?",
+      "option1": "3 người chơi",
+      "option2": "6 người chơi",
+      "option3": "9 người chơi",
+      "option4": "12 người chơi",
+      "trueAnswer": "9 người chơi"
+    },
+    {
+      "question": "Kết quả của việc chia 121 cho 11 là gì?",
+      "option1": "9",
+      "option2": "11",
+      "option3": "12",
+      "option4": "10",
+      "trueAnswer": "11"
+    },
+    {
+      "question": "Sản phẩm 8 x 60",
+      "option1": "480",
+      "option2": "490",
+      "option3": "580",
+      "option4": "590",
+      "trueAnswer": "480"
+    },
+    {
+      "question": "Số nguyên tố liền sau số 7 là số nào?",
+      "option1": "11",
+      "option2": "18",
+      "option3": "16",
+      "option4": "21",
+      "trueAnswer": "11"
+    },
+    {
+      "question": "131 x 0 x 300 x 4",
+      "option1": "1100",
+      "option2": "0",
+      "option3": "4080",
+      "option4": "2020",
+      "trueAnswer": "0"
+    },
+    {
+      "question": "23 + 3 ÷ 3",
+      "option1": "22",
+      "option2": "23",
+      "option3": "24",
+      "option4": "25",
+      "trueAnswer": "24"
+    },
+    {
+      "question": "Có bao nhiêu tháng có 30 ngày?",
+      "option1": "7",
+      "option2": "5",
+      "option3": "4",
+      "option4": "1",
+      "trueAnswer": "4"
+    },
+    {
+      "question": "Kết quả của các số sau: 5,23 8,79",
+      "option1": "14h35",
+      "option2": "14.05",
+      "option3": "14.02",
+      "option4": "14,52",
+      "trueAnswer": "14.02"
+    },
+    {
+      "question": "Số 0 chia hết cho một số bằng bao nhiêu?",
+      "option1": "Con số",
+      "option2": "0",
+      "option3": "1",
+      "option4": "Phép chia không thể thực hiện được",
+      "trueAnswer": "0"
+    },
+    {
+      "question": "Thủ đô của Liban là gì?",
+      "option1": "Cairô",
+      "option2": "Tokyo",
+      "option3": "Beirut",
+      "option4": "Béc-lin",
+      "trueAnswer": "Beirut"
+    },
+    {
+      "question": "Thủ đô của Nhật Bản là gì?",
+      "option1": "Beirut",
+      "option2": "Cairô",
+      "option3": "Béc-lin",
+      "option4": "Tokyo",
+      "trueAnswer": "Tokyo"
+    },
+    {
+      "question": "Thủ đô của Ai Cập là gì?",
+      "option1": "Cairô",
+      "option2": "Tokyo",
+      "option3": "Abu Dhabi",
+      "option4": "Riyadh",
+      "trueAnswer": "Cairô"
+    },
+    {
+      "question": "Thủ đô của nước Đức là gì?",
+      "option1": "Béc-lin",
+      "option2": "Tokyo",
+      "option3": "Cairô",
+      "option4": "Beirut",
+      "trueAnswer": "Béc-lin"
+    },
+    {
+      "question": "Thủ đô của Ả Rập Saudi là gì?",
+      "option1": "Béc-lin",
+      "option2": "Riyadh",
+      "option3": "xạ hương",
+      "option4": "Beirut",
+      "trueAnswer": "Riyadh"
+    },
+    {
+      "question": "Thủ đô của UAE là gì?",
+      "option1": "Abu Dhabi",
+      "option2": "Beirut",
+      "option3": "xạ hương",
+      "option4": "Béc-lin",
+      "trueAnswer": "Abu Dhabi"
+    },
+    {
+      "question": "Thủ đô của Oman là gì?",
+      "option1": "Beirut",
+      "option2": "Riyadh",
+      "option3": "xạ hương",
+      "option4": "Cairô",
+      "trueAnswer": "xạ hương"
+    },
+    {
+      "question": "Quốc gia vùng Vịnh Ả Rập lớn nhất về diện tích là gì?",
+      "option1": "Ả Rập Saudi",
+      "option2": "Các Tiểu vương quốc Ả Rập Thống nhất",
+      "option3": "I-rắc",
+      "option4": "Bahrain",
+      "trueAnswer": "Ả Rập Saudi"
+    },
+    {
+      "question": "Quốc gia vùng Vịnh Ả Rập nhỏ nhất về diện tích là gì?",
+      "option1": "Ả Rập Saudi",
+      "option2": "Các Tiểu vương quốc Ả Rập Thống nhất",
+      "option3": "I-rắc",
+      "option4": "Bahrain",
+      "trueAnswer": "Bahrain"
+    },
+    {
+      "question": "Phương thức vận chuyển nhanh nhất có sẵn tại thời điểm này là gì?",
+      "option1": "Máy bay",
+      "option2": "Con tàu",
+      "option3": "Xe ô tô",
+      "option4": "Xe gắn máy",
+      "trueAnswer": "Máy bay"
+    },
+    {
+      "question": "Tên của quốc gia Hồi giáo lấy Istanbul làm thủ đô là gì?",
+      "option1": "bang Ayyubid",
+      "option2": "đế chế Ottoman",
+      "option3": "bang Umayyad",
+      "option4": "trạng thái béo phì",
+      "trueAnswer": "đế chế Ottoman"
+    },
+    {
+      "question": "Cầu vồng bao gồm bao nhiêu màu?",
+      "option1": "3",
+      "option2": "5",
+      "option3": "7",
+      "option4": "9",
+      "trueAnswer": "7"
+    },
+    {
+      "question": "Thủ đô của Ethiopia là gì?",
+      "option1": "Addis Ababa",
+      "option2": "Cairô",
+      "option3": "Buenos Aires",
+      "option4": "Canberra",
+      "trueAnswer": "Addis Ababa"
+    },
+    {
+      "question": "Tiếng Anh có bao nhiêu chữ cái?",
+      "option1": "21",
+      "option2": "28",
+      "option3": "32",
+      "option4": "26",
+      "trueAnswer": "26"
+    },
+    {
+      "question": "Cao nguyên lớn nhất thế giới là gì?",
+      "option1": "cao nguyên tây tạng",
+      "option2": "Cao nguyên Adrar",
+      "option3": "Cao nguyên Hijaz",
+      "option4": "Cao nguyên Hadramout",
+      "trueAnswer": "cao nguyên tây tạng"
+    },
+    {
+      "question": "Chất được tạo ra bằng cách trộn đồng và thiếc với nhau là gì?",
+      "option1": "coban",
+      "option2": "Bạc",
+      "option3": "đồng",
+      "option4": "Thiếc",
+      "trueAnswer": "đồng"
+    },
+    {
+      "question": "Nguyên nhân chính của bệnh sốt rét là gì?",
+      "option1": "Những con mèo",
+      "option2": "muỗi cái",
+      "option3": "Loài chó",
+      "option4": "Con voi",
+      "trueAnswer": "muỗi cái"
+    },
+    {
+      "question": "Có bao nhiêu quốc gia Ả Rập?",
+      "option1": "20",
+      "option2": "22",
+      "option3": "24",
+      "option4": "26",
+      "trueAnswer": "22"
+    },
+    {
+      "question": "Một cuộc chiến kéo dài 40 năm vào thời kỳ tiền Hồi giáo giữa các bộ tộc Taghlib và Bakr, tên của nó là gì?",
+      "option1": "chiến tranh Ả Rập",
+      "option2": "chiến tranh âm trầm",
+      "option3": "Chiến tranh vùng Vịnh",
+      "option4": "chiến tranh bộ tộc",
+      "trueAnswer": "chiến tranh âm trầm"
+    },
+    {
+      "question": "Con vật nào dường như sống trong một khối tuyết 33 ngày?",
+      "option1": "Con bọ cạp",
+      "option2": "muỗi cái",
+      "option3": "Loài chó",
+      "option4": "Con voi",
+      "trueAnswer": "Con bọ cạp"
+    },
+    {
+      "question": "Ai đã khám phá ra bảng cửu chương?",
+      "option1": "Socrates",
+      "option2": "Pythagore",
+      "option3": "Alkhawarizmi",
+      "option4": "Newton",
+      "trueAnswer": "Pythagore"
+    },
+    {
+      "question": "Một trong những người đầu tiên nói lời chào với chủ nhân Muhammad của chúng tôi trong số những người bạn đồng hành.",
+      "option1": "Omar bin al-khattab",
+      "option2": "Ali bin Abi Talib",
+      "option3": "Abu Dhar Al-Ghafari",
+      "option4": "Người khác",
+      "trueAnswer": "Abu Dhar Al-Ghafari"
+    },
+    {
+      "question": "Tốc độ một con ong vỗ cánh mỗi giây.",
+      "option1": "600",
+      "option2": "360",
+      "option3": "540",
+      "option4": "120",
+      "trueAnswer": "360"
+    },
+    {
+      "question": "Một cuốn sách nổi tiếng của thế giới Ả Rập, Abu Bakr al-Razi, vậy nó là gì?",
+      "option1": "Thuốc và bệnh",
+      "option2": "hình ảnh của gan",
+      "option3": "linh dược",
+      "option4": "thảo dược",
+      "trueAnswer": "linh dược"
+    },
+    {
+      "question": "Voi cái mang thai bao nhiêu tháng?",
+      "option1": "9 tháng",
+      "option2": "11 tháng",
+      "option3": "22 tháng",
+      "option4": "32 tháng",
+      "trueAnswer": "22 tháng"
+    },
+    {
+      "question": "Tại sao thực vật xuất hiện chủ yếu là màu xanh lá cây?",
+      "option1": "Bởi vì nó không chứa chất diệp lục",
+      "option2": "Bởi vì nó có chứa chất diệp lục",
+      "option3": "Vì có chứa tinh bột",
+      "option4": "Vì nó không chứa tinh bột",
+      "trueAnswer": "Bởi vì nó có chứa chất diệp lục"
+    },
+    {
+      "question": "Bạn có biết trong người có bao nhiêu lít máu không?",
+      "option1": "3",
+      "option2": "6",
+      "option3": "9",
+      "option4": "12",
+      "trueAnswer": "6"
+    },
+    {
+      "question": "Đơn vị đo âm thanh",
+      "option1": "dB",
+      "option2": "Ω",
+      "option3": "V",
+      "option4": "Tôi",
+      "trueAnswer": "dB"
+    },
+    {
+      "question": "Có bao nhiêu tế bào trong cơ thể người trưởng thành?",
+      "option1": "23 tỷ tế bào",
+      "option2": "32 tỷ tế bào",
+      "option3": "46 tỷ tế bào",
+      "option4": "64 tỷ tế bào",
+      "trueAnswer": "32 tỷ tế bào"
+    },
+    {
+      "question": "Bạn có biết loại vitamin chịu trách nhiệm tăng cường thị lực?",
+      "option1": "vitamin A",
+      "option2": "vitamin B",
+      "option3": "vitamin C",
+      "option4": "Vitamin D",
+      "trueAnswer": "vitamin A"
+    },
+    {
+      "question": "Trận đấu World Cup giữa các đội diễn ra trong bao nhiêu năm?",
+      "option1": "1902 ",
+      "option2": "1884",
+      "option3": "1930",
+      "option4": "1963",
+      "trueAnswer": "1930"
+    },
+    {
+      "question": "Cô ấy đã vô địch World Cup hai lần liên tiếp, cô ấy là ai?",
+      "option1": "Nước Ý",
+      "option2": "nước Đức",
+      "option3": "Brazil",
+      "option4": "nước Anh",
+      "trueAnswer": "Nước Ý"
+    },
+    {
+      "question": "Số lượng lễ lạy được đề cập trong Kinh Qur'an là gì?",
+      "option1": "12",
+      "option2": "13",
+      "option3": "14",
+      "option4": "15",
+      "trueAnswer": "15"
+    },
+    {
+      "question": "Ai là người đầu tiên phát hiện ra trò chơi domino?",
+      "option1": "người Babylon",
+      "option2": "người Đức",
+      "option3": "Ả Rập",
+      "option4": "Người Nhật",
+      "trueAnswer": "người Babylon"
+    },
+    {
+      "question": "Họ là những người đầu tiên đi vòng quanh Kaaba.",
+      "option1": "con người",
+      "option2": "thiên thần",
+      "option3": "Jinn",
+      "option4": "Không có câu trả lời",
+      "trueAnswer": "thiên thần"
+    },
+    {
+      "question": "Có bao nhiêu chân cho một con kiến?",
+      "option1": "4",
+      "option2": "2",
+      "option3": "6",
+      "option4": "số 8",
+      "trueAnswer": "6"
+    },
+    {
+      "question": "Nhà thờ Hồi giáo đầu tiên được xây dựng ở Ai Cập là gì?",
+      "option1": "Nhà thờ Hồi giáo Amr Ibn Al-Aas",
+      "option2": "Nhà thờ Hồi giáo Muhammad Ali",
+      "option3": "Nhà thờ Hồi giáo Al-Azhar",
+      "option4": "Nhà thờ Hồi giáo Al-Hussein",
+      "trueAnswer": "Nhà thờ Hồi giáo Amr Ibn Al-Aas"
+    },
+    {
+      "question": "Số lượng răng ở mèo là bao nhiêu?",
+      "option1": "30",
+      "option2": "40",
+      "option3": "50",
+      "option4": "60",
+      "trueAnswer": "40"
+    },
+    {
+      "question": "Động vật nhanh nhất trên thế giới là gì?",
+      "option1": "Con ngựa",
+      "option2": "Con sư tử",
+      "option3": "con báo",
+      "option4": "Con hổ",
+      "trueAnswer": "con báo"
+    },
+    {
+      "question": "số lượng trái tim trong một con bạch tuộc là gì?",
+      "option1": "0",
+      "option2": "1",
+      "option3": "2",
+      "option4": "3",
+      "trueAnswer": "3"
+    },
+    {
+      "question": "Động vật nặng nhất hành tinh là gì?",
+      "option1": "Cá voi xanh",
+      "option2": "Con voi",
+      "option3": "cá mập",
+      "option4": "Cá ngừ",
+      "trueAnswer": "Cá voi xanh"
+    },
+    {
+      "question": "Khi đã ký Khudaibiya?",
+      "option1": "năm 1 ah",
+      "option2": "năm 3 ah",
+      "option3": "năm 6 ah",
+      "option4": "năm 9 ah",
+      "trueAnswer": "năm 6 ah"
+    },
+    {
+      "question": "Thuật ngữ vàng đen đề cập đến điều gì?",
+      "option1": "carbon",
+      "option2": "Biển Chết",
+      "option3": "xăng dầu",
+      "option4": "than đá",
+      "trueAnswer": "xăng dầu"
+    },
+    {
+      "question": "Nhà khoa học Ai Cập nổi tiếng thế giới đoạt giải Nobel; ",
+      "option1": "Farouk Zewail",
+      "option2": "Ahmed El Baz",
+      "option3": "Farouk El Baz",
+      "option4": "Ahmed Zewail",
+      "trueAnswer": "Ahmed Zewail"
+    },
+    {
+      "question": "Kim tự tháp Khufu ở Giza là Kim tự tháp vĩ đại, nó cao bao nhiêu?",
+      "option1": "99 mét",
+      "option2": "121 mét",
+      "option3": "138 mét",
+      "option4": "142 mét",
+      "trueAnswer": "138 mét"
+    },
+    {
+      "question": "Quốc gia nào có dân số đông nhất thế giới?",
+      "option1": "Trung Quốc",
+      "option2": "Ấn Độ",
+      "option3": "Malaysia",
+      "option4": "Nhật Bản",
+      "trueAnswer": "Trung Quốc"
+    },
+    {
+      "question": "Đây là Vịnh lớn nhất thế giới; ",
+      "option1": "Vịnh Mexico",
+      "option2": "Vịnh Bengal",
+      "option3": "Vịnh Ả Rập",
+      "option4": "vịnh Ba Tư",
+      "trueAnswer": "Vịnh Mexico"
+    },
+    {
+      "question": "Quốc gia Ả Rập nơi có thành phố Jerusalem là gì?",
+      "option1": "Ai Cập",
+      "option2": "Ả Rập Saudi",
+      "option3": "Palestine",
+      "option4": "Liban",
+      "trueAnswer": "Palestine"
+    },
+    {
+      "question": "một nhà bác học đã chứng minh và khám phá ra định luật vạn vật hấp dẫn; ",
+      "option1": "Addison",
+      "option2": "Newton",
+      "option3": "Marconi",
+      "option4": "Hertz",
+      "trueAnswer": "Newton"
+    },
+    {
+      "question": "Ai là mẹ của con người từ xa xưa?",
+      "option1": "mariam",
+      "option2": "Đêm",
+      "option3": "ayishah",
+      "option4": "định mệnh",
+      "trueAnswer": "Đêm"
+    },
+    {
+      "question": "Thứ đầu tiên được tạo ra từ con người là gì?",
+      "option1": "Adam",
+      "option2": "Ibrahim",
+      "option3": "Nô-ê",
+      "option4": "Ismael",
+      "trueAnswer": "Adam"
+    },
+    {
+      "question": "Thủ đô của Thổ Nhĩ Kỳ là thành phố nào?",
+      "option1": "Istanbul",
+      "option2": "Antalya",
+      "option3": "Thổ Nhĩ Kỳ",
+      "option4": "qastamoni",
+      "trueAnswer": "Thổ Nhĩ Kỳ"
+    },
+    {
+      "question": "Con vật duy nhất mở mắt khi ngủ là gì?",
+      "option1": "con sư tử",
+      "option2": "Cá voi",
+      "option3": "cá heo",
+      "option4": "Con lạc đà",
+      "trueAnswer": "cá heo"
+    },
+    {
+      "question": "Loài vật nào có trí nhớ mạnh nhất thế giới?",
+      "option1": "con sư tử",
+      "option2": "Cá voi",
+      "option3": "cá heo",
+      "option4": "Con lạc đà",
+      "trueAnswer": "Con lạc đà"
+    },
+    {
+      "question": "Loài chim đầu tiên xuất hiện trên Trái đất là gì?",
+      "option1": "con quạ",
+      "option2": "chim ưng",
+      "option3": "chim sẻ",
+      "option4": "chim ưng",
+      "trueAnswer": "con quạ"
+    },
+    {
+      "question": "Có một quốc gia đã phát động cuộc tấn công hạt nhân vào Hiroshima và Nagasaki, vậy quốc gia này là gì?",
+      "option1": "nước Anh",
+      "option2": "nước Mỹ",
+      "option3": "nước Đức",
+      "option4": "Pháp",
+      "trueAnswer": "nước Mỹ"
+    },
+    {
+      "question": "Con vật nào được coi là động vật không xương sống thông minh nhất trên toàn thế giới?",
+      "option1": "cá",
+      "option2": "Cá voi",
+      "option3": "bạch tuộc",
+      "option4": "cá heo",
+      "trueAnswer": "bạch tuộc"
+    },
+    {
+      "question": "Có bao nhiêu quốc gia Ả Rập trên lục địa châu Phi?",
+      "option1": "9",
+      "option2": "12",
+      "option3": "6",
+      "option4": "số 8",
+      "trueAnswer": "9"
+    },
+    {
+      "question": "Con sông dài nhất thế giới?",
+      "option1": "sông Dương Tử",
+      "option2": "sông Amazon",
+      "option3": "sông Nin",
+      "option4": "Dòng sông không tồn tại ở đây",
+      "trueAnswer": "sông Amazon"
+    },
+    {
+      "question": "Các loại đá mạnh nhất, chúng là gì?",
+      "option1": "đá vôi",
+      "option2": "ngọc trai",
+      "option3": "kim cương",
+      "option4": "vàng",
+      "trueAnswer": "kim cương"
+    },
+    {
+      "question": "Imam Ahmed bin Hanbal sinh ra ở thành phố nào?",
+      "option1": "Thánh địa",
+      "option2": "Bắc Phi",
+      "option3": "Đông Âu",
+      "option4": "Bát-đa",
+      "trueAnswer": "Bát-đa"
+    },
+    {
+      "question": "Nhà nước Palestine nằm ở châu lục nào?",
+      "option1": "Nam Mỹ",
+      "option2": "Châu Âu",
+      "option3": "Châu Á",
+      "option4": "Châu phi",
+      "trueAnswer": "Châu Á"
+    },
+    {
+      "question": "Sinh vật biển nhanh nhất, nó là gì?",
+      "option1": "cá ngừ",
+      "option2": "cá mập",
+      "option3": "Cá voi",
+      "option4": "cá ngựa",
+      "trueAnswer": "cá ngừ"
+    }
+  ]
+}

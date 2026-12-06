@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">An bhfuil a fhios agat</string>
+    <string name="ask_me_questions_game">Iarr orm - cluiche ceisteanna</string>
+    <string name="chose_any_app">Roghnaigh aip chun an nasc a roinnt</string>
+    <string name="do_you_really_want_out">Ar mhaith leat i ndáiríre amach?</string>
+    <string name="downloading">Beidh tú in ann an feidhmchlár a úsáid laistigh de chúpla soicind</string>
+    <string name="exit">An slí amach</string>
+    <string name="hello_you_have_20_questions_to_answer_and_for_each_question_you_have_9_seconds_your_score_will_appear_at_the_end_of_the_game">Dia duit, tá 20 ceist agat le freagairt, agus do gach ceist a bhfuil 9 soicind agat, beidh do scór le feiceáil ag deireadh an chluiche</string>
+    <string name="language">Teanga</string>
+    <string name="more_of_our_apps">Tuilleadh dár n-aipeanna</string>
+    <string name="play_again">Imir arís</string>
+    <string name="rate_app">App rátáil</string>
+    <string name="read_more">Leigh Nios mo</string>
+    <string name="share_app">Roinn app</string>
+    <string name="start">Tosaigh</string>
+    <string name="the_correct_answer">An freagra ceart :</string>
+    <string name="welcome">Fáilte</string>
+    <string name="welcome_desc">Fáilte go dtí an feidhmchlár \"An bhfuil a fhios agat\" Táimid ag ullmhú gach rud duit. Beidh tú in ann an feidhmchlár a úsáid laistigh de chúpla soicind</string>
+    <string name="you_chose">roghnaigh tú:</string>
+    <string name="you_loved">Bhí grá agat</string>
+    <string name="your_score_is">Tá do scór</string>
+</resources>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="add_to_favorite">Tambah menyang favorit</string>
+    <string name="add_to_trash">Tambah menyang sampah</string>
+    <string name="added_to_favorite">Ditambahake menyang favorit</string>
+    <string name="added_to_trash">Ditambahake menyang sampah</string>
+    <string name="check_network">Priksa jaringan sampeyan</string>
+    <string name="chose_any_app">Pilih app apa wae:</string>
+    <string name="double_click_to_add_to_trash">Klik kaping pindho kanggo nambah menyang sampah</string>
+    <string name="downloading">Ngundhuh sumber daya. Mangga ngenteni…</string>
+    <string name="no_content_found">Ora ana isi sing ditemokake</string>
+    <string name="other">Liyane</string>
+    <string name="permanently_delete">Mbusak permanen</string>
+    <string name="press_to_start_download">Pencet kanggo miwiti download</string>
+    <string name="rate_app">Rate app</string>
+    <string name="recovery">Recovery</string>
+    <string name="recycle_bin">Keranjang uwuh</string>
+    <string name="remove_from_favourites">Mbusak saka favorit</string>
+    <string name="save">Simpen</string>
+    <string name="save_done">Simpen rampung</string>
+    <string name="set_as_wallpaper">Setel minangka wallpaper</string>
+    <string name="share">Nuduhake</string>
+    <string name="share_app">Nuduhake app</string>
+    <string name="wallpaper_set">Wallpaper wis disetel</string>
+    <string name="welcome_desc">We kudu download sumber daya app terus.</string>
+    <string name="you_loved">Sampeyan tresna</string>
+</resources>

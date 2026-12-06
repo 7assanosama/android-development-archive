@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">তুমি কি জানো</string>
+    <string name="ask_me_questions_game">আমাকে জিজ্ঞাসা করুন - প্রশ্ন খেলা</string>
+    <string name="chose_any_app">লিঙ্ক শেয়ার করার জন্য একটি অ্যাপ বেছে নিন</string>
+    <string name="do_you_really_want_out">আপনি কি সত্যিই বাইরে চান?</string>
+    <string name="downloading">আপনি কয়েক সেকেন্ডের মধ্যে অ্যাপ্লিকেশনটি ব্যবহার করতে সক্ষম হবেন</string>
+    <string name="exit">প্রস্থান করুন</string>
+    <string name="hello_you_have_20_questions_to_answer_and_for_each_question_you_have_9_seconds_your_score_will_appear_at_the_end_of_the_game">হ্যালো, আপনার কাছে 20টি প্রশ্নের উত্তর আছে এবং প্রতিটি প্রশ্নের জন্য আপনার 9 সেকেন্ড সময় আছে, গেমের শেষে আপনার স্কোর প্রদর্শিত হবে</string>
+    <string name="language">ভাষা</string>
+    <string name="more_of_our_apps">আমাদের আরো অ্যাপ</string>
+    <string name="play_again">আবার খেলো</string>
+    <string name="rate_app">হার অ্যাপ্লিকেশন</string>
+    <string name="read_more">আরও পড়ুন</string>
+    <string name="share_app">অ্যাপ্লিকেশন ভাগ করা</string>
+    <string name="start">শুরু করুন</string>
+    <string name="the_correct_answer">সঠিক উত্তর :</string>
+    <string name="welcome">স্বাগত</string>
+    <string name="welcome_desc">\"আপনি কি জানেন\" অ্যাপ্লিকেশনে স্বাগতম আমরা আপনার জন্য সবকিছু প্রস্তুত করছি। আপনি কয়েক সেকেন্ডের মধ্যে অ্যাপ্লিকেশনটি ব্যবহার করতে সক্ষম হবেন</string>
+    <string name="you_chose">আপনি বেছে :</string>
+    <string name="you_loved">তুমি ভালবেসেছো</string>
+    <string name="your_score_is">তোমার সংগ্রহ</string>
+</resources>

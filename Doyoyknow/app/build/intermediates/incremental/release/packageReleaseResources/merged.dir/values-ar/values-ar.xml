@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">هل تعلم</string>
+    <string name="ask_me_questions_game">اسألني - لعبة الأسئلة</string>
+    <string name="chose_any_app">اختر تطبيقًا لمشاركة الرابط</string>
+    <string name="do_you_really_want_out">هل تريد العوده حقاً؟</string>
+    <string name="downloading">ستتمكن من استخدام التطبيق في غضون ثوان قليلة</string>
+    <string name="exit">خروج</string>
+    <string name="hello_you_have_20_questions_to_answer_and_for_each_question_you_have_9_seconds_your_score_will_appear_at_the_end_of_the_game">مرحباً، لديك 20 سؤالًا للإجابة عليها، لكل سؤال لديك 9 ثوانٍ، ستظهر نتيجتك في نهاية اللعبة، بالتوفيق.</string>
+    <string name="language">اللغه</string>
+    <string name="more_of_our_apps">المزيد من تطبيقاتنا</string>
+    <string name="play_again">العب مرة أخرى</string>
+    <string name="rate_app">تقييم التطبيق</string>
+    <string name="read_more">قراءة المزيد</string>
+    <string name="share_app">نشر التطبيق</string>
+    <string name="start">انطلق</string>
+    <string name="the_correct_answer">الأجابه الصحيحه هي : </string>
+    <string name="welcome">أهلا بك</string>
+    <string name="welcome_desc">مرحبًا بك في تطبيق \"هل تعلم \" نحن نجهز كل شيء من أجلك. ستتمكن من استخدام التطبيق في غضون ثوان قليلة</string>
+    <string name="you_chose">اختيارك هو : </string>
+    <string name="you_loved">المفضله</string>
+    <string name="your_score_is">نتيجتك هي</string>
+</resources>

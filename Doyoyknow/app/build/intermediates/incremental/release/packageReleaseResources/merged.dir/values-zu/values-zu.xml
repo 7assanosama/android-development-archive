@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ingabe uyazi</string>
+    <string name="ask_me_questions_game">Ngibuze - umdlalo wemibuzo</string>
+    <string name="chose_any_app">Khetha uhlelo lokusebenza ukuze wabelane ngesixhumanisi</string>
+    <string name="do_you_really_want_out">Ingabe ufuna ukuphuma ngempela?</string>
+    <string name="downloading">Uzokwazi ukusebenzisa uhlelo lokusebenza ngemizuzwana embalwa</string>
+    <string name="exit">Phuma</string>
+    <string name="hello_you_have_20_questions_to_answer_and_for_each_question_you_have_9_seconds_your_score_will_appear_at_the_end_of_the_game">Sawubona, unemibuzo engu-20 okufanele uyiphendule, futhi embuzweni ngamunye unemizuzwana engu-9, isikolo sakho sizovela ekupheleni komdlalo.</string>
+    <string name="language">Ulimi</string>
+    <string name="more_of_our_apps">Okuningi kwezinhlelo zethu zokusebenza</string>
+    <string name="play_again">Dlala futhi</string>
+    <string name="rate_app">Linganisa uhlelo lokusebenza</string>
+    <string name="read_more">Funda kabanzi</string>
+    <string name="share_app">Yabelana ngohlelo lokusebenza</string>
+    <string name="start">Qala</string>
+    <string name="the_correct_answer">Impendulo elungile:</string>
+    <string name="welcome">Siyakwamukela</string>
+    <string name="welcome_desc">Siyakwamukela kuhlelo lokusebenza \"Do you know\" Silungiselela yonke into. Uzokwazi ukusebenzisa uhlelo lokusebenza ngemizuzwana embalwa</string>
+    <string name="you_chose">ukhethe:</string>
+    <string name="you_loved">Ubuthandile</string>
+    <string name="your_score_is">Isikolo sakho si</string>
+</resources>

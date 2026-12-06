@@ -1,0 +1,1697 @@
+{
+  "data": [
+    {
+      "id": 1,
+      "img": "img1",
+      "title": "Verdens ældste træhjul",
+      "shortDesc": "Verdens ældste træhjul har eksisteret i mere end 5.000 år",
+      "desc": "Den blev fundet i 2002, cirka 12 miles syd for Ljubljana, Sloveniens hovedstad, og har nu til huse i byens museum. ",
+      "date": "2002",
+      "url": "https://en.wikipedia.org/wiki/Ljubljana_Marshes_Wheel"
+    },
+    {
+      "id": 2,
+      "img": "img2",
+      "title": "Sudan har 255 pyramider",
+      "shortDesc": "Sudan har flere pyramider end noget land i verden",
+      "desc": "Ikke alene har Sudan flere pyramider end Egypten, men tallene er ikke engang tæt på. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Nubian_pyramids"
+    },
+    {
+      "id": 3,
+      "img": "img3",
+      "title": "Afrika på alle fire halvkugler",
+      "shortDesc": "Der er dele af Afrika på alle fire halvkugler",
+      "desc": "For folk, hvis uddannelse i høj grad var fokuseret på den vestlige verden, kan det være overraskende at finde ud af, præcis hvor stort det afrikanske kontinent er. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Africa"
+    },
+    {
+      "id": 4,
+      "img": "img4",
+      "title": "Hornhinden indeholder ikke blodkar",
+      "shortDesc": "Hornhinden er en af ​​kun to dele af den menneskelige krop uden blodkar",
+      "desc": "Hornhinden er den klare del af øjet, der dækker pupillen og andre dele af øjet. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Cornea"
+    },
+    {
+      "id": 5,
+      "img": "img5",
+      "title": "Verdens første animerede spillefilm",
+      "shortDesc": "Verdens første animerede spillefilm blev lavet i Argentina",
+      "desc": "Selvom du kender en masse Disney-trivia, kan du antage, at æren af ​​den første animerede spillefilm tilhører Walt Disneys film fra 1937 Snehvide og de syv dværge. ",
+      "date": "9/11/1917",
+      "url": "https://en.wikipedia.org/wiki/El_Ap%C3%B3stol"
+    },
+    {
+      "id": 6,
+      "img": "img6",
+      "title": "Tysk chokoladekage blev opfundet i Texas",
+      "shortDesc": "Den \"tyske\" del af tysk chokoladekage kommer fra en amerikansk mand - ikke et europæisk land.",
+      "desc": "Den \"tyske\" del af tysk chokoladekage kommer fra en amerikansk mand - ikke et europæisk land. ",
+      "date": "13 juni 1957",
+      "url": ""
+    },
+    {
+      "id": 7,
+      "img": "img7",
+      "title": "Filippinerne",
+      "shortDesc": "Filippinerne består af 7.641 øer",
+      "desc": "Filippinerne er en øgruppe, hvilket betyder, at den består af en gruppe øer - 7.641 øer, for at være præcis. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Filippinerne"
+    },
+    {
+      "id": 8,
+      "img": "img8",
+      "title": "Den transsibiriske jernbane er den længste i verden",
+      "shortDesc": "En enkeltrejse på den transsibiriske jernbane involverer at krydse 3.901 broer",
+      "desc": "Ikke alene er den transsibiriske jernbane den længste jernbane i Rusland, men den er også den længste i verden. ",
+      "date": "21 juni 1904",
+      "url": "https://en.wikipedia.org/wiki/Trans-Siberian_Railway"
+    },
+    {
+      "id": 9,
+      "img": "img9",
+      "title": "Der er nok guld inde i Jorden til at dække planeten",
+      "shortDesc": "Nok til at belægge hele Jordens overflade med 1,5 fod guld.",
+      "desc": "Det viser sig, at der er en del guld på - eller i virkeligheden - i vores planet: 99 procent af det ædle metal kan findes i jordens kerne, rapporterer Discover Magazine. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 10,
+      "img": "img10",
+      "title": "Mennesker kan kun bruge en lille del af Jordens vand",
+      "shortDesc": "mennesker kan kun bruge 0,007 procent af det vand",
+      "desc": "I skolen blev vi lært, at det meste (specifikt 71 procent) af planetens overflade er dækket af vand. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Vand"
+    },
+    {
+      "id": 11,
+      "img": "img11",
+      "title": "Mississippi-floden",
+      "shortDesc": "Det tager en dråbe vand 90 dage at rejse hele Mississippi-floden",
+      "desc": "Mississippi-floden strækker sig over 2.340 miles og er det tredjestørste vandskel i verden. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Mississippi_River"
+    },
+    {
+      "id": 12,
+      "img": "img12",
+      "title": "Folk spiste engang arsenik",
+      "shortDesc": "Folk spiste engang arsen for at forbedre deres hud",
+      "desc": "Du har sikkert hørt om, hvordan mange af victorianernes yndlingskosmetik var fyldt med arsen, men det bliver værre. ",
+      "date": "19. århundrede",
+      "url": "https://en.wikipedia.org/wiki/Arsenik"
+    },
+    {
+      "id": 13,
+      "img": "img13",
+      "title": "Japan har en salgsautomat for hver 40 personer",
+      "shortDesc": "Japan menes at have en af ​​de højeste tætheder af salgsautomater i verden",
+      "desc": "Japan menes at have en af ​​de højeste tætheder af salgsautomater i verden, med en for hver 40 indbyggere i landet. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 14,
+      "img": "img14",
+      "title": "McDonald's",
+      "shortDesc": "McDonald's lavede engang broccoli med tyggegummi-smag",
+      "desc": "Denne skøre McDonald's-kendsgerning vil få dine smagsløg til at kravle. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 15,
+      "img": "img15",
+      "title": "De første appelsiner var ikke orange",
+      "shortDesc": "De originale appelsiner fra Sydøstasien var en mandarin-pomelo-hybrid, og de var faktisk grønne.",
+      "desc": "De originale appelsiner fra Sydøstasien var en mandarin-pomelo-hybrid, og de var faktisk grønne. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 16,
+      "img": "img16",
+      "title": "Skotland",
+      "shortDesc": "Skotland har 421 ord for sne",
+      "desc": "Ja, 421! ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 17,
+      "img": "img17",
+      "title": "Samsung tester",
+      "shortDesc": "Samsung tester telefonens holdbarhed med en numseformet robot",
+      "desc": "Folk gemmer deres telefoner i deres baglommer hele tiden, og derfor har Samsung skabt en robot formet som en numse til at \"sidde\" på deres telefoner for at sikre, at de kan tage trykket. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 18,
+      "img": "img18",
+      "title": "Brandmænd bruger befugtningsmidler til at gøre vandet vådere",
+      "shortDesc": "Kemikalierne reducerer overfladespændingen af ​​almindeligt vand, så det er nemmere at sprede og trænger bedre ind i genstande, hvorfor det er kendt som \"vådt vand\".",
+      "desc": "Kemikalierne reducerer overfladespændingen af ​​almindeligt vand, så det er nemmere at sprede og trænger bedre ind i genstande, hvorfor det er kendt som \"vådt vand\".",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 19,
+      "img": "img19",
+      "title": "Katte",
+      "shortDesc": "Katte har færre tæer på bagpoterne",
+      "desc": "Som de fleste firbenede pattedyr har katte fem tæer på forsiden, men deres bagpoter har kun fire tæer. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 20,
+      "img": "img20",
+      "title": "Den lille lomme i jeans er designet til at opbevare lommeure",
+      "shortDesc": "De originale jeans havde kun fire lommer: den lille lomme, plus to mere foran og kun én bagpå.",
+      "desc": "De originale jeans havde kun fire lommer: den lille lomme, plus to mere foran og kun én bagpå.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 21,
+      "img": "img21",
+      "title": "De fleste Disney-karakterer bærer handsker for at holde animationen enkel",
+      "shortDesc": "Walt Disney kunne have været den første til at sætte handsker på sine karakterer, som det blev set i The Opry House fra 1929, med Mickey Mouse i hovedrollen.",
+      "desc": "Walt Disney kunne have været den første til at sætte handsker på sine karakterer, som det blev set i The Opry House fra 1929, med Mickey Mouse i hovedrollen. ",
+      "date": "1929",
+      "url": ""
+    },
+    {
+      "id": 22,
+      "img": "img22",
+      "title": "Det nuværende amerikanske flag blev designet af en gymnasieelev",
+      "shortDesc": "Det startede som et skoleprojekt for Bob Hefts ungdomshistorieklasse i 1958, og det fik kun et B-minus.",
+      "desc": "Det startede som et skoleprojekt for Bob Hefts ungdomshistorieklasse i 1958, og det fik kun et B-minus. ",
+      "date": "1958",
+      "url": "https://en.wikipedia.org/wiki/Flag_of_the_United_States"
+    },
+    {
+      "id": 23,
+      "img": "img23",
+      "title": "Køer har ikke øvre fortænder",
+      "shortDesc": "De har kindtænder på toppen, bagerst i munden, men hvor du ville forvente øvre fortænder, har køer, får og geder et tykt lag væv kaldet en tandpude. ",
+      "desc": "De har kindtænder på toppen, bagerst i munden, men hvor du ville forvente øvre fortænder, har køer, får og geder et tykt lag væv kaldet en tandpude. ",
+      "date": "",
+      "url": "https://petkeen.com/do-cows-have-top-teeth/"
+    },
+    {
+      "id": 24,
+      "img": "img24",
+      "title": "Takket være 3D-printning kan NASA dybest set e-maile værktøjer til astronauter",
+      "shortDesc": "At få nyt udstyr til rumstationen plejede at tage måneder eller år, men den nye teknologi betyder, at værktøjerne er klar inden for få timer.",
+      "desc": "At få nyt udstyr til rumstationen plejede at tage måneder eller år, men den nye teknologi betyder, at værktøjerne er klar inden for få timer.",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/3D_printing"
+    },
+    {
+      "id": 25,
+      "img": "img25",
+      "title": "Kun en fjerdedel af Sahara-ørkenen er sandet",
+      "shortDesc": "Det meste er dækket af grus, selvom det også indeholder bjerge og oaser.",
+      "desc": "Det meste er dækket af grus, selvom det også indeholder bjerge og oaser. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 26,
+      "img": "img26",
+      "title": "Bananer vokser på hovedet",
+      "shortDesc": "Eller teknisk set skræller vi dem på hovedet. ",
+      "desc": "Eller teknisk set skræller vi dem på hovedet. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Banana"
+    },
+    {
+      "id": 27,
+      "img": "img27",
+      "title": "Der var aktive vulkaner på månen, da dinosaurerne var i live",
+      "shortDesc": "De fleste af vulkanerne stoppede sandsynligvis med at bryde ud for omkring en milliard år siden, men NASA-fund har antydet, at der stadig kunne have været aktiv lavastrøm for 100 millioner år siden, da dinosaurerne stadig strejfede.",
+      "desc": "De fleste af vulkanerne stoppede sandsynligvis med at bryde ud for omkring en milliard år siden, men NASA-fund har antydet, at der stadig kunne have været aktiv lavastrøm for 100 millioner år siden, da dinosaurerne stadig strejfede.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 28,
+      "img": "img28",
+      "title": "Menneskets næser og ører bliver større, når vi bliver ældre",
+      "shortDesc": "Det er ret almindeligt at se påstanden om, at vores næse og ører er de eneste dele af vores krop, der bliver ved med at vokse, når vi bliver ældre, men det er ikke ligefrem sandt. ",
+      "desc": "Det er ret almindeligt at se påstanden om, at vores næse og ører er de eneste dele af vores krop, der bliver ved med at vokse, når vi bliver ældre, men det er ikke ligefrem sandt. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 29,
+      "img": "img29",
+      "title": "Mercedes opfandt en bil styret af et joystick",
+      "shortDesc": "Joysticket i 1966 Mercedes F200 fremvisningsbilen kontrollerede hastighed og retning og erstattede både rat og pedaler.",
+      "desc": "Joysticket i 1966 Mercedes F200 fremvisningsbilen kontrollerede hastighed og retning og erstattede både rat og pedaler. ",
+      "date": "1966",
+      "url": ""
+    },
+    {
+      "id": 30,
+      "img": "img30",
+      "title": "Den amerikanske regering reddede alle offentlige tweets fra 2006 til 2017",
+      "shortDesc": "Fra og med 2018 besluttede Library of Congress kun at beholde tweets på \"et meget selektivt grundlag\", inklusive valg og dem, der beskæftiger sig med noget af national interesse, såsom offentlig politik.",
+      "desc": "Fra og med 2018 besluttede Library of Congress kun at beholde tweets på \"et meget selektivt grundlag\", inklusive valg og dem, der beskæftiger sig med noget af national interesse, såsom offentlig politik.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 31,
+      "img": "img31",
+      "title": "CIA og Starbucks",
+      "shortDesc": "CIA-hovedkvarteret har sin egen Starbucks, men baristaer skriver ikke navne på kopperne",
+      "desc": "Dens kvitteringer siger \"Store Number 1\" i stedet for \"Starbucks\", og dens medarbejdere har brug for en eskorte til at forlade deres arbejdsstillinger.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 32,
+      "img": "img32",
+      "title": "Der er kun én amerikansk hovedstad uden en McDonald's",
+      "shortDesc": "Montpelier, Vermont, har ikke nogen af ​​de gyldne buer. ",
+      "desc": "Montpelier, Vermont, har ikke nogen af ​​de gyldne buer. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 33,
+      "img": "img33",
+      "title": "Europæerne var bange for at spise tomater, da de blev introduceret",
+      "shortDesc": "Forskere mener, at Hernán Cortés bragte frøene i 1519 med det formål, at frugterne skulle bruges dekorativt i haver.",
+      "desc": "Forskere mener, at Hernán Cortés bragte frøene i 1519 med det formål, at frugterne skulle bruges dekorativt i haver. ",
+      "date": "1519",
+      "url": "https://en.wikipedia.org/wiki/Tomat"
+    },
+    {
+      "id": 34,
+      "img": "img34",
+      "title": "Opfinderen af ​​mikrobølgeapparatet modtog kun $2 for sin opdagelse",
+      "shortDesc": "Percy Spencer arbejdede som forsker for American Appliance Company (nu Raytheon), da han bemærkede, at et radarsæt ved hjælp af elektromagnetiske bølger smeltede slikbaren i hans lomme.",
+      "desc": "Percy Spencer arbejdede som forsker for American Appliance Company (nu Raytheon), da han bemærkede, at et radarsæt ved hjælp af elektromagnetiske bølger smeltede slikbaren i hans lomme. ",
+      "date": "",
+      "url": "url"
+    },
+    {
+      "id": 35,
+      "img": "img35",
+      "title": "Eiffeltårnet kan vokse mere end seks tommer i løbet af sommeren",
+      "shortDesc": "De høje temperaturer får jernet til at udvide sig.",
+      "desc": "De høje temperaturer får jernet til at udvide sig.",
+      "date": "",
+      "url": "https://techiescientist.com/does-metal-expand-when-heated/"
+    },
+    {
+      "id": 36,
+      "img": "img36",
+      "title": "Medicinske fejl er den største dødsårsag",
+      "shortDesc": "Ifølge et forskerhold fra Johns Hopkins er 250.000 dødsfald i USA forårsaget af medicinske fejl hvert år.",
+      "desc": "Ifølge et forskerhold fra Johns Hopkins er 250.000 dødsfald i USA forårsaget af medicinske fejl hvert år. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 37,
+      "img": "img37",
+      "title": "Dovendyr har flere nakkeknogler end giraffer",
+      "shortDesc": "På trods af forskellen i halslængde er der flere knogler i nakken på en dovendyr end en giraf.",
+      "desc": "På trods af forskellen i halslængde er der flere knogler i nakken på en dovendyr end en giraf. ",
+      "date": "",
+      "url": "https://www.cam.ac.uk/research/news/how-sloths-got-their-long-neck"
+    },
+    {
+      "id": 38,
+      "img": "img38",
+      "title": "Bier kan flyve højere end Mount Everest",
+      "shortDesc": "Bier kan flyve højere end 29.525 fod over havets overflade, ifølge National Geographic.",
+      "desc": "Bier kan flyve højere end 29.525 fod over havets overflade, ifølge National Geographic. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 39,
+      "img": "img39",
+      "title": "Gamle egyptere brugte døde mus til at lindre tandpine",
+      "shortDesc": "I det gamle Egypten puttede folk en død mus i munden, hvis de havde tandpine",
+      "desc": "I det gamle Egypten puttede folk en død mus i munden, hvis de havde tandpine, ifølge Nathan Belofskys bog Strange Medicine: A Shocking History of Real Medical Practices Through the Ages. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 40,
+      "img": "img40",
+      "title": "Mennesker har sprunget længere end heste i OL",
+      "shortDesc": "Den olympiske verdensrekord for det længste menneskelige længdespring er større end verdensrekorden for længste hestens længdespring.",
+      "desc": "Den olympiske verdensrekord for det længste menneskelige længdespring er større end verdensrekorden for længste hestens længdespring. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 41,
+      "img": "img41",
+      "title": "Japan udgav sushi-inspirerede Kit Kats",
+      "shortDesc": "Tokyos Kit Kat Chocolatory-butik lavede tre typer af chokoladebaren, der var inspireret af sushi, men som faktisk ikke smagte som rå fisk.",
+      "desc": "I en begrænset periode i 2017 lavede Tokyos Kit Kat Chocolatory-butik tre typer af chokoladebaren, der var inspireret af sushi, men som faktisk ikke smagte som rå fisk. ",
+      "date": "2017",
+      "url": ""
+    },
+    {
+      "id": 42,
+      "img": "img42",
+      "title": "En espressomaskine blev sendt ud i rummet i 2015",
+      "shortDesc": "Kaffeelskere vil sætte pris på dette interessante rumfaktum",
+      "desc": "Kaffeelskere vil sætte pris på dette interessante rumfaktum: Samantha Cristoforetti var den første astronaut, der fik et varmt og hyggeligt stykke hjem sendt til hende, mens hun var i kredsløb. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 43,
+      "img": "img43",
+      "title": "Toy Story 2",
+      "shortDesc": "En medarbejder hos Pixar slettede ved et uheld en sekvens af Toy Story 2 under produktionen",
+      "desc": "Ed Catmull, medstifteren af ​​Pixar, skrev i sin bog, Creativity Inc., at året før filmen udkom, var der nogen, der indtastede kommandoen '/bin/rm -r -f *' på det drev, hvor filerne blev gemt, ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 44,
+      "img": "img44",
+      "title": "Steve Jobs, Steve Wozniak og Ron Wayne startede Apple Inc. på aprilsnar",
+      "shortDesc": "De tre teknologiinnovatorer underskrev dokumenterne for at danne Apple Computer Company den 1. april 1976.",
+      "desc": "De tre teknologiinnovatorer underskrev dokumenterne for at danne Apple Computer Company den 1. april 1976. Men virksomheden blev først fuldt ud indarbejdet den 3. januar 1977. Tredive år senere blev virksomheden omdøbt til Apple Inc., og det er ingen spøg. ",
+      "date": "1976",
+      "url": ""
+    },
+    {
+      "id": 45,
+      "img": "img45",
+      "title": "Opfinderen af ​​trehjulet cykel leverede personligt to til dronning Victoria",
+      "shortDesc": "Dronning Victoria var på en tur på Isle of Wight, da hendes hest og vogn ikke kunne følge med en kvinde, der kørte på en trehjulet cykel.",
+      "desc": "I 1881 var dronning Victoria på en tur på Isle of Wight, da hendes hest og vogn ikke kunne følge med en kvinde, der kørte på en trehjulet cykel. ",
+      "date": "1881",
+      "url": ""
+    },
+    {
+      "id": 46,
+      "img": "img46",
+      "title": "Dine hjernesynapser skrumper, mens du sover",
+      "shortDesc": "Forskere ved University of Wisconsin-Madison Center for Sleep and Consciousness studerede mus for at observere, hvad der sker med deres hjerner, mens de sover.",
+      "desc": "Forskere ved University of Wisconsin-Madison Center for Sleep and Consciousness studerede mus for at observere, hvad der sker med deres hjerner, mens de sover. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 47,
+      "img": "img47",
+      "title": "Et vaffeljern inspirerede et af de første par Nikes",
+      "shortDesc": "Han skabte først Cortez-skoen, men ville have en sneaker, der var endnu lettere og kunne bæres på en række forskellige overflader.",
+      "desc": "Bill Bowerman var en atletræner i 1950'erne, der ikke kunne lide, hvordan løbesko blev lavet. ",
+      "date": "1950'erne",
+      "url": ""
+    },
+    {
+      "id": 48,
+      "img": "img48",
+      "title": "Verdens første roman slutter midt i sætningen",
+      "shortDesc": "The Tale of Genji, skrevet af Murasaki Shikibu i det 11. århundrede, anses for at være verdens første roman.",
+      "desc": "The Tale of Genji, skrevet af Murasaki Shikibu i det 11. århundrede, anses for at være verdens første roman. ",
+      "date": "11. århundrede",
+      "url": ""
+    },
+    {
+      "id": 49,
+      "img": "img49",
+      "title": "Den fransksprogede Scrabble-verdensmester taler ikke fransk",
+      "shortDesc": "New Zealands indfødte Nigel Richards lærte hele den franske Scrabble-ordbog, som har 386.000 ord, udenad på ni uger for at opnå sin titel.",
+      "desc": "New Zealands indfødte Nigel Richards lærte hele den franske Scrabble-ordbog, som har 386.000 ord, udenad på ni uger for at opnå sin titel. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 50,
+      "img": "img50",
+      "title": "En kvinde ringede til politiet, da hendes is ikke havde nok drys",
+      "shortDesc": "West Midlands-politiet i England udgav en optagelse af en kvinde, der ringede til 999 (den britiske version af 911), fordi der var \"bits på den ene side og ingen på den anden,\" siger hun i optagelsen.",
+      "desc": "West Midlands-politiet i England udgav en optagelse af en kvinde, der ringede til 999 (den britiske version af 911), fordi der var \"bits på den ene side og ingen på den anden,\" siger hun i optagelsen. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 51,
+      "img": "img51",
+      "title": "Onkel Bens ris blev luftdroppet til tropper fra Anden Verdenskrig",
+      "shortDesc": "Den tyske kemiker Erich Huzenlaub opfandt en proces med parboiling af ris for at holde flere næringsstoffer i risene og mindske tilberedningstiden.",
+      "desc": "Den tyske kemiker Erich Huzenlaub opfandt en proces med parboiling af ris for at holde flere næringsstoffer i risene og mindske tilberedningstiden. ",
+      "date": "1947",
+      "url": ""
+    },
+    {
+      "id": 52,
+      "img": "img52",
+      "title": "Sydamerikanske flodskildpadder taler i deres æg",
+      "shortDesc": "Skildpadder har ikke stemmebånd, og deres ører er interne, så videnskabsmænd troede, at skildpadder var døve og ikke kommunikerede gennem lyde.",
+      "desc": "Skildpadder har ikke stemmebånd, og deres ører er interne, så videnskabsmænd troede, at skildpadder var døve og ikke kommunikerede gennem lyde. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 53,
+      "img": "img53",
+      "title": "Penicillin blev først kaldt \"skimmelsaft\"",
+      "shortDesc": "I 1928 efterlod bakteriolog Alexander Fleming en petriskål i sit laboratorium, mens han var på ferie - kun for at vende tilbage og opdage, at noget væske omkring formen havde dræbt bakterierne i skålen.",
+      "desc": "I 1928 efterlod bakteriolog Alexander Fleming en petriskål i sit laboratorium, mens han var på ferie - kun for at vende tilbage og opdage, at noget væske omkring formen havde dræbt bakterierne i skålen. ",
+      "date": "1928",
+      "url": ""
+    },
+    {
+      "id": 54,
+      "img": "img54",
+      "title": "Den første klapvogn blev konstrueret til at blive trukket af en ged (eller et dyr af lignende størrelse)",
+      "shortDesc": "shortDesc",
+      "desc": "William Kent, en landskabsarkitekt, opfandt den første klapvogn til den tredje hertug af Devonshire i 1733. Men overklasseforældre forventedes næppe at bruge kræfter på at transportere deres børn rundt, så Kent designede sin model til at blive trukket af et lille dyr. ",
+      "date": "1733",
+      "url": ""
+    },
+    {
+      "id": 55,
+      "img": "img55",
+      "title": "Den 20. maj 1873 er ​​\"fødselsdagen\" for blå jeans",
+      "shortDesc": "Ifølge Levi Strauss-virksomheden var dette dagen, hvor Levi Strauss og Jacob Davis, innovatorerne bag de robuste blå jeans, vi alle elsker, fik patent på processen med at tilføje metalnitter til mænds denim-arbejdsbukser.",
+      "desc": "Ifølge Levi Strauss-virksomheden var dette dagen, hvor Levi Strauss og Jacob Davis, innovatorerne bag de robuste blå jeans, vi alle elsker, fik patent på processen med at tilføje metalnitter til mænds denim-arbejdsbukser. ",
+      "date": "1873",
+      "url": ""
+    },
+    {
+      "id": 56,
+      "img": "img56",
+      "title": "MGM-løvens brøl er varemærkebeskyttet",
+      "shortDesc": "I starten af ​​en film lavet af Metro-Goldwyn-Mayer-studiet brøler den ikoniske løve mod publikum.",
+      "desc": "I starten af ​​en film lavet af Metro-Goldwyn-Mayer-studiet brøler den ikoniske løve mod publikum. ",
+      "date": "1980'erne",
+      "url": ""
+    },
+    {
+      "id": 57,
+      "img": "img57",
+      "title": "Neil Armstrongs hår blev solgt i 2004 for $3.000",
+      "shortDesc": "Den heldige køber, John Reznikoff, har Guinness verdensrekord for den største samling af hår fra historiske berømtheder, rapporterer NBC.",
+      "desc": "Den heldige køber, John Reznikoff, har Guinness verdensrekord for den største samling af hår fra historiske berømtheder, rapporterer NBC. ",
+      "date": "2004",
+      "url": ""
+    },
+    {
+      "id": 58,
+      "img": "img58",
+      "title": "Thomas Edison er grunden til, at du elsker kattevideoer",
+      "shortDesc": "Efter at have opfundet kinetografen i 1892, var Edison i stand til at optage og se levende billeder for første gang.",
+      "desc": "Efter at have opfundet kinetografen i 1892, var Edison i stand til at optage og se levende billeder for første gang. ",
+      "date": "1892",
+      "url": ""
+    },
+    {
+      "id": 59,
+      "img": "img59",
+      "title": "Bier kan lave farvet honning",
+      "shortDesc": "I Frankrig er der et biogasanlæg, der håndterer affald fra en Mars chokoladefabrik, hvor M.",
+      "desc": "I Frankrig er der et biogasanlæg, der håndterer affald fra en Mars chokoladefabrik, hvor M.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 60,
+      "img": "img60",
+      "title": "Bananer lyser blåt under sorte lys",
+      "shortDesc": "For det daglige øje under normale forhold fremstår modne bananer gule på grund af organiske pigmenter kaldet carotenoider. ",
+      "desc": "For det daglige øje under normale forhold fremstår modne bananer gule på grund af organiske pigmenter kaldet carotenoider. ",
+      "date": "",
+      "url": "https://www.nsf.gov/news/news_images.jsp?cntn_id=115564"
+    },
+    {
+      "id": 61,
+      "img": "img61",
+      "title": "Wimbledon tennisbolde holdes ved 68 grader Fahrenheit",
+      "shortDesc": "Temperaturen på en tennisbold påvirker, hvordan den hopper.",
+      "desc": "Temperaturen på en tennisbold påvirker, hvordan den hopper. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 62,
+      "img": "img62",
+      "title": "En enarmet spiller scorede sejrsmålet i det første VM",
+      "shortDesc": "spillede på Uruguays fodboldhold under det første verdensmesterskab nogensinde i 1930.",
+      "desc": "Héctor Castro, der ved et uheld skar sin højre underarm af, mens han brugte en elektrisk sav som teenager, spillede på Uruguays fodboldhold under det første verdensmesterskab nogensinde i 1930. I den sidste kamp mellem Uruguay og Argentina scorede Castro sejrsmålet i ",
+      "date": "1930",
+      "url": ""
+    },
+    {
+      "id": 63,
+      "img": "img63",
+      "title": "Makaker i Japan ved, hvordan man bruger snacks fra salgsautomater.",
+      "shortDesc": "Det er ikke så imponerende. ",
+      "desc": "Det er ikke så imponerende. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 64,
+      "img": "img64",
+      "title": "Delfiner giver hinanden specifikke navne.",
+      "shortDesc": "Disse navne er dog ikke som menneskenavne.",
+      "desc": "Disse navne er dog ikke som menneskenavne. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 65,
+      "img": "img65",
+      "title": "Lunder parrer sig for livet.",
+      "shortDesc": "De laver også utrolig hyggelige hjem til deres babyer",
+      "desc": "De laver også utrolig hyggelige hjem til deres babyer. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 66,
+      "img": "img66",
+      "title": "Quokkaen er det lykkeligste dyr nogensinde.",
+      "shortDesc": "De er ikke kun altid smilende, men de er også et af de venligste dyr over for mennesker.",
+      "desc": "De er ikke kun altid smilende, men de er også et af de venligste dyr over for mennesker.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 67,
+      "img": "img67",
+      "title": "Solen er større, end du overhovedet kan forestille dig",
+      "shortDesc": "Når du kigger op på himlen og ser solen skinne ned mod dig, er det svært at sige, hvor virkelig stor den er.",
+      "desc": "Når du kigger op på himlen og ser solen skinne ned mod dig, er det svært at sige, hvor virkelig stor den er.  ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 68,
+      "img": "img68",
+      "title": "Varm is er en ting",
+      "shortDesc": "Omkring 33 lysår væk er en exoplanet kaldet Gliese 436 b. ",
+      "desc": "Omkring 33 lysår væk er en exoplanet kaldet Gliese 436 b. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Gliese_436_b"
+    },
+    {
+      "id": 69,
+      "img": "img69",
+      "title": "Uranus er finurlig",
+      "shortDesc": "Som den eneste planet, der roterer på siden, har Uranus videnskabsmænd forbløffet.",
+      "desc": "Som den eneste planet, der roterer på siden, har Uranus videnskabsmænd forbløffet. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Uranus"
+    },
+    {
+      "id": 70,
+      "img": "img70",
+      "title": "Tabe dig ved at planethoppe",
+      "shortDesc": "Hvis du for eksempel vejer 140 pund, vidste du, at du ville veje omkring 53 pund på Mercury?",
+      "desc": "Hvis du for eksempel vejer 140 pund, vidste du, at du ville veje omkring 53 pund på Mercury?  ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 71,
+      "img": "img71",
+      "title": "Flyt over, månen klipper",
+      "shortDesc": "Du behøver ikke at gå hele vejen til Mars for at få en souvenir fra rummet.",
+      "desc": "Du behøver ikke at gå hele vejen til Mars for at få en souvenir fra rummet. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 72,
+      "img": "img72",
+      "title": "Stakkels Pluto",
+      "shortDesc": "Pluto blev uden ceremoniel sparket fra holdet af planeter i fuld størrelse, som vi betragter som en del af vores solsystem.",
+      "desc": "Pluto blev uden ceremoniel sparket fra holdet af planeter i fuld størrelse, som vi betragter som en del af vores solsystem. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Pluto"
+    },
+    {
+      "id": 73,
+      "img": "img73",
+      "title": "En lang tur",
+      "shortDesc": "Sidst vores solsystem var i sin nuværende position omkring Mælkevejen, strejfede de tidligste dinosaurer først rundt på Jorden.",
+      "desc": "Sidst vores solsystem var i sin nuværende position omkring Mælkevejen, strejfede de tidligste dinosaurer først rundt på Jorden. ",
+      "date": "2018",
+      "url": "url"
+    },
+    {
+      "id": 74,
+      "img": "img74",
+      "title": "Jorden er ved at bremse",
+      "shortDesc": "I dinosaurens dage var en dag kun 23 timer lang.",
+      "desc": "I dinosaurens dage var en dag kun 23 timer lang. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 75,
+      "img": "img75",
+      "title": "Optisk illusion",
+      "shortDesc": "Solen og månen kan se nogenlunde ens ud i størrelse, når du ser på himlen, men lad ikke dine øjne narre dig.",
+      "desc": "Solen og månen kan se nogenlunde ens ud i størrelse, når du ser på himlen, men lad ikke dine øjne narre dig. ",
+      "date": "2018",
+      "url": "url"
+    },
+    {
+      "id": 76,
+      "img": "img76",
+      "title": "Måneobservation i dagtimerne",
+      "shortDesc": "Afhængigt af månens position over horisonten og hvordan den falder sammen med solens position, bør du kunne se månen i dagtimerne.",
+      "desc": "Afhængigt af månens position over horisonten og hvordan den falder sammen med solens position, bør du kunne se månen i dagtimerne. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 77,
+      "img": "img77",
+      "title": "Solsystemkort er forkerte",
+      "shortDesc": "Hvis et kort over solsystemet blev skabt i skala, ville det være alt for stort til at hænge.",
+      "desc": "Hvis et kort over solsystemet blev skabt i skala, ville det være alt for stort til at hænge. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 78,
+      "img": "img78",
+      "title": "Farvel, Polaris",
+      "shortDesc": "Polaris, vores nordstjerne, forlader os ikke lige foreløbigt - i hvert fald ikke i yderligere 12.000 år.",
+      "desc": "Polaris, vores nordstjerne, forlader os ikke lige foreløbigt - i hvert fald ikke i yderligere 12.000 år. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 79,
+      "img": "img79",
+      "title": "Mars er lidt rusten",
+      "shortDesc": "Selvom der ikke er noget vand på Mars, er det rustrødt på overfladen, og det samme er dens himmel.",
+      "desc": "Selvom der ikke er noget vand på Mars, er det rustrødt på overfladen, og det samme er dens himmel. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Mars"
+    },
+    {
+      "id": 80,
+      "img": "img80",
+      "title": "Selv dine tårer vil ikke falde",
+      "shortDesc": "Uanset om det er tårer eller almindeligt gammelt vand, får den vægtløse atmosfære i rummet væske til at klæbe til en overflade i stedet for at falde.",
+      "desc": "Uanset om det er tårer eller almindeligt gammelt vand, får den vægtløse atmosfære i rummet væske til at klæbe til en overflade i stedet for at falde. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 81,
+      "img": "img81",
+      "title": "Venus løber varmt og koldt",
+      "shortDesc": "En planet med ry for en atmosfære fem gange varmere end kogende vand, Venus har også et koldt sted.",
+      "desc": "En planet med ry for en atmosfære fem gange varmere end kogende vand, Venus har også et koldt sted. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 82,
+      "img": "img82",
+      "title": "Månevand kan en dag være en ting",
+      "shortDesc": "En undersøgelse har fundet ud af, at månen en dag kan være en rumressource for vand, da den indeholder meget mere H2O end tidligere antaget.",
+      "desc": "En undersøgelse har fundet ud af, at månen en dag kan være en rumressource for vand, da den indeholder meget mere H2O end tidligere antaget. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 83,
+      "img": "img83",
+      "title": "Den menneskelige mave kan opløse barberblade",
+      "shortDesc": "Hvis du nogensinde sluger et barberblad, skal du ikke gå i panik. ",
+      "desc": "Hvis du nogensinde sluger et barberblad, skal du ikke gå i panik. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 84,
+      "img": "img84",
+      "title": "En laser kan blive fanget i vand",
+      "shortDesc": "En cool ting kaldet \"total intern refleksion\" sker, når du peger en laserstråle mod en stråle af strømmende vand.",
+      "desc": "En cool ting kaldet \"total intern refleksion\" sker, når du peger en laserstråle mod en stråle af strømmende vand. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 85,
+      "img": "img85",
+      "title": "Jordens ilt produceres af havet",
+      "shortDesc": "Har du nogensinde stoppet op for at tænke på, hvor ilt kommer fra?",
+      "desc": "Har du nogensinde stoppet op for at tænke på, hvor ilt kommer fra? ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 86,
+      "img": "img86",
+      "title": "Dyr bruger Jordens magnetfelt til orientering",
+      "shortDesc": "Forsvundne landdyr kan måske ikke finde vej hjem, men havdyr kan måske.",
+      "desc": "Forsvundne landdyr kan måske ikke finde vej hjem, men havdyr kan måske. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 87,
+      "img": "img87",
+      "title": "En sky kan veje omkring en million pund",
+      "shortDesc": "Den gennemsnitlige cumulussky kan veje op til en million pund, ifølge USGS.",
+      "desc": "Dine barndomsdrømme om at flyde på en vægtløs sky kan muligvis ikke modstå dette videnskabelige faktum: Den gennemsnitlige cumulussky kan veje op til en million pund, ifølge USGS. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 88,
+      "img": "img88",
+      "title": "Jorden er fuld af liv",
+      "shortDesc": "I bare en teskefuld jord er der flere mikroorganismer end mennesker på planeten.",
+      "desc": "I bare en teskefuld jord er der flere mikroorganismer end mennesker på planeten. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 89,
+      "img": "img89",
+      "title": "Rotter griner, når de kildes",
+      "shortDesc": "Disse væsner er mere dynamiske, end vi tror. ",
+      "desc": "Disse væsner er mere dynamiske, end vi tror. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 90,
+      "img": "img90",
+      "title": "Bananer er radioaktive",
+      "shortDesc": " Bananer indeholder kalium, og da kalium henfalder, gør det den gule frugt lettere radioaktiv.",
+      "desc": "Bananer indeholder kalium, og da kalium henfalder, gør det den gule frugt lettere radioaktiv. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 91,
+      "img": "img91",
+      "title": "Varmt vand fryser hurtigere end koldt vand",
+      "shortDesc": "Dette kan virke kontraintuitivt, men det kaldes Mpemba-effekten.",
+      "desc": "Dette kan virke kontraintuitivt, men det kaldes Mpemba-effekten. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 92,
+      "img": "img92",
+      "title": "Der er flere træer på Jorden end stjerner i vores galakse",
+      "shortDesc": "NASA-eksperter mener, at der kan være alt fra 100 milliarder til 400 milliarder stjerner i Mælkevejen.",
+      "desc": "NASA-eksperter mener, at der kan være alt fra 100 milliarder til 400 milliarder stjerner i Mælkevejen. ",
+      "date": "2015",
+      "url": ""
+    },
+    {
+      "id": 93,
+      "img": "img93",
+      "title": "Mennesker har gener fra andre arter",
+      "shortDesc": "Vi kan godt lide at tænke på mennesker som værende overlegne i forhold til andre levende væsner",
+      "desc": "Vi kan godt lide at tænke på mennesker som værende overlegne i forhold til andre levende væsner, men virkeligheden er, at vores genom består af så mange som 145 gener, der er sprunget fra bakterier, svampe, andre encellede organismer og vira, ifølge en offentliggjort undersøgelse ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 94,
+      "img": "img94",
+      "title": "Det kan regne med diamanter på andre planeter",
+      "shortDesc": "Atmosfærerne i Neptun, Uranus og Saturn har et så ekstremt tryk, at de kan krystallisere kulstofatomer og omdanne dem til diamanter",
+      "desc": "Atmosfærerne i Neptun, Uranus og Saturn har et så ekstremt tryk, at de kan krystallisere kulstofatomer og omdanne dem til diamanter, rapporterer American Scientist. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 95,
+      "img": "img95",
+      "title": "Der var omkring 2,5 milliarder T. rexer på Jorden, men ikke alle på samme tid",
+      "shortDesc": "Mennesker har undret sig over størrelsen af ​​T. rexes lige siden de første gang satte et helt skelet sammen.",
+      "desc": "Mennesker har undret sig over størrelsen af ​​T. rexes lige siden de første gang satte et helt skelet sammen.  ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 96,
+      "img": "img96",
+      "title": "Omkring halvdelen af ​​din krop er bakterier",
+      "shortDesc": "menneskekroppen består af 39 billioner bakterier",
+      "desc": "Eksperter anslår, at den menneskelige krop består af 39 billioner bakterier og 30 billioner menneskeceller - et forhold på omtrent 1:1,3. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 97,
+      "img": "img97",
+      "title": "Mænd er mere tilbøjelige til at være farveblinde end kvinder",
+      "shortDesc": "De gener, der er ansvarlige for den mest almindelige type farveblindhed, findes på X-kromosomet, forklarer National Eye Institute.",
+      "desc": "De gener, der er ansvarlige for den mest almindelige type farveblindhed, findes på X-kromosomet, forklarer National Eye Institute. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 98,
+      "img": "img98",
+      "title": "Flagermus bliver ikke syge af de fleste vira",
+      "shortDesc": "Og ja, det inkluderer coronavirus.",
+      "desc": "Og ja, det inkluderer coronavirus. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 99,
+      "img": "img99",
+      "title": "Mennesker er i stand til at producere gift",
+      "shortDesc": "Tro det eller ej, mens mennesker i øjeblikket ikke producerer gift, teknisk set kunne vi det",
+      "desc": "Tro det eller ej, mens mennesker i øjeblikket ikke producerer gift, teknisk set kunne vi det. ",
+      "date": "",
+      "url": ""
+    }
+  ],
+  "questions": [
+    {
+      "question": "Hvor mange minutter er der på en hel uge?",
+      "option1": "90.000",
+      "option2": "10.000",
+      "option3": "10080",
+      "option4": "90080",
+      "trueAnswer": "10080"
+    },
+    {
+      "question": "Hvor mange grundstoffer er der i det periodiske system?",
+      "option1": "100",
+      "option2": "118",
+      "option3": "99",
+      "option4": "120",
+      "trueAnswer": "118"
+    },
+    {
+      "question": "Hvilket spilstudie laver Red Dead Redemption-serien?",
+      "option1": "Sony PlayStation",
+      "option2": "Frække hund",
+      "option3": "RD studie",
+      "option4": "Rockstar spil",
+      "trueAnswer": "Rockstar spil"
+    },
+    {
+      "question": "Hvor mange ord af Ayat Al-Kursi?",
+      "option1": "42",
+      "option2": "56",
+      "option3": "50",
+      "option4": "52",
+      "trueAnswer": "50"
+    },
+    {
+      "question": "Hvem er ledsageren, der forsvarede Guds sendebud, må Guds bønner og fred være med ham, i slaget ved Uhud, indtil hans højre hånd blev lammet?",
+      "option1": "Talha bin Obaid",
+      "option2": "Saad bin Moaz",
+      "option3": "Abdullah bin Masood",
+      "option4": "Bilal bin Rabah",
+      "trueAnswer": "Talha bin Obaid"
+    },
+    {
+      "question": "Hvem opdagede, at jorden kredser om solen?",
+      "option1": "Isaac Newton",
+      "option2": "Nicolaus Copernicus",
+      "option3": "Sokrates",
+      "option4": "Anonym",
+      "trueAnswer": "Nicolaus Copernicus"
+    },
+    {
+      "question": "Hvilken planet har flest måner?",
+      "option1": "Pluto",
+      "option2": "Saturn",
+      "option3": "jorden",
+      "option4": "Mars",
+      "trueAnswer": "Saturn"
+    },
+    {
+      "question": "Hvor mange suraer i den hellige Koran?",
+      "option1": "112",
+      "option2": "116",
+      "option3": "100",
+      "option4": "114",
+      "trueAnswer": "114"
+    },
+    {
+      "question": "Hvor mange vers i den hellige Koran?",
+      "option1": "6246",
+      "option2": "6236",
+      "option3": "6226",
+      "option4": "6216",
+      "trueAnswer": "6236"
+    },
+    {
+      "question": "Hvilket land har vundet flest verdensmesterskaber?",
+      "option1": "Argentina",
+      "option2": "Tyskland",
+      "option3": "Brasilien",
+      "option4": "England",
+      "trueAnswer": "Brasilien"
+    },
+    {
+      "question": "Hvor mange knogler har vi i et øre?",
+      "option1": "9",
+      "option2": "6",
+      "option3": "3",
+      "option4": "1",
+      "trueAnswer": "3"
+    },
+    {
+      "question": "Hvilket Netflix-program havde flest streamingvisninger i 2021?",
+      "option1": "Game of Thrones",
+      "option2": "Peaky Blinders",
+      "option3": "Spil blæksprutte",
+      "option4": "La Casa De Papel",
+      "trueAnswer": "Spil blæksprutte"
+    },
+    {
+      "question": "Hvad er verset, hvor alle bogstaverne i det arabiske sprog samles?",
+      "option1": "Det sidste vers i Surah Al-Fath",
+      "option2": "al-Kursi vrse",
+      "option3": "Det sidste vers af Surah Al-Baqarah",
+      "option4": "Det første vers af Surah Al-Kahf",
+      "trueAnswer": "Det sidste vers i Surah Al-Fath"
+    },
+    {
+      "question": "Hvad er suraen, der ikke begynder med basmalah?",
+      "option1": "Surah Al-Jumu'ah",
+      "option2": "Al-Fatihah",
+      "option3": "Surah Tawbah",
+      "option4": "Der er intet svar",
+      "trueAnswer": "Surah Tawbah"
+    },
+    {
+      "question": "Hvad er verdens hurtigste fugl?",
+      "option1": "Vandrefalken",
+      "option2": "Corvus",
+      "option3": "Spætte",
+      "option4": "Papegøje",
+      "trueAnswer": "Vandrefalken"
+    },
+    {
+      "question": "Hvad er den første valuta i den islamiske stats historie?",
+      "option1": "Dinar",
+      "option2": "Riyal",
+      "option3": "Dirhams",
+      "option4": "Pund",
+      "trueAnswer": "Dinar"
+    },
+    {
+      "question": "Hvad er navnet på den retfærdige tjener, som var ledsaget af Guds profet, Moses, fred være med ham?",
+      "option1": "Al-Khidr",
+      "option2": "Zulkarnain",
+      "option3": "Abraham, fred være med ham",
+      "option4": "Zakariya, fred være med ham",
+      "trueAnswer": "Al-Khidr"
+    },
+    {
+      "question": "Blandt de marine væsner klassificerede forskere en af ​​dem som den mest intelligente, så hvad er dens navn?",
+      "option1": "Delfin",
+      "option2": "Papegøje",
+      "option3": "Pingvin",
+      "option4": "Hund",
+      "trueAnswer": "Delfin"
+    },
+    {
+      "question": "Hvilket hav adskiller Europa fra Afrika?",
+      "option1": "Middelhavet",
+      "option2": "Det Røde Hav",
+      "option3": "Arabiske Hav",
+      "option4": "Det sorte Hav",
+      "trueAnswer": "Middelhavet"
+    },
+    {
+      "question": "Hvilken farve har giraffens tunge?",
+      "option1": "Rød",
+      "option2": "Grøn",
+      "option3": "Blå",
+      "option4": "Sort",
+      "trueAnswer": "Blå"
+    },
+    {
+      "question": "Hvilken farve er der i 75 % af landes flag?",
+      "option1": "Rød",
+      "option2": "Grøn",
+      "option3": "Blå",
+      "option4": "Sort",
+      "trueAnswer": "Grøn"
+    },
+    {
+      "question": "I hvilket år fandt Tjernobyl-katastrofen sted?",
+      "option1": "1988",
+      "option2": "1986",
+      "option3": "1886",
+      "option4": "1990",
+      "trueAnswer": "1986"
+    },
+    {
+      "question": "Hvad er måleenheden for et magnetfelt?",
+      "option1": "Tesla",
+      "option2": "Volt",
+      "option3": "Ampere",
+      "option4": "Anden",
+      "trueAnswer": "Tesla"
+    },
+    {
+      "question": "Hvad forbliver konstant, når lyd bevæger sig fra luft til vand?",
+      "option1": "Fart",
+      "option2": "Ubeslutsomhed",
+      "option3": "Energisituation",
+      "option4": "Ikke noget",
+      "trueAnswer": "Ubeslutsomhed"
+    },
+    {
+      "question": "Hvis du har en hul metalkugle i en cirkulær form, hvad vil rumfanget af hulrummet være, når kuglen er opvarmet?",
+      "option1": "større end den originale størrelse",
+      "option2": "mindre end den originale størrelse",
+      "option3": "lig med den originale størrelse",
+      "option4": "Dobbelt den originale størrelse",
+      "trueAnswer": "større end den originale størrelse"
+    },
+    {
+      "question": "Hvad er årsagen til formen af ​​sfæriske regndråber?",
+      "option1": "Energisituation",
+      "option2": "Overfladespænding",
+      "option3": "Tyngdekraft",
+      "option4": "Regnens hastighed",
+      "trueAnswer": "Overfladespænding"
+    },
+    {
+      "question": "Hvilken enhed bruges til at måle tryk?",
+      "option1": "Pascal",
+      "option2": "Tesla",
+      "option3": "KG",
+      "option4": "Newton",
+      "trueAnswer": "Pascal"
+    },
+    {
+      "question": "Hvor mange år afholdes OL hvert år?",
+      "option1": "4 år",
+      "option2": "3 år",
+      "option3": "2 år",
+      "option4": "1 år",
+      "trueAnswer": "4 år"
+    },
+    {
+      "question": "Hvor mange spillere har et baseballhold?",
+      "option1": "3 spillere",
+      "option2": "6 spillere",
+      "option3": "9 spillere",
+      "option4": "12 spillere",
+      "trueAnswer": "9 spillere"
+    },
+    {
+      "question": "Hvad er resultatet af at dividere 121 med 11?",
+      "option1": "9",
+      "option2": "11",
+      "option3": "12",
+      "option4": "10",
+      "trueAnswer": "11"
+    },
+    {
+      "question": "Produktet på 8 x 60",
+      "option1": "480",
+      "option2": "490",
+      "option3": "580",
+      "option4": "590",
+      "trueAnswer": "480"
+    },
+    {
+      "question": "Hvad er det næste primtal efter 7?",
+      "option1": "11",
+      "option2": "18",
+      "option3": "16",
+      "option4": "21",
+      "trueAnswer": "11"
+    },
+    {
+      "question": "131 x 0 x 300 x 4",
+      "option1": "1100",
+      "option2": "0",
+      "option3": "4080",
+      "option4": "2020",
+      "trueAnswer": "0"
+    },
+    {
+      "question": "23 + 3 ÷ 3",
+      "option1": "22",
+      "option2": "23",
+      "option3": "24",
+      "option4": "25",
+      "trueAnswer": "24"
+    },
+    {
+      "question": "Hvor mange måneder har 30 dage?",
+      "option1": "7",
+      "option2": "5",
+      "option3": "4",
+      "option4": "1",
+      "trueAnswer": "4"
+    },
+    {
+      "question": "Resultat af følgende tal: 5,23 8,79",
+      "option1": "14.35",
+      "option2": "14.05",
+      "option3": "14.02",
+      "option4": "14,52",
+      "trueAnswer": "14.02"
+    },
+    {
+      "question": "Hvor meget er nul divideret med ethvert tal?",
+      "option1": "Nummeret",
+      "option2": "0",
+      "option3": "1",
+      "option4": "Opdeling kan ikke ske",
+      "trueAnswer": "0"
+    },
+    {
+      "question": "Hvad er Libanons hovedstad?",
+      "option1": "Cairo",
+      "option2": "Tokyo",
+      "option3": "Beirut",
+      "option4": "Berlin",
+      "trueAnswer": "Beirut"
+    },
+    {
+      "question": "Hvad er hovedstaden i Japan?",
+      "option1": "Beirut",
+      "option2": "Cairo",
+      "option3": "Berlin",
+      "option4": "Tokyo",
+      "trueAnswer": "Tokyo"
+    },
+    {
+      "question": "Hvad er hovedstaden i Egypten?",
+      "option1": "Cairo",
+      "option2": "Tokyo",
+      "option3": "Abu Dhabi",
+      "option4": "Riyadh",
+      "trueAnswer": "Cairo"
+    },
+    {
+      "question": "Hvad er hovedstaden i Tyskland?",
+      "option1": "Berlin",
+      "option2": "Tokyo",
+      "option3": "Cairo",
+      "option4": "Beirut",
+      "trueAnswer": "Berlin"
+    },
+    {
+      "question": "Hvad er hovedstaden i Saudi-Arabien?",
+      "option1": "Berlin",
+      "option2": "Riyadh",
+      "option3": "Muscat",
+      "option4": "Beirut",
+      "trueAnswer": "Riyadh"
+    },
+    {
+      "question": "Hvad er hovedstaden i UAE?",
+      "option1": "Abu Dhabi",
+      "option2": "Beirut",
+      "option3": "Muscat",
+      "option4": "Berlin",
+      "trueAnswer": "Abu Dhabi"
+    },
+    {
+      "question": "Hvad er hovedstaden i Oman?",
+      "option1": "Beirut",
+      "option2": "Riyadh",
+      "option3": "Muscat",
+      "option4": "Cairo",
+      "trueAnswer": "Muscat"
+    },
+    {
+      "question": "Hvad er det største arabiske Golf-land målt i areal?",
+      "option1": "Saudi Arabien",
+      "option2": "UAE",
+      "option3": "Irak",
+      "option4": "Bahrain",
+      "trueAnswer": "Saudi Arabien"
+    },
+    {
+      "question": "Hvad er det mindste Arabiske Golf-land målt i areal?",
+      "option1": "Saudi Arabien",
+      "option2": "UAE",
+      "option3": "Irak",
+      "option4": "Bahrain",
+      "trueAnswer": "Bahrain"
+    },
+    {
+      "question": "Hvad er den hurtigste transportform, der er tilgængelig i øjeblikket?",
+      "option1": "Flyet",
+      "option2": "Toget",
+      "option3": "Bilen",
+      "option4": "Motorcyklen",
+      "trueAnswer": "Flyet"
+    },
+    {
+      "question": "Hvad er navnet på den islamiske stat, der tog Istanbul som hovedstad?",
+      "option1": "Ayyubid stat",
+      "option2": "osmanniske imperium",
+      "option3": "Umayyad stat",
+      "option4": "Fatimid tilstand",
+      "trueAnswer": "osmanniske imperium"
+    },
+    {
+      "question": "Hvor mange farver består en regnbue af?",
+      "option1": "3",
+      "option2": "5",
+      "option3": "7",
+      "option4": "9",
+      "trueAnswer": "7"
+    },
+    {
+      "question": "Hvad er hovedstaden i Etiopien?",
+      "option1": "Addis Abeba",
+      "option2": "Cairo",
+      "option3": "Buenos Aires",
+      "option4": "Canberra",
+      "trueAnswer": "Addis Abeba"
+    },
+    {
+      "question": "Hvor mange bogstaver har det engelske sprog?",
+      "option1": "21",
+      "option2": "28",
+      "option3": "32",
+      "option4": "26",
+      "trueAnswer": "26"
+    },
+    {
+      "question": "Hvad er det største plateau i verden?",
+      "option1": "tibetansk plateau",
+      "option2": "Adrar plateau",
+      "option3": "Hijaz plateau",
+      "option4": "Hadramout Plateau",
+      "trueAnswer": "tibetansk plateau"
+    },
+    {
+      "question": "Hvad fremstilles stoffet ved at blande kobber og tin sammen?",
+      "option1": "Kobolt",
+      "option2": "Sølv",
+      "option3": "Bronze",
+      "option4": "Tin",
+      "trueAnswer": "Bronze"
+    },
+    {
+      "question": "Hvad er hovedårsagen til malaria?",
+      "option1": "Kattene",
+      "option2": "Kvindemyg",
+      "option3": "Hunde",
+      "option4": "Elefant",
+      "trueAnswer": "Kvindemyg"
+    },
+    {
+      "question": "hvor mange arabiske lande er der?",
+      "option1": "20",
+      "option2": "22",
+      "option3": "24",
+      "option4": "26",
+      "trueAnswer": "22"
+    },
+    {
+      "question": "En krig, der varede 40 år i den præ-islamiske periode mellem stammerne Taghlib og Bakr, hvad hedder den?",
+      "option1": "arabisk krig",
+      "option2": "Bassous krig",
+      "option3": "Golfkrigen",
+      "option4": "Stammekrig",
+      "trueAnswer": "Bassous krig"
+    },
+    {
+      "question": "Hvilket dyr ser ud til at leve i en sneblok 33 dage?",
+      "option1": "Skorpionen",
+      "option2": "Kvindemyg",
+      "option3": "Hunde",
+      "option4": "Elefant",
+      "trueAnswer": "Skorpionen"
+    },
+    {
+      "question": "Hvem opdagede multiplikationstabellen?",
+      "option1": "Sokrates",
+      "option2": "Pythagoras",
+      "option3": "Alkhawarizmi",
+      "option4": "Newton",
+      "trueAnswer": "Pythagoras"
+    },
+    {
+      "question": "En af de første til at sige hej til vores mester Muhammed blandt ledsagerne.",
+      "option1": "Omar bin al-khattab",
+      "option2": "Ali bin Abi Talib",
+      "option3": "Abu Dhar Al-Ghafari",
+      "option4": "En anden person",
+      "trueAnswer": "Abu Dhar Al-Ghafari"
+    },
+    {
+      "question": "Den hastighed, hvormed en bi slår med sin vinge i sekundet.",
+      "option1": "600",
+      "option2": "360",
+      "option3": "540",
+      "option4": "120",
+      "trueAnswer": "360"
+    },
+    {
+      "question": "En berømt bog for den arabiske verden, Abu Bakr al-Razi, så hvad er det?",
+      "option1": "Medicin og sygdomme",
+      "option2": "billede af leveren",
+      "option3": "Spirituel medicin",
+      "option4": "urtemedicin",
+      "trueAnswer": "Spirituel medicin"
+    },
+    {
+      "question": "Hvor mange måneder er en hunelefants drægtighed?",
+      "option1": "9 måneder",
+      "option2": "11 måneder",
+      "option3": "22 måneder",
+      "option4": "32 måneder",
+      "trueAnswer": "22 måneder"
+    },
+    {
+      "question": "Hvorfor ser planterne mest grønne ud?",
+      "option1": "Fordi det ikke indeholder klorofyl",
+      "option2": "Fordi det indeholder klorofyl",
+      "option3": "Fordi det indeholder stivelse",
+      "option4": "Fordi det ikke indeholder stivelse",
+      "trueAnswer": "Fordi det indeholder klorofyl"
+    },
+    {
+      "question": "Ved du, hvor mange liter blod der er i en person?",
+      "option1": "3",
+      "option2": "6",
+      "option3": "9",
+      "option4": "12",
+      "trueAnswer": "6"
+    },
+    {
+      "question": "Måleenhed for lyd",
+      "option1": "dB",
+      "option2": "Ω",
+      "option3": "V",
+      "option4": "jeg",
+      "trueAnswer": "dB"
+    },
+    {
+      "question": "Hvor mange celler er der i den voksne menneskekrop?",
+      "option1": "23 milliarder celler",
+      "option2": "32 milliarder celler",
+      "option3": "46 milliarder celler",
+      "option4": "64 milliarder celler",
+      "trueAnswer": "32 milliarder celler"
+    },
+    {
+      "question": "Kender du vitaminet, der er ansvarligt for at styrke synet?",
+      "option1": "Vitamin A",
+      "option2": "Vitamin B",
+      "option3": "vitamin C",
+      "option4": "D-vitamin",
+      "trueAnswer": "Vitamin A"
+    },
+    {
+      "question": "Hvor mange år fandt VM-kampen mellem holdene sted?",
+      "option1": "1902 ",
+      "option2": "1884",
+      "option3": "1930",
+      "option4": "1963",
+      "trueAnswer": "1930"
+    },
+    {
+      "question": "Hun vandt VM to gange i træk, hvem er hun?",
+      "option1": "Italien",
+      "option2": "Tyskland",
+      "option3": "Brasilien",
+      "option4": "England",
+      "trueAnswer": "Italien"
+    },
+    {
+      "question": "Hvad er antallet af udmattelser nævnt i den hellige Koran?",
+      "option1": "12",
+      "option2": "13",
+      "option3": "14",
+      "option4": "15",
+      "trueAnswer": "15"
+    },
+    {
+      "question": "Hvem var den første til at opdage dominospillet?",
+      "option1": "babyloniere",
+      "option2": "tyskere",
+      "option3": "arabere",
+      "option4": "Japanerne",
+      "trueAnswer": "babyloniere"
+    },
+    {
+      "question": "De er de første til at omgå Kabaen.",
+      "option1": "Mennesker",
+      "option2": "Engle",
+      "option3": "Jinn",
+      "option4": "Der er intet svar",
+      "trueAnswer": "Engle"
+    },
+    {
+      "question": "Hvor mange fod for en myre?",
+      "option1": "4",
+      "option2": "2",
+      "option3": "6",
+      "option4": "8",
+      "trueAnswer": "6"
+    },
+    {
+      "question": "Hvad er den første moske bygget i Egypten?",
+      "option1": "Amr Ibn Al-Aas-moskeen",
+      "option2": "Muhammad Ali-moskeen",
+      "option3": "Al-Azhar-moskeen",
+      "option4": "Al-Hussein-moskeen",
+      "trueAnswer": "Amr Ibn Al-Aas-moskeen"
+    },
+    {
+      "question": "Hvad er antallet af tænder i katten?",
+      "option1": "30",
+      "option2": "40",
+      "option3": "50",
+      "option4": "60",
+      "trueAnswer": "40"
+    },
+    {
+      "question": "Hvad er det hurtigste dyr i verden?",
+      "option1": "Hesten",
+      "option2": "Løven",
+      "option3": "Gepard",
+      "option4": "Tiger",
+      "trueAnswer": "Gepard"
+    },
+    {
+      "question": "Hvad er antallet af hjerter i en blæksprutte?",
+      "option1": "0",
+      "option2": "1",
+      "option3": "2",
+      "option4": "3",
+      "trueAnswer": "3"
+    },
+    {
+      "question": "Hvad er det tungeste dyr på planeten?",
+      "option1": "Blåhvalen",
+      "option2": "Elefanten",
+      "option3": "Hajer",
+      "option4": "Tunfisk",
+      "trueAnswer": "Blåhvalen"
+    },
+    {
+      "question": "Engang underskrevet Khudaibiya?",
+      "option1": "år 1 AH",
+      "option2": "år 3 AH",
+      "option3": "år 6 AH",
+      "option4": "år 9 AH",
+      "trueAnswer": "år 6 AH"
+    },
+    {
+      "question": "Hvad refererer begrebet sort guld til?",
+      "option1": "kulstof",
+      "option2": "Dødt hav",
+      "option3": "petroleum",
+      "option4": "kul",
+      "trueAnswer": "petroleum"
+    },
+    {
+      "question": "En verdensberømt egyptisk videnskabsmand, der vandt Nobelprisen; ",
+      "option1": "Farouk Zewail",
+      "option2": "Ahmed El-Baz",
+      "option3": "Farouk El-Baz",
+      "option4": "Ahmed Zewail",
+      "trueAnswer": "Ahmed Zewail"
+    },
+    {
+      "question": "Khufu-pyramiden i Giza er den store pyramide, hvor høj er den?",
+      "option1": "99 meter",
+      "option2": "121 meter",
+      "option3": "138 meter",
+      "option4": "142 meter",
+      "trueAnswer": "138 meter"
+    },
+    {
+      "question": "Hvilket land har den største befolkning i verden?",
+      "option1": "Kina",
+      "option2": "Indien",
+      "option3": "Malaysia",
+      "option4": "Japan",
+      "trueAnswer": "Kina"
+    },
+    {
+      "question": "Det er den største golf i verden; ",
+      "option1": "Den Mexicanske Golf",
+      "option2": "Den Bengalske Bugt",
+      "option3": "Arabiske Golf",
+      "option4": "Persiske Golf",
+      "trueAnswer": "Den Mexicanske Golf"
+    },
+    {
+      "question": "Hvad er det arabiske land, hvor byen Jerusalem ligger?",
+      "option1": "Egypten",
+      "option2": "Saudi Arabien",
+      "option3": "Palæstina",
+      "option4": "Libanon",
+      "trueAnswer": "Palæstina"
+    },
+    {
+      "question": "en videnskabsmand, der beviste og opdagede loven om gravitationel tiltrækning; ",
+      "option1": "Addison",
+      "option2": "Newton",
+      "option3": "Marconi",
+      "option4": "Hertz",
+      "trueAnswer": "Newton"
+    },
+    {
+      "question": "Hvem er menneskers mor siden oldtiden?",
+      "option1": "Mariam",
+      "option2": "Eva",
+      "option3": "ayishah",
+      "option4": "Fatema",
+      "trueAnswer": "Eva"
+    },
+    {
+      "question": "Hvad er det første, der er skabt af mennesker?",
+      "option1": "Adam",
+      "option2": "Ibrahim",
+      "option3": "Noah",
+      "option4": "Ismael",
+      "trueAnswer": "Adam"
+    },
+    {
+      "question": "Hvilken by er hovedstaden i Tyrkiet?",
+      "option1": "Istanbul",
+      "option2": "Antalya",
+      "option3": "Ankara",
+      "option4": "Qastamoni",
+      "trueAnswer": "Ankara"
+    },
+    {
+      "question": "Hvad er det eneste dyr, hvis øjne er åbne, mens de sover?",
+      "option1": "Løven",
+      "option2": "Hval",
+      "option3": "delfin",
+      "option4": "Kamel",
+      "trueAnswer": "delfin"
+    },
+    {
+      "question": "Hvilket dyr har den stærkeste hukommelse i verden?",
+      "option1": "Løven",
+      "option2": "Hval",
+      "option3": "delfin",
+      "option4": "Kamel",
+      "trueAnswer": "Kamel"
+    },
+    {
+      "question": "Hvad er den første fugl, der dukkede op på Jorden?",
+      "option1": "kragen",
+      "option2": "falk",
+      "option3": "spurv",
+      "option4": "ørn",
+      "trueAnswer": "kragen"
+    },
+    {
+      "question": "Der er et land, der lancerede et atomangreb på Hiroshima og Nagasaki, så hvad er dette land?",
+      "option1": "England",
+      "option2": "Amerikas Forenede Stater",
+      "option3": "Tyskland",
+      "option4": "Frankrig",
+      "trueAnswer": "Amerikas Forenede Stater"
+    },
+    {
+      "question": "Hvilket dyr betragtes som det smarteste hvirvelløse dyr i hele verden?",
+      "option1": "fisk",
+      "option2": "Hval",
+      "option3": "blæksprutte",
+      "option4": "delfin",
+      "trueAnswer": "blæksprutte"
+    },
+    {
+      "question": "Hvor mange arabiske lande er der på det afrikanske kontinent?",
+      "option1": "9",
+      "option2": "12",
+      "option3": "6",
+      "option4": "8",
+      "trueAnswer": "9"
+    },
+    {
+      "question": "Den længste flod i verden?",
+      "option1": "Yangtze-floden",
+      "option2": "Amazonfloden",
+      "option3": "Nilen",
+      "option4": "Floden findes ikke her",
+      "trueAnswer": "Amazonfloden"
+    },
+    {
+      "question": "De stærkeste typer sten, hvad er de?",
+      "option1": "Kalksten",
+      "option2": "perler",
+      "option3": "diamant",
+      "option4": "guld",
+      "trueAnswer": "diamant"
+    },
+    {
+      "question": "I hvilken by blev imam Ahmed bin Hanbal født?",
+      "option1": "Mekka",
+      "option2": "Nordafrika",
+      "option3": "øst Europa",
+      "option4": "Bagdad",
+      "trueAnswer": "Bagdad"
+    },
+    {
+      "question": "På hvilket kontinent ligger staten Palæstina?",
+      "option1": "Sydamerika",
+      "option2": "Europa",
+      "option3": "Asien",
+      "option4": "Afrika",
+      "trueAnswer": "Asien"
+    },
+    {
+      "question": "Det hurtigste havdyr, hvad er det?",
+      "option1": "tunfisk",
+      "option2": "Hajer",
+      "option3": "Hval",
+      "option4": "Søhest",
+      "trueAnswer": "tunfisk"
+    }
+  ]
+}

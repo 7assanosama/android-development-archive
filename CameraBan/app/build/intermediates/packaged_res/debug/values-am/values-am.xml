@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_info">የመተግበሪያ መረጃ</string>
+    <string name="app_name">የካሜራ እገዳ</string>
+    <string name="apps_using_camera_permission">የካሜራ ፍቃድ የሚጠቀሙ መተግበሪያዎች</string>
+    <string name="are_you_sure_you_want_exit_app">መውጣት እንደሚፈልጉ እርግጠኛ ነዎት።</string>
+    <string name="cameras_are_locked">ካሜራዎች ተቆልፈዋል</string>
+    <string name="cameras_are_unlocked">ካሜራዎች ተከፍተዋል።</string>
+    <string name="cant_continue_using_app">መተግበሪያን መጠቀም መቀጠል አይቻልም።</string>
+    <string name="chose_any_app">ማንኛውንም መተግበሪያ ይምረጡ</string>
+    <string name="device_admin_enabled">እናመሰግናለን የመሣሪያ አስተዳዳሪ ንቁ ነው።</string>
+    <string name="el_qaiser_apps_in_play_store">El Qaiser መተግበሪያዎች በ play store ላይ</string>
+    <string name="launch_camera_app">የካሜራ መተግበሪያን ያስጀምሩ</string>
+    <string name="lock_cameras">ካሜራዎችን ቆልፍ</string>
+    <string name="no_i_want_to_stay">አይ፣ መቆየት እፈልጋለሁ</string>
+    <string name="no_prem_desc">ይቅርታ ለመቀጠል መተግበሪያን እንደ "የመሳሪያ አስተዳዳሪ ፍቃድ" ማዘጋጀት አለብን።</string>
+    <string name="open_App">መተግበሪያን ክፈት</string>
+    <string name="package_name">የጥቅል ስም:</string>
+    <string name="rate_app">መተግበሪያ ደረጃ ይስጡ</string>
+    <string name="share_app">መተግበሪያ አጋራ</string>
+    <string name="tap_shield_to_lock_or_unlock">ለመቆለፍ ወይም ለመክፈት ጋሻን ይንኩ።</string>
+    <string name="total_apps_count">ጠቅላላ መተግበሪያዎች፡-</string>
+    <string name="uninstall_application">መተግበሪያን አራግፍ</string>
+    <string name="uninstall_desc">የመሣሪያ አስተዳዳሪ ፈቃድ ተወግዷል መተግበሪያን አሁን ማራገፍ ይችላሉ።</string>
+    <string name="unlock_cameras">ካሜራዎችን ይክፈቱ</string>
+    <string name="unsupported_device">የእርስዎ መሣሪያ አይደገፍም፣ ነገር ግን እርግጠኛ ይሁኑ፣ የስህተት መግለጫ ልከናል እና ለማስተካከል እየሰራን ነው። ሁኔታውን ስለተረዱ እናመሰግናለን።</string>
+    <string name="yes">አዎ</string>
+</resources>

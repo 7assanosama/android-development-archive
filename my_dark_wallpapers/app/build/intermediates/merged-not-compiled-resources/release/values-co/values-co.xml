@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="add_to_favorite">Aghjunghjite à u favuritu</string>
+    <string name="add_to_trash">Aghjunghjite à a basura</string>
+    <string name="added_to_favorite">Aggiuntu à u favuritu</string>
+    <string name="added_to_trash">Aggiuntu à a basura</string>
+    <string name="check_network">Verificate a vostra reta</string>
+    <string name="chose_any_app">Sceglite qualsiasi app:</string>
+    <string name="double_click_to_add_to_trash">Cliccate doppiu per aghjunghje à a basura</string>
+    <string name="downloading">Scaricamentu di risorse. Per piacè aspettate…</string>
+    <string name="no_content_found">Nisun cuntenutu trovu</string>
+    <string name="other">Altru</string>
+    <string name="permanently_delete">Elimina permanentemente</string>
+    <string name="press_to_start_download">Press per inizià a scaricazione</string>
+    <string name="rate_app">App di valuta</string>
+    <string name="recovery">Recuperazione</string>
+    <string name="recycle_bin">Recycle Bin</string>
+    <string name="remove_from_favourites">Eliminate da i preferiti</string>
+    <string name="save">Salvà</string>
+    <string name="save_done">Salvà fattu</string>
+    <string name="set_as_wallpaper">Pone cum\'è wallpaper</string>
+    <string name="share">sparte</string>
+    <string name="share_app">Condividi l\'app</string>
+    <string name="wallpaper_set">U wallpaper hè statu stabilitu</string>
+    <string name="welcome_desc">Avemu bisognu di scaricà risorse di l\'app per cuntinuà.</string>
+    <string name="you_loved">Avete amatu</string>
+</resources>

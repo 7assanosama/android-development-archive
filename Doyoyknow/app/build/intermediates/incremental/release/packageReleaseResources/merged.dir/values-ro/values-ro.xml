@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Stii tu</string>
+    <string name="ask_me_questions_game">Întreabă-mă - joc de întrebări</string>
+    <string name="chose_any_app">Alegeți o aplicație pentru a partaja linkul</string>
+    <string name="do_you_really_want_out">Chiar vrei sa iesi?</string>
+    <string name="downloading">Veți putea folosi aplicația în câteva secunde</string>
+    <string name="exit">Ieșire</string>
+    <string name="hello_you_have_20_questions_to_answer_and_for_each_question_you_have_9_seconds_your_score_will_appear_at_the_end_of_the_game">Bună ziua, aveți 20 de întrebări la care să răspundeți, iar pentru fiecare întrebare aveți 9 secunde, scorul dvs. va apărea la sfârșitul jocului</string>
+    <string name="language">Limba</string>
+    <string name="more_of_our_apps">Mai multe dintre aplicațiile noastre</string>
+    <string name="play_again">Joaca din nou</string>
+    <string name="rate_app">Evaluați aplicația</string>
+    <string name="read_more">Citeste mai mult</string>
+    <string name="share_app">Partajați aplicația</string>
+    <string name="start">start</string>
+    <string name="the_correct_answer">Răspunsul corect :</string>
+    <string name="welcome">Bine ati venit</string>
+    <string name="welcome_desc">Bine ați venit la aplicația \"Știi\" Pregătim totul pentru tine. Veți putea folosi aplicația în câteva secunde</string>
+    <string name="you_chose">tu ai ales :</string>
+    <string name="you_loved">ai iubit</string>
+    <string name="your_score_is">scorul tau este</string>
+</resources>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">तुम्हाला माहीत आहे का</string>
+    <string name="ask_me_questions_game">मला विचारा - प्रश्नांचा खेळ</string>
+    <string name="chose_any_app">लिंक शेअर करण्यासाठी अॅप निवडा</string>
+    <string name="do_you_really_want_out">तुम्हाला खरोखर बाहेर हवे आहे का?</string>
+    <string name="downloading">आपण काही सेकंदात अनुप्रयोग वापरण्यास सक्षम असाल</string>
+    <string name="exit">बाहेर पडा</string>
+    <string name="hello_you_have_20_questions_to_answer_and_for_each_question_you_have_9_seconds_your_score_will_appear_at_the_end_of_the_game">नमस्कार, तुमच्याकडे 20 प्रश्नांची उत्तरे आहेत आणि प्रत्येक प्रश्नासाठी तुमच्याकडे 9 सेकंद आहेत, तुमचा स्कोअर गेमच्या शेवटी दिसेल</string>
+    <string name="language">इंग्रजी</string>
+    <string name="more_of_our_apps">आमचे अधिक अॅप्स</string>
+    <string name="play_again">परत खेळ</string>
+    <string name="rate_app">अॅपला रेट करा</string>
+    <string name="read_more">पुढे वाचा</string>
+    <string name="share_app">अॅप शेअर करा</string>
+    <string name="start">सुरू करा</string>
+    <string name="the_correct_answer">योग्य उत्तर:</string>
+    <string name="welcome">स्वागत आहे</string>
+    <string name="welcome_desc">\"तुम्हाला माहीत आहे का\" अॅप्लिकेशनमध्ये स्वागत आहे आम्ही तुमच्यासाठी सर्व काही तयार करत आहोत. आपण काही सेकंदात अनुप्रयोग वापरण्यास सक्षम असाल</string>
+    <string name="you_chose">आपण निवडले:</string>
+    <string name="you_loved">आपण प्रेम केले</string>
+    <string name="your_score_is">तुमचा स्कोअर आहे</string>
+</resources>

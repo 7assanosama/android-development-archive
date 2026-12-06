@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_info">Programos informacija</string>
+    <string name="app_name">Kameros draudimas</string>
+    <string name="apps_using_camera_permission">Programos, naudojančios fotoaparato leidimą</string>
+    <string name="are_you_sure_you_want_exit_app">Ar tikrai norite išeiti.</string>
+    <string name="cameras_are_locked">Kameros užrakintos</string>
+    <string name="cameras_are_unlocked">Kameros atrakintos</string>
+    <string name="cant_continue_using_app">Negalima toliau naudoti programos.</string>
+    <string name="chose_any_app">Pasirinkite bet kurią programą:</string>
+    <string name="device_admin_enabled">Ačiū, įrenginio administratorius aktyvus.</string>
+    <string name="el_qaiser_apps_in_play_store">„El Qaiser“ programos „Play“ parduotuvėje</string>
+    <string name="launch_camera_app">Paleiskite fotoaparato programą</string>
+    <string name="lock_cameras">Užrakinti kameras</string>
+    <string name="no_i_want_to_stay">Ne, aš noriu pasilikti</string>
+    <string name="no_prem_desc">Atsiprašome, norėdami tęsti, turime nustatyti programą kaip „įrenginio administratoriaus leidimą“.</string>
+    <string name="open_App">Atidarykite programą</string>
+    <string name="package_name">Paketo pavadinimas:</string>
+    <string name="rate_app">Įvertinkite programėlę</string>
+    <string name="share_app">Bendrinkite programą</string>
+    <string name="tap_shield_to_lock_or_unlock">Norėdami užrakinti arba atrakinti, bakstelėkite skydą.</string>
+    <string name="total_apps_count">Iš viso programų:</string>
+    <string name="uninstall_application">Pašalinkite programą</string>
+    <string name="uninstall_desc">Pašalintas įrenginio administratoriaus leidimas, dabar galite pašalinti programą.</string>
+    <string name="unlock_cameras">Atrakinti fotoaparatus</string>
+    <string name="unsupported_device">Jūsų įrenginys nepalaikomas, bet būkite tikri, išsiuntėme pranešimą apie klaidą ir stengiamės ją ištaisyti. Ačiū, kad supratote situaciją.</string>
+    <string name="yes">Taip</string>
+</resources>

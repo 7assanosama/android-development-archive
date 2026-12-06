@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_info">ข้อมูลแอป</string>
+    <string name="app_name">ห้ามใช้กล้อง</string>
+    <string name="apps_using_camera_permission">แอพที่ใช้การอนุญาตของกล้อง</string>
+    <string name="are_you_sure_you_want_exit_app">คุณแน่ใจหรือว่าต้องการออก</string>
+    <string name="cameras_are_locked">กล้องถูกล็อค</string>
+    <string name="cameras_are_unlocked">ปลดล็อคกล้องแล้ว</string>
+    <string name="cant_continue_using_app">ใช้แอปต่อไปไม่ได้</string>
+    <string name="chose_any_app">เลือกแอพใดก็ได้:</string>
+    <string name="device_admin_enabled">ขอบคุณผู้ดูแลระบบอุปกรณ์ที่ใช้งานอยู่</string>
+    <string name="el_qaiser_apps_in_play_store">แอพ El Qaiser บน play store</string>
+    <string name="launch_camera_app">เปิดแอปกล้อง</string>
+    <string name="lock_cameras">ล็อคกล้อง</string>
+    <string name="no_i_want_to_stay">ไม่ ฉันอยากอยู่ต่อ</string>
+    <string name="no_prem_desc">ขออภัย เราจำเป็นต้องตั้งค่าแอปเป็น "สิทธิ์ผู้ดูแลอุปกรณ์" เพื่อดำเนินการต่อ</string>
+    <string name="open_App">เปิดแอพ</string>
+    <string name="package_name">ชื่อแพ็คเกจ :</string>
+    <string name="rate_app">ให้คะแนนแอพ</string>
+    <string name="share_app">แชร์แอป</string>
+    <string name="tap_shield_to_lock_or_unlock">แตะโล่เพื่อล็อคหรือปลดล็อค</string>
+    <string name="total_apps_count">แอพทั้งหมด:</string>
+    <string name="uninstall_application">ถอนการติดตั้งแอพ</string>
+    <string name="uninstall_desc">ลบสิทธิ์ผู้ดูแลระบบอุปกรณ์แล้ว คุณสามารถถอนการติดตั้งแอปได้เลย</string>
+    <string name="unlock_cameras">ปลดล็อกกล้อง</string>
+    <string name="unsupported_device">อุปกรณ์ของคุณไม่รองรับ แต่โปรดวางใจได้ เราได้ส่งคำชี้แจงข้อผิดพลาดและเรากำลังดำเนินการแก้ไข ขอบคุณที่เข้าใจสถานการณ์</string>
+    <string name="yes">ใช่</string>
+</resources>

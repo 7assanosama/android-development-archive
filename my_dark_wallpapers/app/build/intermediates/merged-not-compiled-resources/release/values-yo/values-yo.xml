@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="add_to_favorite">Fi si ayanfẹ</string>
+    <string name="add_to_trash">Fi kun si idọti</string>
+    <string name="added_to_favorite">Fi kun si ayanfẹ</string>
+    <string name="added_to_trash">Fi kun si idọti</string>
+    <string name="check_network">Ṣayẹwo nẹtiwọki rẹ</string>
+    <string name="chose_any_app">Yan eyikeyi app:</string>
+    <string name="double_click_to_add_to_trash">Tẹ lẹmeji lati ṣafikun si idọti</string>
+    <string name="downloading">Gbigba awọn orisun. Jọwọ duro…</string>
+    <string name="no_content_found">Ko si akoonu ti a rii</string>
+    <string name="other">Omiiran</string>
+    <string name="permanently_delete">Parẹ patapata</string>
+    <string name="press_to_start_download">Tẹ lati bẹrẹ igbasilẹ</string>
+    <string name="rate_app">Oṣuwọn app</string>
+    <string name="recovery">Imularada</string>
+    <string name="recycle_bin">Atunlo Bin</string>
+    <string name="remove_from_favourites">Yọọ kuro ninu awọn ayanfẹ</string>
+    <string name="save">Fipamọ</string>
+    <string name="save_done">Fipamọ ti ṣe</string>
+    <string name="set_as_wallpaper">Ṣeto bi iṣẹṣọ ogiri</string>
+    <string name="share">Pinpin</string>
+    <string name="share_app">Pin ohun elo</string>
+    <string name="wallpaper_set">Iṣẹṣọ ogiri ti ṣeto</string>
+    <string name="welcome_desc">A nilo awọn orisun igbasilẹ app lati tẹsiwaju.</string>
+    <string name="you_loved">O nifẹ</string>
+</resources>

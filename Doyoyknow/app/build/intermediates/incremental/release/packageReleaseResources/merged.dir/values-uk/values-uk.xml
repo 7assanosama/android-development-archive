@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ви знаєте</string>
+    <string name="ask_me_questions_game">Гра "Задай мені - запитання".</string>
+    <string name="chose_any_app">Виберіть програму, щоб поділитися посиланням</string>
+    <string name="do_you_really_want_out">Ви дійсно хочете вийти?</string>
+    <string name="downloading">Ви зможете користуватися програмою протягом кількох секунд</string>
+    <string name="exit">Вихід</string>
+    <string name="hello_you_have_20_questions_to_answer_and_for_each_question_you_have_9_seconds_your_score_will_appear_at_the_end_of_the_game">Привіт, у вас є 20 запитань, на які ви маєте відповісти, і на кожне запитання у вас є 9 секунд, ваш рахунок з’явиться в кінці гри</string>
+    <string name="language">Мова</string>
+    <string name="more_of_our_apps">Більше наших програм</string>
+    <string name="play_again">Грати знову</string>
+    <string name="rate_app">Оцініть додаток</string>
+    <string name="read_more">Читати далі</string>
+    <string name="share_app">Поділитися програмою</string>
+    <string name="start">старт</string>
+    <string name="the_correct_answer">Правильна відповідь:</string>
+    <string name="welcome">Ласкаво просимо</string>
+    <string name="welcome_desc">Вітаємо в додатку \"Чи знаєте ви\" Ми все готуємо для вас. Ви зможете користуватися програмою протягом кількох секунд</string>
+    <string name="you_chose">ви вибрали:</string>
+    <string name="you_loved">Ви любили</string>
+    <string name="your_score_is">Ваша оцінка</string>
+</resources>

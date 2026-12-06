@@ -1,0 +1,1697 @@
+{
+  "data": [
+    {
+      "id": 1,
+      "img": "img1",
+      "title": "La roda de fusta més antiga del món",
+      "shortDesc": "La roda de fusta més antiga del món fa més de 5.000 anys",
+      "desc": "Es va trobar l'any 2002, aproximadament a 12 milles al sud de Ljubljana, la capital d'Eslovènia, i ara es troba al museu de la ciutat. ",
+      "date": "2002",
+      "url": "https://en.wikipedia.org/wiki/Ljubljana_Marshes_Wheel"
+    },
+    {
+      "id": 2,
+      "img": "img2",
+      "title": "El Sudan té 255 piràmides",
+      "shortDesc": "El Sudan té més piràmides que qualsevol país del món",
+      "desc": "El Sudan no només té més piràmides que Egipte, sinó que les xifres no són ni tan sols properes. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Nubian_pyramids"
+    },
+    {
+      "id": 3,
+      "img": "img3",
+      "title": "Àfrica als quatre hemisferis",
+      "shortDesc": "Hi ha parts d'Àfrica als quatre hemisferis",
+      "desc": "Per a les persones l'educació de les quals es va centrar en gran mesura en el món occidental, pot ser sorprenent esbrinar fins a quin punt és exactament el continent d'Àfrica. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Africa"
+    },
+    {
+      "id": 4,
+      "img": "img4",
+      "title": "La còrnia no conté vasos sanguinis",
+      "shortDesc": "La còrnia és una de les dues úniques parts del cos humà sense vasos sanguinis",
+      "desc": "La còrnia és la part clara de l'ull que cobreix la pupil·la i altres parts de l'ull. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Cornea"
+    },
+    {
+      "id": 5,
+      "img": "img5",
+      "title": "El primer llargmetratge d'animació del món",
+      "shortDesc": "El primer llargmetratge d'animació del món es va fer a l'Argentina",
+      "desc": "Fins i tot si coneixeu moltes curiositats de Disney, podríeu suposar que l'honor del primer llargmetratge d'animació pertany a la pel·lícula Blancaneus i els set nans de Walt Disney de 1937. ",
+      "date": "9/11/1917",
+      "url": "https://en.wikipedia.org/wiki/El_Ap%C3%B3stol"
+    },
+    {
+      "id": 6,
+      "img": "img6",
+      "title": "El pastís de xocolata alemany es va inventar a Texas",
+      "shortDesc": "La part \"alemanya\" del pastís de xocolata alemany prové d'un home americà, no d'un país europeu.",
+      "desc": "La part \"alemanya\" del pastís de xocolata alemany prové d'un home americà, no d'un país europeu. ",
+      "date": "13 de juny de 1957",
+      "url": ""
+    },
+    {
+      "id": 7,
+      "img": "img7",
+      "title": "Filipines",
+      "shortDesc": "Filipines consta de 7.641 illes",
+      "desc": "Filipines és un arxipèlag, el que significa que està format per un grup d'illes: 7.641 illes, per ser exactes. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Filipines"
+    },
+    {
+      "id": 8,
+      "img": "img8",
+      "title": "Ferrocarril Transiberià, el més llarg del món",
+      "shortDesc": "Un viatge d'anada amb el Ferrocarril Transiberià implica creuar 3.901 ponts",
+      "desc": "El Ferrocarril Transiberià no només és el ferrocarril més llarg de Rússia, sinó que també és el més llarg del món. ",
+      "date": "21 de juny de 1904",
+      "url": "https://en.wikipedia.org/wiki/Trans-Siberian_Railway"
+    },
+    {
+      "id": 9,
+      "img": "img9",
+      "title": "Hi ha prou or a la Terra per recobrir el planeta",
+      "shortDesc": "Suficient per cobrir tota la superfície de la Terra amb 1,5 peus d'or.",
+      "desc": "Resulta que hi ha força or al nostre planeta o, realment, al nostre planeta: el 99 per cent del metall preciós es pot trobar al nucli de la Terra, informa Discover Magazine. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 10,
+      "img": "img10",
+      "title": "Els éssers humans només poden utilitzar una petita fracció de l'aigua de la Terra",
+      "shortDesc": "els humans només poden utilitzar el 0,007 per cent d'aquesta aigua",
+      "desc": "A l'escola, ens van ensenyar que la major part (concretament, el 71%) de la superfície del planeta està coberta d'aigua. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Water"
+    },
+    {
+      "id": 11,
+      "img": "img11",
+      "title": "Riu Mississipí",
+      "shortDesc": "Es necessita una gota d'aigua 90 dies per recórrer tot el riu Mississipí",
+      "desc": "Amb 2.340 milles, el riu Mississipí és la tercera conca hidrogràfica més gran del món. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Riu_Mississippi"
+    },
+    {
+      "id": 12,
+      "img": "img12",
+      "title": "La gent una vegada menjava arsènic",
+      "shortDesc": "La gent una vegada menjava arsènic per millorar la seva pell",
+      "desc": "Probablement heu sentit a parlar de com molts dels cosmètics preferits dels victorians estaven plens d'arsènic, però empitjora. ",
+      "date": "segle XIX",
+      "url": "https://en.wikipedia.org/wiki/Arsenic"
+    },
+    {
+      "id": 13,
+      "img": "img13",
+      "title": "El Japó té una màquina expenedora per cada 40 persones",
+      "shortDesc": "Es creu que el Japó té una de les densitats de màquines expenedores més altes del món",
+      "desc": "Es creu que Japó té una de les densitats de màquines expenedores més altes del món, amb una per cada 40 persones al país. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 14,
+      "img": "img14",
+      "title": "McDonald's",
+      "shortDesc": "McDonald's va fer alguna vegada bròquil amb gust de xiclet",
+      "desc": "Aquest fet boig de McDonald's farà que les vostres papil·les gustatives s'arrosseguen. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 15,
+      "img": "img15",
+      "title": "Les primeres taronges no eren taronges",
+      "shortDesc": "Les taronges originals del sud-est asiàtic eren un híbrid mandarina-pomel, i en realitat eren verdes.",
+      "desc": "Les taronges originals del sud-est asiàtic eren un híbrid mandarina-pomel, i en realitat eren verdes. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 16,
+      "img": "img16",
+      "title": "Escòcia",
+      "shortDesc": "Escòcia té 421 paraules per a neu",
+      "desc": "Sí, 421! ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 17,
+      "img": "img17",
+      "title": "Proves de Samsung",
+      "shortDesc": "Samsung prova la durabilitat del telèfon amb un robot en forma de cul",
+      "desc": "La gent guarda els seus telèfons a les butxaques posteriors tot el temps, i és per això que Samsung va crear un robot amb forma de cul per \"seure\" als seus telèfons per assegurar-se que poden suportar la pressió. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 18,
+      "img": "img18",
+      "title": "Els bombers utilitzen agents humectants per fer que l'aigua sigui més humida",
+      "shortDesc": "Els productes químics redueixen la tensió superficial de l'aigua senzilla, de manera que és més fàcil de propagar-se i s'immergeix millor en els objectes, per això es coneix com \"aigua humida\".",
+      "desc": "Els productes químics redueixen la tensió superficial de l'aigua senzilla, de manera que és més fàcil de propagar-se i s'immergeix millor en els objectes, per això es coneix com \"aigua humida\".",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 19,
+      "img": "img19",
+      "title": "Gats",
+      "shortDesc": "Els gats tenen menys dits dels peus a les potes posteriors",
+      "desc": "Com la majoria de mamífers de quatre potes, els gats tenen cinc dits al davant, però les seves potes posteriors només tenen quatre dits. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 20,
+      "img": "img20",
+      "title": "Aquesta petita butxaca dels texans va ser dissenyada per guardar rellotges de butxaca",
+      "shortDesc": "Els texans originals només tenien quatre butxaques: aquella petita butxaca, més dues més al davant i només una al darrere.",
+      "desc": "Els texans originals només tenien quatre butxaques: aquella petita butxaca, més dues més al davant i només una al darrere.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 21,
+      "img": "img21",
+      "title": "La majoria dels personatges de Disney porten guants per mantenir l'animació senzilla",
+      "shortDesc": "Walt Disney podria haver estat el primer a posar guants als seus personatges, com es va veure a The Opry House de 1929, protagonitzada per Mickey Mouse.",
+      "desc": "Walt Disney podria haver estat el primer a posar guants als seus personatges, com es va veure a The Opry House de 1929, protagonitzada per Mickey Mouse. ",
+      "date": "1929",
+      "url": ""
+    },
+    {
+      "id": 22,
+      "img": "img22",
+      "title": "La bandera americana actual va ser dissenyada per un estudiant de secundària",
+      "shortDesc": "Va començar com un projecte escolar per a la classe d'història de primer any de Bob Heft l'any 1958 i només va obtenir un B-minus.",
+      "desc": "Va començar com un projecte escolar per a la classe d'història de primer any de Bob Heft l'any 1958 i només va obtenir un B-minus. ",
+      "date": "1958",
+      "url": "https://en.wikipedia.org/wiki/Flag_of_the_United_States"
+    },
+    {
+      "id": 23,
+      "img": "img23",
+      "title": "Les vaques no tenen dents frontals superiors",
+      "shortDesc": "Tenen molars a la part superior, a la part posterior de la boca, però on es pot esperar que els incisius superiors, les vaques, les ovelles i les cabres tenen una gruixuda capa de teixit anomenada coixinet dental. ",
+      "desc": "Tenen molars a la part superior, a la part posterior de la boca, però on es pot esperar que els incisius superiors, les vaques, les ovelles i les cabres tenen una gruixuda capa de teixit anomenada coixinet dental. ",
+      "date": "",
+      "url": "https://petkeen.com/do-cows-have-top-teeth/"
+    },
+    {
+      "id": 24,
+      "img": "img24",
+      "title": "Gràcies a la impressió 3D, la NASA bàsicament pot enviar eines per correu electrònic als astronautes",
+      "shortDesc": "Fer arribar equips nous a l'estació espacial solia trigar mesos o anys, però la nova tecnologia significa que les eines estan a punt en poques hores.",
+      "desc": "Fer arribar equips nous a l'estació espacial solia trigar mesos o anys, però la nova tecnologia significa que les eines estan a punt en poques hores.",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/3D_printing"
+    },
+    {
+      "id": 25,
+      "img": "img25",
+      "title": "Només una quarta part del desert del Sàhara és sorrenc",
+      "shortDesc": "La major part està coberta de grava, tot i que també conté muntanyes i oasis.",
+      "desc": "La major part està coberta de grava, tot i que també conté muntanyes i oasis. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 26,
+      "img": "img26",
+      "title": "Els plàtans creixen cap per avall",
+      "shortDesc": "O tècnicament, els pelem cap per avall. ",
+      "desc": "O tècnicament, els pelem cap per avall. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Banana"
+    },
+    {
+      "id": 27,
+      "img": "img27",
+      "title": "Hi havia volcans actius a la Lluna quan els dinosaures estaven vius",
+      "shortDesc": "La majoria dels volcans probablement van deixar d'erupcionar fa uns mil milions d'anys, però les troballes de la NASA han suggerit que encara podria haver-hi un flux de lava actiu fa 100 milions d'anys, quan els dinosaures encara estaven deambulant.",
+      "desc": "La majoria dels volcans probablement van deixar d'erupcionar fa uns mil milions d'anys, però les troballes de la NASA han suggerit que encara podria haver-hi un flux de lava actiu fa 100 milions d'anys, quan els dinosaures encara estaven deambulant.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 28,
+      "img": "img28",
+      "title": "Els nassos i les orelles humans es fan més grans a mesura que envellim",
+      "shortDesc": "És bastant comú veure l'afirmació que el nostre nas i les orelles són les úniques parts del nostre cos que segueixen creixent a mesura que envellim, però això no és exactament cert. ",
+      "desc": "És bastant comú veure l'afirmació que el nostre nas i les orelles són les úniques parts del nostre cos que segueixen creixent a mesura que envellim, però això no és exactament cert. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 29,
+      "img": "img29",
+      "title": "Mercedes va inventar un cotxe controlat per un joystick",
+      "shortDesc": "El joystick del cotxe d'aparador Mercedes F200 de 1966 controlava la velocitat i la direcció, substituint tant el volant com els pedals.",
+      "desc": "El joystick del cotxe d'aparador Mercedes F200 de 1966 controlava la velocitat i la direcció, substituint tant el volant com els pedals. ",
+      "date": "1966",
+      "url": ""
+    },
+    {
+      "id": 30,
+      "img": "img30",
+      "title": "El govern dels Estats Units va guardar tots els tuits públics del 2006 al 2017",
+      "shortDesc": "A partir del 2018, la Biblioteca del Congrés va decidir mantenir els tuits només \"de manera molt selectiva\", incloses les eleccions i aquells que tracten d'alguna cosa d'interès nacional, com ara les polítiques públiques.",
+      "desc": "A partir del 2018, la Biblioteca del Congrés va decidir mantenir els tuits només \"de manera molt selectiva\", incloses les eleccions i aquells que tracten d'alguna cosa d'interès nacional, com ara les polítiques públiques.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 31,
+      "img": "img31",
+      "title": "CIA i Starbucks",
+      "shortDesc": "La seu de la CIA té el seu propi Starbucks, però els baristes no escriuen noms a les tasses",
+      "desc": "Els seus rebuts diuen \"Botiga número 1\" en lloc de \"Starbucks\", i els seus treballadors necessiten una escorta per abandonar els seus llocs de treball.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 32,
+      "img": "img32",
+      "title": "Només hi ha una capital de l'estat dels Estats Units sense un McDonald's",
+      "shortDesc": "Montpelier, Vermont, no té cap d'aquests arcs daurats. ",
+      "desc": "Montpelier, Vermont, no té cap d'aquests arcs daurats. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 33,
+      "img": "img33",
+      "title": "Els europeus tenien por de menjar tomàquets quan es van introduir",
+      "shortDesc": "Els estudiosos creuen que Hernán Cortés va portar les llavors el 1519 amb la intenció que els fruits s'utilitzessin ornamentalment als jardins.",
+      "desc": "Els estudiosos creuen que Hernán Cortés va portar les llavors el 1519 amb la intenció que els fruits s'utilitzessin ornamentalment als jardins. ",
+      "date": "1519",
+      "url": "https://en.wikipedia.org/wiki/Tomato"
+    },
+    {
+      "id": 34,
+      "img": "img34",
+      "title": "L'inventor de l'aparell de microones va rebre només 2 dòlars pel seu descobriment",
+      "shortDesc": "Percy Spencer treballava com a investigador per a American Appliance Company (ara Raytheon) quan es va adonar que un radar que utilitzava ones electromagnètiques va fondre la barra de caramel a la butxaca.",
+      "desc": "Percy Spencer treballava com a investigador per a American Appliance Company (ara Raytheon) quan es va adonar que un radar que utilitzava ones electromagnètiques va fondre la barra de caramel a la butxaca. ",
+      "date": "",
+      "url": "url"
+    },
+    {
+      "id": 35,
+      "img": "img35",
+      "title": "La Torre Eiffel pot créixer més de sis polzades durant l'estiu",
+      "shortDesc": "Les altes temperatures fan que el ferro s'expandeixi.",
+      "desc": "Les altes temperatures fan que el ferro s'expandeixi.",
+      "date": "",
+      "url": "https://techiescientist.com/does-metal-expand-when-heated/"
+    },
+    {
+      "id": 36,
+      "img": "img36",
+      "title": "Els errors mèdics són una de les principals causes de mort",
+      "shortDesc": "Segons un equip d'investigació de la Johns Hopkins, 250.000 morts als Estats Units són causades per error mèdic cada any.",
+      "desc": "Segons un equip d'investigació de la Johns Hopkins, 250.000 morts als Estats Units són causades per error mèdic cada any. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 37,
+      "img": "img37",
+      "title": "Els mansos tenen més ossos del coll que les girafes",
+      "shortDesc": "Malgrat la diferència de longitud del coll, hi ha més ossos al coll d'un peress que d'una girafa.",
+      "desc": "Malgrat la diferència de longitud del coll, hi ha més ossos al coll d'un peress que d'una girafa. ",
+      "date": "",
+      "url": "https://www.cam.ac.uk/research/news/how-sloths-got-their-long-neck"
+    },
+    {
+      "id": 38,
+      "img": "img38",
+      "title": "Les abelles poden volar més alt que l'Everest",
+      "shortDesc": "Les abelles poden volar més enllà de 29.525 peus sobre el nivell del mar, segons National Geographic.",
+      "desc": "Les abelles poden volar més enllà de 29.525 peus sobre el nivell del mar, segons National Geographic. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 39,
+      "img": "img39",
+      "title": "Els antics egipcis utilitzaven ratolins morts per alleujar el mal de queixal",
+      "shortDesc": "A l'antic Egipte, la gent es posava un ratolí mort a la boca si tenia mal de queixal",
+      "desc": "A l'Antic Egipte, la gent es posava un ratolí mort a la boca si tenia mal de queixal, segons el llibre de Nathan Belofsky Strange Medicine: A Shocking History of Real Medical Practices Through the Ages. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 40,
+      "img": "img40",
+      "title": "Els humans han saltat més lluny que els cavalls als Jocs Olímpics",
+      "shortDesc": "El rècord mundial olímpic del salt de llargada humà més llarg és més gran que el rècord mundial del salt de llargada del cavall més llarg.",
+      "desc": "El rècord mundial olímpic del salt de llargada humà més llarg és més gran que el rècord mundial del salt de llargada del cavall més llarg. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 41,
+      "img": "img41",
+      "title": "El Japó va llançar Kit Kats inspirat en el sushi",
+      "shortDesc": "La botiga de xocolata Kit Kat de Tòquio va fer tres tipus de barres de xocolata que es van inspirar en el sushi, però que en realitat no tenien gust de peix cru.",
+      "desc": "Durant un temps limitat el 2017, la botiga de xocolata Kit Kat de Tòquio va fer tres tipus de barres de xocolata inspirades en el sushi, però que en realitat no tenien gust de peix cru. ",
+      "date": "2017",
+      "url": ""
+    },
+    {
+      "id": 42,
+      "img": "img42",
+      "title": "El 2015 es va enviar una cafetera exprés a l'espai",
+      "shortDesc": "Els amants del cafè apreciaran aquest interessant fet espacial",
+      "desc": "Els amants del cafè apreciaran aquest fet espacial interessant: Samantha Cristoforetti va ser la primera astronauta que li va enviar un tros de casa càlid i acollidor mentre estava en òrbita. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 43,
+      "img": "img43",
+      "title": "Toy Story 2",
+      "shortDesc": "Un empleat de Pixar va eliminar accidentalment una seqüència de Toy Story 2 durant la producció",
+      "desc": "Ed Catmull, el cofundador de Pixar, va escriure al seu llibre, Creativity Inc., que l'any abans de l'estrena de la pel·lícula, algú va introduir l'ordre \"/bin/rm -r -f *\" a la unitat on es van desar els fitxers, ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 44,
+      "img": "img44",
+      "title": "Steve Jobs, Steve Wozniak i Ron Wayne van fundar Apple Inc. el dia dels innocents",
+      "shortDesc": "Els tres innovadors tecnològics van signar els documents per formar l'Apple Computer Company l'1 d'abril de 1976.",
+      "desc": "Els tres innovadors tecnològics van signar els documents per formar l'Apple Computer Company l'1 d'abril de 1976. Però l'empresa no es va constituir completament fins al 3 de gener de 1977. Trenta anys després, l'empresa va passar a anomenar-se Apple Inc. i no és cap broma. ",
+      "date": "1976",
+      "url": ""
+    },
+    {
+      "id": 45,
+      "img": "img45",
+      "title": "L'inventor del tricicle en va lliurar personalment dos a la reina Victòria",
+      "shortDesc": "La reina Victòria estava de gira a l'illa de Wight quan el seu cavall i el seu carruatge no van poder seguir el ritme d'una dona que anava en tricicle.",
+      "desc": "L'any 1881, la reina Victòria estava de gira per l'illa de Wight quan el seu cavall i el seu carruatge no van poder seguir el ritme d'una dona que muntava un tricicle. ",
+      "date": "1881",
+      "url": ""
+    },
+    {
+      "id": 46,
+      "img": "img46",
+      "title": "Les sinapsis del teu cervell es redueixen mentre dorms",
+      "shortDesc": "Investigadors de la Universitat de Wisconsin-Madison Center for Sleep and Consciousness van estudiar els ratolins per observar què els passa al seu cervell mentre dormen.",
+      "desc": "Investigadors de la Universitat de Wisconsin-Madison Center for Sleep and Consciousness van estudiar els ratolins per observar què els passa al seu cervell mentre dormen. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 47,
+      "img": "img47",
+      "title": "Una planxa de gofres va inspirar un dels primers parells de Nikes",
+      "shortDesc": "Primer va crear la sabata Cortez, però volia una sabatilla d'esport que fos encara més lleugera i que es pogués portar en una varietat de superfícies.",
+      "desc": "Bill Bowerman va ser un entrenador d'atletisme a la dècada de 1950 al qual no li agradava com es feien les sabatilles de running. ",
+      "date": "dècada de 1950",
+      "url": ""
+    },
+    {
+      "id": 48,
+      "img": "img48",
+      "title": "La primera novel·la del món acaba a mitja frase",
+      "shortDesc": "El conte de Genji, escrit per Murasaki Shikibu al segle XI, es considera la primera novel·la del món.",
+      "desc": "El conte de Genji, escrit per Murasaki Shikibu al segle XI, es considera la primera novel·la del món. ",
+      "date": "segle XI",
+      "url": ""
+    },
+    {
+      "id": 49,
+      "img": "img49",
+      "title": "El campió del món de Scrabble de llengua francesa no parla francès",
+      "shortDesc": "Nigel Richards, neozelandès, va memoritzar tot el diccionari de Scrabble francès, que té 386.000 paraules, en nou setmanes per guanyar-se el seu títol.",
+      "desc": "Nigel Richards, neozelandès, va memoritzar tot el diccionari de Scrabble francès, que té 386.000 paraules, en nou setmanes per guanyar-se el seu títol. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 50,
+      "img": "img50",
+      "title": "Una dona va trucar a la policia quan el seu gelat no tenia prou raigs",
+      "shortDesc": "La policia de West Midlands a Anglaterra va publicar una gravació d'una dona que va trucar al 999 (la versió britànica del 911) perquè hi havia \"trossos a un costat i cap a l'altre\", diu a la gravació.",
+      "desc": "La policia de West Midlands a Anglaterra va publicar una gravació d'una dona que va trucar al 999 (la versió britànica del 911) perquè hi havia \"trossos a un costat i cap a l'altre\", diu a la gravació. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 51,
+      "img": "img51",
+      "title": "L'arròs de l'oncle Ben va ser llançat per aire a les tropes de la Segona Guerra Mundial",
+      "shortDesc": "El químic alemany Erich Huzenlaub va inventar un procés de cocció de l'arròs per mantenir més nutrients a l'arròs i reduir el temps de cocció.",
+      "desc": "El químic alemany Erich Huzenlaub va inventar un procés de cocció de l'arròs per mantenir més nutrients a l'arròs i reduir el temps de cocció. ",
+      "date": "1947",
+      "url": ""
+    },
+    {
+      "id": 52,
+      "img": "img52",
+      "title": "Les tortugues de riu sud-americanes parlen als seus ous",
+      "shortDesc": "Les tortugues no tenen cordes vocals i les seves orelles són internes, de manera que els científics creien que les tortugues eren sordes i no es comunicaven a través de sons.",
+      "desc": "Les tortugues no tenen cordes vocals i les seves orelles són internes, de manera que els científics creien que les tortugues eren sordes i no es comunicaven a través de sons. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 53,
+      "img": "img53",
+      "title": "La penicil·lina es va anomenar primer \"suc de motlle\"",
+      "shortDesc": "El 1928, el bacteriòleg Alexander Fleming va deixar una placa de Petri al seu laboratori mentre estava de vacances, només per tornar i trobar que una mica de líquid al voltant del motlle havia matat els bacteris del plat.",
+      "desc": "El 1928, el bacteriòleg Alexander Fleming va deixar una placa de Petri al seu laboratori mentre estava de vacances, només per tornar i trobar que una mica de líquid al voltant del motlle havia matat els bacteris del plat. ",
+      "date": "1928",
+      "url": ""
+    },
+    {
+      "id": 54,
+      "img": "img54",
+      "title": "El primer cotxet va ser dissenyat per ser tirat per una cabra (o animal de mida similar)",
+      "shortDesc": "breuDesc",
+      "desc": "William Kent, un arquitecte paisatgista, va inventar el primer cotxet per al tercer duc de Devonshire l'any 1733. Però gairebé no s'esperava que els pares de classe alta s'esforçessin a transportar els seus fills, així que Kent va dissenyar la seva maqueta perquè fos arrossegada per un animal petit, ",
+      "date": "1733",
+      "url": ""
+    },
+    {
+      "id": 55,
+      "img": "img55",
+      "title": "El 20 de maig de 1873 és el \"aniversari\" dels texans blaus",
+      "shortDesc": "Segons l'empresa Levi Strauss, aquest va ser el dia en què Levi Strauss i Jacob Davis, els innovadors darrere dels resistents texans blaus que a tots estimem, van obtenir una patent sobre el procés d'afegir reblons metàl·lics als pantalons de treball de mezclilla per a homes.",
+      "desc": "Segons l'empresa Levi Strauss, aquest va ser el dia en què Levi Strauss i Jacob Davis, els innovadors darrere dels resistents texans blaus que a tots estimem, van obtenir una patent sobre el procés d'afegir reblons metàl·lics als pantalons de treball de mezclilla per a homes. ",
+      "date": "1873",
+      "url": ""
+    },
+    {
+      "id": 56,
+      "img": "img56",
+      "title": "El rugit del lleó MGM és una marca registrada",
+      "shortDesc": "A l'inici de qualsevol pel·lícula realitzada per l'estudi Metro-Goldwyn-Mayer, l'emblemàtic lleó rugeix al públic.",
+      "desc": "A l'inici de qualsevol pel·lícula realitzada per l'estudi Metro-Goldwyn-Mayer, l'emblemàtic lleó rugeix al públic. ",
+      "date": "dècada de 1980",
+      "url": ""
+    },
+    {
+      "id": 57,
+      "img": "img57",
+      "title": "El cabell de Neil Armstrong es va vendre el 2004 per 3.000 dòlars",
+      "shortDesc": "L'afortunat comprador, John Reznikoff, té el rècord mundial Guinness de la col·lecció més gran de cabells de celebritats històriques, informa NBC.",
+      "desc": "L'afortunat comprador, John Reznikoff, té el rècord mundial Guinness de la col·lecció més gran de cabells de celebritats històriques, informa NBC. ",
+      "date": "2004",
+      "url": ""
+    },
+    {
+      "id": 58,
+      "img": "img58",
+      "title": "Thomas Edison és el motiu pel qual t'agraden els vídeos de gats",
+      "shortDesc": "Després d'inventar el cinetògraf el 1892, Edison va poder gravar i veure imatges en moviment per primera vegada.",
+      "desc": "Després d'inventar el cinetògraf el 1892, Edison va poder gravar i veure imatges en moviment per primera vegada. ",
+      "date": "1892",
+      "url": ""
+    },
+    {
+      "id": 59,
+      "img": "img59",
+      "title": "Les abelles poden fer mel de colors",
+      "shortDesc": "A França, hi ha una planta de biogàs que gestiona els residus d'una fàbrica de xocolata de Mart, on M",
+      "desc": "A França, hi ha una planta de biogàs que gestiona els residus d'una fàbrica de xocolata de Mart, on M",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 60,
+      "img": "img60",
+      "title": "Els plàtans brillen en blau sota llums negres",
+      "shortDesc": "A l'ull quotidià en condicions normals, els plàtans madurs apareixen grocs a causa dels pigments orgànics anomenats carotenoides. ",
+      "desc": "A l'ull quotidià en condicions normals, els plàtans madurs apareixen grocs a causa dels pigments orgànics anomenats carotenoides. ",
+      "date": "",
+      "url": "https://www.nsf.gov/news/news_images.jsp?cntn_id=115564"
+    },
+    {
+      "id": 61,
+      "img": "img61",
+      "title": "Les pilotes de tennis de Wimbledon es mantenen a 68 graus Fahrenheit",
+      "shortDesc": "La temperatura d'una pilota de tennis afecta com rebota.",
+      "desc": "La temperatura d'una pilota de tennis afecta com rebota. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 62,
+      "img": "img62",
+      "title": "Un jugador amb un sol braç va marcar el gol de la victòria a la primera Copa del Món",
+      "shortDesc": "Va jugar a l'equip de futbol de l'Uruguai durant la primera Copa del Món de la història el 1930.",
+      "desc": "Héctor Castro, que es va tallar accidentalment l'avantbraç dret mentre utilitzava una serra elèctrica quan era adolescent, va jugar a l'equip de futbol de l'Uruguai durant la primera Copa del Món de la història l'any 1930. En l'últim partit entre l'Uruguai i l'Argentina, Castro va marcar el gol de la victòria a ",
+      "date": "1930",
+      "url": ""
+    },
+    {
+      "id": 63,
+      "img": "img63",
+      "title": "Els macacs del Japó saben com utilitzar aperitius de màquines expenedores.",
+      "shortDesc": "Això no és tan impressionant. ",
+      "desc": "Això no és tan impressionant. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 64,
+      "img": "img64",
+      "title": "Els dofins es donen noms específics.",
+      "shortDesc": "Tanmateix, aquests noms no són com els noms humans.",
+      "desc": "Tanmateix, aquests noms no són com els noms humans. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 65,
+      "img": "img65",
+      "title": "Els frailecs s'acompanyen de per vida.",
+      "shortDesc": "També fan cases increïblement acollidores per als seus nadons",
+      "desc": "També fan cases increïblement acollidores per als seus nadons. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 66,
+      "img": "img66",
+      "title": "El quokka és l'animal més feliç de sempre.",
+      "shortDesc": "No només somriuen sempre, sinó que també són un dels animals més amables amb els humans.",
+      "desc": "No només somriuen sempre, sinó que també són un dels animals més amables amb els humans.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 67,
+      "img": "img67",
+      "title": "El sol és més gran del que et pots imaginar",
+      "shortDesc": "Quan mires al cel i veus com el sol brilla cap a tu, és difícil saber com de gran és realment.",
+      "desc": "Quan mires al cel i veus com el sol brilla cap a tu, és difícil saber com de gran és realment.  ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 68,
+      "img": "img68",
+      "title": "El gel calent és una cosa",
+      "shortDesc": "A uns 33 anys llum de distància hi ha un exoplaneta anomenat Gliese 436 b. ",
+      "desc": "A uns 33 anys llum de distància hi ha un exoplaneta anomenat Gliese 436 b. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Gliese_436_b"
+    },
+    {
+      "id": 69,
+      "img": "img69",
+      "title": "Urà és peculiar",
+      "shortDesc": "Com l'únic planeta que gira de costat, Urà té els científics desconcertats.",
+      "desc": "Com l'únic planeta que gira de costat, Urà té els científics desconcertats. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Uranus"
+    },
+    {
+      "id": 70,
+      "img": "img70",
+      "title": "Perdre pes saltant planeta",
+      "shortDesc": "Si sou, per exemple, 140 lliures, sabíeu que tindries unes 53 lliures a Mercuri?",
+      "desc": "Si sou, per exemple, 140 lliures, sabíeu que tindries unes 53 lliures a Mercuri?  ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 71,
+      "img": "img71",
+      "title": "Mou-te'n, roques de lluna",
+      "shortDesc": "No cal anar fins a Mart per aconseguir un record de l'espai.",
+      "desc": "No cal anar fins a Mart per aconseguir un record de l'espai. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 72,
+      "img": "img72",
+      "title": "Pobre Plutó",
+      "shortDesc": "Plutó va ser expulsat sense cerimònies de l'equip de planetes de mida completa que considerem part del nostre sistema solar.",
+      "desc": "Plutó va ser expulsat sense cerimònies de l'equip de planetes de mida completa que considerem part del nostre sistema solar. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Plutó"
+    },
+    {
+      "id": 73,
+      "img": "img73",
+      "title": "Un llarg viatge",
+      "shortDesc": "L'última vegada que el nostre sistema solar es trobava en la seva posició actual al voltant de la Via Làctia, els primers dinosaures vagaven per la Terra.",
+      "desc": "L'última vegada que el nostre sistema solar es trobava en la seva posició actual al voltant de la Via Làctia, els primers dinosaures vagaven per la Terra. ",
+      "date": "2018",
+      "url": "url"
+    },
+    {
+      "id": 74,
+      "img": "img74",
+      "title": "La Terra s'està alentint",
+      "shortDesc": "En temps dels dinosaures, un dia només durava 23 hores.",
+      "desc": "En temps dels dinosaures, un dia només durava 23 hores. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 75,
+      "img": "img75",
+      "title": "Il · lusió óptica",
+      "shortDesc": "El sol i la lluna poden tenir una mida força semblant quan mireu el cel, però no deixeu que els vostres ulls us enganyin.",
+      "desc": "El sol i la lluna poden tenir una mida força semblant quan mireu el cel, però no deixeu que els vostres ulls us enganyin. ",
+      "date": "2018",
+      "url": "url"
+    },
+    {
+      "id": 76,
+      "img": "img76",
+      "title": "Albirament de la lluna durant el dia",
+      "shortDesc": "Depenent de la posició de la lluna sobre l'horitzó i de com coincideixi amb la posició del sol, hauríeu de poder veure la lluna durant el dia.",
+      "desc": "Depenent de la posició de la lluna sobre l'horitzó i de com coincideixi amb la posició del sol, hauríeu de poder veure la lluna durant el dia. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 77,
+      "img": "img77",
+      "title": "Els mapes del sistema solar estan equivocats",
+      "shortDesc": "Si es creés un mapa del sistema solar a escala, seria massa gran per penjar-lo.",
+      "desc": "Si es creés un mapa del sistema solar a escala, seria massa gran per penjar-lo. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 78,
+      "img": "img78",
+      "title": "Adéu, Polaris",
+      "shortDesc": "Polaris, la nostra estrella polar, no ens deixarà aviat, almenys no durant 12.000 anys més.",
+      "desc": "Polaris, la nostra estrella polar, no ens deixarà aviat, almenys no durant 12.000 anys més. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 79,
+      "img": "img79",
+      "title": "Mart està una mica rovellat",
+      "shortDesc": "Tot i que no hi ha aigua a Mart, la seva superfície és de color vermell rovellat i el seu cel també.",
+      "desc": "Tot i que no hi ha aigua a Mart, la seva superfície és de color vermell rovellat i el seu cel també. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Mars"
+    },
+    {
+      "id": 80,
+      "img": "img80",
+      "title": "Fins i tot les teves llàgrimes no cauran",
+      "shortDesc": "Tant si es tracta de llàgrimes com d'aigua vella, l'atmosfera sense pes a l'espai fa que el líquid s'adhereixi a una superfície en lloc de caure.",
+      "desc": "Tant si es tracta de llàgrimes com d'aigua vella, l'atmosfera sense pes a l'espai fa que el líquid s'adhereixi a una superfície en lloc de caure. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 81,
+      "img": "img81",
+      "title": "Venus corre calenta i freda",
+      "shortDesc": "Un planeta amb la reputació d'una atmosfera cinc vegades més calenta que l'aigua bullint, Venus també té un punt fred.",
+      "desc": "Un planeta amb la reputació d'una atmosfera cinc vegades més calenta que l'aigua bullint, Venus també té un punt fred. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 82,
+      "img": "img82",
+      "title": "L'aigua de la lluna podria algun dia ser una cosa",
+      "shortDesc": "Un estudi ha trobat que la lluna podria ser algun dia un recurs espacial per a l'aigua, ja que conté molt més H2O del que es pensava.",
+      "desc": "Un estudi ha trobat que la lluna podria ser algun dia un recurs espacial per a l'aigua, ja que conté molt més H2O del que es pensava. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 83,
+      "img": "img83",
+      "title": "L'estómac humà pot dissoldre fulles d'afaitar",
+      "shortDesc": "Si mai us empaseu una fulla d'afaitar, no us espanteu. ",
+      "desc": "Si mai us empaseu una fulla d'afaitar, no us espanteu. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 84,
+      "img": "img84",
+      "title": "Un làser pot quedar atrapat a l'aigua",
+      "shortDesc": "Una cosa genial anomenada \"reflexió interna total\" passa quan apunteu un raig làser cap a un raig d'aigua que flueix.",
+      "desc": "Una cosa genial anomenada \"reflexió interna total\" passa quan apunteu un raig làser cap a un raig d'aigua que flueix. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 85,
+      "img": "img85",
+      "title": "L'oxigen de la Terra és produït per l'oceà",
+      "shortDesc": "T'has aturat mai a pensar d'on ve l'oxigen?",
+      "desc": "T'has aturat mai a pensar d'on ve l'oxigen? ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 86,
+      "img": "img86",
+      "title": "Els animals utilitzen el camp magnètic terrestre per orientar-se",
+      "shortDesc": "És possible que els animals terrestres perduts no puguin trobar el camí a casa, però sí que sí els animals marins.",
+      "desc": "És possible que els animals terrestres perduts no puguin trobar el camí a casa, però sí que sí els animals marins. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 87,
+      "img": "img87",
+      "title": "Un núvol pot pesar al voltant d'un milió de lliures",
+      "shortDesc": "Segons l'USGS, el núvol de cúmul mitjà pot pesar fins a un milió de lliures.",
+      "desc": "Els vostres somnis d'infantesa de flotar en un núvol sense pes poden no suportar aquest fet científic: el núvol cúmulus mitjà pot pesar fins a un milió de lliures, segons l'USGS. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 88,
+      "img": "img88",
+      "title": "El sòl està ple de vida",
+      "shortDesc": "En només una culleradeta de terra, hi ha més microorganismes que persones al planeta.",
+      "desc": "En només una culleradeta de terra, hi ha més microorganismes que persones al planeta. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 89,
+      "img": "img89",
+      "title": "Les rates riuen quan els fan pessigolles",
+      "shortDesc": "Aquestes criatures són més dinàmiques del que ens pensem. ",
+      "desc": "Aquestes criatures són més dinàmiques del que ens pensem. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 90,
+      "img": "img90",
+      "title": "Els plàtans són radioactius",
+      "shortDesc": " Els plàtans contenen potassi, i com que el potassi es desintegra, això fa que la fruita groga sigui lleugerament radioactiva.",
+      "desc": "Els plàtans contenen potassi, i com que el potassi es desintegra, això fa que la fruita groga sigui lleugerament radioactiva. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 91,
+      "img": "img91",
+      "title": "L'aigua calenta es congela més ràpidament que l'aigua freda",
+      "shortDesc": "Això pot semblar contraintuïtiu, però s'anomena efecte Mpemba.",
+      "desc": "Això pot semblar contraintuïtiu, però s'anomena efecte Mpemba. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 92,
+      "img": "img92",
+      "title": "Hi ha més arbres a la Terra que estrelles a la nostra galàxia",
+      "shortDesc": "Els experts de la NASA creuen que hi podria haver entre 100.000 i 400.000 milions d'estrelles a la Via Làctia.",
+      "desc": "Els experts de la NASA creuen que hi podria haver entre 100.000 i 400.000 milions d'estrelles a la Via Làctia. ",
+      "date": "2015",
+      "url": ""
+    },
+    {
+      "id": 93,
+      "img": "img93",
+      "title": "Els humans tenim gens d'altres espècies",
+      "shortDesc": "Ens agrada pensar que els humans són superiors a altres éssers vius",
+      "desc": "Ens agrada pensar que els humans són superiors a altres éssers vius, però la realitat és que el nostre genoma consta de fins a 145 gens que han saltat de bacteris, fongs, altres organismes unicel·lulars i virus, segons un estudi publicat. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 94,
+      "img": "img94",
+      "title": "Pot ploure diamants a altres planetes",
+      "shortDesc": "Les atmosferes de Neptú, Urà i Saturn tenen una pressió tan extrema que poden cristal·litzar àtoms de carboni i convertir-los en diamants.",
+      "desc": "Les atmosferes de Neptú, Urà i Saturn tenen una pressió tan extrema que poden cristal·litzar àtoms de carboni i convertir-los en diamants, informa American Scientist. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 95,
+      "img": "img95",
+      "title": "Hi havia aproximadament 2.500 milions de T. rex a la Terra, però no tots alhora",
+      "shortDesc": "Els humans s'han meravellat de la mida de T. rexes des que van reunir un esquelet complet.",
+      "desc": "Els humans s'han meravellat de la mida de T. rexes des que van reunir un esquelet complet.  ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 96,
+      "img": "img96",
+      "title": "Aproximadament la meitat del teu cos són bacteris",
+      "shortDesc": "El cos humà està format per 39 bilions de bacteris",
+      "desc": "Els experts estimen que el cos humà està format per 39 bilions de bacteris i 30 bilions de cèl·lules humanes, una proporció aproximadament d'1:1,3. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 97,
+      "img": "img97",
+      "title": "Els homes tenen més probabilitats de ser daltònics que les dones",
+      "shortDesc": "Els gens responsables del tipus més comú de daltonisme es troben al cromosoma X, explica el National Eye Institute.",
+      "desc": "Els gens responsables del tipus més comú de daltonisme es troben al cromosoma X, explica el National Eye Institute. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 98,
+      "img": "img98",
+      "title": "Els ratpenats no es posen malalts per la majoria de virus",
+      "shortDesc": "I sí, això inclou els coronavirus.",
+      "desc": "I sí, això inclou els coronavirus. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 99,
+      "img": "img99",
+      "title": "Els humans som capaços de produir verí",
+      "shortDesc": "Ho creieu o no, encara que actualment els humans no produeixen verí, tècnicament podríem",
+      "desc": "Ho creieu o no, encara que actualment els humans no produeixen verí, tècnicament podríem. ",
+      "date": "",
+      "url": ""
+    }
+  ],
+  "questions": [
+    {
+      "question": "Quants minuts hi ha en una setmana sencera?",
+      "option1": "90000",
+      "option2": "10000",
+      "option3": "10080",
+      "option4": "90080",
+      "trueAnswer": "10080"
+    },
+    {
+      "question": "Quants elements hi ha a la taula periòdica?",
+      "option1": "100",
+      "option2": "118",
+      "option3": "99",
+      "option4": "120",
+      "trueAnswer": "118"
+    },
+    {
+      "question": "Quin estudi de jocs fa la sèrie Red Dead Redemption?",
+      "option1": "Sony PlayStation",
+      "option2": "Gos entremeliat",
+      "option3": "Estudi RD",
+      "option4": "Jocs de Rockstar",
+      "trueAnswer": "Jocs de Rockstar"
+    },
+    {
+      "question": "Quantes paraules d'Ayat Al-Kursi?",
+      "option1": "42",
+      "option2": "56",
+      "option3": "50",
+      "option4": "52",
+      "trueAnswer": "50"
+    },
+    {
+      "question": "Qui és el company que va defensar el missatger de Déu, que les pregàries i la pau de Déu siguin amb ell, a la batalla d'Uhud fins que la seva mà dreta va quedar paralitzada?",
+      "option1": "Talha bin Obaid",
+      "option2": "Saad bin Moaz",
+      "option3": "Abdullah bin Masud",
+      "option4": "Bilal bin Rabah",
+      "trueAnswer": "Talha bin Obaid"
+    },
+    {
+      "question": "Qui va descobrir que la terra gira al voltant del sol?",
+      "option1": "Isaac Newton",
+      "option2": "Nicolau Copèrnic",
+      "option3": "Sòcrates",
+      "option4": "Anònim",
+      "trueAnswer": "Nicolau Copèrnic"
+    },
+    {
+      "question": "Quin planeta té més llunes?",
+      "option1": "Plutó",
+      "option2": "Saturn",
+      "option3": "Terra",
+      "option4": "Mart",
+      "trueAnswer": "Saturn"
+    },
+    {
+      "question": "Quantes sures en el Sant Alcorà?",
+      "option1": "112",
+      "option2": "116",
+      "option3": "100",
+      "option4": "114",
+      "trueAnswer": "114"
+    },
+    {
+      "question": "Quants versos del Sant Alcorà?",
+      "option1": "6246",
+      "option2": "6236",
+      "option3": "6226",
+      "option4": "6216",
+      "trueAnswer": "6236"
+    },
+    {
+      "question": "Quin país ha guanyat més copes del món?",
+      "option1": "Argentina",
+      "option2": "Alemanya",
+      "option3": "Brasil",
+      "option4": "Anglaterra",
+      "trueAnswer": "Brasil"
+    },
+    {
+      "question": "Quants ossos tenim a una orella?",
+      "option1": "9",
+      "option2": "6",
+      "option3": "3",
+      "option4": "1",
+      "trueAnswer": "3"
+    },
+    {
+      "question": "Quin programa de Netflix va tenir més visualitzacions en streaming el 2021?",
+      "option1": "Joc de trons",
+      "option2": "Peaky Blinders",
+      "option3": "Joc del calamar",
+      "option4": "La Casa De Papel",
+      "trueAnswer": "Joc del calamar"
+    },
+    {
+      "question": "Quin és el vers en què conflueixen totes les lletres de la llengua àrab?",
+      "option1": "L'últim vers de la Sura Al-Fath",
+      "option2": "al-Kursi vrse",
+      "option3": "L'últim vers de la Sura Al-Baqarah",
+      "option4": "El primer vers de la Sura Al-Kahf",
+      "trueAnswer": "L'últim vers de la Sura Al-Fath"
+    },
+    {
+      "question": "Quina és la sura que no comença amb la basmalah?",
+      "option1": "Sura Al-Jumu'ah",
+      "option2": "Al-Fatihah",
+      "option3": "Sura Tawbah",
+      "option4": "No hi ha resposta",
+      "trueAnswer": "Sura Tawbah"
+    },
+    {
+      "question": "Quin és l'ocell més ràpid del món?",
+      "option1": "El Falcó Pelegrí",
+      "option2": "Corvus",
+      "option3": "Picot",
+      "option4": "Lloro",
+      "trueAnswer": "El Falcó Pelegrí"
+    },
+    {
+      "question": "Quina és la primera moneda de la història de l'Estat Islàmic?",
+      "option1": "Dinar",
+      "option2": "Riyal",
+      "option3": "Dirhams",
+      "option4": "Lliura",
+      "trueAnswer": "Dinar"
+    },
+    {
+      "question": "Com es diu el servent just que anava acompanyat pel profeta de Déu, Moisès, la pau sigui amb ell?",
+      "option1": "Al-Khidr",
+      "option2": "Zulkarnain",
+      "option3": "Abraham, la pau sigui amb ell",
+      "option4": "Zakariya, la pau sigui amb ell",
+      "trueAnswer": "Al-Khidr"
+    },
+    {
+      "question": "Entre les criatures marines, els científics van classificar una d'elles com la més intel·ligent, doncs, com es diu?",
+      "option1": "Dofí",
+      "option2": "Lloro",
+      "option3": "Pingüí",
+      "option4": "gos",
+      "trueAnswer": "Dofí"
+    },
+    {
+      "question": "Quin mar separa Europa d'Àfrica?",
+      "option1": "El mar Mediterrani",
+      "option2": "El Mar Roig",
+      "option3": "Mar d'Aràbia",
+      "option4": "Mar Negre",
+      "trueAnswer": "El mar Mediterrani"
+    },
+    {
+      "question": "De quin color és la llengua de la girafa?",
+      "option1": "Vermell",
+      "option2": "Verd",
+      "option3": "Blau",
+      "option4": "Negre",
+      "trueAnswer": "Blau"
+    },
+    {
+      "question": "De quin color hi ha el 75% de les banderes dels països?",
+      "option1": "Vermell",
+      "option2": "Verd",
+      "option3": "Blau",
+      "option4": "Negre",
+      "trueAnswer": "Verd"
+    },
+    {
+      "question": "En quin any es va produir el desastre de Txernòbil?",
+      "option1": "1988",
+      "option2": "1986",
+      "option3": "1886",
+      "option4": "1990",
+      "trueAnswer": "1986"
+    },
+    {
+      "question": "Quina és la unitat de mesura d'un camp magnètic?",
+      "option1": "Tesla",
+      "option2": "Volt",
+      "option3": "Ampere",
+      "option4": "Segon",
+      "trueAnswer": "Tesla"
+    },
+    {
+      "question": "Quan el so viatja de l'aire a l'aigua, què es manté constant?",
+      "option1": "Velocitat",
+      "option2": "Indecisió",
+      "option3": "Situació energètica",
+      "option4": "Res",
+      "trueAnswer": "Indecisió"
+    },
+    {
+      "question": "Si teniu una bola metàl·lica buida de forma circular, quan la bola s'escalfa quin serà el volum de la cavitat?",
+      "option1": "més gran que la mida original",
+      "option2": "menor que la mida original",
+      "option3": "igual a la mida original",
+      "option4": "Doble la mida original",
+      "trueAnswer": "més gran que la mida original"
+    },
+    {
+      "question": "Quina és la raó de la forma de les gotes de pluja esfèriques?",
+      "option1": "Situació energètica",
+      "option2": "Tensió superficial",
+      "option3": "Gravetat",
+      "option4": "La velocitat de la pluja",
+      "trueAnswer": "Tensió superficial"
+    },
+    {
+      "question": "Quina unitat s'utilitza per mesurar la pressió?",
+      "option1": "Pascal",
+      "option2": "Tesla",
+      "option3": "KG",
+      "option4": "Newton",
+      "trueAnswer": "Pascal"
+    },
+    {
+      "question": "Cada quants anys se celebren els Jocs Olímpics?",
+      "option1": "4 anys",
+      "option2": "3 anys",
+      "option3": "2 anys",
+      "option4": "1 anys",
+      "trueAnswer": "4 anys"
+    },
+    {
+      "question": "Quants jugadors té un equip de beisbol?",
+      "option1": "3 jugadors",
+      "option2": "6 jugadors",
+      "option3": "9 jugadors",
+      "option4": "12 jugadors",
+      "trueAnswer": "9 jugadors"
+    },
+    {
+      "question": "Quin és el resultat de dividir 121 per 11?",
+      "option1": "9",
+      "option2": "11",
+      "option3": "12",
+      "option4": "10",
+      "trueAnswer": "11"
+    },
+    {
+      "question": "El producte de 8 x 60",
+      "option1": "480",
+      "option2": "490",
+      "option3": "580",
+      "option4": "590",
+      "trueAnswer": "480"
+    },
+    {
+      "question": "Quin és el següent nombre primer després del 7?",
+      "option1": "11",
+      "option2": "18",
+      "option3": "16",
+      "option4": "21",
+      "trueAnswer": "11"
+    },
+    {
+      "question": "131 x 0 x 300 x 4",
+      "option1": "1100",
+      "option2": "0",
+      "option3": "4080",
+      "option4": "2020",
+      "trueAnswer": "0"
+    },
+    {
+      "question": "23 + 3 ÷ 3",
+      "option1": "22",
+      "option2": "23",
+      "option3": "24",
+      "option4": "25",
+      "trueAnswer": "24"
+    },
+    {
+      "question": "Quants mesos tenen 30 dies?",
+      "option1": "7",
+      "option2": "5",
+      "option3": "4",
+      "option4": "1",
+      "trueAnswer": "4"
+    },
+    {
+      "question": "Resultat dels números següents: 5,23 8,79",
+      "option1": "14.35",
+      "option2": "14.05",
+      "option3": "14.02",
+      "option4": "14.52",
+      "trueAnswer": "14.02"
+    },
+    {
+      "question": "Quant es divideix el zero per qualsevol nombre?",
+      "option1": "El nombre",
+      "option2": "0",
+      "option3": "1",
+      "option4": "La divisió no es pot fer",
+      "trueAnswer": "0"
+    },
+    {
+      "question": "Quina és la capital del Líban?",
+      "option1": "El Caire",
+      "option2": "Tòquio",
+      "option3": "Beirut",
+      "option4": "Berlín",
+      "trueAnswer": "Beirut"
+    },
+    {
+      "question": "Quina és la capital del Japó?",
+      "option1": "Beirut",
+      "option2": "El Caire",
+      "option3": "Berlín",
+      "option4": "Tòquio",
+      "trueAnswer": "Tòquio"
+    },
+    {
+      "question": "Quina és la capital d'Egipte?",
+      "option1": "El Caire",
+      "option2": "Tòquio",
+      "option3": "Abu Dhabi",
+      "option4": "Riad",
+      "trueAnswer": "El Caire"
+    },
+    {
+      "question": "Quina és la capital d'Alemanya?",
+      "option1": "Berlín",
+      "option2": "Tòquio",
+      "option3": "El Caire",
+      "option4": "Beirut",
+      "trueAnswer": "Berlín"
+    },
+    {
+      "question": "Quina és la capital de l'Aràbia Saudita?",
+      "option1": "Berlín",
+      "option2": "Riad",
+      "option3": "Muscat",
+      "option4": "Beirut",
+      "trueAnswer": "Riad"
+    },
+    {
+      "question": "Quina és la capital dels Emirats Àrabs Units?",
+      "option1": "Abu Dhabi",
+      "option2": "Beirut",
+      "option3": "Muscat",
+      "option4": "Berlín",
+      "trueAnswer": "Abu Dhabi"
+    },
+    {
+      "question": "Quina és la capital d'Oman?",
+      "option1": "Beirut",
+      "option2": "Riad",
+      "option3": "Muscat",
+      "option4": "El Caire",
+      "trueAnswer": "Muscat"
+    },
+    {
+      "question": "Quin és el país més gran del Golf Àrab pel que fa a la superfície?",
+      "option1": "Aràbia Saudita",
+      "option2": "Emirats Àrabs Units",
+      "option3": "Iraq",
+      "option4": "Bahrain",
+      "trueAnswer": "Aràbia Saudita"
+    },
+    {
+      "question": "Quin és el país més petit del Golf Àrab pel que fa a la superfície?",
+      "option1": "Aràbia Saudita",
+      "option2": "Emirats Àrabs Units",
+      "option3": "Iraq",
+      "option4": "Bahrain",
+      "trueAnswer": "Bahrain"
+    },
+    {
+      "question": "Quin és el mitjà de transport més ràpid disponible actualment?",
+      "option1": "L'avió",
+      "option2": "El tren",
+      "option3": "El cotxe",
+      "option4": "La moto",
+      "trueAnswer": "L'avió"
+    },
+    {
+      "question": "Com es diu l'estat islàmic que va prendre Istanbul com a capital?",
+      "option1": "Estat aiubí",
+      "option2": "imperi Otomà",
+      "option3": "Estat omeia",
+      "option4": "Estat fatimí",
+      "trueAnswer": "imperi Otomà"
+    },
+    {
+      "question": "De quants colors consta un arc de Sant Martí?",
+      "option1": "3",
+      "option2": "5",
+      "option3": "7",
+      "option4": "9",
+      "trueAnswer": "7"
+    },
+    {
+      "question": "Quina és la capital d'Etiòpia?",
+      "option1": "Addis Abeba",
+      "option2": "El Caire",
+      "option3": "bons Aires",
+      "option4": "Canberra",
+      "trueAnswer": "Addis Abeba"
+    },
+    {
+      "question": "Quantes lletres té la llengua anglesa?",
+      "option1": "21",
+      "option2": "28",
+      "option3": "32",
+      "option4": "26",
+      "trueAnswer": "26"
+    },
+    {
+      "question": "Quin és l'altiplà més gran del món?",
+      "option1": "altiplà tibetà",
+      "option2": "Altiplà d'Adrar",
+      "option3": "Altiplà de Hijaz",
+      "option4": "Altiplà de Hadramout",
+      "trueAnswer": "altiplà tibetà"
+    },
+    {
+      "question": "Quina és la substància que es produeix barrejant coure i estany junts?",
+      "option1": "Cobalt",
+      "option2": "Plata",
+      "option3": "Bronze",
+      "option4": "llauna",
+      "trueAnswer": "Bronze"
+    },
+    {
+      "question": "Quina és la principal causa de la malària?",
+      "option1": "Els gats",
+      "option2": "Mosquit femella",
+      "option3": "Gossos",
+      "option4": "Elefant",
+      "trueAnswer": "Mosquit femella"
+    },
+    {
+      "question": "quants països àrabs hi ha?",
+      "option1": "20",
+      "option2": "22",
+      "option3": "24",
+      "option4": "26",
+      "trueAnswer": "22"
+    },
+    {
+      "question": "Una guerra que va durar 40 anys en el període preislàmic entre les tribus de Taghlib i Bakr, com es diu?",
+      "option1": "guerra àrab",
+      "option2": "Guerra baixa",
+      "option3": "Guerra del Golf",
+      "option4": "Guerra Tribal",
+      "trueAnswer": "Guerra baixa"
+    },
+    {
+      "question": "Quin animal sembla viure en un bloc de neu 33 dies?",
+      "option1": "L'escorpí",
+      "option2": "Mosquit femella",
+      "option3": "Gossos",
+      "option4": "Elefant",
+      "trueAnswer": "L'escorpí"
+    },
+    {
+      "question": "Qui va descobrir la taula de multiplicar?",
+      "option1": "Sòcrates",
+      "option2": "Pitàgores",
+      "option3": "Alkhawarizmi",
+      "option4": "Newton",
+      "trueAnswer": "Pitàgores"
+    },
+    {
+      "question": "Un dels primers a saludar el nostre mestre Muhammad entre els companys.",
+      "option1": "Omar bin al-khattab",
+      "option2": "Ali bin Abi Talib",
+      "option3": "Abu Dhar Al-Ghafari",
+      "option4": "Una altra persona",
+      "trueAnswer": "Abu Dhar Al-Ghafari"
+    },
+    {
+      "question": "La velocitat a la qual una abella bateja les seves ales per segon.",
+      "option1": "600",
+      "option2": "360",
+      "option3": "540",
+      "option4": "120",
+      "trueAnswer": "360"
+    },
+    {
+      "question": "Un llibre famós per al món àrab, Abu Bakr al-Razi, què és?",
+      "option1": "Medicaments i malalties",
+      "option2": "imatge del fetge",
+      "option3": "Medicina espiritual",
+      "option4": "herba medicinal",
+      "trueAnswer": "Medicina espiritual"
+    },
+    {
+      "question": "Quants mesos dura l'embaràs d'una femella d'elefant?",
+      "option1": "9 mesos",
+      "option2": "11 mesos",
+      "option3": "22 mesos",
+      "option4": "32 mesos",
+      "trueAnswer": "22 mesos"
+    },
+    {
+      "question": "Per què les plantes semblen majoritàriament verdes?",
+      "option1": "Perquè no conté clorofil·la",
+      "option2": "Perquè conté clorofil·la",
+      "option3": "Perquè conté midó",
+      "option4": "Perquè no conté midó",
+      "trueAnswer": "Perquè conté clorofil·la"
+    },
+    {
+      "question": "Saps quants litres de sang hi ha una persona?",
+      "option1": "3",
+      "option2": "6",
+      "option3": "9",
+      "option4": "12",
+      "trueAnswer": "6"
+    },
+    {
+      "question": "Unitat de mesura del so",
+      "option1": "dB",
+      "option2": "Ω",
+      "option3": "V",
+      "option4": "jo",
+      "trueAnswer": "dB"
+    },
+    {
+      "question": "Quantes cèl·lules hi ha al cos humà adult?",
+      "option1": "23 mil milions de cèl·lules",
+      "option2": "32 mil milions de cèl·lules",
+      "option3": "46 mil milions de cèl·lules",
+      "option4": "64 mil milions de cèl·lules",
+      "trueAnswer": "32 mil milions de cèl·lules"
+    },
+    {
+      "question": "Coneixes la vitamina responsable d'enfortir la vista?",
+      "option1": "Vitamina A",
+      "option2": "Vitamina B",
+      "option3": "vitamina C",
+      "option4": "Vitamina D",
+      "trueAnswer": "Vitamina A"
+    },
+    {
+      "question": "En quants anys va tenir lloc el partit del Mundial entre els equips?",
+      "option1": "1902 ",
+      "option2": "1884",
+      "option3": "1930",
+      "option4": "1963",
+      "trueAnswer": "1930"
+    },
+    {
+      "question": "Va guanyar el Mundial dues vegades seguides, qui és?",
+      "option1": "Itàlia",
+      "option2": "Alemanya",
+      "option3": "Brasil",
+      "option4": "Anglaterra",
+      "trueAnswer": "Itàlia"
+    },
+    {
+      "question": "Quin és el nombre de postracions esmentades al Sant Alcorà?",
+      "option1": "12",
+      "option2": "13",
+      "option3": "14",
+      "option4": "15",
+      "trueAnswer": "15"
+    },
+    {
+      "question": "Qui va ser el primer a descobrir el joc del dòmino?",
+      "option1": "babilonis",
+      "option2": "alemanys",
+      "option3": "àrabs",
+      "option4": "Els japonesos",
+      "trueAnswer": "babilonis"
+    },
+    {
+      "question": "Són els primers a circumambular la Kaaba.",
+      "option1": "Els éssers humans",
+      "option2": "Àngels",
+      "option3": "Jinn",
+      "option4": "No hi ha resposta",
+      "trueAnswer": "Àngels"
+    },
+    {
+      "question": "Quants peus per una formiga?",
+      "option1": "4",
+      "option2": "2",
+      "option3": "6",
+      "option4": "8",
+      "trueAnswer": "6"
+    },
+    {
+      "question": "Quina és la primera mesquita construïda a Egipte?",
+      "option1": "Mesquita Amr Ibn Al-Aas",
+      "option2": "Mesquita de Muhammad Ali",
+      "option3": "Mesquita d'Al-Azhar",
+      "option4": "Mesquita d'Al-Hussein",
+      "trueAnswer": "Mesquita Amr Ibn Al-Aas"
+    },
+    {
+      "question": "Quin és el nombre de dents del gat?",
+      "option1": "30",
+      "option2": "40",
+      "option3": "50",
+      "option4": "60",
+      "trueAnswer": "40"
+    },
+    {
+      "question": "Quin és l'animal més ràpid del món?",
+      "option1": "El cavall",
+      "option2": "El lleó",
+      "option3": "Guepard",
+      "option4": "tigre",
+      "trueAnswer": "Guepard"
+    },
+    {
+      "question": "Quin és el nombre de cors en un pop?",
+      "option1": "0",
+      "option2": "1",
+      "option3": "2",
+      "option4": "3",
+      "trueAnswer": "3"
+    },
+    {
+      "question": "Quin és l'animal més pesat del planeta?",
+      "option1": "La balena blava",
+      "option2": "L'elefant",
+      "option3": "Taurons",
+      "option4": "Tonyina",
+      "trueAnswer": "La balena blava"
+    },
+    {
+      "question": "Un cop signat Khudaibiya?",
+      "option1": "any 1 AH",
+      "option2": "any 3 AH",
+      "option3": "any 6 AH",
+      "option4": "any 9 AH",
+      "trueAnswer": "any 6 AH"
+    },
+    {
+      "question": "A què es refereix el terme or negre?",
+      "option1": "carboni",
+      "option2": "Mar Mort",
+      "option3": "petroli",
+      "option4": "carbó",
+      "trueAnswer": "petroli"
+    },
+    {
+      "question": "Un científic egipci de fama mundial que va guanyar el Premi Nobel; ",
+      "option1": "Farouk Zewail",
+      "option2": "Ahmed El-Baz",
+      "option3": "Farouk El-Baz",
+      "option4": "Ahmed Zewail",
+      "trueAnswer": "Ahmed Zewail"
+    },
+    {
+      "question": "La piràmide de Khufu a Gizeh és la Gran Piràmide, a quina alçada té?",
+      "option1": "99 metres",
+      "option2": "121 metres",
+      "option3": "138 metres",
+      "option4": "142 metres",
+      "trueAnswer": "138 metres"
+    },
+    {
+      "question": "Quin país té la població més gran del món?",
+      "option1": "Xina",
+      "option2": "Índia",
+      "option3": "Malàisia",
+      "option4": "Japó",
+      "trueAnswer": "Xina"
+    },
+    {
+      "question": "És el golf més gran del món; ",
+      "option1": "El Golf de Mèxic",
+      "option2": "Badia de Bengala",
+      "option3": "Golf àrab",
+      "option4": "Golf Pèrsic",
+      "trueAnswer": "El Golf de Mèxic"
+    },
+    {
+      "question": "Quin és el país àrab on es troba la ciutat de Jerusalem?",
+      "option1": "Egipte",
+      "option2": "Aràbia Saudita",
+      "option3": "Palestina",
+      "option4": "Líban",
+      "trueAnswer": "Palestina"
+    },
+    {
+      "question": "un científic que va demostrar i va descobrir la llei de l'atracció gravitatòria; ",
+      "option1": "Addison",
+      "option2": "Newton",
+      "option3": "Marconi",
+      "option4": "Hertz",
+      "trueAnswer": "Newton"
+    },
+    {
+      "question": "Qui és la mare dels humans des de l'antiguitat?",
+      "option1": "Mariam",
+      "option2": "Vigília",
+      "option3": "ayishah",
+      "option4": "Fatema",
+      "trueAnswer": "Vigília"
+    },
+    {
+      "question": "Quin és el primer que es crea a partir dels humans?",
+      "option1": "Adam",
+      "option2": "Ibrahim",
+      "option3": "Noah",
+      "option4": "Ismael",
+      "trueAnswer": "Adam"
+    },
+    {
+      "question": "Quina ciutat és la capital de Turquia?",
+      "option1": "Istanbul",
+      "option2": "Antalya",
+      "option3": "Ankara",
+      "option4": "Qastamoni",
+      "trueAnswer": "Ankara"
+    },
+    {
+      "question": "Quin és l'únic animal que té els ulls oberts mentre dorm?",
+      "option1": "el lleó",
+      "option2": "Balena",
+      "option3": "dofí",
+      "option4": "Camel",
+      "trueAnswer": "dofí"
+    },
+    {
+      "question": "Quin animal té la memòria més poderosa del món?",
+      "option1": "el lleó",
+      "option2": "Balena",
+      "option3": "dofí",
+      "option4": "Camel",
+      "trueAnswer": "Camel"
+    },
+    {
+      "question": "Quin és el primer ocell que va aparèixer a la Terra?",
+      "option1": "el corb",
+      "option2": "falcó",
+      "option3": "Pardal",
+      "option4": "àguila",
+      "trueAnswer": "el corb"
+    },
+    {
+      "question": "Hi ha un país que va llançar un atac nuclear a Hiroshima i Nagasaki, doncs, què és aquest país?",
+      "option1": "Anglaterra",
+      "option2": "Estats Units d'Amèrica",
+      "option3": "Alemanya",
+      "option4": "França",
+      "trueAnswer": "Estats Units d'Amèrica"
+    },
+    {
+      "question": "Quin animal es considera l'animal invertebrat més intel·ligent del món?",
+      "option1": "peixos",
+      "option2": "Balena",
+      "option3": "pop",
+      "option4": "dofí",
+      "trueAnswer": "pop"
+    },
+    {
+      "question": "Quants països àrabs hi ha al continent africà?",
+      "option1": "9",
+      "option2": "12",
+      "option3": "6",
+      "option4": "8",
+      "trueAnswer": "9"
+    },
+    {
+      "question": "El riu més llarg del món?",
+      "option1": "Riu Yangtze",
+      "option2": "Riu Amazones",
+      "option3": "El riu Nil",
+      "option4": "El riu no existeix aquí",
+      "trueAnswer": "Riu Amazones"
+    },
+    {
+      "question": "Els tipus de pedres més forts, quins són?",
+      "option1": "Calcària",
+      "option2": "perles",
+      "option3": "diamant",
+      "option4": "or",
+      "trueAnswer": "diamant"
+    },
+    {
+      "question": "A quina ciutat va néixer l'imam Ahmed bin Hanbal?",
+      "option1": "La Meca",
+      "option2": "nord d'Àfrica",
+      "option3": "Europa de l'est",
+      "option4": "Bagdad",
+      "trueAnswer": "Bagdad"
+    },
+    {
+      "question": "A quin continent es troba l'estat de Palestina?",
+      "option1": "Sud Amèrica",
+      "option2": "Europa",
+      "option3": "Àsia",
+      "option4": "Àfrica",
+      "trueAnswer": "Àsia"
+    },
+    {
+      "question": "La criatura marina més ràpida, què és?",
+      "option1": "tonyina",
+      "option2": "Taurons",
+      "option3": "Balena",
+      "option4": "Cavallet de mar",
+      "trueAnswer": "tonyina"
+    }
+  ]
+}

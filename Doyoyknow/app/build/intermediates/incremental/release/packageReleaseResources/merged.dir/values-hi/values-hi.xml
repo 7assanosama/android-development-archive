@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">क्या आप जानते हैं</string>
+    <string name="ask_me_questions_game">मुझसे पूछें - प्रश्न खेल</string>
+    <string name="chose_any_app">लिंक साझा करने के लिए कोई ऐप्लिकेशन चुनें</string>
+    <string name="do_you_really_want_out">क्या तुम सच में बाहर जाना चाहते हो?</string>
+    <string name="downloading">आप कुछ ही सेकंड में एप्लिकेशन का उपयोग करने में सक्षम होंगे</string>
+    <string name="exit">बाहर निकलना</string>
+    <string name="hello_you_have_20_questions_to_answer_and_for_each_question_you_have_9_seconds_your_score_will_appear_at_the_end_of_the_game">हैलो, आपके पास उत्तर देने के लिए 20 प्रश्न हैं, और प्रत्येक प्रश्न के लिए आपके पास 9 सेकंड हैं, आपका स्कोर खेल के अंत में दिखाई देगा</string>
+    <string name="language">भाषा</string>
+    <string name="more_of_our_apps">हमारे अधिक ऐप्स</string>
+    <string name="play_again">फिर से चालू करें</string>
+    <string name="rate_app">एप्प का मूल्यांकन</string>
+    <string name="read_more">अधिक पढ़ें</string>
+    <string name="share_app">ऐप शेयर करें</string>
+    <string name="start">शुरू</string>
+    <string name="the_correct_answer">सही जवाब :</string>
+    <string name="welcome">स्वागत</string>
+    <string name="welcome_desc">\"क्या आप जानते हैं \" एप्लिकेशन में आपका स्वागत है हम आपके लिए सब कुछ तैयार कर रहे हैं। आप कुछ ही सेकंड में एप्लिकेशन का उपयोग करने में सक्षम होंगे</string>
+    <string name="you_chose">आप चुनें :</string>
+    <string name="you_loved">आपने प्यार किया</string>
+    <string name="your_score_is">आपका स्कोर है</string>
+</resources>

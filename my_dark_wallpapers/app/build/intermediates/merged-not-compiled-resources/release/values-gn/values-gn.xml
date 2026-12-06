@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="add_to_favorite">Oñemoĩve favorito-pe</string>
+    <string name="add_to_trash">Oñemoĩ basura-pe</string>
+    <string name="added_to_favorite">Oñembojoapy favorito-pe</string>
+    <string name="added_to_trash">Oñemoĩ basura-pe</string>
+    <string name="check_network">Ehecháke nde red</string>
+    <string name="chose_any_app">Eiporavo oimeraẽ app :</string>
+    <string name="double_click_to_add_to_trash">Emboguejy mokõi jey emoĩ hag̃ua basura-pe</string>
+    <string name="downloading">Ojegueru hag̃ua umi recurso. Por favor, eha\'arõ...</string>
+    <string name="no_content_found">Ndojejuhúi contenido</string>
+    <string name="other">Ambue</string>
+    <string name="permanently_delete">Ombogue tapiaite g̃uarã</string>
+    <string name="press_to_start_download">Emboguapy eñepyrũ hag̃ua emboguejy</string>
+    <string name="rate_app">Tasa app rehegua</string>
+    <string name="recovery">Ñeimeporãjey</string>
+    <string name="recycle_bin">Cubo de Reciclaje rehegua</string>
+    <string name="remove_from_favourites">Ojepe’a umi favorito-gui</string>
+    <string name="save">Pysyrõ</string>
+    <string name="save_done">Salva ojejapóva</string>
+    <string name="set_as_wallpaper">Oñemohenda fondo de pantalla ramo</string>
+    <string name="share">Mboja\'o</string>
+    <string name="share_app">Compartir app</string>
+    <string name="wallpaper_set">Oñemohendama fondo de pantalla</string>
+    <string name="welcome_desc">Ñaikotevẽ recurso app descarga rehegua jasegui haĝua.</string>
+    <string name="you_loved">Peẽ pehayhu vaʼekue</string>
+</resources>

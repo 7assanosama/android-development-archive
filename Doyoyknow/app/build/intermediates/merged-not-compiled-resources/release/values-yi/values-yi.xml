@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">צי איר וויסן</string>
+    <string name="ask_me_questions_game">פרעגן מיר - שאלות שפּיל</string>
+    <string name="chose_any_app">קלייַבן אַ אַפּ צו טיילן דעם לינק</string>
+    <string name="do_you_really_want_out">צי איר טאַקע ווילן אויס?</string>
+    <string name="downloading">איר וועט קענען צו נוצן די אַפּלאַקיישאַן אין אַ ביסל סעקונדעס</string>
+    <string name="exit">אַרויסגאַנג</string>
+    <string name="hello_you_have_20_questions_to_answer_and_for_each_question_you_have_9_seconds_your_score_will_appear_at_the_end_of_the_game">העלא, איר האָבן 20 פֿראגן צו ענטפֿערן, און פֿאַר יעדער קשיא איר האָבן 9 סעקונדעס, דיין כעזשבן וועט דערשייַנען אין די סוף פון די שפּיל</string>
+    <string name="language">שפּראַך</string>
+    <string name="more_of_our_apps">מער פון אונדזער אַפּפּס</string>
+    <string name="play_again">שפּילן ווידער</string>
+    <string name="rate_app">קורס אַפּ</string>
+    <string name="read_more">לייענען מער</string>
+    <string name="share_app">ייַנטיילן אַפּ</string>
+    <string name="start">אָנהייב</string>
+    <string name="the_correct_answer">דער ריכטיקער ענטפער:</string>
+    <string name="welcome">ברוכים הבאים</string>
+    <string name="welcome_desc">ברוכים הבאים צו \"צי איר וויסן\" אַפּלאַקיישאַן מיר זענען פּריפּערינג אַלץ פֿאַר איר. איר וועט קענען צו נוצן די אַפּלאַקיישאַן אין אַ ביסל סעקונדעס</string>
+    <string name="you_chose">איר האָט אויסדערוויילט:</string>
+    <string name="you_loved">דו האסט ליב געהאט</string>
+    <string name="your_score_is">דיין כעזשבן איז</string>
+</resources>

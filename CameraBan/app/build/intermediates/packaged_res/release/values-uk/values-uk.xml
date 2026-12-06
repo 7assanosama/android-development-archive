@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_info">Інформація про додаток</string>
+    <string name="app_name">Заборона камери</string>
+    <string name="apps_using_camera_permission">Додатки, що використовують дозвіл камери</string>
+    <string name="are_you_sure_you_want_exit_app">Ви впевнені, що хочете вийти?</string>
+    <string name="cameras_are_locked">Камери заблоковані</string>
+    <string name="cameras_are_unlocked">Камери розблоковані</string>
+    <string name="cant_continue_using_app">Неможливо продовжити використання програми.</string>
+    <string name="chose_any_app">Виберіть будь-який додаток:</string>
+    <string name="device_admin_enabled">Дякуємо, адміністратор пристрою активний.</string>
+    <string name="el_qaiser_apps_in_play_store">Програми El Qaiser у Play Store</string>
+    <string name="launch_camera_app">Запустіть додаток Камера</string>
+    <string name="lock_cameras">Блокування камер</string>
+    <string name="no_i_want_to_stay">Ні, я хочу залишитися</string>
+    <string name="no_prem_desc">На жаль, щоб продовжити, нам потрібно встановити програму як "дозвіл адміністратора пристрою".</string>
+    <string name="open_App">Відкрийте додаток</string>
+    <string name="package_name">Назва пакета:</string>
+    <string name="rate_app">Оцініть додаток</string>
+    <string name="share_app">Поділитися програмою</string>
+    <string name="tap_shield_to_lock_or_unlock">Торкніться щита, щоб заблокувати або розблокувати.</string>
+    <string name="total_apps_count">Усього програм:</string>
+    <string name="uninstall_application">Видаліть програму</string>
+    <string name="uninstall_desc">Дозвіл адміністратора пристрою скасовано, зараз можна видалити програму.</string>
+    <string name="unlock_cameras">Розблокувати камери</string>
+    <string name="unsupported_device">Ваш пристрій не підтримується, але будьте певні, ми надіслали повідомлення про помилку та працюємо над її виправленням. Дякуємо за розуміння ситуації.</string>
+    <string name="yes">Так</string>
+</resources>

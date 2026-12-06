@@ -1,0 +1,1697 @@
+{
+  "data": [
+    {
+      "id": 1,
+      "img": "img1",
+      "title": "Dünyanın en eski ahşap tekerleği",
+      "shortDesc": "Dünyanın en eski ahşap tekerleği 5.000 yılı aşkın süredir kullanılıyor",
+      "desc": "2002 yılında, Slovenya'nın başkenti Ljubljana'nın yaklaşık 12 mil güneyinde bulundu ve şu anda şehrin müzesinde bulunuyor. ",
+      "date": "2002",
+      "url": "https://en.wikipedia.org/wiki/Ljubljana_Marshes_Wheel"
+    },
+    {
+      "id": 2,
+      "img": "img2",
+      "title": "Sudan'da 255 piramit var",
+      "shortDesc": "Sudan'da dünyadaki herhangi bir ülkeden daha fazla piramit var",
+      "desc": "Sudan'da Mısır'dan daha fazla piramit olması bir yana, sayılar yakın bile değil. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Nubian_pyramids"
+    },
+    {
+      "id": 3,
+      "img": "img3",
+      "title": "Dört yarım kürede Afrika",
+      "shortDesc": "Dört yarım kürede de Afrika'nın parçaları var",
+      "desc": "Eğitimi büyük ölçüde Batı dünyasına odaklanmış insanlar için, Afrika kıtasının tam olarak ne kadar büyük olduğunu öğrenmek şaşırtıcı olabilir. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Afrika"
+    },
+    {
+      "id": 4,
+      "img": "img4",
+      "title": "Kornea kan damarları içermez",
+      "shortDesc": "Kornea, insan vücudunun kan damarı olmayan iki bölümünden biridir.",
+      "desc": "Kornea, gözün göz bebeğini ve diğer kısımlarını örten şeffaf kısmıdır. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Cornea"
+    },
+    {
+      "id": 5,
+      "img": "img5",
+      "title": "Dünyanın ilk uzun metrajlı animasyon filmi",
+      "shortDesc": "Dünyanın ilk uzun metrajlı animasyon filmi Arjantin'de çekildi.",
+      "desc": "Pek çok Disney ıvır zıvırını bilseniz bile, ilk uzun metrajlı animasyon filminin onurunun Walt Disney'in 1937 yapımı Pamuk Prenses ve Yedi Cüceler filmine ait olduğunu varsayabilirsiniz. ",
+      "date": "9/11/1917",
+      "url": "https://en.wikipedia.org/wiki/El_Ap%C3%B3stol"
+    },
+    {
+      "id": 6,
+      "img": "img6",
+      "title": "Alman çikolatalı kek Teksas'ta icat edildi",
+      "shortDesc": "Alman çikolatalı kekinin \"Alman\" kısmı, bir Avrupa ülkesinden değil, Amerikalı bir adamdan geliyor.",
+      "desc": "Alman çikolatalı kekinin \"Alman\" kısmı, bir Avrupa ülkesinden değil, Amerikalı bir adamdan geliyor. ",
+      "date": "13 Haziran 1957",
+      "url": ""
+    },
+    {
+      "id": 7,
+      "img": "img7",
+      "title": "Filipinler",
+      "shortDesc": "Filipinler 7.641 adadan oluşur",
+      "desc": "Filipinler bir takımadadır, bu da bir grup adadan (tam olarak 7.641 adadan) oluştuğu anlamına gelir. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Filipinler"
+    },
+    {
+      "id": 8,
+      "img": "img8",
+      "title": "Trans Sibirya Demiryolu dünyanın en uzun demiryolu",
+      "shortDesc": "Trans Sibirya Demiryolunda tek yönlü bir yolculuk, 3.901 köprüyü geçmeyi içerir.",
+      "desc": "Trans Sibirya Demiryolu sadece Rusya'daki en uzun demiryolu değil, aynı zamanda dünyanın en uzun demiryolu. ",
+      "date": "21 Haziran 1904",
+      "url": "https://en.wikipedia.org/wiki/Trans-Siberian_Railway"
+    },
+    {
+      "id": 9,
+      "img": "img9",
+      "title": "Dünya'nın içinde gezegeni kaplamaya yetecek kadar altın var",
+      "shortDesc": "Dünyanın tüm yüzeyini 1,5 fit altınla kaplayacak kadar.",
+      "desc": "Discover Magazine'in bildirdiğine göre, gezegenimizde epeyce altın olduğu ortaya çıktı - ya da gerçekten gezegenimizde: Değerli metalin yüzde 99'u Dünya'nın çekirdeğinde bulunabilir. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 10,
+      "img": "img10",
+      "title": "İnsanoğlu Dünya suyunun sadece küçük bir kısmını kullanabilir.",
+      "shortDesc": "insanlar bu suyun sadece yüzde 0,007'sini kullanabilir",
+      "desc": "Okulda bize gezegenin yüzeyinin çoğunun (özellikle yüzde 71'inin) suyla kaplı olduğu öğretildi. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Water"
+    },
+    {
+      "id": 11,
+      "img": "img11",
+      "title": "Mississippi Nehri",
+      "shortDesc": "Bir damla suyun tüm Mississippi Nehri'ni dolaşması 90 gün sürer.",
+      "desc": "2.340 mile yayılan Mississippi Nehri, dünyanın üçüncü büyük havzasıdır. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Mississippi_River"
+    },
+    {
+      "id": 12,
+      "img": "img12",
+      "title": "İnsanlar bir zamanlar arsenik yediler",
+      "shortDesc": "İnsanlar bir zamanlar ciltlerini iyileştirmek için arsenik yediler.",
+      "desc": "Muhtemelen Victorialıların en sevdiği kozmetik ürünlerinin çoğunun arsenikle nasıl delik deşik edildiğini duymuşsunuzdur, ancak durum daha da kötüleşiyor. ",
+      "date": "19. yüzyıl",
+      "url": "https://en.wikipedia.org/wiki/Arsenic"
+    },
+    {
+      "id": 13,
+      "img": "img13",
+      "title": "Japonya'da her 40 kişiye bir otomat düşüyor",
+      "shortDesc": "Japonya'nın dünyadaki en yüksek otomat yoğunluklarından birine sahip olduğu düşünülüyor",
+      "desc": "Japonya'nın, ülkedeki her 40 kişiye bir satış otomatı ile dünyadaki en yüksek otomat yoğunluğuna sahip ülkelerden biri olduğu düşünülüyor. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 14,
+      "img": "img14",
+      "title": "McDonald's",
+      "shortDesc": "McDonald's bir zamanlar balonlu sakız aromalı brokoli yaptı",
+      "desc": "Bu çılgın McDonald's gerçeği, damak tadınıza hitap edecek. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 15,
+      "img": "img15",
+      "title": "İlk portakallar turuncu değildi",
+      "shortDesc": "Güneydoğu Asya'dan gelen orijinal portakallar bir mandalina-pomelo meleziydi ve aslında yeşildi.",
+      "desc": "Güneydoğu Asya'dan gelen orijinal portakallar bir mandalina-pomelo meleziydi ve aslında yeşildi. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 16,
+      "img": "img16",
+      "title": "İskoçya",
+      "shortDesc": "İskoçya'da kar için 421 kelime var",
+      "desc": "Evet, 421! ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 17,
+      "img": "img17",
+      "title": "samsung testleri",
+      "shortDesc": "Samsung, telefonun dayanıklılığını popo şeklindeki bir robotla test ediyor",
+      "desc": "İnsanlar telefonlarını her zaman arka ceplerinde saklıyorlar, bu nedenle Samsung, baskıyı kaldırabileceklerinden emin olmak için telefonlarına \"oturmak\" üzere popo şeklinde bir robot yarattı. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 18,
+      "img": "img18",
+      "title": "İtfaiyeciler suyu ıslatmak için ıslatıcı maddeler kullanır",
+      "shortDesc": "Kimyasallar sade suyun yüzey gerilimini düşürür, bu nedenle yayılması daha kolaydır ve nesnelere daha iyi nüfuz eder, bu nedenle \"ıslak su\" olarak bilinir.",
+      "desc": "Kimyasallar sade suyun yüzey gerilimini düşürür, bu nedenle yayılması daha kolaydır ve nesnelere daha iyi nüfuz eder, bu nedenle \"ıslak su\" olarak bilinir.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 19,
+      "img": "img19",
+      "title": "Kediler",
+      "shortDesc": "Kedilerin arka patilerinde daha az parmak vardır",
+      "desc": "Çoğu dört ayaklı memeli gibi, kedilerin de önlerinde beş parmak vardır, ancak arka patilerinde yalnızca dört parmak vardır. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 20,
+      "img": "img20",
+      "title": "Kot pantolondaki bu küçük cep, cep saatlerini saklamak için tasarlandı.",
+      "shortDesc": "Orijinal kot pantolonun yalnızca dört cebi vardı: o küçük cep artı önde iki ve arkada sadece bir cep.",
+      "desc": "Orijinal kot pantolonun yalnızca dört cebi vardı: o küçük cep artı önde iki ve arkada sadece bir cep.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 21,
+      "img": "img21",
+      "title": "Çoğu Disney karakteri, animasyonu basit tutmak için eldiven giyer",
+      "shortDesc": "Walt Disney, 1929'da Mickey Mouse'un oynadığı The Opry House'da görüldüğü gibi, karakterlerine eldiven takan ilk kişi olabilirdi.",
+      "desc": "Walt Disney, 1929'da Mickey Mouse'un oynadığı The Opry House'da görüldüğü gibi, karakterlerine eldiven takan ilk kişi olabilirdi. ",
+      "date": "1929",
+      "url": ""
+    },
+    {
+      "id": 22,
+      "img": "img22",
+      "title": "Mevcut Amerikan bayrağı bir lise öğrencisi tarafından tasarlandı.",
+      "shortDesc": "1958'de Bob Heft'in üçüncü sınıf tarih dersi için bir okul projesi olarak başladı ve sadece B-eksi kazandı.",
+      "desc": "1958'de Bob Heft'in üçüncü sınıf tarih dersi için bir okul projesi olarak başladı ve sadece B-eksi kazandı. ",
+      "date": "1958",
+      "url": "https://en.wikipedia.org/wiki/Flag_of_the_United_States"
+    },
+    {
+      "id": 23,
+      "img": "img23",
+      "title": "İneklerin üst ön dişleri yoktur",
+      "shortDesc": "Üstte, ağızlarının arkasında azı dişleri vardır, ancak üst kesici dişlerin beklediğiniz yerde, inekler, koyunlar ve keçiler diş pedi adı verilen kalın bir doku tabakasına sahiptir. ",
+      "desc": "Üstte, ağızlarının arkasında azı dişleri vardır, ancak üst kesici dişlerin beklediğiniz yerde, inekler, koyunlar ve keçiler diş pedi adı verilen kalın bir doku tabakasına sahiptir. ",
+      "date": "",
+      "url": "https://petkeen.com/do-cows-have-top-teeth/"
+    },
+    {
+      "id": 24,
+      "img": "img24",
+      "title": "3D baskı sayesinde NASA, temel olarak araçları astronotlara e-posta ile gönderebilir",
+      "shortDesc": "Eskiden Uzay İstasyonuna yeni ekipman getirmek aylar veya yıllar alırdı, ancak yeni teknoloji, aletlerin saatler içinde hazır olduğu anlamına geliyor.",
+      "desc": "Eskiden Uzay İstasyonuna yeni ekipman getirmek aylar veya yıllar alırdı, ancak yeni teknoloji, aletlerin saatler içinde hazır olduğu anlamına geliyor.",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/3D_printing"
+    },
+    {
+      "id": 25,
+      "img": "img25",
+      "title": "Sahra Çölü'nün sadece dörtte biri kumlu",
+      "shortDesc": "Dağlar ve vahalar içermesine rağmen çoğu çakılla kaplıdır.",
+      "desc": "Dağlar ve vahalar içermesine rağmen çoğu çakılla kaplıdır. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 26,
+      "img": "img26",
+      "title": "Muz ters büyür",
+      "shortDesc": "Ya da teknik olarak onları baş aşağı soyuyoruz. ",
+      "desc": "Ya da teknik olarak onları baş aşağı soyuyoruz. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Banana"
+    },
+    {
+      "id": 27,
+      "img": "img27",
+      "title": "Dinozorlar yaşarken Ay'da aktif volkanlar vardı.",
+      "shortDesc": "Volkanların çoğu muhtemelen yaklaşık bir milyar yıl önce patlamayı durdurdu, ancak NASA bulguları, dinozorların hâlâ ortalıkta dolaştığı 100 milyon yıl önce aktif lav akışının olabileceğini öne sürdü.",
+      "desc": "Volkanların çoğu muhtemelen yaklaşık bir milyar yıl önce patlamayı durdurdu, ancak NASA bulguları, dinozorların hâlâ ortalıkta dolaştığı 100 milyon yıl önce aktif lav akışının olabileceğini öne sürdü.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 28,
+      "img": "img28",
+      "title": "İnsan burnu ve kulakları yaşlandıkça büyür",
+      "shortDesc": "Burnumuzun ve kulaklarımızın yaşlandıkça büyümeye devam eden tek organımız olduğu iddiasını görmek oldukça yaygındır, ancak bu tam olarak doğru değildir. ",
+      "desc": "Burnumuzun ve kulaklarımızın yaşlandıkça büyümeye devam eden tek organımız olduğu iddiasını görmek oldukça yaygındır, ancak bu tam olarak doğru değildir. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 29,
+      "img": "img29",
+      "title": "Mercedes, joystick ile kontrol edilen bir araba icat etti",
+      "shortDesc": "1966 Mercedes F200'deki kumanda kolu, hem direksiyon simidinin hem de pedalların yerini alarak araba kontrollü hız ve yön sergiliyor.",
+      "desc": "1966 Mercedes F200'deki kumanda kolu, hem direksiyon simidinin hem de pedalların yerini alarak araba kontrollü hız ve yön sergiliyor. ",
+      "date": "1966",
+      "url": ""
+    },
+    {
+      "id": 30,
+      "img": "img30",
+      "title": "ABD hükümeti 2006'dan 2017'ye kadar herkese açık her tweet'i kaydetti",
+      "shortDesc": "2018'den itibaren Kongre Kütüphanesi, tweet'leri seçimler ve kamu politikası gibi ulusal çıkarlarla ilgili olanlar da dahil olmak üzere yalnızca \"çok seçici bir temelde\" tutmaya karar verdi.",
+      "desc": "2018'den itibaren Kongre Kütüphanesi, tweet'leri seçimler ve kamu politikası gibi ulusal çıkarlarla ilgili olanlar da dahil olmak üzere yalnızca \"çok seçici bir temelde\" tutmaya karar verdi.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 31,
+      "img": "img31",
+      "title": "CIA ve Starbucks",
+      "shortDesc": "CIA karargahının kendi Starbucks'ı var ama baristalar bardaklara isim yazmıyor",
+      "desc": "Fişlerinde \"Starbucks\" yerine \"1 Numaralı Mağaza\" yazıyor ve çalışanlarının iş yerlerinden ayrılmaları için bir eskorta ihtiyacı var.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 32,
+      "img": "img32",
+      "title": "McDonald's'ı olmayan tek bir ABD eyalet başkenti vardır.",
+      "shortDesc": "Montpelier, Vermont, bu Altın Kemerlerden hiçbirine sahip değil. ",
+      "desc": "Montpelier, Vermont, bu Altın Kemerlerden hiçbirine sahip değil. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 33,
+      "img": "img33",
+      "title": "Avrupalılar tanıtıldığında domates yemekten korkuyorlardı.",
+      "shortDesc": "Bilim adamları, Hernán Cortés'in tohumları 1519'da meyvelerin bahçelerde süs olarak kullanılması amacıyla getirdiğini düşünüyor.",
+      "desc": "Bilim adamları, Hernán Cortés'in tohumları 1519'da meyvelerin bahçelerde süs olarak kullanılması amacıyla getirdiğini düşünüyor. ",
+      "date": "1519",
+      "url": "https://en.wikipedia.org/wiki/Tomato"
+    },
+    {
+      "id": 34,
+      "img": "img34",
+      "title": "Mikrodalga cihazının mucidi, keşfi için sadece 2 dolar aldı.",
+      "shortDesc": "Percy Spencer, elektromanyetik dalgalar kullanan bir radar setinin cebindeki çikolatayı erittiğini fark ettiğinde American Appliance Company'de (şimdi Raytheon) araştırmacı olarak çalışıyordu.",
+      "desc": "Percy Spencer, elektromanyetik dalgalar kullanan bir radar setinin cebindeki çikolatayı erittiğini fark ettiğinde American Appliance Company'de (şimdi Raytheon) araştırmacı olarak çalışıyordu. ",
+      "date": "",
+      "url": "url"
+    },
+    {
+      "id": 35,
+      "img": "img35",
+      "title": "Eyfel Kulesi yaz aylarında 15 cm'den fazla büyüyebilir",
+      "shortDesc": "Yüksek sıcaklıklar demirin genleşmesine neden olur.",
+      "desc": "Yüksek sıcaklıklar demirin genleşmesine neden olur.",
+      "date": "",
+      "url": "https://techiescientist.com/does-metal-expand-When-heated/"
+    },
+    {
+      "id": 36,
+      "img": "img36",
+      "title": "Tıbbi hatalar en önemli ölüm nedenidir",
+      "shortDesc": "Bir Johns Hopkins araştırma ekibine göre, Amerika Birleşik Devletleri'nde her yıl 250.000 ölüm tıbbi hatadan kaynaklanıyor.",
+      "desc": "Bir Johns Hopkins araştırma ekibine göre, Amerika Birleşik Devletleri'nde her yıl 250.000 ölüm tıbbi hatadan kaynaklanıyor. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 37,
+      "img": "img37",
+      "title": "Tembel hayvanların boyun kemikleri zürafalardan daha fazladır",
+      "shortDesc": "Boynundaki farka rağmen tembel hayvanın boynunda zürafadan daha fazla kemik vardır.",
+      "desc": "Boynundaki farka rağmen tembel hayvanın boynunda zürafadan daha fazla kemik vardır. ",
+      "date": "",
+      "url": "https://www.cam.ac.uk/research/news/how-sloths-got-their-long-neck"
+    },
+    {
+      "id": 38,
+      "img": "img38",
+      "title": "Arılar Everest Dağı'ndan daha yükseğe uçabilir",
+      "shortDesc": "National Geographic'e göre arılar deniz seviyesinden 29.525 feet yükseklikte uçabilirler.",
+      "desc": "National Geographic'e göre arılar deniz seviyesinden 29.525 feet yükseklikte uçabilirler. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 39,
+      "img": "img39",
+      "title": "Eski Mısırlılar diş ağrısını hafifletmek için ölü fareler kullandılar.",
+      "shortDesc": "Eski Mısır'da insanlar dişleri ağrıdığında ölü bir fareyi ağızlarına koyarlardı.",
+      "desc": "Nathan Belofsky'nin Strange Medicine: A Shocking History of Real Medical Practices Through the Ages adlı kitabına göre, Eski Mısır'da insanlar diş ağrıları varsa ağızlarına ölü bir fare koyuyorlardı. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 40,
+      "img": "img40",
+      "title": "Olimpiyatlarda insanlar atlardan daha uzağa atladı",
+      "shortDesc": "En uzun insan uzun atlama için Olimpiyat dünya rekoru, en uzun at uzun atlama dünya rekorundan daha büyüktür.",
+      "desc": "En uzun insan uzun atlama için Olimpiyat dünya rekoru, en uzun at uzun atlama dünya rekorundan daha büyüktür. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 41,
+      "img": "img41",
+      "title": "Japonya suşiden ilham alan Kit Kats'ı piyasaya sürdü",
+      "shortDesc": "Tokyo'daki Kit Kat Chocolatory mağazası, suşiden ilham alan ancak aslında çiğ balık gibi tadı olmayan üç çeşit çikolata yaptı.",
+      "desc": "2017'de sınırlı bir süre için Tokyo'daki Kit Kat Chocolatory mağazası, suşiden ilham alan ancak aslında çiğ balık gibi tadı olmayan üç çeşit çikolata yaptı. ",
+      "date": "2017",
+      "url": ""
+    },
+    {
+      "id": 42,
+      "img": "img42",
+      "title": "2015 yılında bir espresso makinesi uzaya gönderildi.",
+      "shortDesc": "Kahve severler bu ilginç uzay gerçeğini takdir edeceklerdir.",
+      "desc": "Kahve severler bu ilginç uzay gerçeğini takdir edeceklerdir: Samantha Cristoforetti, yörüngedeyken kendisine sıcak ve rahat bir ev parçası gönderen ilk astronottu. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 43,
+      "img": "img43",
+      "title": "Oyuncak Hikayesi 2",
+      "shortDesc": "Pixar'daki bir çalışan, yapım sırasında yanlışlıkla Oyuncak Hikayesi 2'nin bir dizisini sildi",
+      "desc": "Pixar'ın kurucu ortağı Ed Catmull, Creativity Inc. adlı kitabında filmin vizyona girmesinden bir yıl önce birisinin dosyaların kaydedildiği sürücüye '/bin/rm -r -f *' komutunu girdiğini, ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 44,
+      "img": "img44",
+      "title": "Steve Jobs, Steve Wozniak ve Ron Wayne, Apple Inc.'i 1 Nisan'da kurdu",
+      "shortDesc": "Üç teknoloji yenilikçisi, 1 Nisan 1976'da Apple Computer Company'yi oluşturmak için belgeleri imzaladı.",
+      "desc": "Üç teknoloji mucidi, 1 Nisan 1976'da Apple Computer Company'yi oluşturmak için belgeleri imzaladı. Ancak şirket, 3 Ocak 1977'ye kadar tam olarak tüzel kişilik kazanmadı. Otuz yıl sonra, şirketin adı Apple Inc. olarak değiştirildi ve şakaya gelmez. ",
+      "date": "1976",
+      "url": ""
+    },
+    {
+      "id": 45,
+      "img": "img45",
+      "title": "Üç tekerlekli bisikletin mucidi şahsen iki tanesini Kraliçe Victoria'ya teslim etti.",
+      "shortDesc": "Kraliçe Victoria, atı ve arabası üç tekerlekli bisiklete binen bir kadına yetişemediğinde Wight Adası'nda bir tura çıktı.",
+      "desc": "1881'de Kraliçe Victoria, atı ve arabası üç tekerlekli bisiklete binen bir kadına ayak uyduramadığında Wight Adası'nda bir tura çıktı. ",
+      "date": "1881",
+      "url": ""
+    },
+    {
+      "id": 46,
+      "img": "img46",
+      "title": "Beyin sinapslarınız siz uyurken küçülür",
+      "shortDesc": "Wisconsin-Madison Üniversitesi Uyku ve Bilinç Merkezi'ndeki araştırmacılar, uyurken beyinlerine ne olduğunu gözlemlemek için fareler üzerinde çalıştılar.",
+      "desc": "Wisconsin-Madison Üniversitesi Uyku ve Bilinç Merkezi'ndeki araştırmacılar, uyurken beyinlerine ne olduğunu gözlemlemek için fareler üzerinde çalıştılar. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 47,
+      "img": "img47",
+      "title": "Bir gözleme demiri, ilk Nike çiftlerinden birine ilham verdi",
+      "shortDesc": "Önce Cortez ayakkabısını yarattı ama daha da hafif ve çeşitli yüzeylerde giyilebilen bir spor ayakkabı istedi.",
+      "desc": "Bill Bowerman, 1950'lerde koşu ayakkabılarının yapımından hoşlanmayan bir atletizm koçuydu. ",
+      "date": "1950'ler",
+      "url": ""
+    },
+    {
+      "id": 48,
+      "img": "img48",
+      "title": "Dünyanın ilk romanı cümlenin ortasında bitiyor",
+      "shortDesc": "Murasaki Shikibu tarafından 11. yüzyılda yazılan The Tale of Genji, dünyanın ilk romanı olarak kabul ediliyor.",
+      "desc": "Murasaki Shikibu tarafından 11. yüzyılda yazılan The Tale of Genji, dünyanın ilk romanı olarak kabul ediliyor. ",
+      "date": "11. yüzyıl",
+      "url": ""
+    },
+    {
+      "id": 49,
+      "img": "img49",
+      "title": "Fransızca konuşan Scrabble Dünya Şampiyonu Fransızca bilmiyor",
+      "shortDesc": "Yeni Zelandalı Nigel Richards, 386.000 kelimelik Fransızca Scrabble sözlüğünün tamamını dokuz haftada ezberleyerek unvanını kazandı.",
+      "desc": "Yeni Zelandalı Nigel Richards, 386.000 kelimelik Fransızca Scrabble sözlüğünün tamamını dokuz haftada ezberleyerek unvanını kazandı. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 50,
+      "img": "img50",
+      "title": "Bir kadın, dondurmasında yeterince şeker olmayınca polisi aradı",
+      "shortDesc": "İngiltere'deki West Midlands polisi, 999'u (911'in İngiltere versiyonu) arayan bir kadının kaydını yayınladı çünkü \"bir tarafta bitler vardı ve diğer tarafta hiç yoktu\" diyor kayıtta.",
+      "desc": "İngiltere'deki West Midlands polisi, 999'u (911'in İngiltere versiyonu) arayan bir kadının kaydını yayınladı çünkü \"bir tarafta bitler vardı ve diğer tarafta hiç yoktu\" diyor kayıtta. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 51,
+      "img": "img51",
+      "title": "Ben Amca'nın pirinci, II. Dünya Savaşı birliklerine havadan atıldı",
+      "shortDesc": "Alman kimyager Erich Huzenlaub, pirinçte daha fazla besin maddesi tutmak ve pişirme süresini kısaltmak için pirinci yarı kaynatma işlemini icat etti.",
+      "desc": "Alman kimyager Erich Huzenlaub, pirinçte daha fazla besin maddesi tutmak ve pişirme süresini kısaltmak için pirinci yarı kaynatma işlemini icat etti. ",
+      "date": "1947",
+      "url": ""
+    },
+    {
+      "id": 52,
+      "img": "img52",
+      "title": "Güney Amerika nehir kaplumbağaları yumurtalarında konuşur",
+      "shortDesc": "Kaplumbağaların ses telleri yoktur ve kulakları içseldir, bu nedenle bilim adamları kaplumbağaların sağır olduğuna ve seslerle iletişim kurmadığına inanıyorlardı.",
+      "desc": "Kaplumbağaların ses telleri yoktur ve kulakları içseldir, bu nedenle bilim adamları kaplumbağaların sağır olduğuna ve seslerle iletişim kurmadığına inanıyorlardı. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 53,
+      "img": "img53",
+      "title": "Penisilin ilk olarak “küf suyu” olarak adlandırıldı.",
+      "shortDesc": "1928'de bakteriyolog Alexander Fleming, tatildeyken laboratuvarına bir petri kabı bıraktı ve geri döndüğünde küfün etrafındaki bir miktar sıvının kaptaki bakterileri öldürdüğünü gördü.",
+      "desc": "1928'de bakteriyolog Alexander Fleming, tatildeyken laboratuvarına bir petri kabı bıraktı ve geri döndüğünde küfün etrafındaki bir miktar sıvının kaptaki bakterileri öldürdüğünü gördü. ",
+      "date": "1928",
+      "url": ""
+    },
+    {
+      "id": 54,
+      "img": "img54",
+      "title": "İlk bebek arabası, bir keçi (veya benzer büyüklükteki bir hayvan) tarafından çekilmek üzere tasarlandı.",
+      "shortDesc": "kısa Açıklama",
+      "desc": "Peyzaj mimarı William Kent, 1733'te üçüncü Devonshire Dükü için ilk bebek arabasını icat etti. ",
+      "date": "1733",
+      "url": ""
+    },
+    {
+      "id": 55,
+      "img": "img55",
+      "title": "20 Mayıs 1873, kot pantolonun “doğum günü”.",
+      "shortDesc": "Levi Strauss şirketine göre bu, hepimizin sevdiği sağlam kot pantolonların arkasındaki mucitler Levi Strauss ve Jacob Davis'in, erkek kot iş pantolonlarına metal perçin ekleme işlemine ilişkin bir patent aldıkları gündü.",
+      "desc": "Levi Strauss şirketine göre bu, hepimizin sevdiği sağlam kot pantolonların arkasındaki mucitler Levi Strauss ve Jacob Davis'in, erkek kot iş pantolonlarına metal perçin ekleme işlemine ilişkin bir patent aldıkları gündü. ",
+      "date": "1873",
+      "url": ""
+    },
+    {
+      "id": 56,
+      "img": "img56",
+      "title": "MGM aslan kükremesi ticari markadır",
+      "shortDesc": "Metro-Goldwyn-Mayer stüdyosu tarafından yapılan herhangi bir filmin başlangıcında ikonik aslan seyircilere kükrer.",
+      "desc": "Metro-Goldwyn-Mayer stüdyosu tarafından yapılan herhangi bir filmin başlangıcında ikonik aslan seyircilere kükrer. ",
+      "date": "1980'ler",
+      "url": ""
+    },
+    {
+      "id": 57,
+      "img": "img57",
+      "title": "Neil Armstrong'un saçı 2004 yılında 3000 dolara satıldı.",
+      "shortDesc": "NBC'nin bildirdiğine göre, şanslı alıcı John Reznikoff, tarihi ünlülerin en büyük saç koleksiyonu için Guinness Dünya Rekorunu elinde tutuyor.",
+      "desc": "NBC'nin bildirdiğine göre, şanslı alıcı John Reznikoff, tarihi ünlülerin en büyük saç koleksiyonu için Guinness Dünya Rekorunu elinde tutuyor. ",
+      "date": "2004",
+      "url": ""
+    },
+    {
+      "id": 58,
+      "img": "img58",
+      "title": "Kedi videolarını sevmenizin nedeni Thomas Edison",
+      "shortDesc": "1892'de kinetografı icat ettikten sonra, Edison ilk kez hareketli görüntüleri kaydedip izleyebildi.",
+      "desc": "1892'de kinetografı icat ettikten sonra, Edison ilk kez hareketli görüntüleri kaydedip izleyebildi. ",
+      "date": "1892",
+      "url": ""
+    },
+    {
+      "id": 59,
+      "img": "img59",
+      "title": "Arılar renkli bal yapabilir",
+      "shortDesc": "Fransa'da, bir Mars çikolata fabrikasından çıkan atıkları yöneten bir biyogaz tesisi var.",
+      "desc": "Fransa'da, bir Mars çikolata fabrikasından çıkan atıkları yöneten bir biyogaz tesisi var.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 60,
+      "img": "img60",
+      "title": "Muz siyah ışıklar altında mavi parlıyor",
+      "shortDesc": "Karotenoid adı verilen organik pigmentler nedeniyle normal şartlar altında günlük göze olgun muzlar sarı görünür. ",
+      "desc": "Karotenoid adı verilen organik pigmentler nedeniyle normal şartlar altında günlük göze olgun muzlar sarı görünür. ",
+      "date": "",
+      "url": "https://www.nsf.gov/news/news_images.jsp?cntn_id=115564"
+    },
+    {
+      "id": 61,
+      "img": "img61",
+      "title": "Wimbledon tenis topları 68 Fahrenheit derecede tutulur",
+      "shortDesc": "Bir tenis topunun sıcaklığı zıplama şeklini etkiler.",
+      "desc": "Bir tenis topunun sıcaklığı zıplama şeklini etkiler. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 62,
+      "img": "img62",
+      "title": "Tek kollu bir oyuncu ilk Dünya Kupası'nda kazanan golü attı",
+      "shortDesc": "1930'daki ilk Dünya Kupası'nda Uruguay futbol takımında oynadı.",
+      "desc": "Gençken elektrikli testere kullanırken kazara sağ ön kolunu kesen Héctor Castro, 1930'da düzenlenen ilk Dünya Kupası'nda Uruguay futbol takımında forma giydi. Uruguay ile Arjantin arasındaki son maçta, Castro galibiyet golünü attı. ",
+      "date": "1930",
+      "url": ""
+    },
+    {
+      "id": 63,
+      "img": "img63",
+      "title": "Japonya'daki makaklar, otomatik satış makinesi atıştırmalıklarını nasıl kullanacaklarını bilirler.",
+      "shortDesc": "Bu o kadar etkileyici değil. ",
+      "desc": "Bu o kadar etkileyici değil. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 64,
+      "img": "img64",
+      "title": "Yunuslar birbirlerine özel isimler verirler.",
+      "shortDesc": "Ancak bu isimler insan isimleri gibi değildir.",
+      "desc": "Ancak bu isimler insan isimleri gibi değildir. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 65,
+      "img": "img65",
+      "title": "Puffinler ömür boyu çiftleşir.",
+      "shortDesc": "Ayrıca bebekleri için inanılmaz sıcacık evler yaparlar.",
+      "desc": "Ayrıca bebekleri için inanılmaz sıcacık evler yaparlar. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 66,
+      "img": "img66",
+      "title": "Qukka gelmiş geçmiş en mutlu hayvandır.",
+      "shortDesc": "Her zaman gülümsemekle kalmazlar, aynı zamanda insanlara karşı en cana yakın hayvanlardan biridirler.",
+      "desc": "Her zaman gülümsemekle kalmazlar, aynı zamanda insanlara karşı en cana yakın hayvanlardan biridirler.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 67,
+      "img": "img67",
+      "title": "Güneş hayal bile edemeyeceğin kadar büyük",
+      "shortDesc": "Gökyüzüne baktığınızda ve size doğru gelen güneşi gördüğünüzde, onun gerçekten ne kadar büyük olduğunu söylemek zor.",
+      "desc": "Gökyüzüne baktığınızda ve size doğru gelen güneşi gördüğünüzde, onun gerçekten ne kadar büyük olduğunu söylemek zor.  ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 68,
+      "img": "img68",
+      "title": "Sıcak buz bir şeydir",
+      "shortDesc": "Yaklaşık 33 ışıkyılı uzaklıkta Gliese 436 b adlı bir ötegezegen var. ",
+      "desc": "Yaklaşık 33 ışıkyılı uzaklıkta Gliese 436 b adlı bir ötegezegen var. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Gliese_436_b"
+    },
+    {
+      "id": 69,
+      "img": "img69",
+      "title": "Uranüs ilginç",
+      "shortDesc": "Kendi tarafında dönen tek gezegen olan Uranüs, bilim adamlarını şaşırttı.",
+      "desc": "Kendi tarafında dönen tek gezegen olan Uranüs, bilim adamlarını şaşırttı. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Uranus"
+    },
+    {
+      "id": 70,
+      "img": "img70",
+      "title": "Gezegen atlamalı kilo verin",
+      "shortDesc": "Diyelim ki 140 pound iseniz, Merkür'de yaklaşık 53 pound olacağınızı biliyor muydunuz?",
+      "desc": "Diyelim ki 140 pound iseniz, Merkür'de yaklaşık 53 pound olacağınızı biliyor muydunuz?  ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 71,
+      "img": "img71",
+      "title": "Kenara çekil, ay taşları",
+      "shortDesc": "Uzaydan bir hatıra almak için Mars'a kadar onca yolu gitmenize gerek yok.",
+      "desc": "Uzaydan bir hatıra almak için Mars'a kadar onca yolu gitmenize gerek yok. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 72,
+      "img": "img72",
+      "title": "Zavallı Plüton",
+      "shortDesc": "Pluto, güneş sistemimizin bir parçası olduğunu düşündüğümüz tam boyutlu gezegenler ekibinden belirsiz bir şekilde atıldı.",
+      "desc": "Pluto, güneş sistemimizin bir parçası olduğunu düşündüğümüz tam boyutlu gezegenler ekibinden belirsiz bir şekilde atıldı. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Pluto"
+    },
+    {
+      "id": 73,
+      "img": "img73",
+      "title": "Uzun bir yolculuk",
+      "shortDesc": "Güneş sistemimiz Samanyolu çevresindeki şu anki konumunda en son bulunduğunda, ilk dinozorlar Dünya'yı dolaşıyordu.",
+      "desc": "Güneş sistemimiz Samanyolu çevresindeki şu anki konumunda en son bulunduğunda, ilk dinozorlar Dünya'yı dolaşıyordu. ",
+      "date": "2018",
+      "url": "url"
+    },
+    {
+      "id": 74,
+      "img": "img74",
+      "title": "Dünya yavaşlıyor",
+      "shortDesc": "Dinozorların zamanında bir gün sadece 23 saatti.",
+      "desc": "Dinozorların zamanında bir gün sadece 23 saatti. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 75,
+      "img": "img75",
+      "title": "Optik yanılsama",
+      "shortDesc": "Gökyüzüne baktığınızda güneş ve ay oldukça benzer görünebilir, ancak gözlerinizin sizi aldatmasına izin vermeyin.",
+      "desc": "Gökyüzüne baktığınızda güneş ve ay oldukça benzer görünebilir, ancak gözlerinizin sizi aldatmasına izin vermeyin. ",
+      "date": "2018",
+      "url": "url"
+    },
+    {
+      "id": 76,
+      "img": "img76",
+      "title": "Gündüz ay gözlemi",
+      "shortDesc": "Ayın ufkun üzerindeki konumuna ve güneşin konumuyla nasıl çakıştığına bağlı olarak, ayı gündüz görebilmeniz gerekir.",
+      "desc": "Ayın ufkun üzerindeki konumuna ve güneşin konumuyla nasıl çakıştığına bağlı olarak, ayı gündüz görebilmeniz gerekir. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 77,
+      "img": "img77",
+      "title": "Güneş sistemi haritaları yanlış",
+      "shortDesc": "Ölçeklendirmek için güneş sisteminin bir haritası oluşturulmuş olsaydı, asmak için çok büyük olurdu.",
+      "desc": "Ölçeklendirmek için güneş sisteminin bir haritası oluşturulmuş olsaydı, asmak için çok büyük olurdu. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 78,
+      "img": "img78",
+      "title": "Güle güle, Polaris",
+      "shortDesc": "Kuzey Yıldızımız Polaris, yakın zamanda bizi terk etmeyecek - en azından 12.000 yıl daha.",
+      "desc": "Kuzey Yıldızımız Polaris, yakın zamanda bizi terk etmeyecek - en azından 12.000 yıl daha. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 79,
+      "img": "img79",
+      "title": "Mars biraz paslanmış",
+      "shortDesc": "Mars'ta su olmamasına rağmen yüzeyi pas kırmızısı ve gökyüzü de öyle.",
+      "desc": "Mars'ta su olmamasına rağmen yüzeyi pas kırmızısı ve gökyüzü de öyle. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Mars"
+    },
+    {
+      "id": 80,
+      "img": "img80",
+      "title": "Gözyaşların bile düşmeyecek",
+      "shortDesc": "İster gözyaşı ister eski su olsun, uzaydaki ağırlıksız atmosfer, sıvının düşmek yerine bir yüzeye yapışmasına neden olur.",
+      "desc": "İster gözyaşı ister eski su olsun, uzaydaki ağırlıksız atmosfer, sıvının düşmek yerine bir yüzeye yapışmasına neden olur. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 81,
+      "img": "img81",
+      "title": "Venüs sıcak ve soğuk çalışır",
+      "shortDesc": "Kaynar sudan beş kat daha sıcak bir atmosfere sahip olmasıyla ünlü bir gezegen olan Venüs'ün de soğuk bir noktası vardır.",
+      "desc": "Kaynar sudan beş kat daha sıcak bir atmosfere sahip olmasıyla ünlü bir gezegen olan Venüs'ün de soğuk bir noktası vardır. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 82,
+      "img": "img82",
+      "title": "Ay suyu bir gün bir şey olabilir",
+      "shortDesc": "Bir araştırma, Ay'ın daha önce düşünülenden çok daha fazla H2O içerdiğinden, bir gün su için bir uzay kaynağı olabileceğini buldu.",
+      "desc": "Bir araştırma, Ay'ın daha önce düşünülenden çok daha fazla H2O içerdiğinden, bir gün su için bir uzay kaynağı olabileceğini buldu. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 83,
+      "img": "img83",
+      "title": "İnsan midesi tıraş bıçaklarını çözebilir",
+      "shortDesc": "Bir jilet yutarsanız, panik yapmayın. ",
+      "desc": "Bir jilet yutarsanız, panik yapmayın. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 84,
+      "img": "img84",
+      "title": "Bir lazer suda sıkışabilir",
+      "shortDesc": "Akan su jetine bir lazer ışını yönelttiğinizde \"toplam iç yansıma\" denen harika bir şey olur.",
+      "desc": "Akan su jetine bir lazer ışını yönelttiğinizde \"toplam iç yansıma\" denen harika bir şey olur. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 85,
+      "img": "img85",
+      "title": "Dünyanın oksijeni okyanus tarafından üretilir",
+      "shortDesc": "Oksijenin nereden geldiğini hiç düşündünüz mü?",
+      "desc": "Oksijenin nereden geldiğini hiç düşündünüz mü? ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 86,
+      "img": "img86",
+      "title": "Hayvanlar yön bulmak için Dünya'nın manyetik alanını kullanır",
+      "shortDesc": "Kaybolan kara hayvanları evlerinin yolunu bulamayabilir ama deniz hayvanları bulabilir.",
+      "desc": "Kaybolan kara hayvanları evlerinin yolunu bulamayabilir ama deniz hayvanları bulabilir. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 87,
+      "img": "img87",
+      "title": "Bir bulut yaklaşık bir milyon pound ağırlığında olabilir",
+      "shortDesc": "USGS'ye göre ortalama kümülüs bulutu bir milyon pound ağırlığa kadar çıkabilir.",
+      "desc": "Ağırlıksız bir bulutun üzerinde uçmakla ilgili çocukluk hayalleriniz bu bilimsel gerçeğe dayanamayabilir: USGS'ye göre ortalama bir kümülüs bulutu bir milyon pound ağırlığa kadar çıkabilir. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 88,
+      "img": "img88",
+      "title": "Toprak hayat dolu",
+      "shortDesc": "Sadece bir çay kaşığı toprakta, gezegendeki insanlardan daha fazla mikroorganizma var.",
+      "desc": "Sadece bir çay kaşığı toprakta, gezegendeki insanlardan daha fazla mikroorganizma var. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 89,
+      "img": "img89",
+      "title": "Sıçanlar gıdıklanınca gülerler",
+      "shortDesc": "Bu yaratıklar düşündüğümüzden daha dinamik. ",
+      "desc": "Bu yaratıklar düşündüğümüzden daha dinamik. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 90,
+      "img": "img90",
+      "title": "Muz radyoaktiftir",
+      "shortDesc": " Muz potasyum içerir ve potasyum bozunduğu için sarı meyveyi biraz radyoaktif hale getirir.",
+      "desc": "Muz potasyum içerir ve potasyum bozunduğu için sarı meyveyi biraz radyoaktif hale getirir. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 91,
+      "img": "img91",
+      "title": "Sıcak su, soğuk sudan daha hızlı donar",
+      "shortDesc": "Bu mantığa aykırı görünebilir, ancak buna Mpemba etkisi denir.",
+      "desc": "Bu mantığa aykırı görünebilir, ancak buna Mpemba etkisi denir. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 92,
+      "img": "img92",
+      "title": "Dünyada galaksimizdeki yıldızlardan daha fazla ağaç var",
+      "shortDesc": "NASA uzmanları, Samanyolu'nda 100 milyar ila 400 milyar yıldız olabileceğine inanıyor.",
+      "desc": "NASA uzmanları, Samanyolu'nda 100 milyar ila 400 milyar yıldız olabileceğine inanıyor. ",
+      "date": "2015",
+      "url": ""
+    },
+    {
+      "id": 93,
+      "img": "img93",
+      "title": "İnsanlarda başka türlerden genler var",
+      "shortDesc": "İnsanların diğer canlılardan üstün olduğunu düşünmeyi seviyoruz",
+      "desc": "İnsanların diğer canlılardan üstün olduğunu düşünmeyi seviyoruz, ancak gerçek şu ki, yayınlanan bir araştırmaya göre genomumuz bakteri, mantar, diğer tek hücreli organizmalar ve virüslerden sıçrayan 145 kadar genden oluşuyor. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 94,
+      "img": "img94",
+      "title": "Diğer gezegenlere elmas yağdırabilir",
+      "shortDesc": "Neptün, Uranüs ve Satürn'deki atmosferler o kadar aşırı basınca sahiptir ki, karbon atomlarını kristalleştirip elmasa çevirebilirler.",
+      "desc": "American Scientist'in bildirdiğine göre, Neptün, Uranüs ve Satürn'deki atmosferler, karbon atomlarını kristalleştirebilecek ve onları elmasa dönüştürebilecek kadar aşırı basınca sahip. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 95,
+      "img": "img95",
+      "title": "Dünya'da kabaca 2,5 milyar T. rex vardı, ama hepsi aynı anda değil",
+      "shortDesc": "İnsanlar, tam bir iskeleti ilk kez bir araya getirdiklerinden beri T. rexes'in boyutuna hayret ediyor.",
+      "desc": "İnsanlar, tam bir iskeleti ilk kez bir araya getirdiklerinden beri T. rexes'in boyutuna hayret ediyor.  ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 96,
+      "img": "img96",
+      "title": "Vücudunuzun yaklaşık yarısı bakteri",
+      "shortDesc": "insan vücudu 39 trilyon bakteriden oluşur",
+      "desc": "Uzmanlar, insan vücudunun 39 trilyon bakteri ve 30 trilyon insan hücresinden oluştuğunu tahmin ediyor - kabaca 1:1.3 oranı. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 97,
+      "img": "img97",
+      "title": "Erkeklerin renk körü olma olasılığı kadınlardan daha fazladır",
+      "shortDesc": "Ulusal Göz Enstitüsü, en yaygın renk körlüğünden sorumlu genlerin X kromozomunda bulunduğunu açıklıyor.",
+      "desc": "Ulusal Göz Enstitüsü, en yaygın renk körlüğünden sorumlu genlerin X kromozomunda bulunduğunu açıklıyor. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 98,
+      "img": "img98",
+      "title": "Yarasalar çoğu virüsten hastalanmaz",
+      "shortDesc": "Ve evet, buna koronavirüsler de dahildir.",
+      "desc": "Ve evet, buna koronavirüsler de dahildir. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 99,
+      "img": "img99",
+      "title": "İnsanlar zehir üretme yeteneğine sahiptir.",
+      "shortDesc": "İster inanın ister inanmayın, insanlar şu anda teknik olarak zehir üretmezken,",
+      "desc": "İster inanın ister inanmayın, insanlar şu anda teknik olarak zehir üretmese de biz üretebiliriz. ",
+      "date": "",
+      "url": ""
+    }
+  ],
+  "questions": [
+    {
+      "question": "Tam bir hafta kaç dakikadır?",
+      "option1": "90000",
+      "option2": "10000",
+      "option3": "10080",
+      "option4": "90080",
+      "trueAnswer": "10080"
+    },
+    {
+      "question": "Periyodik tabloda kaç element vardır?",
+      "option1": "100",
+      "option2": "118",
+      "option3": "99",
+      "option4": "120",
+      "trueAnswer": "118"
+    },
+    {
+      "question": "Red Dead Redemption serisini hangi oyun stüdyosu yapıyor?",
+      "option1": "Sony Playstation",
+      "option2": "Yaramaz köpek",
+      "option3": "RD stüdyosu",
+      "option4": "Rockstar oyunları",
+      "trueAnswer": "Rockstar oyunları"
+    },
+    {
+      "question": "Ayet-i Kürsi kaç kelimedir?",
+      "option1": "42",
+      "option2": "56",
+      "option3": "50",
+      "option4": "52",
+      "trueAnswer": "50"
+    },
+    {
+      "question": "Uhud savaşında Resûlullah -sallallâhu aleyhi ve sellem-'i sağ eli felç oluncaya kadar müdafaa eden sahabi kimdir?",
+      "option1": "Talha bin Obaid",
+      "option2": "Saad bin Moaz",
+      "option3": "Abdullah bin Mesud",
+      "option4": "Bilal bin Rabah",
+      "trueAnswer": "Talha bin Obaid"
+    },
+    {
+      "question": "Dünyanın güneş etrafında döndüğünü kim keşfetti?",
+      "option1": "Isaac Newton",
+      "option2": "Nicolaus Copernicus",
+      "option3": "Sokrates",
+      "option4": "Anonim",
+      "trueAnswer": "Nicolaus Copernicus"
+    },
+    {
+      "question": "En çok uydusu olan gezegen hangisidir?",
+      "option1": "Plüton",
+      "option2": "Satürn",
+      "option3": "Toprak",
+      "option4": "Mars",
+      "trueAnswer": "Satürn"
+    },
+    {
+      "question": "Kur'an-ı Kerim'de kaç sure vardır?",
+      "option1": "112",
+      "option2": "116",
+      "option3": "100",
+      "option4": "114",
+      "trueAnswer": "114"
+    },
+    {
+      "question": "Kur'an-ı Kerim kaç ayettir?",
+      "option1": "6246",
+      "option2": "6236",
+      "option3": "6226",
+      "option4": "6216",
+      "trueAnswer": "6236"
+    },
+    {
+      "question": "En çok Dünya Kupası kazanan ülke hangisidir?",
+      "option1": "Arjantin",
+      "option2": "Almanya",
+      "option3": "Brezilya",
+      "option4": "İngiltere",
+      "trueAnswer": "Brezilya"
+    },
+    {
+      "question": "Bir kulağımızda kaç tane kemik vardır?",
+      "option1": "9",
+      "option2": "6",
+      "option3": "3",
+      "option4": "1",
+      "trueAnswer": "3"
+    },
+    {
+      "question": "2021'de en çok izlenen Netflix dizisi hangisiydi?",
+      "option1": "Game of Thrones",
+      "option2": "Peaky Blinders",
+      "option3": "Kalamar Oyunu",
+      "option4": "la casa de papel",
+      "trueAnswer": "Kalamar Oyunu"
+    },
+    {
+      "question": "Arap dilinin bütün harflerinin bir araya geldiği ayet hangisidir?",
+      "option1": "Fetih suresinin son ayeti",
+      "option2": "el-Kürsi ayeti",
+      "option3": "Bakara suresinin son ayeti",
+      "option4": "Kehf suresinin ilk ayeti",
+      "trueAnswer": "Fetih suresinin son ayeti"
+    },
+    {
+      "question": "Besmele ile başlamayan sure hangisidir?",
+      "option1": "Cuma Suresi",
+      "option2": "Fatiha",
+      "option3": "Tevbe Suresi",
+      "option4": "Cevabı yok",
+      "trueAnswer": "Tevbe Suresi"
+    },
+    {
+      "question": "Dünyanın en hızlı kuşu hangisidir?",
+      "option1": "Alaca Şahin",
+      "option2": "Corvus",
+      "option3": "Ağaçkakan",
+      "option4": "Papağan",
+      "trueAnswer": "Alaca Şahin"
+    },
+    {
+      "question": "İslam devleti tarihindeki ilk para birimi nedir?",
+      "option1": "Dinar",
+      "option2": "Riyal",
+      "option3": "dirhem",
+      "option4": "Pound",
+      "trueAnswer": "Dinar"
+    },
+    {
+      "question": "Allah Resulü Musa aleyhisselâmın yanında bulunan salih kulun adı nedir?",
+      "option1": "Hızır",
+      "option2": "Zülkarneyn",
+      "option3": "İbrahim, selâm onun üzerine olsun",
+      "option4": "Zekeriya, selam onun üzerine olsun",
+      "trueAnswer": "Hızır"
+    },
+    {
+      "question": "Bilim adamları deniz canlıları arasında bir tanesini en zeki olarak sınıflandırdılar, peki adı ne?",
+      "option1": "Yunus",
+      "option2": "Papağan",
+      "option3": "Penguen",
+      "option4": "Köpek",
+      "trueAnswer": "Yunus"
+    },
+    {
+      "question": "Avrupa'yı Afrika'dan hangi deniz ayırır?",
+      "option1": "Akdeniz",
+      "option2": "Kızıldeniz",
+      "option3": "Arap Denizi",
+      "option4": "Kara Deniz",
+      "trueAnswer": "Akdeniz"
+    },
+    {
+      "question": "Zürafanın dili ne renktir?",
+      "option1": "Kırmızı",
+      "option2": "Yeşil",
+      "option3": "Mavi",
+      "option4": "Siyah",
+      "trueAnswer": "Mavi"
+    },
+    {
+      "question": "Ülke bayraklarının %75'inde hangi renk var?",
+      "option1": "Kırmızı",
+      "option2": "Yeşil",
+      "option3": "Mavi",
+      "option4": "Siyah",
+      "trueAnswer": "Yeşil"
+    },
+    {
+      "question": "Çernobil faciası kaç yılında meydana geldi?",
+      "option1": "1988",
+      "option2": "1986",
+      "option3": "1886",
+      "option4": "1990",
+      "trueAnswer": "1986"
+    },
+    {
+      "question": "Manyetik alan için ölçü birimi nedir?",
+      "option1": "tesla",
+      "option2": "Volt",
+      "option3": "Amper",
+      "option4": "Saniye",
+      "trueAnswer": "tesla"
+    },
+    {
+      "question": "Ses havadan suya yayıldığında sabit kalan nedir?",
+      "option1": "Hız",
+      "option2": "Kararsızlık",
+      "option3": "Enerji durumu",
+      "option4": "Hiç bir şey",
+      "trueAnswer": "Kararsızlık"
+    },
+    {
+      "question": "Daire şeklinde içi boş bir metal topunuz varsa, top ısıtıldığında boşluğun hacmi ne olur?",
+      "option1": "orijinal boyutundan daha büyük",
+      "option2": "orijinal boyutundan daha küçük",
+      "option3": "orijinal boyuta eşit",
+      "option4": "Orijinal boyutu ikiye katlayın",
+      "trueAnswer": "orijinal boyutundan daha büyük"
+    },
+    {
+      "question": "Küresel yağmur damlalarının şeklinin nedeni nedir?",
+      "option1": "Enerji durumu",
+      "option2": "Yüzey gerilimi",
+      "option3": "Yerçekimi",
+      "option4": "yağmurun hızı",
+      "trueAnswer": "Yüzey gerilimi"
+    },
+    {
+      "question": "Basıncı ölçmek için hangi birim kullanılır?",
+      "option1": "Pascal",
+      "option2": "tesla",
+      "option3": "KİLOGRAM",
+      "option4": "Newton",
+      "trueAnswer": "Pascal"
+    },
+    {
+      "question": "Olimpiyatlar kaç yılda bir yapılır?",
+      "option1": "4 yıl",
+      "option2": "3 yıl",
+      "option3": "2 yıl",
+      "option4": "1 yıl",
+      "trueAnswer": "4 yıl"
+    },
+    {
+      "question": "Bir beyzbol takımında kaç oyuncu vardır?",
+      "option1": "3 oyuncu",
+      "option2": "6 oyuncu",
+      "option3": "9 oyuncu",
+      "option4": "12 oyuncu",
+      "trueAnswer": "9 oyuncu"
+    },
+    {
+      "question": "121'i 11'e bölmenin sonucu nedir?",
+      "option1": "9",
+      "option2": "11",
+      "option3": "12",
+      "option4": "10",
+      "trueAnswer": "11"
+    },
+    {
+      "question": "8 x 60 ürün",
+      "option1": "480",
+      "option2": "490",
+      "option3": "580",
+      "option4": "590",
+      "trueAnswer": "480"
+    },
+    {
+      "question": "7'den sonraki asal sayı nedir?",
+      "option1": "11",
+      "option2": "18",
+      "option3": "16",
+      "option4": "21",
+      "trueAnswer": "11"
+    },
+    {
+      "question": "131 x 0 x 300 x 4",
+      "option1": "1100",
+      "option2": "0",
+      "option3": "4080",
+      "option4": "2020",
+      "trueAnswer": "0"
+    },
+    {
+      "question": "23 + 3 ÷ 3",
+      "option1": "22",
+      "option2": "23",
+      "option3": "24",
+      "option4": "25",
+      "trueAnswer": "24"
+    },
+    {
+      "question": "Kaç ayda 30 gün vardır?",
+      "option1": "7",
+      "option2": "5",
+      "option3": "4",
+      "option4": "1",
+      "trueAnswer": "4"
+    },
+    {
+      "question": "Aşağıdaki sayıların sonucu: 5.23 8.79",
+      "option1": "14.35",
+      "option2": "14.05",
+      "option3": "14.02",
+      "option4": "14.52",
+      "trueAnswer": "14.02"
+    },
+    {
+      "question": "Sıfırın herhangi bir sayıya bölümü kaçtır?",
+      "option1": "Numara",
+      "option2": "0",
+      "option3": "1",
+      "option4": "Bölme yapılamaz",
+      "trueAnswer": "0"
+    },
+    {
+      "question": "Lübnan'ın başkenti neresidir?",
+      "option1": "Kahire",
+      "option2": "Tokyo",
+      "option3": "Beyrut",
+      "option4": "Berlin",
+      "trueAnswer": "Beyrut"
+    },
+    {
+      "question": "Japonya'nın başkenti neresidir?",
+      "option1": "Beyrut",
+      "option2": "Kahire",
+      "option3": "Berlin",
+      "option4": "Tokyo",
+      "trueAnswer": "Tokyo"
+    },
+    {
+      "question": "Mısır'ın Başkenti Neresidir?",
+      "option1": "Kahire",
+      "option2": "Tokyo",
+      "option3": "Abu Dabi",
+      "option4": "Riyad",
+      "trueAnswer": "Kahire"
+    },
+    {
+      "question": "Almanya'nın başkenti neresidir?",
+      "option1": "Berlin",
+      "option2": "Tokyo",
+      "option3": "Kahire",
+      "option4": "Beyrut",
+      "trueAnswer": "Berlin"
+    },
+    {
+      "question": "Suudi Arabistan'ın başkenti neresidir?",
+      "option1": "Berlin",
+      "option2": "Riyad",
+      "option3": "Maskat",
+      "option4": "Beyrut",
+      "trueAnswer": "Riyad"
+    },
+    {
+      "question": "BAE'nin başkenti neresidir?",
+      "option1": "Abu Dabi",
+      "option2": "Beyrut",
+      "option3": "Maskat",
+      "option4": "Berlin",
+      "trueAnswer": "Abu Dabi"
+    },
+    {
+      "question": "Umman'ın başkenti neresidir?",
+      "option1": "Beyrut",
+      "option2": "Riyad",
+      "option3": "Maskat",
+      "option4": "Kahire",
+      "trueAnswer": "Maskat"
+    },
+    {
+      "question": "Yüzölçümü bakımından en büyük Arap Körfezi ülkesi hangisidir?",
+      "option1": "Suudi Arabistan",
+      "option2": "BAE",
+      "option3": "Irak",
+      "option4": "Bahreyn",
+      "trueAnswer": "Suudi Arabistan"
+    },
+    {
+      "question": "Yüzölçümü bakımından en küçük Arap Körfezi ülkesi hangisidir?",
+      "option1": "Suudi Arabistan",
+      "option2": "BAE",
+      "option3": "Irak",
+      "option4": "Bahreyn",
+      "trueAnswer": "Bahreyn"
+    },
+    {
+      "question": "Şu anda mevcut olan en hızlı ulaşım şekli nedir?",
+      "option1": "Uçak",
+      "option2": "Tren",
+      "option3": "Araba",
+      "option4": "Motorsiklet",
+      "trueAnswer": "Uçak"
+    },
+    {
+      "question": "İstanbul'u başkent yapan İslam devletinin adı nedir?",
+      "option1": "Eyyubi devleti",
+      "option2": "Osmanlı imparatorluğu",
+      "option3": "Emevi devleti",
+      "option4": "Fatımi devleti",
+      "trueAnswer": "Osmanlı imparatorluğu"
+    },
+    {
+      "question": "Gökkuşağı kaç renkten oluşur?",
+      "option1": "3",
+      "option2": "5",
+      "option3": "7",
+      "option4": "9",
+      "trueAnswer": "7"
+    },
+    {
+      "question": "Etiyopya'nın başkenti neresidir?",
+      "option1": "Addis Ababa",
+      "option2": "Kahire",
+      "option3": "Buenos Aires",
+      "option4": "kanberra",
+      "trueAnswer": "Addis Ababa"
+    },
+    {
+      "question": "İngiliz dilinde kaç harf vardır?",
+      "option1": "21",
+      "option2": "28",
+      "option3": "32",
+      "option4": "26",
+      "trueAnswer": "26"
+    },
+    {
+      "question": "Dünyanın en büyük platosu nedir?",
+      "option1": "Tibet Platosu",
+      "option2": "Adrar yaylası",
+      "option3": "Hicaz yaylası",
+      "option4": "Hadramut Yaylası",
+      "trueAnswer": "Tibet Platosu"
+    },
+    {
+      "question": "Bakır ve kalayın karıştırılmasıyla elde edilen madde nedir?",
+      "option1": "Kobalt",
+      "option2": "Gümüş rengi",
+      "option3": "Bronz",
+      "option4": "Teneke",
+      "trueAnswer": "Bronz"
+    },
+    {
+      "question": "Sıtmanın ana nedeni nedir?",
+      "option1": "Kediler",
+      "option2": "Dişi sivrisinek",
+      "option3": "Köpekler",
+      "option4": "Fil",
+      "trueAnswer": "Dişi sivrisinek"
+    },
+    {
+      "question": "kaç arap ülkesi var",
+      "option1": "20",
+      "option2": "22",
+      "option3": "24",
+      "option4": "26",
+      "trueAnswer": "22"
+    },
+    {
+      "question": "İslam öncesi dönemde Tağlib ve Bekir kabileleri arasında 40 yıl süren savaşın adı nedir?",
+      "option1": "Arap savaşı",
+      "option2": "Bass savaşı",
+      "option3": "Körfez Savaşı",
+      "option4": "Kabile Savaşı",
+      "trueAnswer": "Bass savaşı"
+    },
+    {
+      "question": "Hangi hayvan bir kar bloğunda 33 gün yaşıyor gibi görünüyor?",
+      "option1": "Akrep",
+      "option2": "Dişi sivrisinek",
+      "option3": "Köpekler",
+      "option4": "Fil",
+      "trueAnswer": "Akrep"
+    },
+    {
+      "question": "Çarpım tablosunu kim keşfetti?",
+      "option1": "Sokrates",
+      "option2": "Pisagor",
+      "option3": "alhavaizmi",
+      "option4": "Newton",
+      "trueAnswer": "Pisagor"
+    },
+    {
+      "question": "Sahabeler arasında efendimiz Muhammed'e ilk selam verenlerdendir.",
+      "option1": "Ömer bin Hattab",
+      "option2": "Ali bin Ebi Talib",
+      "option3": "Ebu Dhar Al-Ghafari",
+      "option4": "Başka kişi",
+      "trueAnswer": "Ebu Dhar Al-Ghafari"
+    },
+    {
+      "question": "Bir arının saniyede kanat çırpma hızı.",
+      "option1": "600",
+      "option2": "360",
+      "option3": "540",
+      "option4": "120",
+      "trueAnswer": "360"
+    },
+    {
+      "question": "Arap dünyasının meşhur kitabı Ebu Bekir el-Razi nedir peki?",
+      "option1": "İlaçlar ve hastalıklar",
+      "option2": "karaciğer görüntüsü",
+      "option3": "Manevi tıp",
+      "option4": "bitkisel ilaç",
+      "trueAnswer": "Manevi tıp"
+    },
+    {
+      "question": "Dişi filin hamileliği kaç aydır?",
+      "option1": "9 ay",
+      "option2": "11 ay",
+      "option3": "22 ay",
+      "option4": "32 ay",
+      "trueAnswer": "22 ay"
+    },
+    {
+      "question": "Bitkiler neden çoğunlukla yeşil görünür?",
+      "option1": "Klorofil içermediği için",
+      "option2": "Klorofil içerdiği için",
+      "option3": "Nişasta içerdiği için",
+      "option4": "Nişasta içermediği için",
+      "trueAnswer": "Klorofil içerdiği için"
+    },
+    {
+      "question": "Bir insanda kaç litre kan olduğunu biliyor musunuz?",
+      "option1": "3",
+      "option2": "6",
+      "option3": "9",
+      "option4": "12",
+      "trueAnswer": "6"
+    },
+    {
+      "question": "ses ölçü birimi",
+      "option1": "dB",
+      "option2": "Ω",
+      "option3": "v",
+      "option4": "ben",
+      "trueAnswer": "dB"
+    },
+    {
+      "question": "Yetişkin insan vücudunda kaç hücre vardır?",
+      "option1": "23 milyar hücre",
+      "option2": "32 milyar hücre",
+      "option3": "46 milyar hücre",
+      "option4": "64 milyar hücre",
+      "trueAnswer": "32 milyar hücre"
+    },
+    {
+      "question": "Görme gücünü güçlendirmekten sorumlu olan vitamini biliyor musunuz?",
+      "option1": "A vitamini",
+      "option2": "B vitamini",
+      "option3": "C vitamini",
+      "option4": "D vitamini",
+      "trueAnswer": "A vitamini"
+    },
+    {
+      "question": "Takımlar arasındaki Dünya Kupası maçı kaç yılda gerçekleşti?",
+      "option1": "1902 ",
+      "option2": "1884",
+      "option3": "1930",
+      "option4": "1963",
+      "trueAnswer": "1930"
+    },
+    {
+      "question": "Arka arkaya iki kez Dünya Kupası'nı kazandı, o kim?",
+      "option1": "İtalya",
+      "option2": "Almanya",
+      "option3": "Brezilya",
+      "option4": "İngiltere",
+      "trueAnswer": "İtalya"
+    },
+    {
+      "question": "Kur'an-ı Kerim'de geçen secdelerin sayısı kaçtır?",
+      "option1": "12",
+      "option2": "13",
+      "option3": "14",
+      "option4": "15",
+      "trueAnswer": "15"
+    },
+    {
+      "question": "Domino oyununu ilk kim keşfetti?",
+      "option1": "Babilliler",
+      "option2": "Almanlar",
+      "option3": "Araplar",
+      "option4": "Japonlar",
+      "trueAnswer": "Babilliler"
+    },
+    {
+      "question": "Kabe'yi ilk tavaf edenler onlardır.",
+      "option1": "insanlar",
+      "option2": "melekler",
+      "option3": "Cinler",
+      "option4": "Cevabı yok",
+      "trueAnswer": "melekler"
+    },
+    {
+      "question": "Bir karınca kaç metre?",
+      "option1": "4",
+      "option2": "2",
+      "option3": "6",
+      "option4": "8",
+      "trueAnswer": "6"
+    },
+    {
+      "question": "Mısır'da yapılan ilk cami hangisidir?",
+      "option1": "Amr İbnü'l-As Camii",
+      "option2": "Muhammed Ali Camii",
+      "option3": "El-Ezher Camii",
+      "option4": "El-Hüseyin Camii",
+      "trueAnswer": "Amr İbnü'l-As Camii"
+    },
+    {
+      "question": "Kedideki diş sayısı nedir?",
+      "option1": "30",
+      "option2": "40",
+      "option3": "50",
+      "option4": "60",
+      "trueAnswer": "40"
+    },
+    {
+      "question": "Dünyanın en hızlı hayvanı hangisidir?",
+      "option1": "at",
+      "option2": "Aslan",
+      "option3": "çita",
+      "option4": "Kaplan",
+      "trueAnswer": "çita"
+    },
+    {
+      "question": "Ahtapotun kalp sayısı kaçtır?",
+      "option1": "0",
+      "option2": "1",
+      "option3": "2",
+      "option4": "3",
+      "trueAnswer": "3"
+    },
+    {
+      "question": "Gezegendeki en ağır hayvan nedir?",
+      "option1": "Mavi balina",
+      "option2": "Fil",
+      "option3": "Köpekbalıkları",
+      "option4": "Ton balığı",
+      "trueAnswer": "Mavi balina"
+    },
+    {
+      "question": "Khudaibiya bir kez imzalandı mı?",
+      "option1": "yıl 1 AH",
+      "option2": "yıl 3 AH",
+      "option3": "yıl 6 AH",
+      "option4": "yıl 9 AH",
+      "trueAnswer": "yıl 6 AH"
+    },
+    {
+      "question": "Siyah altın terimi neyi ifade eder?",
+      "option1": "karbon",
+      "option2": "Ölü Deniz",
+      "option3": "petrol",
+      "option4": "kömür",
+      "trueAnswer": "petrol"
+    },
+    {
+      "question": "Nobel Ödülü kazanmış dünyaca ünlü Mısırlı bilim adamı; ",
+      "option1": "Faruk Zewail",
+      "option2": "Ahmed El Baz",
+      "option3": "Faruk El-Baz",
+      "option4": "Ahmed Zewail",
+      "trueAnswer": "Ahmed Zewail"
+    },
+    {
+      "question": "Giza'daki Khufu Piramidi Büyük Piramittir, yüksekliği ne kadardır?",
+      "option1": "99 metre",
+      "option2": "121 metre",
+      "option3": "138 metre",
+      "option4": "142 metre",
+      "trueAnswer": "138 metre"
+    },
+    {
+      "question": "Dünyanın en büyük nüfusuna sahip ülke hangisidir?",
+      "option1": "Çin",
+      "option2": "Hindistan",
+      "option3": "Malezya",
+      "option4": "Japonya",
+      "trueAnswer": "Çin"
+    },
+    {
+      "question": "Dünyanın en büyük körfezidir; ",
+      "option1": "Meksika Körfezi",
+      "option2": "Bengal Körfezi",
+      "option3": "Arap Körfezi",
+      "option4": "Basra Körfezi",
+      "trueAnswer": "Meksika Körfezi"
+    },
+    {
+      "question": "Kudüs şehrinin bulunduğu Arap ülkesi hangisidir?",
+      "option1": "Mısır",
+      "option2": "Suudi Arabistan",
+      "option3": "Filistin",
+      "option4": "Lübnan",
+      "trueAnswer": "Filistin"
+    },
+    {
+      "question": "yerçekimi çekim yasasını kanıtlayan ve keşfeden bir bilim adamı; ",
+      "option1": "Addison",
+      "option2": "Newton",
+      "option3": "Marconi",
+      "option4": "Hertz",
+      "trueAnswer": "Newton"
+    },
+    {
+      "question": "Antik çağlardan beri insanların annesi kimdir?",
+      "option1": "Meryem",
+      "option2": "Havva",
+      "option3": "ayişah",
+      "option4": "fatma",
+      "trueAnswer": "Havva"
+    },
+    {
+      "question": "İnsandan ilk yaratılan nedir?",
+      "option1": "Adem",
+      "option2": "ibrahim",
+      "option3": "Nuh",
+      "option4": "ismail",
+      "trueAnswer": "Adem"
+    },
+    {
+      "question": "Türkiye'nin başkenti hangi şehirdir?",
+      "option1": "İstanbul",
+      "option2": "antalya",
+      "option3": "ankara",
+      "option4": "Kastamoni",
+      "trueAnswer": "ankara"
+    },
+    {
+      "question": "Uyurken gözleri açık olan tek hayvan hangisidir?",
+      "option1": "Aslan",
+      "option2": "Balina",
+      "option3": "Yunus",
+      "option4": "Deve",
+      "trueAnswer": "Yunus"
+    },
+    {
+      "question": "Dünyadaki en güçlü hafızaya sahip hayvan hangisidir?",
+      "option1": "Aslan",
+      "option2": "Balina",
+      "option3": "Yunus",
+      "option4": "Deve",
+      "trueAnswer": "Deve"
+    },
+    {
+      "question": "Dünyada ortaya çıkan ilk kuş hangisidir?",
+      "option1": "karga",
+      "option2": "şahin",
+      "option3": "Serçe",
+      "option4": "kartal",
+      "trueAnswer": "karga"
+    },
+    {
+      "question": "Hiroşima ve Nagazaki'ye nükleer saldırı başlatan bir ülke var, peki bu ülke nedir?",
+      "option1": "İngiltere",
+      "option2": "Amerika Birleşik Devletleri",
+      "option3": "Almanya",
+      "option4": "Fransa",
+      "trueAnswer": "Amerika Birleşik Devletleri"
+    },
+    {
+      "question": "Tüm dünyadaki en zeki omurgasız hayvan olarak kabul edilen hayvan hangisidir?",
+      "option1": "balık",
+      "option2": "Balina",
+      "option3": "ahtapot",
+      "option4": "Yunus",
+      "trueAnswer": "ahtapot"
+    },
+    {
+      "question": "Afrika kıtasında kaç tane Arap ülkesi var?",
+      "option1": "9",
+      "option2": "12",
+      "option3": "6",
+      "option4": "8",
+      "trueAnswer": "9"
+    },
+    {
+      "question": "Dünyanın en uzun nehri?",
+      "option1": "Yangtze Nehri",
+      "option2": "Amazon Nehri",
+      "option3": "Nil nehri",
+      "option4": "nehir burada yok",
+      "trueAnswer": "Amazon Nehri"
+    },
+    {
+      "question": "En güçlü taş türleri nelerdir?",
+      "option1": "kireçtaşı",
+      "option2": "inciler",
+      "option3": "elmas",
+      "option4": "altın",
+      "trueAnswer": "elmas"
+    },
+    {
+      "question": "İmam Ahmed bin Hanbel hangi şehirde doğdu?",
+      "option1": "Mekke",
+      "option2": "Kuzey Afrika",
+      "option3": "Doğu Avrupa",
+      "option4": "Bağdat",
+      "trueAnswer": "Bağdat"
+    },
+    {
+      "question": "Filistin Devleti hangi kıtada yer almaktadır?",
+      "option1": "Güney Amerika",
+      "option2": "Avrupa",
+      "option3": "Asya",
+      "option4": "Afrika",
+      "trueAnswer": "Asya"
+    },
+    {
+      "question": "En hızlı deniz yaratığı nedir?",
+      "option1": "ton balığı",
+      "option2": "Köpekbalıkları",
+      "option3": "Balina",
+      "option4": "Denizatı",
+      "trueAnswer": "ton balığı"
+    }
+  ]
+}

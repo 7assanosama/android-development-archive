@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Witte jo</string>
+    <string name="ask_me_questions_game">Freegje my - fragen spultsje</string>
+    <string name="chose_any_app">Kies in app om de keppeling te dielen</string>
+    <string name="do_you_really_want_out">Wolle jo echt út?</string>
+    <string name="downloading">Jo sille de applikaasje binnen in pear sekonden kinne brûke</string>
+    <string name="exit">Útgong</string>
+    <string name="hello_you_have_20_questions_to_answer_and_for_each_question_you_have_9_seconds_your_score_will_appear_at_the_end_of_the_game">Hallo, jo hawwe 20 fragen om te beantwurdzjen, en foar elke fraach dy\'t jo 9 sekonden hawwe, sil jo skoare oan \'e ein fan it spultsje ferskine</string>
+    <string name="language">Taal</string>
+    <string name="more_of_our_apps">Mear fan ús apps</string>
+    <string name="play_again">Spylje nochris</string>
+    <string name="rate_app">Rate app</string>
+    <string name="read_more">Lês mear</string>
+    <string name="share_app">Diele app</string>
+    <string name="start">Start</string>
+    <string name="the_correct_answer">It juste antwurd:</string>
+    <string name="welcome">Wolkom</string>
+    <string name="welcome_desc">Wolkom by de applikaasje \"Do you know\" Wy meitsje alles foar jo tariede. Jo sille de applikaasje binnen in pear sekonden kinne brûke</string>
+    <string name="you_chose">do hast keazen:</string>
+    <string name="you_loved">Jo hâlde fan</string>
+    <string name="your_score_is">Jo skoare is</string>
+</resources>

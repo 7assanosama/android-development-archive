@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_info">Agahiyên App</string>
+    <string name="app_name">Qedexeya kamerayê</string>
+    <string name="apps_using_camera_permission">Serlêdan Destûra Kamera bikar tînin</string>
+    <string name="are_you_sure_you_want_exit_app">Ma hûn guman dikin ku hûn derketinê dixwazin.</string>
+    <string name="cameras_are_locked">Kamera girtî ne</string>
+    <string name="cameras_are_unlocked">Kamera têne vekirin</string>
+    <string name="cant_continue_using_app">Bikaranîna sepanê nayê domandin.</string>
+    <string name="chose_any_app">Her sepanê hilbijêrin:</string>
+    <string name="device_admin_enabled">Spas birêvebirê cîhazê çalak e.</string>
+    <string name="el_qaiser_apps_in_play_store">Serlêdanên El Qaiser li ser dikana lîstikê</string>
+    <string name="launch_camera_app">App Camera dest pê bikin</string>
+    <string name="lock_cameras">Kamerayan kilît bikin</string>
+    <string name="no_i_want_to_stay">Na, ez dixwazim bimînim</string>
+    <string name="no_prem_desc">Bibore em hewce ne ku sepanê wekî "destûra rêveberê cîhazê" bidomînin.</string>
+    <string name="open_App">Serlêdanê vekin</string>
+    <string name="package_name">Navê pakêtê:</string>
+    <string name="rate_app">App rate</string>
+    <string name="share_app">Appê parve bikin</string>
+    <string name="tap_shield_to_lock_or_unlock">Ji bo kilîtkirin an vekirina mertalê bikirtînin.</string>
+    <string name="total_apps_count">Tevahiya sepanan:</string>
+    <string name="uninstall_application">Rakirina sepanê</string>
+    <string name="uninstall_desc">Destûra rêveberê cîhazê hate rakirin, hûn dikarin niha sepanê rakin.</string>
+    <string name="unlock_cameras">Kamerayan vekin</string>
+    <string name="unsupported_device">Amûra we nayê piştgirî kirin, lê pê ewle bin, me daxuyaniyek xeletiyek şand û em dixebitin ku wê rast bikin. Spas dikim ji bo fêmkirina rewşê.</string>
+    <string name="yes">Erê</string>
+</resources>

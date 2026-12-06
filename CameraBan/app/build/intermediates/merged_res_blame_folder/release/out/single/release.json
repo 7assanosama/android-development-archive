@@ -1,0 +1,374 @@
+[
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/drawable-ldpi_ic_facebook.png.flat",
+        "source": "com.CBP.android.app-pngs-25:/drawable-ldpi/ic_facebook.png"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/drawable-xhdpi_ic_launcher_foreground.png.flat",
+        "source": "com.CBP.android.app-pngs-25:/drawable-xhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/drawable-mdpi_ic_more.png.flat",
+        "source": "com.CBP.android.app-pngs-25:/drawable-mdpi/ic_more.png"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/drawable-hdpi_ic_more.png.flat",
+        "source": "com.CBP.android.app-pngs-25:/drawable-hdpi/ic_more.png"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "com.CBP.android.app-main-31:/mipmap-xxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/drawable-xxxhdpi_ic_support.png.flat",
+        "source": "com.CBP.android.app-pngs-25:/drawable-xxxhdpi/ic_support.png"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/drawable-anydpi-v21_ic_share.xml.flat",
+        "source": "com.CBP.android.app-pngs-25:/drawable-anydpi-v21/ic_share.xml"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/drawable-xxhdpi_ic_remove.png.flat",
+        "source": "com.CBP.android.app-pngs-25:/drawable-xxhdpi/ic_remove.png"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/drawable-anydpi-v21_ic_support.xml.flat",
+        "source": "com.CBP.android.app-pngs-25:/drawable-anydpi-v21/ic_support.xml"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/layout_not_instaled_from_google.xml.flat",
+        "source": "com.CBP.android.app-main-31:/layout/not_instaled_from_google.xml"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/drawable-anydpi-v21_ic_logo.xml.flat",
+        "source": "com.CBP.android.app-pngs-25:/drawable-anydpi-v21/ic_logo.xml"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/drawable-xhdpi_ic_more.png.flat",
+        "source": "com.CBP.android.app-pngs-25:/drawable-xhdpi/ic_more.png"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/layout_activity_splash.xml.flat",
+        "source": "com.CBP.android.app-main-31:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "com.CBP.android.app-main-31:/mipmap-xhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/drawable-hdpi_ic_support.png.flat",
+        "source": "com.CBP.android.app-pngs-25:/drawable-hdpi/ic_support.png"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.CBP.android.app-main-31:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/drawable-mdpi_ic_camera_indoor.png.flat",
+        "source": "com.CBP.android.app-pngs-25:/drawable-mdpi/ic_camera_indoor.png"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "com.CBP.android.app-main-31:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/drawable-mdpi_ic_support.png.flat",
+        "source": "com.CBP.android.app-pngs-25:/drawable-mdpi/ic_support.png"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.CBP.android.app-main-31:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/drawable-xhdpi_ic_logo.png.flat",
+        "source": "com.CBP.android.app-pngs-25:/drawable-xhdpi/ic_logo.png"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "com.CBP.android.app-main-31:/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "com.CBP.android.app-main-31:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/drawable-xhdpi_ic_camera_indoor.png.flat",
+        "source": "com.CBP.android.app-pngs-25:/drawable-xhdpi/ic_camera_indoor.png"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/drawable-xxhdpi_ic_icon.png.flat",
+        "source": "com.CBP.android.app-pngs-25:/drawable-xxhdpi/ic_icon.png"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/drawable-hdpi_ic_facebook.png.flat",
+        "source": "com.CBP.android.app-pngs-25:/drawable-hdpi/ic_facebook.png"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/drawable-xxxhdpi_ic_camera_indoor.png.flat",
+        "source": "com.CBP.android.app-pngs-25:/drawable-xxxhdpi/ic_camera_indoor.png"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/drawable-mdpi_ic_logo.png.flat",
+        "source": "com.CBP.android.app-pngs-25:/drawable-mdpi/ic_logo.png"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/drawable-hdpi_ic_remove.png.flat",
+        "source": "com.CBP.android.app-pngs-25:/drawable-hdpi/ic_remove.png"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/layout_activity_apps_using_camera.xml.flat",
+        "source": "com.CBP.android.app-main-31:/layout/activity_apps_using_camera.xml"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/drawable-xxxhdpi_ic_icon.png.flat",
+        "source": "com.CBP.android.app-pngs-25:/drawable-xxxhdpi/ic_icon.png"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/drawable-anydpi-v21_ic_facebook.xml.flat",
+        "source": "com.CBP.android.app-pngs-25:/drawable-anydpi-v21/ic_facebook.xml"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/menu_drawer.xml.flat",
+        "source": "com.CBP.android.app-main-31:/menu/drawer.xml"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/drawable-anydpi-v21_ic_launcher_foreground.xml.flat",
+        "source": "com.CBP.android.app-pngs-25:/drawable-anydpi-v21/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/drawable-ldpi_ic_remove.png.flat",
+        "source": "com.CBP.android.app-pngs-25:/drawable-ldpi/ic_remove.png"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/drawable-anydpi-v21_ic_icon.xml.flat",
+        "source": "com.CBP.android.app-pngs-25:/drawable-anydpi-v21/ic_icon.xml"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/drawable-anydpi-v21_ic_more.xml.flat",
+        "source": "com.CBP.android.app-pngs-25:/drawable-anydpi-v21/ic_more.xml"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/layout_nav_header_main.xml.flat",
+        "source": "com.CBP.android.app-main-31:/layout/nav_header_main.xml"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/drawable-ldpi_ic_camera_indoor.png.flat",
+        "source": "com.CBP.android.app-pngs-25:/drawable-ldpi/ic_camera_indoor.png"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/drawable-ldpi_ic_icon.png.flat",
+        "source": "com.CBP.android.app-pngs-25:/drawable-ldpi/ic_icon.png"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/drawable-xhdpi_ic_icon.png.flat",
+        "source": "com.CBP.android.app-pngs-25:/drawable-xhdpi/ic_icon.png"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/drawable-ldpi_ic_more.png.flat",
+        "source": "com.CBP.android.app-pngs-25:/drawable-ldpi/ic_more.png"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/drawable-xxxhdpi_ic_remove.png.flat",
+        "source": "com.CBP.android.app-pngs-25:/drawable-xxxhdpi/ic_remove.png"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/drawable-hdpi_ic_share.png.flat",
+        "source": "com.CBP.android.app-pngs-25:/drawable-hdpi/ic_share.png"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/drawable-xxhdpi_ic_rate.png.flat",
+        "source": "com.CBP.android.app-pngs-25:/drawable-xxhdpi/ic_rate.png"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "com.CBP.android.app-main-31:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/drawable-hdpi_ic_launcher_foreground.png.flat",
+        "source": "com.CBP.android.app-pngs-25:/drawable-hdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/drawable-xxxhdpi_ic_share.png.flat",
+        "source": "com.CBP.android.app-pngs-25:/drawable-xxxhdpi/ic_share.png"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/layout_list_item.xml.flat",
+        "source": "com.CBP.android.app-main-31:/layout/list_item.xml"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/drawable-anydpi-v21_ic_remove.xml.flat",
+        "source": "com.CBP.android.app-pngs-25:/drawable-anydpi-v21/ic_remove.xml"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/drawable-mdpi_ic_rate.png.flat",
+        "source": "com.CBP.android.app-pngs-25:/drawable-mdpi/ic_rate.png"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/drawable-hdpi_ic_rate.png.flat",
+        "source": "com.CBP.android.app-pngs-25:/drawable-hdpi/ic_rate.png"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/drawable-xxhdpi_ic_facebook.png.flat",
+        "source": "com.CBP.android.app-pngs-25:/drawable-xxhdpi/ic_facebook.png"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/drawable-mdpi_ic_remove.png.flat",
+        "source": "com.CBP.android.app-pngs-25:/drawable-mdpi/ic_remove.png"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/xml_device_owner_receiver.xml.flat",
+        "source": "com.CBP.android.app-main-31:/xml/device_owner_receiver.xml"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/drawable-ldpi_ic_support.png.flat",
+        "source": "com.CBP.android.app-pngs-25:/drawable-ldpi/ic_support.png"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/drawable-xxhdpi_ic_more.png.flat",
+        "source": "com.CBP.android.app-pngs-25:/drawable-xxhdpi/ic_more.png"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/drawable-ldpi_ic_share.png.flat",
+        "source": "com.CBP.android.app-pngs-25:/drawable-ldpi/ic_share.png"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/drawable-xxxhdpi_ic_launcher_foreground.png.flat",
+        "source": "com.CBP.android.app-pngs-25:/drawable-xxxhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/drawable-xxhdpi_ic_logo.png.flat",
+        "source": "com.CBP.android.app-pngs-25:/drawable-xxhdpi/ic_logo.png"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/drawable-xxhdpi_ic_share.png.flat",
+        "source": "com.CBP.android.app-pngs-25:/drawable-xxhdpi/ic_share.png"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/drawable-hdpi_ic_icon.png.flat",
+        "source": "com.CBP.android.app-pngs-25:/drawable-hdpi/ic_icon.png"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/drawable-xhdpi_ic_support.png.flat",
+        "source": "com.CBP.android.app-pngs-25:/drawable-xhdpi/ic_support.png"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/drawable-xhdpi_ic_rate.png.flat",
+        "source": "com.CBP.android.app-pngs-25:/drawable-xhdpi/ic_rate.png"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/drawable-ldpi_ic_launcher_foreground.png.flat",
+        "source": "com.CBP.android.app-pngs-25:/drawable-ldpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/drawable-xhdpi_ic_remove.png.flat",
+        "source": "com.CBP.android.app-pngs-25:/drawable-xhdpi/ic_remove.png"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/drawable-mdpi_ic_icon.png.flat",
+        "source": "com.CBP.android.app-pngs-25:/drawable-mdpi/ic_icon.png"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/drawable-xxxhdpi_ic_more.png.flat",
+        "source": "com.CBP.android.app-pngs-25:/drawable-xxxhdpi/ic_more.png"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/drawable-xhdpi_ic_facebook.png.flat",
+        "source": "com.CBP.android.app-pngs-25:/drawable-xhdpi/ic_facebook.png"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/layout_cam_not_available.xml.flat",
+        "source": "com.CBP.android.app-main-31:/layout/cam_not_available.xml"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/drawable-hdpi_ic_camera_indoor.png.flat",
+        "source": "com.CBP.android.app-pngs-25:/drawable-hdpi/ic_camera_indoor.png"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/drawable-xxhdpi_ic_camera_indoor.png.flat",
+        "source": "com.CBP.android.app-pngs-25:/drawable-xxhdpi/ic_camera_indoor.png"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/drawable-xhdpi_ic_share.png.flat",
+        "source": "com.CBP.android.app-pngs-25:/drawable-xhdpi/ic_share.png"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/drawable-anydpi-v21_ic_camera_indoor.xml.flat",
+        "source": "com.CBP.android.app-pngs-25:/drawable-anydpi-v21/ic_camera_indoor.xml"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/drawable-xxhdpi_ic_support.png.flat",
+        "source": "com.CBP.android.app-pngs-25:/drawable-xxhdpi/ic_support.png"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "com.CBP.android.app-main-31:/mipmap-xxxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/drawable-anydpi-v21_ic_rate.xml.flat",
+        "source": "com.CBP.android.app-pngs-25:/drawable-anydpi-v21/ic_rate.xml"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "com.CBP.android.app-main-31:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/drawable-ldpi_ic_rate.png.flat",
+        "source": "com.CBP.android.app-pngs-25:/drawable-ldpi/ic_rate.png"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/drawable-xxxhdpi_ic_facebook.png.flat",
+        "source": "com.CBP.android.app-pngs-25:/drawable-xxxhdpi/ic_facebook.png"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/drawable-xxxhdpi_ic_logo.png.flat",
+        "source": "com.CBP.android.app-pngs-25:/drawable-xxxhdpi/ic_logo.png"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "com.CBP.android.app-main-31:/mipmap-mdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.CBP.android.app-main-31:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/drawable-hdpi_ic_logo.png.flat",
+        "source": "com.CBP.android.app-pngs-25:/drawable-hdpi/ic_logo.png"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/drawable-mdpi_ic_launcher_foreground.png.flat",
+        "source": "com.CBP.android.app-pngs-25:/drawable-mdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/layout_exit_dialog.xml.flat",
+        "source": "com.CBP.android.app-main-31:/layout/exit_dialog.xml"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/drawable-ldpi_ic_logo.png.flat",
+        "source": "com.CBP.android.app-pngs-25:/drawable-ldpi/ic_logo.png"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/drawable-xxxhdpi_ic_rate.png.flat",
+        "source": "com.CBP.android.app-pngs-25:/drawable-xxxhdpi/ic_rate.png"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/layout_content_main.xml.flat",
+        "source": "com.CBP.android.app-main-31:/layout/content_main.xml"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/drawable-xxhdpi_ic_launcher_foreground.png.flat",
+        "source": "com.CBP.android.app-pngs-25:/drawable-xxhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/layout_activity_main.xml.flat",
+        "source": "com.CBP.android.app-main-31:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/drawable-mdpi_ic_share.png.flat",
+        "source": "com.CBP.android.app-pngs-25:/drawable-mdpi/ic_share.png"
+    },
+    {
+        "merged": "com.CBP.android.app-merged_res-30:/drawable-mdpi_ic_facebook.png.flat",
+        "source": "com.CBP.android.app-pngs-25:/drawable-mdpi/ic_facebook.png"
+    }
+]

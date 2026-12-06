@@ -1,0 +1,1697 @@
+{
+  "data": [
+    {
+      "id": 1,
+      "img": "img1",
+      "title": "Najstariji drveni kotač na svijetu",
+      "shortDesc": "Najstariji drveni kotač na svijetu postoji više od 5000 godina",
+      "desc": "Pronađen je 2002., otprilike 19 milja južno od Ljubljane, glavnog grada Slovenije, i sada se nalazi u gradskom muzeju. ",
+      "date": "2002. godine",
+      "url": "https://en.wikipedia.org/wiki/Ljubljana_Marshes_Wheel"
+    },
+    {
+      "id": 2,
+      "img": "img2",
+      "title": "Sudan ima 255 piramida",
+      "shortDesc": "Sudan ima više piramida nego bilo koja država na svijetu",
+      "desc": "Ne samo da Sudan ima više piramida od Egipta, nego brojke nisu ni blizu. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Nubian_pyramids"
+    },
+    {
+      "id": 3,
+      "img": "img3",
+      "title": "Afrika na sve četiri hemisfere",
+      "shortDesc": "Na sve četiri hemisfere postoje dijelovi Afrike",
+      "desc": "Za ljude čije je obrazovanje uglavnom bilo usmjereno na zapadni svijet, moglo bi biti iznenađujuće saznati koliko je točno velik afrički kontinent. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Africa"
+    },
+    {
+      "id": 4,
+      "img": "img4",
+      "title": "Rožnica ne sadrži krvne žile",
+      "shortDesc": "Rožnica je jedan od samo dva dijela ljudskog tijela bez krvnih žila",
+      "desc": "Rožnica je prozirni dio oka koji prekriva zjenicu i druge dijelove oka. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Cornea"
+    },
+    {
+      "id": 5,
+      "img": "img5",
+      "title": "Prvi animirani film na svijetu",
+      "shortDesc": "Prvi animirani film na svijetu snimljen je u Argentini",
+      "desc": "Čak i ako znate puno Disneyjevih trivijalnosti, mogli biste pretpostaviti da čast prvog dugometražnog animiranog filma pripada filmu Walta Disneya Snjeguljica i sedam patuljaka iz 1937. godine. ",
+      "date": "11.9.1917",
+      "url": "https://en.wikipedia.org/wiki/El_Ap%C3%B3stol"
+    },
+    {
+      "id": 6,
+      "img": "img6",
+      "title": "Njemačka čokoladna torta je izumljena u Teksasu",
+      "shortDesc": "“Njemački” dio njemačke čokoladne torte dolazi od Amerikanca, a ne od europske zemlje.",
+      "desc": "“Njemački” dio njemačke čokoladne torte dolazi od Amerikanca, a ne od europske zemlje. ",
+      "date": "13. lipnja 1957",
+      "url": ""
+    },
+    {
+      "id": 7,
+      "img": "img7",
+      "title": "Filipini",
+      "shortDesc": "Filipini se sastoje od 7.641 otoka",
+      "desc": "Filipini su arhipelag, što znači da se sastoje od skupine otoka - točnije 7641 otoka. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Philippines"
+    },
+    {
+      "id": 8,
+      "img": "img8",
+      "title": "Transsibirska željeznica najduža na svijetu",
+      "shortDesc": "Jednosmjerno putovanje Transsibirskom željeznicom uključuje prelazak preko 3901 mosta",
+      "desc": "Ne samo da je Transsibirska željeznica najduža pruga u Rusiji, već je i najduža na svijetu. ",
+      "date": "21. lipnja 1904",
+      "url": "https://en.wikipedia.org/wiki/Transsibirska_željeznica"
+    },
+    {
+      "id": 9,
+      "img": "img9",
+      "title": "Unutar Zemlje ima dovoljno zlata da se obloži planet",
+      "shortDesc": "Dovoljno da se cijela površina Zemlje obloži 1,5 stopa zlata.",
+      "desc": "Ispostavilo se da ima prilično malo zlata na - ili, zapravo, u - našem planetu: 99 posto plemenitog metala može se pronaći u Zemljinoj jezgri, izvještava Discover Magazine. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 10,
+      "img": "img10",
+      "title": "Ljudska bića mogu koristiti samo mali dio Zemljine vode",
+      "shortDesc": "ljudi mogu koristiti samo 0,007 posto te vode",
+      "desc": "U školi su nas učili da je većina (točnije 71 posto) površine planeta prekrivena vodom. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Water"
+    },
+    {
+      "id": 11,
+      "img": "img11",
+      "title": "Rijeka Mississippi",
+      "shortDesc": "Kapi vode potrebno je 90 dana da pređe cijelu rijeku Mississippi",
+      "desc": "Prostirući se na 2340 milja, rijeka Mississippi treća je najveća razvodnica na svijetu. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Mississippi_River"
+    },
+    {
+      "id": 12,
+      "img": "img12",
+      "title": "Ljudi su nekad jeli arsen",
+      "shortDesc": "Ljudi su nekoć jeli arsen kako bi poboljšali svoju kožu",
+      "desc": "Vjerojatno ste čuli kako je mnogo omiljenih kozmetičkih proizvoda Viktorijanaca bilo prožeto arsenom, ali postaje još gore. ",
+      "date": "19. stoljeća",
+      "url": "https://en.wikipedia.org/wiki/Arsenic"
+    },
+    {
+      "id": 13,
+      "img": "img13",
+      "title": "Japan ima jedan automat za prodaju na svakih 40 ljudi",
+      "shortDesc": "Smatra se da Japan ima jednu od najvećih gustoća automata za prodaju na svijetu",
+      "desc": "Smatra se da Japan ima jednu od najvećih gustoća automata za prodaju na svijetu, s jednim na svakih 40 ljudi u zemlji. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 14,
+      "img": "img14",
+      "title": "McDonald's",
+      "shortDesc": "McDonald's je jednom napravio brokulu s okusom žvakaće gume",
+      "desc": "Ova luda McDonald'sova činjenica naljutit će vam nepce. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 15,
+      "img": "img15",
+      "title": "Prve naranče nisu bile narančaste",
+      "shortDesc": "Izvorne naranče iz jugoistočne Azije bile su hibrid mandarine i pomela i zapravo su bile zelene.",
+      "desc": "Izvorne naranče iz jugoistočne Azije bile su hibrid mandarine i pomela i zapravo su bile zelene. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 16,
+      "img": "img16",
+      "title": "Škotska",
+      "shortDesc": "Škotska ima 421 riječ za snijeg",
+      "desc": "Da, 421! ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 17,
+      "img": "img17",
+      "title": "Samsung testovi",
+      "shortDesc": "Samsung testira izdržljivost telefona robotom u obliku stražnjice",
+      "desc": "Ljudi svoje telefone stalno skrivaju u stražnjim džepovima, zbog čega je Samsung stvorio robota u obliku guzice koji \"sjedi\" na njihovim telefonima kako bi bili sigurni da mogu podnijeti pritisak. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 18,
+      "img": "img18",
+      "title": "Vatrogasci koriste sredstva za vlaženje kako bi vodu učinili vlažnijom",
+      "shortDesc": "Kemikalije smanjuju površinsku napetost obične vode kako bi se lakše razmazala i bolje upijala u predmete, zbog čega je poznata kao \"mokra voda\".",
+      "desc": "Kemikalije smanjuju površinsku napetost obične vode kako bi se lakše razmazala i bolje upijala u predmete, zbog čega je poznata kao \"mokra voda\".",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 19,
+      "img": "img19",
+      "title": "Mačke",
+      "shortDesc": "Mačke imaju manje prstiju na stražnjim šapama",
+      "desc": "Kao i većina četveronožnih sisavaca, mačke imaju pet prstiju na prednjim nogama, ali njihove stražnje šape imaju samo četiri prsta. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 20,
+      "img": "img20",
+      "title": "Taj maleni džep na trapericama dizajniran je za pohranjivanje džepnih satova",
+      "shortDesc": "Originalne traperice imale su samo četiri džepa: onaj maleni džep, plus još dva sprijeda i samo jedan straga.",
+      "desc": "Originalne traperice imale su samo četiri džepa: onaj maleni džep, plus još dva sprijeda i samo jedan straga.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 21,
+      "img": "img21",
+      "title": "Većina Disneyevih likova nosi rukavice kako bi animacija bila jednostavna",
+      "shortDesc": "Walt Disney je možda bio prvi koji je stavio rukavice na svoje likove, kao što se vidi u The Opry House iz 1929. godine, s Mickeyjem Mouseom u glavnoj ulozi.",
+      "desc": "Walt Disney je možda bio prvi koji je stavio rukavice na svoje likove, kao što se vidi u The Opry House iz 1929. godine, s Mickeyjem Mouseom u glavnoj ulozi. ",
+      "date": "1929. godine",
+      "url": ""
+    },
+    {
+      "id": 22,
+      "img": "img22",
+      "title": "Sadašnju američku zastavu dizajnirao je srednjoškolac",
+      "shortDesc": "Počeo je kao školski projekt za razred povijesti Boba Hefta u prvoj godini 1958. godine i zaradio je samo B-minus.",
+      "desc": "Počeo je kao školski projekt za razred povijesti Boba Hefta u prvoj godini 1958. godine i zaradio je samo B-minus. ",
+      "date": "1958. godine",
+      "url": "https://en.wikipedia.org/wiki/Flag_of_the_United_States"
+    },
+    {
+      "id": 23,
+      "img": "img23",
+      "title": "Krave nemaju gornje prednje zube",
+      "shortDesc": "Imaju kutnjake na vrhu, u stražnjem dijelu usta, ali tamo gdje biste očekivali gornje sjekutiće, krave, ovce i koze imaju debeli sloj tkiva koji se zove zubni jastučić. ",
+      "desc": "Imaju kutnjake na vrhu, u stražnjem dijelu usta, ali tamo gdje biste očekivali gornje sjekutiće, krave, ovce i koze imaju debeli sloj tkiva koji se zove zubni jastučić. ",
+      "date": "",
+      "url": "https://petkeen.com/do-cows-have-top-teeth/"
+    },
+    {
+      "id": 24,
+      "img": "img24",
+      "title": "Zahvaljujući 3D ispisu, NASA praktično može slati alate astronautima e-poštom",
+      "shortDesc": "Prijevoz nove opreme na svemirsku postaju trajao je mjesecima ili godinama, ali nova tehnologija znači da su alati spremni za nekoliko sati.",
+      "desc": "Prijevoz nove opreme na svemirsku postaju trajao je mjesecima ili godinama, ali nova tehnologija znači da su alati spremni za nekoliko sati.",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/3D_printing"
+    },
+    {
+      "id": 25,
+      "img": "img25",
+      "title": "Samo četvrtina Sahare je pješčana",
+      "shortDesc": "Većina je prekrivena šljunkom, iako također sadrži planine i oaze.",
+      "desc": "Većina je prekrivena šljunkom, iako također sadrži planine i oaze. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 26,
+      "img": "img26",
+      "title": "Banane rastu naopako",
+      "shortDesc": "Ili tehnički, gulimo ih naopako. ",
+      "desc": "Ili tehnički, gulimo ih naopako. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Banana"
+    },
+    {
+      "id": 27,
+      "img": "img27",
+      "title": "Kad su dinosauri bili živi, ​​na Mjesecu su bili aktivni vulkani",
+      "shortDesc": "Većina vulkana vjerojatno je prestala eruptirati prije oko milijardu godina, ali NASA-ini nalazi sugeriraju da je još uvijek moglo biti aktivnog toka lave prije 100 milijuna godina, dok su dinosauri još lutali.",
+      "desc": "Većina vulkana vjerojatno je prestala eruptirati prije oko milijardu godina, ali NASA-ini nalazi sugeriraju da je još uvijek moglo biti aktivnog toka lave prije 100 milijuna godina, dok su dinosauri još lutali.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 28,
+      "img": "img28",
+      "title": "Ljudski nos i uši postaju sve veći kako starimo",
+      "shortDesc": "Prilično je uobičajeno vidjeti tvrdnju da su nos i uši jedini dijelovi našeg tijela koji nastavljaju rasti kako starimo, ali to baš i nije točno. ",
+      "desc": "Prilično je uobičajeno vidjeti tvrdnju da su nos i uši jedini dijelovi našeg tijela koji nastavljaju rasti kako starimo, ali to baš i nije točno. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 29,
+      "img": "img29",
+      "title": "Mercedes je izumio automobil kojim se upravlja pomoću joysticka",
+      "shortDesc": "Joystick u oglednom automobilu Mercedes F200 iz 1966. kontrolirao je brzinu i smjer, zamjenjujući i upravljač i pedale.",
+      "desc": "Joystick u oglednom automobilu Mercedes F200 iz 1966. kontrolirao je brzinu i smjer, zamjenjujući i upravljač i pedale. ",
+      "date": "1966",
+      "url": ""
+    },
+    {
+      "id": 30,
+      "img": "img30",
+      "title": "Vlada SAD-a sačuvala je svaki javni tweet od 2006. do 2017. godine",
+      "shortDesc": "Počevši od 2018., Kongresna knjižnica odlučila je zadržati tweetove samo na \"vrlo selektivnoj osnovi\", uključujući izbore i one koji se bave nečim od nacionalnog interesa, poput javne politike.",
+      "desc": "Počevši od 2018., Kongresna knjižnica odlučila je zadržati tweetove samo na \"vrlo selektivnoj osnovi\", uključujući izbore i one koji se bave nečim od nacionalnog interesa, poput javne politike.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 31,
+      "img": "img31",
+      "title": "CIA i Starbucks",
+      "shortDesc": "Sjedište CIA-e ima svoj vlastiti Starbucks, ali baristi ne pišu imena na šalicama",
+      "desc": "Na računima piše \"Trgovina broj 1\" umjesto \"Starbucks\", a radnici trebaju pratnju da napuste svoja radna mjesta.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 32,
+      "img": "img32",
+      "title": "Postoji samo jedan glavni grad američke države bez McDonald'sa",
+      "shortDesc": "Montpelier, Vermont, nema nijedan od tih zlatnih lukova. ",
+      "desc": "Montpelier, Vermont, nema nijedan od tih zlatnih lukova. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 33,
+      "img": "img33",
+      "title": "Europljani su se bojali jesti rajčice kad su uvedene",
+      "shortDesc": "Znanstvenici misle da je Hernán Cortés donio sjeme 1519. s namjerom da se voće koristi kao ukras u vrtovima.",
+      "desc": "Znanstvenici misle da je Hernán Cortés donio sjeme 1519. s namjerom da se voće koristi kao ukras u vrtovima. ",
+      "date": "1519",
+      "url": "https://en.wikipedia.org/wiki/Tomato"
+    },
+    {
+      "id": 34,
+      "img": "img34",
+      "title": "Izumitelj mikrovalne pećnice za svoje je otkriće dobio samo 2 dolara",
+      "shortDesc": "Percy Spencer je radio kao istraživač za tvrtku American Appliance Company (sada Raytheon) kada je primijetio da je radar postavljen pomoću elektromagnetskih valova otopio čokoladicu u njegovom džepu.",
+      "desc": "Percy Spencer je radio kao istraživač za tvrtku American Appliance Company (sada Raytheon) kada je primijetio da je radar postavljen pomoću elektromagnetskih valova otopio čokoladicu u njegovom džepu. ",
+      "date": "",
+      "url": "url"
+    },
+    {
+      "id": 35,
+      "img": "img35",
+      "title": "Eiffelov toranj može narasti više od šest inča tijekom ljeta",
+      "shortDesc": "Visoke temperature uzrokuju širenje željeza.",
+      "desc": "Visoke temperature uzrokuju širenje željeza.",
+      "date": "",
+      "url": "https://techiescientist.com/does-metal-expand-when-heated/"
+    },
+    {
+      "id": 36,
+      "img": "img36",
+      "title": "Liječničke pogreške glavni su uzrok smrti",
+      "shortDesc": "Prema istraživačkom timu Johnsa Hopkinsa, 250 000 smrtnih slučajeva u Sjedinjenim Državama uzrokovano je liječničkom pogreškom svake godine.",
+      "desc": "Prema istraživačkom timu Johnsa Hopkinsa, 250 000 smrtnih slučajeva u Sjedinjenim Državama uzrokovano je liječničkom pogreškom svake godine. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 37,
+      "img": "img37",
+      "title": "Ljenjivci imaju više vratnih kostiju od žirafa",
+      "shortDesc": "Unatoč razlici u duljini vrata, vrat ljenjivca ima više kostiju nego vrat žirafe.",
+      "desc": "Unatoč razlici u duljini vrata, vrat ljenjivca ima više kostiju nego vrat žirafe. ",
+      "date": "",
+      "url": "https://www.cam.ac.uk/research/news/how-sloths-got-their-long-neck"
+    },
+    {
+      "id": 38,
+      "img": "img38",
+      "title": "Pčele mogu letjeti više od Mount Everesta",
+      "shortDesc": "Pčele mogu letjeti više od 29 525 stopa iznad razine mora, prema National Geographicu.",
+      "desc": "Pčele mogu letjeti više od 29 525 stopa iznad razine mora, prema National Geographicu. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 39,
+      "img": "img39",
+      "title": "Stari Egipćani koristili su mrtve miševe za ublažavanje zubobolje",
+      "shortDesc": "U starom Egiptu ljudi su stavljali mrtvog miša u usta ako su imali zubobolju",
+      "desc": "U starom Egiptu ljudi su stavljali mrtvog miša u usta ako su imali zubobolju, prema knjizi Strange Medicine: A Shocking History of Real Medical Practices Through the Ages Nathana Belofskog. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 40,
+      "img": "img40",
+      "title": "Ljudi su skočili dalje od konja na Olimpijskim igrama",
+      "shortDesc": "Svjetski olimpijski rekord za najdulji ljudski skok u dalj veći je od svjetskog rekorda za najdulji skok u dalj s konja.",
+      "desc": "Svjetski olimpijski rekord za najdulji ljudski skok u dalj veći je od svjetskog rekorda za najdulji skok u dalj s konja. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 41,
+      "img": "img41",
+      "title": "Japan je izbacio Kit Kats inspiriran sushijem",
+      "shortDesc": "Tokijska trgovina Kit Kat Chocolatory napravila je tri vrste čokoladica koje su bile inspirirane sushijem, ali zapravo nisu imale okus sirove ribe.",
+      "desc": "Tijekom ograničenog vremena 2017., tokijska trgovina Kit Kat Chocolatory napravila je tri vrste čokoladica koje su bile inspirirane sushijem, ali zapravo nisu imale okus sirove ribe. ",
+      "date": "2017",
+      "url": ""
+    },
+    {
+      "id": 42,
+      "img": "img42",
+      "title": "Aparat za espresso poslan je u svemir 2015",
+      "shortDesc": "Ljubitelji kave će cijeniti ovu zanimljivu svemirsku činjenicu",
+      "desc": "Ljubitelji kave će cijeniti ovu zanimljivu svemirsku činjenicu: Samantha Cristoforetti bila je prva astronautkinja kojoj je poslan topao i ugodan komad doma dok je bila u orbiti. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 43,
+      "img": "img43",
+      "title": "Priča o igračkama 2",
+      "shortDesc": "Zaposlenik u Pixaru slučajno je izbrisao sekvencu Priče o igračkama 2 tijekom produkcije",
+      "desc": "Ed Catmull, suosnivač Pixara, napisao je u svojoj knjizi, Creativity Inc., da je godinu dana prije izlaska filma netko unio naredbu '/bin/rm -r -f *' na disk na kojem su bile spremljene datoteke, ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 44,
+      "img": "img44",
+      "title": "Steve Jobs, Steve Wozniak i Ron Wayne osnovali su Apple Inc. na dan šale 1. travnja",
+      "shortDesc": "Trojica tehnoloških inovatora potpisala su dokumente o osnivanju Apple Computer Company 1. travnja 1976. godine.",
+      "desc": "Trojica tehnoloških inovatora potpisala su dokumente za osnivanje Apple Computer Company 1. travnja 1976. No tvrtka je u potpunosti osnovana tek 3. siječnja 1977. Trideset godina kasnije, tvrtka je preimenovana u Apple Inc. i nije šala. ",
+      "date": "1976. godine",
+      "url": ""
+    },
+    {
+      "id": 45,
+      "img": "img45",
+      "title": "Izumitelj tricikla osobno je dostavio dva kraljici Viktoriji",
+      "shortDesc": "Kraljica Viktorija bila je na turneji po otoku Wight kada njezin konj i kočija nisu mogli pratiti ženu koja je vozila tricikl.",
+      "desc": "Godine 1881. kraljica Viktorija bila je na turneji po otoku Wight kada njezin konj i kočija nisu mogli držati korak sa ženom koja je vozila tricikl. ",
+      "date": "1881",
+      "url": ""
+    },
+    {
+      "id": 46,
+      "img": "img46",
+      "title": "Vaše se moždane sinapse smanjuju dok spavate",
+      "shortDesc": "Istraživači Centra za spavanje i svijest Sveučilišta Wisconsin-Madison proučavali su miševe kako bi promatrali što se događa s njihovim mozgovima dok spavaju.",
+      "desc": "Istraživači Centra za spavanje i svijest Sveučilišta Wisconsin-Madison proučavali su miševe kako bi promatrali što se događa s njihovim mozgovima dok spavaju. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 47,
+      "img": "img47",
+      "title": "Pekač za vafle inspirirao je jedan od prvih parova Nike obuće",
+      "shortDesc": "Prvo je stvorio cipelu Cortez, ali je želio tenisicu koja je još lakša i koja se može nositi na raznim podlogama.",
+      "desc": "Bill Bowerman bio je atletski trener 1950-ih godina kojemu se nije sviđalo kako se izrađuju tenisice za trčanje. ",
+      "date": "1950-ih",
+      "url": ""
+    },
+    {
+      "id": 48,
+      "img": "img48",
+      "title": "Prvi roman na svijetu završava usred rečenice",
+      "shortDesc": "Priča o Genjiju, koju je napisao Murasaki Shikibu u 11. stoljeću, smatra se prvim romanom na svijetu.",
+      "desc": "Priča o Genjiju, koju je napisao Murasaki Shikibu u 11. stoljeću, smatra se prvim romanom na svijetu. ",
+      "date": "11. stoljeće",
+      "url": ""
+    },
+    {
+      "id": 49,
+      "img": "img49",
+      "title": "Svjetski prvak u Scrabbleu na francuskom jeziku ne govori francuski",
+      "shortDesc": "Novozelanđanin Nigel Richards naučio je napamet cijeli rječnik French Scrabble, koji ima 386.000 riječi, u devet tjedana kako bi zaslužio svoju titulu.",
+      "desc": "Novozelanđanin Nigel Richards naučio je napamet cijeli rječnik French Scrabble, koji ima 386.000 riječi, u devet tjedana kako bi zaslužio svoju titulu. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 50,
+      "img": "img50",
+      "title": "Žena je pozvala policiju kada njezin sladoled nije imao dovoljno posipa",
+      "shortDesc": "Policija West Midlandsa u Engleskoj objavila je snimku žene koja je pozvala 999 (britanska verzija 911) jer je bilo \"dijelova s ​​jedne strane, a ništa s druge\", kaže ona u snimci.",
+      "desc": "Policija West Midlandsa u Engleskoj objavila je snimku žene koja je pozvala 999 (britanska verzija 911) jer je bilo \"dijelova s ​​jedne strane, a ništa s druge\", kaže ona u snimci. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 51,
+      "img": "img51",
+      "title": "Riža Uncle Bena ispuštena je zrakom vojnicima iz Drugog svjetskog rata",
+      "shortDesc": "Njemački kemičar Erich Huzenlaub izumio je postupak kuhanja riže kako bi zadržao više hranjivih tvari u riži i skratio vrijeme kuhanja.",
+      "desc": "Njemački kemičar Erich Huzenlaub izumio je postupak kuhanja riže kako bi zadržao više hranjivih tvari u riži i skratio vrijeme kuhanja. ",
+      "date": "1947. godine",
+      "url": ""
+    },
+    {
+      "id": 52,
+      "img": "img52",
+      "title": "Južnoameričke riječne kornjače govore u jajima",
+      "shortDesc": "Kornjače nemaju glasnice, a uši su im unutarnje, pa su znanstvenici vjerovali da su kornjače gluhe i da ne komuniciraju zvukovima.",
+      "desc": "Kornjače nemaju glasnice, a uši su im unutarnje, pa su znanstvenici vjerovali da su kornjače gluhe i da ne komuniciraju zvukovima. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 53,
+      "img": "img53",
+      "title": "Penicilin je prvi put nazvan \"sok plijesni\"",
+      "shortDesc": "Godine 1928. bakteriolog Alexander Fleming ostavio je petrijevu zdjelicu u svom laboratoriju dok je bio na odmoru—samo da bi se vratio i otkrio da je neka tekućina oko plijesni ubila bakterije u zdjelici.",
+      "desc": "Godine 1928. bakteriolog Alexander Fleming ostavio je petrijevu zdjelicu u svom laboratoriju dok je bio na odmoru—samo da bi se vratio i otkrio da je neka tekućina oko plijesni ubila bakterije u zdjelici. ",
+      "date": "1928. godine",
+      "url": ""
+    },
+    {
+      "id": 54,
+      "img": "img54",
+      "title": "Prva kolica su napravljena da ih vuče koza (ili životinja slične veličine)",
+      "shortDesc": "shortDesc",
+      "desc": "William Kent, krajobrazni arhitekt, izumio je prva kolica za trećeg vojvodu od Devonshirea 1733. Ali od roditelja iz više klase teško se očekivalo da će uložiti trud u prijevoz svoje djece uokolo, pa je Kent dizajnirao svoj model tako da ga vuče mala životinja, ",
+      "date": "1733. godine",
+      "url": ""
+    },
+    {
+      "id": 55,
+      "img": "img55",
+      "title": "20. svibnja 1873. je \"rođendan\" traperica",
+      "shortDesc": "Prema tvrtki Levi Strauss, to je bio dan kada su Levi Strauss i Jacob Davis, inovatori iza čvrstih plavih traperica koje svi volimo, dobili patent za postupak dodavanja metalnih zakovica na muške radne hlače od trapera.",
+      "desc": "Prema tvrtki Levi Strauss, to je bio dan kada su Levi Strauss i Jacob Davis, inovatori iza čvrstih plavih traperica koje svi volimo, dobili patent za postupak dodavanja metalnih zakovica na muške radne hlače od trapera. ",
+      "date": "1873. godine",
+      "url": ""
+    },
+    {
+      "id": 56,
+      "img": "img56",
+      "title": "MGM rika lava zaštićena je marka",
+      "shortDesc": "Na početku svakog filma koji snima studio Metro-Goldwyn-Mayer, kultni lav riče na publiku.",
+      "desc": "Na početku svakog filma koji snima studio Metro-Goldwyn-Mayer, kultni lav riče na publiku. ",
+      "date": "1980-ih",
+      "url": ""
+    },
+    {
+      "id": 57,
+      "img": "img57",
+      "title": "Kosa Neila Armstronga prodana je 2004. za 3000 dolara",
+      "shortDesc": "Sretni kupac, John Reznikoff, drži Guinnessov svjetski rekord za najveću kolekciju kose povijesnih slavnih osoba, javlja NBC.",
+      "desc": "Sretni kupac, John Reznikoff, drži Guinnessov svjetski rekord za najveću kolekciju kose povijesnih slavnih osoba, javlja NBC. ",
+      "date": "2004. godine",
+      "url": ""
+    },
+    {
+      "id": 58,
+      "img": "img58",
+      "title": "Thomas Edison je razlog zašto volite videozapise o mačkama",
+      "shortDesc": "Nakon što je 1892. izumio kinetograf, Edison je po prvi put mogao snimati i gledati pokretne slike.",
+      "desc": "Nakon što je 1892. izumio kinetograf, Edison je po prvi put mogao snimati i gledati pokretne slike. ",
+      "date": "1892. godine",
+      "url": ""
+    },
+    {
+      "id": 59,
+      "img": "img59",
+      "title": "Pčele mogu napraviti obojeni med",
+      "shortDesc": "U Francuskoj postoji bioplinsko postrojenje koje upravlja otpadom iz tvornice čokolade Mars, gdje M",
+      "desc": "U Francuskoj postoji bioplinsko postrojenje koje upravlja otpadom iz tvornice čokolade Mars, gdje M",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 60,
+      "img": "img60",
+      "title": "Banane svijetle plavo pod crnim svjetlima",
+      "shortDesc": "Svakodnevnom oku u normalnim uvjetima zrele banane izgledaju žute zbog organskih pigmenata koji se nazivaju karotenoidi. ",
+      "desc": "Svakodnevnom oku u normalnim uvjetima zrele banane izgledaju žute zbog organskih pigmenata koji se nazivaju karotenoidi. ",
+      "date": "",
+      "url": "https://www.nsf.gov/news/news_images.jsp?cntn_id=115564"
+    },
+    {
+      "id": 61,
+      "img": "img61",
+      "title": "Wimbledonske teniske loptice drže se na 68 stupnjeva Fahrenheita",
+      "shortDesc": "Temperatura teniske loptice utječe na njezino odskakanje.",
+      "desc": "Temperatura teniske loptice utječe na njezino odskakanje. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 62,
+      "img": "img62",
+      "title": "Jednoruki igrač postigao je pobjednički pogodak na prvom Svjetskom prvenstvu",
+      "shortDesc": "igrao je u urugvajskoj nogometnoj reprezentaciji tijekom prvog svjetskog prvenstva 1930.",
+      "desc": "Héctor Castro, koji je kao tinejdžer slučajno odrezao svoju desnu podlakticu dok je koristio električnu pilu, igrao je u urugvajskoj nogometnoj reprezentaciji tijekom prvog svjetskog prvenstva 1930. U posljednjoj utakmici između Urugvaja i Argentine, Castro je postigao pobjednički gol u ",
+      "date": "1930. godine",
+      "url": ""
+    },
+    {
+      "id": 63,
+      "img": "img63",
+      "title": "Makaki u Japanu znaju koristiti grickalice iz automata.",
+      "shortDesc": "To i nije tako impresivno. ",
+      "desc": "To i nije tako impresivno. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 64,
+      "img": "img64",
+      "title": "Dupini jedni drugima daju posebna imena.",
+      "shortDesc": "Međutim, ta imena nisu poput ljudskih imena.",
+      "desc": "Međutim, ta imena nisu poput ljudskih imena. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 65,
+      "img": "img65",
+      "title": "Puffini se pare za cijeli život.",
+      "shortDesc": "Oni također čine nevjerojatno udobne domove za svoje bebe",
+      "desc": "Oni također čine nevjerojatno udobne domove za svoje bebe. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 66,
+      "img": "img66",
+      "title": "Kvoka je najsretnija životinja ikada.",
+      "shortDesc": "Ne samo da su uvijek nasmijane, već su i jedne od najljubaznijih životinja prema ljudima.",
+      "desc": "Ne samo da su uvijek nasmijane, već su i jedne od najljubaznijih životinja prema ljudima.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 67,
+      "img": "img67",
+      "title": "Sunce je veće nego što možete i zamisliti",
+      "shortDesc": "Kada pogledate u nebo i vidite sunce kako vas obasjava, teško je reći koliko je uistinu veliko.",
+      "desc": "Kada pogledate u nebo i vidite sunce kako vas obasjava, teško je reći koliko je uistinu veliko.  ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 68,
+      "img": "img68",
+      "title": "Vrući led je stvar",
+      "shortDesc": "Otprilike 33 svjetlosne godine udaljen je egzoplanet nazvan Gliese 436 b. ",
+      "desc": "Otprilike 33 svjetlosne godine udaljen je egzoplanet nazvan Gliese 436 b. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Gliese_436_b"
+    },
+    {
+      "id": 69,
+      "img": "img69",
+      "title": "Uran je neobičan",
+      "shortDesc": "Kao jedini planet koji se okreće na svoju stranu, Uran je zbunio znanstvenike.",
+      "desc": "Kao jedini planet koji se okreće na svoju stranu, Uran je zbunio znanstvenike. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Uran"
+    },
+    {
+      "id": 70,
+      "img": "img70",
+      "title": "Smršavite skačući po planetu",
+      "shortDesc": "Ako imate, recimo, 140 funti, jeste li znali da ćete na Merkuru imati oko 53 funte?",
+      "desc": "Ako imate, recimo, 140 funti, jeste li znali da ćete na Merkuru imati oko 53 funte?  ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 71,
+      "img": "img71",
+      "title": "Pomakni se, mjesečevo kamenje",
+      "shortDesc": "Ne morate ići čak do Marsa da biste dobili suvenir iz svemira.",
+      "desc": "Ne morate ići čak do Marsa da biste dobili suvenir iz svemira. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 72,
+      "img": "img72",
+      "title": "Jadni Pluton",
+      "shortDesc": "Pluton je neceremonijalno izbačen iz tima planeta pune veličine koje smatramo dijelom našeg Sunčevog sustava.",
+      "desc": "Pluton je neceremonijalno izbačen iz tima planeta pune veličine koje smatramo dijelom našeg Sunčevog sustava. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Pluton"
+    },
+    {
+      "id": 73,
+      "img": "img73",
+      "title": "Dugo putovanje",
+      "shortDesc": "Posljednji put kad je naš solarni sustav bio na trenutnom položaju oko Mliječne staze, najraniji dinosauri prvi put su lutali Zemljom.",
+      "desc": "Posljednji put kad je naš solarni sustav bio na trenutnom položaju oko Mliječne staze, najraniji dinosauri prvi put su lutali Zemljom. ",
+      "date": "2018",
+      "url": "url"
+    },
+    {
+      "id": 74,
+      "img": "img74",
+      "title": "Zemlja usporava",
+      "shortDesc": "U doba dinosaura dan je trajao samo 23 sata.",
+      "desc": "U doba dinosaura dan je trajao samo 23 sata. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 75,
+      "img": "img75",
+      "title": "Optička iluzija",
+      "shortDesc": "Sunce i mjesec mogu izgledati prilično slične veličine kada gledate u nebo, ali nemojte dopustiti da vas oči zavaraju.",
+      "desc": "Sunce i mjesec mogu izgledati prilično slične veličine kada gledate u nebo, ali nemojte dopustiti da vas oči zavaraju. ",
+      "date": "2018",
+      "url": "url"
+    },
+    {
+      "id": 76,
+      "img": "img76",
+      "title": "Dnevno promatranje mjeseca",
+      "shortDesc": "Ovisno o položaju Mjeseca iznad horizonta i načinu na koji se poklapa s položajem Sunca, trebali biste moći vidjeti Mjesec danju.",
+      "desc": "Ovisno o položaju Mjeseca iznad horizonta i načinu na koji se poklapa s položajem Sunca, trebali biste moći vidjeti Mjesec danju. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 77,
+      "img": "img77",
+      "title": "Karte Sunčevog sustava su pogrešne",
+      "shortDesc": "Kad bi se karta Sunčevog sustava izradila u mjerilu, bila bi prevelika da je objesite.",
+      "desc": "Kad bi se karta Sunčevog sustava izradila u mjerilu, bila bi prevelika da je objesite. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 78,
+      "img": "img78",
+      "title": "Zbogom, Polaris",
+      "shortDesc": "Polaris, naša Sjevernjača, neće nas napustiti u skorije vrijeme - barem ne sljedećih 12 000 godina.",
+      "desc": "Polaris, naša Sjevernjača, neće nas napustiti u skorije vrijeme - barem ne sljedećih 12 000 godina. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 79,
+      "img": "img79",
+      "title": "Mars je malo zahrđao",
+      "shortDesc": "Iako na Marsu nema vode, njegova je površina hrđavo crvena, a takvo je i nebo.",
+      "desc": "Iako na Marsu nema vode, njegova je površina hrđavo crvena, a takvo je i nebo. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Mars"
+    },
+    {
+      "id": 80,
+      "img": "img80",
+      "title": "Ni tvoje suze neće pasti",
+      "shortDesc": "Bilo da se radi o suzama ili običnoj staroj vodi, bestežinska atmosfera u svemiru uzrokuje da tekućina prianja na površinu umjesto da pada.",
+      "desc": "Bilo da se radi o suzama ili običnoj staroj vodi, bestežinska atmosfera u svemiru uzrokuje da tekućina prianja na površinu umjesto da pada. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 81,
+      "img": "img81",
+      "title": "Venera radi toplo i hladno",
+      "shortDesc": "Planet s reputacijom atmosfere koja je pet puta toplija od kipuće vode, Venera ima i hladnu točku.",
+      "desc": "Planet s reputacijom atmosfere koja je pet puta toplija od kipuće vode, Venera ima i hladnu točku. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 82,
+      "img": "img82",
+      "title": "Mjesečeva bi voda jednog dana mogla postati stvar",
+      "shortDesc": "Studija je otkrila da bi mjesec jednog dana mogao biti svemirski izvor vode, jer sadrži puno više H2O nego što se mislilo.",
+      "desc": "Studija je otkrila da bi mjesec jednog dana mogao biti svemirski izvor vode, jer sadrži puno više H2O nego što se mislilo. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 83,
+      "img": "img83",
+      "title": "Ljudski želudac može otopiti žilete",
+      "shortDesc": "Ako ikada progutate žilet, nemojte paničariti. ",
+      "desc": "Ako ikada progutate žilet, nemojte paničariti. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 84,
+      "img": "img84",
+      "title": "Laser se može zarobiti u vodi",
+      "shortDesc": "Super stvar koja se zove \"potpuni unutarnji odraz\" događa se kada lasersku zraku usmjerite na mlaz vode koja teče.",
+      "desc": "Super stvar koja se zove \"potpuni unutarnji odraz\" događa se kada lasersku zraku usmjerite na mlaz vode koja teče. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 85,
+      "img": "img85",
+      "title": "Zemljin kisik proizvodi ocean",
+      "shortDesc": "Jeste li ikada zastali i razmislili odakle dolazi kisik?",
+      "desc": "Jeste li ikada zastali i razmislili odakle dolazi kisik? ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 86,
+      "img": "img86",
+      "title": "Životinje koriste Zemljino magnetsko polje za orijentaciju",
+      "shortDesc": "Izgubljene kopnene životinje možda neće moći pronaći put kući, ali morske bi mogle.",
+      "desc": "Izgubljene kopnene životinje možda neće moći pronaći put kući, ali morske bi mogle. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 87,
+      "img": "img87",
+      "title": "Oblak može težiti oko milijun funti",
+      "shortDesc": "Prosječni kumulusni oblak može težiti do milijun funti, prema USGS-u.",
+      "desc": "Vaši snovi iz djetinjstva o lebdenju na bestežinskom oblaku možda neće izdržati ovu znanstvenu činjenicu: prosječni kumulusni oblak može težiti do milijun funti, prema USGS-u. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 88,
+      "img": "img88",
+      "title": "Tlo je puno života",
+      "shortDesc": "U samo jednoj žličici zemlje nalazi se više mikroorganizama nego ljudi na planeti.",
+      "desc": "U samo jednoj žličici zemlje nalazi se više mikroorganizama nego ljudi na planeti. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 89,
+      "img": "img89",
+      "title": "Štakori se smiju kad ih škakljaju",
+      "shortDesc": "Ta su stvorenja dinamičnija nego što mislimo. ",
+      "desc": "Ta su stvorenja dinamičnija nego što mislimo. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 90,
+      "img": "img90",
+      "title": "Banane su radioaktivne",
+      "shortDesc": " Banane sadrže kalij, a budući da se kalij raspada, to žuto voće čini blago radioaktivnim.",
+      "desc": "Banane sadrže kalij, a budući da se kalij raspada, to žuto voće čini blago radioaktivnim. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 91,
+      "img": "img91",
+      "title": "Topla voda smrzava se brže od hladne vode",
+      "shortDesc": "Ovo se može činiti kontraintuitivnim, ali zove se Mpemba efekt.",
+      "desc": "Ovo se može činiti kontraintuitivnim, ali zove se Mpemba efekt. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 92,
+      "img": "img92",
+      "title": "Na Zemlji ima više drveća nego zvijezda u našoj galaksiji",
+      "shortDesc": "NASA-ini stručnjaci vjeruju da bi u Mliječnom putu moglo biti između 100 milijardi i 400 milijardi zvijezda.",
+      "desc": "NASA-ini stručnjaci vjeruju da bi u Mliječnom putu moglo biti između 100 milijardi i 400 milijardi zvijezda. ",
+      "date": "2015",
+      "url": ""
+    },
+    {
+      "id": 93,
+      "img": "img93",
+      "title": "Ljudi imaju gene drugih vrsta",
+      "shortDesc": "Volimo misliti da su ljudi superiorniji od ostalih živih bića",
+      "desc": "Volimo misliti da su ljudi superiorniji od drugih živih bića, ali stvarnost je da se naš genom sastoji od čak 145 gena koji su prešli iz bakterija, gljivica, drugih jednostaničnih organizama i virusa, prema objavljenoj studiji ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 94,
+      "img": "img94",
+      "title": "Može padati dijamanti na druge planete",
+      "shortDesc": "Atmosfere u Neptunu, Uranu i Saturnu imaju takav ekstremni tlak da mogu kristalizirati atome ugljika i pretvoriti ih u dijamante",
+      "desc": "Atmosfere na Neptunu, Uranu i Saturnu imaju takav ekstremni pritisak da mogu kristalizirati atome ugljika i pretvoriti ih u dijamante, izvještava American Scientist. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 95,
+      "img": "img95",
+      "title": "Na Zemlji je bilo otprilike 2,5 milijarde T. rexa, ali ne svi u isto vrijeme",
+      "shortDesc": "Ljudi se čude veličini T. rexa otkad su prvi put sastavili cijeli kostur.",
+      "desc": "Ljudi se čude veličini T. rexa otkad su prvi put sastavili cijeli kostur.  ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 96,
+      "img": "img96",
+      "title": "Otprilike polovicu vašeg tijela čine bakterije",
+      "shortDesc": "ljudsko tijelo se sastoji od 39 trilijuna bakterija",
+      "desc": "Stručnjaci procjenjuju da se ljudsko tijelo sastoji od 39 trilijuna bakterija i 30 trilijuna ljudskih stanica — što je otprilike omjer 1:1,3. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 97,
+      "img": "img97",
+      "title": "Muškarci su skloniji biti daltonisti nego žene",
+      "shortDesc": "Geni odgovorni za najčešći tip daltonizma nalaze se na X kromosomu, objašnjava Nacionalni institut za oči.",
+      "desc": "Geni odgovorni za najčešći tip daltonizma nalaze se na X kromosomu, objašnjava Nacionalni institut za oči. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 98,
+      "img": "img98",
+      "title": "Šišmiši se ne razboljevaju od većine virusa",
+      "shortDesc": "I da, to uključuje i koronaviruse.",
+      "desc": "I da, to uključuje i koronaviruse. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 99,
+      "img": "img99",
+      "title": "Ljudi su sposobni proizvesti otrov",
+      "shortDesc": "Vjerovali ili ne, iako ljudi trenutno ne proizvode otrov, tehnički bismo mogli",
+      "desc": "Vjerovali ili ne, iako ljudi trenutno ne proizvode otrov, tehnički bismo mogli. ",
+      "date": "",
+      "url": ""
+    }
+  ],
+  "questions": [
+    {
+      "question": "Koliko minuta ima cijeli tjedan?",
+      "option1": "90000",
+      "option2": "10000",
+      "option3": "10080",
+      "option4": "90080",
+      "trueAnswer": "10080"
+    },
+    {
+      "question": "Koliko elemenata ima periodni sustav elemenata?",
+      "option1": "100",
+      "option2": "118",
+      "option3": "99",
+      "option4": "120",
+      "trueAnswer": "118"
+    },
+    {
+      "question": "Koji studio za igre izrađuje Red Dead Redemption seriju?",
+      "option1": "Sony PlayStation",
+      "option2": "Zločesti pas",
+      "option3": "RD studio",
+      "option4": "Igre Rockstar",
+      "trueAnswer": "Igre Rockstar"
+    },
+    {
+      "question": "Koliko riječi ima Ayat Al-Kursi?",
+      "option1": "42",
+      "option2": "56",
+      "option3": "50",
+      "option4": "52",
+      "trueAnswer": "50"
+    },
+    {
+      "question": "Ko je ashab koji je branio Božijeg Poslanika, neka su Božije dove i mir na njega, u Bici na Uhudu sve dok mu desna ruka nije paralizirana?",
+      "option1": "Talha bin Obaid",
+      "option2": "Saad bin Moaz",
+      "option3": "Abdullah bin Masood",
+      "option4": "Bilal bin Rabah",
+      "trueAnswer": "Talha bin Obaid"
+    },
+    {
+      "question": "Tko je otkrio da se Zemlja okreće oko Sunca?",
+      "option1": "Isaac Newton",
+      "option2": "Nikola Kopernik",
+      "option3": "Sokrate",
+      "option4": "Anonimno",
+      "trueAnswer": "Nikola Kopernik"
+    },
+    {
+      "question": "Koji planet ima najviše mjeseca?",
+      "option1": "Pluton",
+      "option2": "Saturn",
+      "option3": "Zemlja",
+      "option4": "Mars",
+      "trueAnswer": "Saturn"
+    },
+    {
+      "question": "Koliko sura u Časnom Kur'anu?",
+      "option1": "112",
+      "option2": "116",
+      "option3": "100",
+      "option4": "114",
+      "trueAnswer": "114"
+    },
+    {
+      "question": "Koliko ajeta Časnog Kur'ana ima?",
+      "option1": "6246",
+      "option2": "6236",
+      "option3": "6226",
+      "option4": "6216",
+      "trueAnswer": "6236"
+    },
+    {
+      "question": "Koja je zemlja osvojila najviše svjetskih prvenstava?",
+      "option1": "Argentina",
+      "option2": "Njemačka",
+      "option3": "Brazil",
+      "option4": "Engleska",
+      "trueAnswer": "Brazil"
+    },
+    {
+      "question": "Koliko koščica imamo u uhu?",
+      "option1": "9",
+      "option2": "6",
+      "option3": "3",
+      "option4": "1",
+      "trueAnswer": "3"
+    },
+    {
+      "question": "Koja je serija na Netflixu imala najviše pregleda u 2021.?",
+      "option1": "Igra prijestolja",
+      "option2": "Zašiljeni naočnjaci",
+      "option3": "Igra lignje",
+      "option4": "La Casa De Papel",
+      "trueAnswer": "Igra lignje"
+    },
+    {
+      "question": "Koji je stih u kojem se spajaju sva slova arapskog jezika?",
+      "option1": "Posljednji ajet u suri Al-Fath",
+      "option2": "al-Kursi vrse",
+      "option3": "Posljednji ajet sure El-Bekare",
+      "option4": "Prvi ajet sure Al-Kahf",
+      "trueAnswer": "Posljednji ajet u suri Al-Fath"
+    },
+    {
+      "question": "Koja je to sura koja ne počinje basmalom?",
+      "option1": "Sura El-Džumua",
+      "option2": "El-Fatiha",
+      "option3": "Sura Tewbah",
+      "option4": "Odgovora nema",
+      "trueAnswer": "Sura Tewbah"
+    },
+    {
+      "question": "Koja je najbrža ptica na svijetu?",
+      "option1": "Sivi sokol",
+      "option2": "Corvus",
+      "option3": "Djetlić",
+      "option4": "Papiga",
+      "trueAnswer": "Sivi sokol"
+    },
+    {
+      "question": "Koja je prva valuta u povijesti islamske države?",
+      "option1": "Dinar",
+      "option2": "rijal",
+      "option3": "Dirhemi",
+      "option4": "Funta",
+      "trueAnswer": "Dinar"
+    },
+    {
+      "question": "Kako se zove pravedni rob kojeg je pratio Božiji poslanik Musa, a.s.?",
+      "option1": "Al-Khidr",
+      "option2": "Zulkarnejn",
+      "option3": "Ibrahim, mir neka je s njim",
+      "option4": "Zekerijja, mir neka je s njim",
+      "trueAnswer": "Al-Khidr"
+    },
+    {
+      "question": "Među morskim bićima znanstvenici su jedno od njih svrstali među najinteligentnije, pa kako se ono zove?",
+      "option1": "Dupin",
+      "option2": "Papiga",
+      "option3": "Pingvin",
+      "option4": "Pas",
+      "trueAnswer": "Dupin"
+    },
+    {
+      "question": "Koje more dijeli Europu od Afrike?",
+      "option1": "Sredozemno more",
+      "option2": "Crveno more",
+      "option3": "Arapsko more",
+      "option4": "Crno more",
+      "trueAnswer": "Sredozemno more"
+    },
+    {
+      "question": "Koje je boje žirafin jezik?",
+      "option1": "Crvena",
+      "option2": "zelena",
+      "option3": "Plava",
+      "option4": "Crno",
+      "trueAnswer": "Plava"
+    },
+    {
+      "question": "Koja je boja na 75% zastava zemalja?",
+      "option1": "Crvena",
+      "option2": "zelena",
+      "option3": "Plava",
+      "option4": "Crno",
+      "trueAnswer": "zelena"
+    },
+    {
+      "question": "Koje se godine dogodila katastrofa u Černobilu?",
+      "option1": "1988. godine",
+      "option2": "1986. godine",
+      "option3": "1886",
+      "option4": "1990. godine",
+      "trueAnswer": "1986. godine"
+    },
+    {
+      "question": "Koja je mjerna jedinica za magnetsko polje?",
+      "option1": "Tesla",
+      "option2": "Volt",
+      "option3": "Amper",
+      "option4": "Drugi",
+      "trueAnswer": "Tesla"
+    },
+    {
+      "question": "Kada zvuk putuje iz zraka u vodu, što ostaje konstantno?",
+      "option1": "Ubrzati",
+      "option2": "Neodlučnost",
+      "option3": "Energetska situacija",
+      "option4": "Ništa",
+      "trueAnswer": "Neodlučnost"
+    },
+    {
+      "question": "Ako imate šuplju metalnu kuglu kružnog oblika, kada se lopta zagrije, koliki će biti volumen šupljine?",
+      "option1": "veći od izvorne veličine",
+      "option2": "manje od izvorne veličine",
+      "option3": "jednaka izvornoj veličini",
+      "option4": "Udvostručite izvornu veličinu",
+      "trueAnswer": "veći od izvorne veličine"
+    },
+    {
+      "question": "Što je razlog okruglog oblika kišnih kapi?",
+      "option1": "Energetska situacija",
+      "option2": "Površinska napetost",
+      "option3": "Gravitacija",
+      "option4": "Brzina kiše",
+      "trueAnswer": "Površinska napetost"
+    },
+    {
+      "question": "Koja jedinica se koristi za mjerenje tlaka?",
+      "option1": "Pascal",
+      "option2": "Tesla",
+      "option3": "KG",
+      "option4": "Newton",
+      "trueAnswer": "Pascal"
+    },
+    {
+      "question": "Svakih koliko godina se održavaju Olimpijske igre?",
+      "option1": "4 godine",
+      "option2": "3 godine",
+      "option3": "2 godine",
+      "option4": "1 godina",
+      "trueAnswer": "4 godine"
+    },
+    {
+      "question": "Koliko igrača ima baseball tim?",
+      "option1": "3 igrača",
+      "option2": "6 igrača",
+      "option3": "9 igrača",
+      "option4": "12 igrača",
+      "trueAnswer": "9 igrača"
+    },
+    {
+      "question": "Koji je rezultat dijeljenja 121 s 11?",
+      "option1": "9",
+      "option2": "11",
+      "option3": "12",
+      "option4": "10",
+      "trueAnswer": "11"
+    },
+    {
+      "question": "Proizvod 8 x 60",
+      "option1": "480",
+      "option2": "490",
+      "option3": "580",
+      "option4": "590",
+      "trueAnswer": "480"
+    },
+    {
+      "question": "Koji je sljedeći prost broj nakon 7?",
+      "option1": "11",
+      "option2": "18",
+      "option3": "16",
+      "option4": "21",
+      "trueAnswer": "11"
+    },
+    {
+      "question": "131 x 0 x 300 x 4",
+      "option1": "1100",
+      "option2": "0",
+      "option3": "4080",
+      "option4": "2020",
+      "trueAnswer": "0"
+    },
+    {
+      "question": "23 + 3 ÷ 3",
+      "option1": "22",
+      "option2": "23",
+      "option3": "24",
+      "option4": "25",
+      "trueAnswer": "24"
+    },
+    {
+      "question": "Koliko mjeseci ima 30 dana?",
+      "option1": "7",
+      "option2": "5",
+      "option3": "4",
+      "option4": "1",
+      "trueAnswer": "4"
+    },
+    {
+      "question": "Rezultat sljedećih brojeva: 5,23 8,79",
+      "option1": "14.35",
+      "option2": "14.05",
+      "option3": "14.02",
+      "option4": "14.52",
+      "trueAnswer": "14.02"
+    },
+    {
+      "question": "Koliko je nula podijeljena bilo kojim brojem?",
+      "option1": "Broj",
+      "option2": "0",
+      "option3": "1",
+      "option4": "Podjela se ne može izvršiti",
+      "trueAnswer": "0"
+    },
+    {
+      "question": "Koji je glavni grad Libanona?",
+      "option1": "Kairo",
+      "option2": "Tokio",
+      "option3": "Beirut",
+      "option4": "Berlin",
+      "trueAnswer": "Beirut"
+    },
+    {
+      "question": "Koji je glavni grad Japana?",
+      "option1": "Beirut",
+      "option2": "Kairo",
+      "option3": "Berlin",
+      "option4": "Tokio",
+      "trueAnswer": "Tokio"
+    },
+    {
+      "question": "Koji je glavni grad Egipta?",
+      "option1": "Kairo",
+      "option2": "Tokio",
+      "option3": "Abu Dhabi",
+      "option4": "Rijad",
+      "trueAnswer": "Kairo"
+    },
+    {
+      "question": "Koji je glavni grad Njemačke?",
+      "option1": "Berlin",
+      "option2": "Tokio",
+      "option3": "Kairo",
+      "option4": "Beirut",
+      "trueAnswer": "Berlin"
+    },
+    {
+      "question": "Koji je glavni grad Saudijske Arabije?",
+      "option1": "Berlin",
+      "option2": "Rijad",
+      "option3": "Muškat",
+      "option4": "Beirut",
+      "trueAnswer": "Rijad"
+    },
+    {
+      "question": "Koji je glavni grad UAE?",
+      "option1": "Abu Dhabi",
+      "option2": "Beirut",
+      "option3": "Muškat",
+      "option4": "Berlin",
+      "trueAnswer": "Abu Dhabi"
+    },
+    {
+      "question": "Koji je glavni grad Omana?",
+      "option1": "Beirut",
+      "option2": "Rijad",
+      "option3": "Muškat",
+      "option4": "Kairo",
+      "trueAnswer": "Muškat"
+    },
+    {
+      "question": "Koja je površina najveća zemlja Arapskog zaljeva?",
+      "option1": "Saudijska Arabija",
+      "option2": "UAE",
+      "option3": "Irak",
+      "option4": "Bahrein",
+      "trueAnswer": "Saudijska Arabija"
+    },
+    {
+      "question": "Koja je po površini najmanja zemlja Arapskog zaljeva?",
+      "option1": "Saudijska Arabija",
+      "option2": "UAE",
+      "option3": "Irak",
+      "option4": "Bahrein",
+      "trueAnswer": "Bahrein"
+    },
+    {
+      "question": "Koji je trenutno najbrži način prijevoza dostupan?",
+      "option1": "Zrakoplov",
+      "option2": "Vlak",
+      "option3": "Auto",
+      "option4": "Motocikl",
+      "trueAnswer": "Zrakoplov"
+    },
+    {
+      "question": "Kako se zove islamska država koja je uzela Istanbul za glavni grad?",
+      "option1": "Ajubidska država",
+      "option2": "Osmansko Carstvo",
+      "option3": "Umajadska država",
+      "option4": "Fatimidsko stanje",
+      "trueAnswer": "Osmansko Carstvo"
+    },
+    {
+      "question": "Od koliko se boja sastoji duga?",
+      "option1": "3",
+      "option2": "5",
+      "option3": "7",
+      "option4": "9",
+      "trueAnswer": "7"
+    },
+    {
+      "question": "Koji je glavni grad Etiopije?",
+      "option1": "Adis Abeba",
+      "option2": "Kairo",
+      "option3": "Buenos Aires",
+      "option4": "Canberra",
+      "trueAnswer": "Adis Abeba"
+    },
+    {
+      "question": "Koliko slova ima engleski jezik?",
+      "option1": "21",
+      "option2": "28",
+      "option3": "32",
+      "option4": "26",
+      "trueAnswer": "26"
+    },
+    {
+      "question": "Koja je najveća visoravan na svijetu?",
+      "option1": "Tibetanska visoravan",
+      "option2": "visoravan Adrar",
+      "option3": "Hidžaz plato",
+      "option4": "Visoravan Hadramout",
+      "trueAnswer": "Tibetanska visoravan"
+    },
+    {
+      "question": "Koja je tvar nastala miješanjem bakra i kositra?",
+      "option1": "Kobalt",
+      "option2": "Srebro",
+      "option3": "bronca",
+      "option4": "Kositar",
+      "trueAnswer": "bronca"
+    },
+    {
+      "question": "Koji je glavni uzrok malarije?",
+      "option1": "Mačke",
+      "option2": "Ženka komarca",
+      "option3": "Psi",
+      "option4": "Slon",
+      "trueAnswer": "Ženka komarca"
+    },
+    {
+      "question": "koliko ima arapskih zemalja?",
+      "option1": "20",
+      "option2": "22",
+      "option3": "24",
+      "option4": "26",
+      "trueAnswer": "22"
+    },
+    {
+      "question": "Rat koji je trajao 40 godina u predislamskom periodu između plemena Taglib i Bakr, kako se zove?",
+      "option1": "Arapski rat",
+      "option2": "Basovski rat",
+      "option3": "Zaljevski rat",
+      "option4": "Plemenski rat",
+      "trueAnswer": "Basovski rat"
+    },
+    {
+      "question": "Čini se da koja životinja živi u snježnom bloku 33 dana?",
+      "option1": "Škorpion",
+      "option2": "Ženka komarca",
+      "option3": "Psi",
+      "option4": "Slon",
+      "trueAnswer": "Škorpion"
+    },
+    {
+      "question": "Tko je otkrio tablicu množenja?",
+      "option1": "Sokrate",
+      "option2": "Pitagora",
+      "option3": "Alkhawarizmi",
+      "option4": "Newton",
+      "trueAnswer": "Pitagora"
+    },
+    {
+      "question": "Jedan od prvih koji je među ashabima pozdravio našeg gospodara Muhammeda.",
+      "option1": "Omar bin al-Khattab",
+      "option2": "Ali bin Ebi Talib",
+      "option3": "Abu Dhar Al-Ghafari",
+      "option4": "Druga osoba",
+      "trueAnswer": "Abu Dhar Al-Ghafari"
+    },
+    {
+      "question": "Brzina kojom pčela maše krilima u sekundi.",
+      "option1": "600",
+      "option2": "360",
+      "option3": "540",
+      "option4": "120",
+      "trueAnswer": "360"
+    },
+    {
+      "question": "Poznata knjiga za arapski svijet, Abu Bakr al-Razi, pa što je to?",
+      "option1": "Lijekovi i bolesti",
+      "option2": "slika jetre",
+      "option3": "Duhovna medicina",
+      "option4": "biljna medicina",
+      "trueAnswer": "Duhovna medicina"
+    },
+    {
+      "question": "Koliko mjeseci traje trudnoća ženke slona?",
+      "option1": "9 mjeseci",
+      "option2": "11 mjeseci",
+      "option3": "22 mjeseca",
+      "option4": "32 mjeseca",
+      "trueAnswer": "22 mjeseca"
+    },
+    {
+      "question": "Zašto biljke izgledaju uglavnom zelene?",
+      "option1": "Zato što ne sadrži klorofil",
+      "option2": "Budući da sadrži klorofil",
+      "option3": "Budući da sadrži škrob",
+      "option4": "Budući da ne sadrži škrob",
+      "trueAnswer": "Budući da sadrži klorofil"
+    },
+    {
+      "question": "Znate li koliko litara krvi ima čovjek?",
+      "option1": "3",
+      "option2": "6",
+      "option3": "9",
+      "option4": "12",
+      "trueAnswer": "6"
+    },
+    {
+      "question": "Jedinica mjerenja zvuka",
+      "option1": "dB",
+      "option2": "Ω",
+      "option3": "V",
+      "option4": "ja",
+      "trueAnswer": "dB"
+    },
+    {
+      "question": "Koliko stanica ima tijelo odraslog čovjeka?",
+      "option1": "23 milijarde stanica",
+      "option2": "32 milijarde stanica",
+      "option3": "46 milijardi stanica",
+      "option4": "64 milijarde stanica",
+      "trueAnswer": "32 milijarde stanica"
+    },
+    {
+      "question": "Znate li koji je vitamin odgovoran za jačanje vida?",
+      "option1": "vitamin A",
+      "option2": "Vitamin B",
+      "option3": "vitamin C",
+      "option4": "Vitamin D",
+      "trueAnswer": "vitamin A"
+    },
+    {
+      "question": "Za koliko godina se odigrala utakmica Svjetskog prvenstva između timova?",
+      "option1": "1902. godine ",
+      "option2": "1884. godine",
+      "option3": "1930. godine",
+      "option4": "1963. godine",
+      "trueAnswer": "1930. godine"
+    },
+    {
+      "question": "Dva puta zaredom osvojila je Svjetsko prvenstvo, tko je ona?",
+      "option1": "Italija",
+      "option2": "Njemačka",
+      "option3": "Brazil",
+      "option4": "Engleska",
+      "trueAnswer": "Italija"
+    },
+    {
+      "question": "Koliki je broj sedždi spomenut u Časnom Kur'anu?",
+      "option1": "12",
+      "option2": "13",
+      "option3": "14",
+      "option4": "15",
+      "trueAnswer": "15"
+    },
+    {
+      "question": "Tko je prvi otkrio igru ​​domina?",
+      "option1": "Babilonci",
+      "option2": "Nijemci",
+      "option3": "Arapi",
+      "option4": "Japanci",
+      "trueAnswer": "Babilonci"
+    },
+    {
+      "question": "Oni su prvi koji su obišli Kabu.",
+      "option1": "Ljudi",
+      "option2": "anđeli",
+      "option3": "Džin",
+      "option4": "Odgovora nema",
+      "trueAnswer": "anđeli"
+    },
+    {
+      "question": "Koliko stopa za mrava?",
+      "option1": "4",
+      "option2": "2",
+      "option3": "6",
+      "option4": "8",
+      "trueAnswer": "6"
+    },
+    {
+      "question": "Koja je prva džamija izgrađena u Egiptu?",
+      "option1": "Džamija Amr Ibn Al-Aas",
+      "option2": "Džamija Muhameda Alija",
+      "option3": "Džamija Al-Azhar",
+      "option4": "Al-Huseinova džamija",
+      "trueAnswer": "Džamija Amr Ibn Al-Aas"
+    },
+    {
+      "question": "Koliki je broj zuba u mačke?",
+      "option1": "30",
+      "option2": "40",
+      "option3": "50",
+      "option4": "60",
+      "trueAnswer": "40"
+    },
+    {
+      "question": "Koja je najbrža životinja na svijetu?",
+      "option1": "Konj",
+      "option2": "Lav",
+      "option3": "gepard",
+      "option4": "Tigar",
+      "trueAnswer": "gepard"
+    },
+    {
+      "question": "Koliki je broj srca u hobotnici?",
+      "option1": "0",
+      "option2": "1",
+      "option3": "2",
+      "option4": "3",
+      "trueAnswer": "3"
+    },
+    {
+      "question": "Koja je najteža životinja na planeti?",
+      "option1": "Plavi kit",
+      "option2": "slon",
+      "option3": "Morski psi",
+      "option4": "Tuna",
+      "trueAnswer": "Plavi kit"
+    },
+    {
+      "question": "Jednom potpisan Khudaibiya?",
+      "option1": "godine 1. po hidžri",
+      "option2": "godine 3. po hidžri",
+      "option3": "godine 6. po hidžri",
+      "option4": "godine 9. po hidžri",
+      "trueAnswer": "godine 6. po hidžri"
+    },
+    {
+      "question": "Na što se odnosi pojam crno zlato?",
+      "option1": "ugljik",
+      "option2": "Mrtvo more",
+      "option3": "nafta",
+      "option4": "ugljen",
+      "trueAnswer": "nafta"
+    },
+    {
+      "question": "Svjetski poznati egipatski znanstvenik koji je dobio Nobelovu nagradu; ",
+      "option1": "Farouk Zewail",
+      "option2": "Ahmed El-Baz",
+      "option3": "Faruk El-Baz",
+      "option4": "Ahmed Zewail",
+      "trueAnswer": "Ahmed Zewail"
+    },
+    {
+      "question": "Khufuova piramida u Gizi je Velika piramida, koliko je visoka?",
+      "option1": "99 metara",
+      "option2": "121 metar",
+      "option3": "138 metara",
+      "option4": "142 metra",
+      "trueAnswer": "138 metara"
+    },
+    {
+      "question": "Koja država ima najveći broj stanovnika na svijetu?",
+      "option1": "Kina",
+      "option2": "Indija",
+      "option3": "Malezija",
+      "option4": "Japan",
+      "trueAnswer": "Kina"
+    },
+    {
+      "question": "To je najveći zaljev na svijetu; ",
+      "option1": "Meksički zaljev",
+      "option2": "Bengalski zaljev",
+      "option3": "Arapski zaljev",
+      "option4": "Perzijski zaljev",
+      "trueAnswer": "Meksički zaljev"
+    },
+    {
+      "question": "Koja je arapska država u kojoj se nalazi grad Jeruzalem?",
+      "option1": "Egipat",
+      "option2": "Saudijska Arabija",
+      "option3": "Palestina",
+      "option4": "Libanon",
+      "trueAnswer": "Palestina"
+    },
+    {
+      "question": "znanstvenik koji je dokazao i otkrio zakon gravitacijskog privlačenja; ",
+      "option1": "Addison",
+      "option2": "Newton",
+      "option3": "Marconi",
+      "option4": "Herc",
+      "trueAnswer": "Newton"
+    },
+    {
+      "question": "Tko je majka ljudi od davnina?",
+      "option1": "Mariam",
+      "option2": "Predvečerje",
+      "option3": "ayishah",
+      "option4": "Fatema",
+      "trueAnswer": "Predvečerje"
+    },
+    {
+      "question": "Što je prvo stvoreno od ljudi?",
+      "option1": "Adam",
+      "option2": "Ibrahim",
+      "option3": "Noa",
+      "option4": "Ismael",
+      "trueAnswer": "Adam"
+    },
+    {
+      "question": "Koji je grad glavni grad Turske?",
+      "option1": "Istanbul",
+      "option2": "Antalija",
+      "option3": "Ankara",
+      "option4": "Qastamoni",
+      "trueAnswer": "Ankara"
+    },
+    {
+      "question": "Koja je jedina životinja čije su oči otvorene dok spava?",
+      "option1": "Lav",
+      "option2": "Kit",
+      "option3": "dupin",
+      "option4": "Deva",
+      "trueAnswer": "dupin"
+    },
+    {
+      "question": "Koja životinja ima najjače pamćenje na svijetu?",
+      "option1": "Lav",
+      "option2": "Kit",
+      "option3": "dupin",
+      "option4": "Deva",
+      "trueAnswer": "Deva"
+    },
+    {
+      "question": "Koja je prva ptica koja se pojavila na Zemlji?",
+      "option1": "vrana",
+      "option2": "Sokol",
+      "option3": "Vrabac",
+      "option4": "orao",
+      "trueAnswer": "vrana"
+    },
+    {
+      "question": "Postoji država koja je izvršila nuklearni napad na Hirošimu i Nagasaki, pa koja je to država?",
+      "option1": "Engleska",
+      "option2": "Sjedinjene Američke Države",
+      "option3": "Njemačka",
+      "option4": "Francuska",
+      "trueAnswer": "Sjedinjene Američke Države"
+    },
+    {
+      "question": "Koja se životinja smatra najpametnijom beskralješnjakom na cijelom svijetu?",
+      "option1": "riba",
+      "option2": "Kit",
+      "option3": "hobotnica",
+      "option4": "dupin",
+      "trueAnswer": "hobotnica"
+    },
+    {
+      "question": "Koliko je arapskih zemalja na afričkom kontinentu?",
+      "option1": "9",
+      "option2": "12",
+      "option3": "6",
+      "option4": "8",
+      "trueAnswer": "9"
+    },
+    {
+      "question": "Najduža rijeka na svijetu?",
+      "option1": "rijeka Yangtze",
+      "option2": "rijeka Amazona",
+      "option3": "Rijeka Nil",
+      "option4": "Rijeka ovdje ne postoji",
+      "trueAnswer": "rijeka Amazona"
+    },
+    {
+      "question": "Najjače vrste kamenja, koje su?",
+      "option1": "Vapnenac",
+      "option2": "biseri",
+      "option3": "dijamant",
+      "option4": "zlato",
+      "trueAnswer": "dijamant"
+    },
+    {
+      "question": "U kojem gradu je rođen imam Ahmed bin Hanbel?",
+      "option1": "Meka",
+      "option2": "Sjeverna Afrika",
+      "option3": "Istočna Europa",
+      "option4": "Bagdad",
+      "trueAnswer": "Bagdad"
+    },
+    {
+      "question": "Na kojem se kontinentu nalazi država Palestina?",
+      "option1": "Južna Amerika",
+      "option2": "Europa",
+      "option3": "Azija",
+      "option4": "Afrika",
+      "trueAnswer": "Azija"
+    },
+    {
+      "question": "Najbrže morsko stvorenje, što je to?",
+      "option1": "tuna",
+      "option2": "Morski psi",
+      "option3": "Kit",
+      "option4": "morski konj",
+      "trueAnswer": "tuna"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Weet je het</string>
+    <string name="ask_me_questions_game">Vraag het mij - vragenspel</string>
+    <string name="chose_any_app">Kies een app om de link te delen</string>
+    <string name="do_you_really_want_out">Wil je er echt uit?</string>
+    <string name="downloading">U kunt de applicatie binnen enkele seconden gebruiken</string>
+    <string name="exit">Uitgang</string>
+    <string name="hello_you_have_20_questions_to_answer_and_for_each_question_you_have_9_seconds_your_score_will_appear_at_the_end_of_the_game">Hallo, je hebt 20 vragen te beantwoorden, en voor elke vraag heb je 9 seconden, je score verschijnt aan het einde van het spel</string>
+    <string name="language">Taal</string>
+    <string name="more_of_our_apps">Meer van onze apps</string>
+    <string name="play_again">Speel opnieuw</string>
+    <string name="rate_app">Beoordeel app</string>
+    <string name="read_more">Lees verder</string>
+    <string name="share_app">Deel app</string>
+    <string name="start">Begin</string>
+    <string name="the_correct_answer">Het juiste antwoord :</string>
+    <string name="welcome">Welkom</string>
+    <string name="welcome_desc">Welkom bij de toepassing \"Weet je\" We zijn alles voor je aan het voorbereiden. U kunt de applicatie binnen enkele seconden gebruiken</string>
+    <string name="you_chose">je koos :</string>
+    <string name="you_loved">Jij hield van</string>
+    <string name="your_score_is">je score is</string>
+</resources>

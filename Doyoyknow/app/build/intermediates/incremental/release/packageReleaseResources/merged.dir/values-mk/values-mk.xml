@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Дали знаете</string>
+    <string name="ask_me_questions_game">Прашај ме - игра со прашања</string>
+    <string name="chose_any_app">Изберете апликација за споделување на врската</string>
+    <string name="do_you_really_want_out">Дали навистина сакате да излезете?</string>
+    <string name="downloading">Ќе можете да ја користите апликацијата во рок од неколку секунди</string>
+    <string name="exit">Излезете</string>
+    <string name="hello_you_have_20_questions_to_answer_and_for_each_question_you_have_9_seconds_your_score_will_appear_at_the_end_of_the_game">Здраво, имате 20 прашања да одговорите, а за секое прашање имате 9 секунди, вашиот резултат ќе се појави на крајот од играта</string>
+    <string name="language">Јазик</string>
+    <string name="more_of_our_apps">Повеќе од нашите апликации</string>
+    <string name="play_again">Играј повторно</string>
+    <string name="rate_app">Оцени ја апликацијата</string>
+    <string name="read_more">Прочитај повеќе</string>
+    <string name="share_app">Споделете ја апликацијата</string>
+    <string name="start">Започнете</string>
+    <string name="the_correct_answer">Точниот одговор:</string>
+    <string name="welcome">Добредојдовте</string>
+    <string name="welcome_desc">Добредојдовте во апликацијата \"Дали знаете\" Ние подготвуваме сè за вас. Ќе можете да ја користите апликацијата во рок од неколку секунди</string>
+    <string name="you_chose">вие избравте:</string>
+    <string name="you_loved">Ти сакаше</string>
+    <string name="your_score_is">Вашиот резултат е</string>
+</resources>

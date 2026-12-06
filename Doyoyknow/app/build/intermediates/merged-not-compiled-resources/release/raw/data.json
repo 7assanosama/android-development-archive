@@ -1,0 +1,1697 @@
+{
+  "data": [
+    {
+      "id": 1,
+      "img": "img1",
+      "title": "The world’s oldest wooden wheel",
+      "shortDesc": "The world’s oldest wooden wheel has been around for more than 5,000 years",
+      "desc": "It was found in 2002, approximately 12 miles south of Ljubljana, the capital of Slovenia, and is now housed in the city’s museum. Radiocarbon dating was used to determine the wheel’s age, which is somewhere between 5,100 and 5,350 years old.",
+      "date": "2002",
+      "url": "https://en.wikipedia.org/wiki/Ljubljana_Marshes_Wheel"
+    },
+    {
+      "id": 2,
+      "img": "img2",
+      "title": "Sudan has 255 pyramids",
+      "shortDesc": "Sudan has more pyramids than any country in the world",
+      "desc": "Not only does Sudan have more pyramids than Egypt, but the numbers aren’t even close. While 138 pyramids have been discovered in Egypt, Sudan boasts around 255.",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Nubian_pyramids"
+    },
+    {
+      "id": 3,
+      "img": "img3",
+      "title": "Africa in all four hemispheres",
+      "shortDesc": "There are parts of Africa in all four hemispheres",
+      "desc": "For people whose education was largely focused on the Western world, it may be surprising to find out exactly how huge the continent of Africa is. For instance, it spans all four hemispheres and covers nearly 12 million square miles.",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Africa"
+    },
+    {
+      "id": 4,
+      "img": "img4",
+      "title": "The cornea does not contain blood vessels",
+      "shortDesc": "The cornea is one of only two parts of the human body without blood vessels",
+      "desc": "The cornea is the clear part of the eye that covers the pupil and other parts of the eye. Cartilage and the cornea are the only types tissue in the human body that do not contain blood vessels, according to scientists at the Harvard Department of Ophthalmology’s Schepens Eye Research Institute.",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Cornea"
+    },
+    {
+      "id": 5,
+      "img": "img5",
+      "title": "The world’s first animated feature film",
+      "shortDesc": "The world’s first animated feature film was made in Argentina",
+      "desc": "Even if you know a lot of Disney trivia, you might assume that the honor of first animated feature film belongs to Walt Disney’s 1937 movie Snow White and the Seven Dwarfs. But 20 years earlier, a full-length animated feature film was made in Argentina. It was a political satire called El Apóstol made up of 58,000 drawings and had a running time of 70 minutes, according to the Guinness Book of World Records.",
+      "date": "9/11/1917",
+      "url": "https://en.wikipedia.org/wiki/El_Ap%C3%B3stol"
+    },
+    {
+      "id": 6,
+      "img": "img6",
+      "title": "German chocolate cake was invented in Texas",
+      "shortDesc": "The “German” part of German chocolate cake comes from an American man—not a European country.",
+      "desc": "The “German” part of German chocolate cake comes from an American man—not a European country. Specifically, it’s named after Sam German, who in 1852 created the formula for a mild dark baking chocolate bar for Baker’s Chocolate Company, which was subsequently named Baker’s German’s Sweet Chocolate. Fast-forward to June 13, 1957. The Dallas Morning Star published the recipe for the cake, invented and submitted by a reader identified as Mrs. George Clay, according to What’s Cooking America.",
+      "date": "13 June 1957",
+      "url": ""
+    },
+    {
+      "id": 7,
+      "img": "img7",
+      "title": "Philippines",
+      "shortDesc": "The Philippines consists of 7,641 islands",
+      "desc": "The Philippines is an archipelago, which means it’s made up of a group of islands—7,641 islands, to be exact. That figure does not include the thousands of sandbars and other landforms that emerge during low tide.",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Philippines"
+    },
+    {
+      "id": 8,
+      "img": "img8",
+      "title": "Trans-Siberian Railway the longest one in the world",
+      "shortDesc": "A one-way trip on the Trans-Siberian Railway involves crossing 3,901 bridges",
+      "desc": "Not only is the Trans-Siberian Railway the longest railroad in Russia, but it’s also the longest one in the world. The journey takes seven days, during which time passengers pass through eight different time zones and cross 3,901 bridges.",
+      "date": "21 June 1904",
+      "url": "https://en.wikipedia.org/wiki/Trans-Siberian_Railway"
+    },
+    {
+      "id": 9,
+      "img": "img9",
+      "title": "There’s enough gold inside Earth to coat the planet",
+      "shortDesc": "Enough to coat the entire surface of the Earth in 1.5 feet of gold.",
+      "desc": "Turns out, there’s quite a bit of gold on—or, really, in—our planet: 99 percent of the precious metal can be found in the Earth’s core, Discover Magazine reports. How much is there? Enough to coat the entire surface of the Earth in 1.5 feet of gold.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 10,
+      "img": "img10",
+      "title": "Human beings can use only a small fraction of Earth’s water",
+      "shortDesc": "humans can use only 0.007 percent of that water",
+      "desc": "In school, we were taught that most (specifically, 71 percent) of the planet’s surface is covered in water. While that’s true, humans can use only 0.007 percent of that water, according to National Geographic. That’s because only about 2.5 percent of Earth’s water is fresh water, and only 1 percent of that is accessible. The rest makes up glaciers and snowfields.",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Water"
+    },
+    {
+      "id": 11,
+      "img": "img11",
+      "title": "Mississippi River",
+      "shortDesc": "It takes a drop of water 90 days to travel the entire Mississippi River",
+      "desc": "Spanning 2,340 miles, the Mississippi River is the third-largest watershed in the world. That’s one long stretch of water. So long, in fact, that it takes one drop of water approximately 90 days to travel its entire length.",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Mississippi_River"
+    },
+    {
+      "id": 12,
+      "img": "img12",
+      "title": "People once ate arsenic",
+      "shortDesc": "People once ate arsenic to improve their skin",
+      "desc": "You’ve probably heard about how a lot of the Victorians’ favorite cosmetics were riddled with arsenic, but it gets worse. There were also products on the market in the late 19th century, like Dr. James P. Campbell’s Safe Arsenic Complexion Wafers, that were meant to be eaten. They claimed to get rid of freckles, blackheads, and other “facial disfigurements.” Admit it: That’s one of the most interesting facts you’ve learned in a while.",
+      "date": "19th century",
+      "url": "https://en.wikipedia.org/wiki/Arsenic"
+    },
+    {
+      "id": 13,
+      "img": "img13",
+      "title": "Japan has one vending machine for every 40 people",
+      "shortDesc": "Japan is thought to have one of the highest densities of vending machines in the world",
+      "desc": "Japan is thought to have one of the highest densities of vending machines in the world, with one for every 40 people in the country. While most sell various types of beverages, others feature ice cream, noodles, and disposable cameras.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 14,
+      "img": "img14",
+      "title": "McDonald’s",
+      "shortDesc": "McDonald’s once made bubblegum-flavored broccoli",
+      "desc": "This crazy McDonald’s fact will have your taste buds crawling. Unsurprisingly, the attempt to get kids to eat healthier didn’t go over well with the child testers, who were “confused by the taste.”",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 15,
+      "img": "img15",
+      "title": "The first oranges weren’t orange",
+      "shortDesc": "The original oranges from Southeast Asia were a tangerine-pomelo hybrid, and they were actually green.",
+      "desc": "The original oranges from Southeast Asia were a tangerine-pomelo hybrid, and they were actually green. In fact, oranges in warmer regions, such as Vietnam and Thailand, still stay green through maturity. Speaking of which, ever wonder which “orange” came first: the color or the fruit? We found out!",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 16,
+      "img": "img16",
+      "title": "Scotland",
+      "shortDesc": "Scotland has 421 words for snow",
+      "desc": "Yes, 421! Some examples: sneesl (to start raining or snowing); feefle (to swirl); and flinkdrinkin (a light snow).",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 17,
+      "img": "img17",
+      "title": "Samsung tests",
+      "shortDesc": "Samsung tests phone durability with a butt-shaped robot",
+      "desc": "People stash their phones in their back pockets all the time, which is why Samsung created a robot shaped like a butt to “sit” on their phones to make sure they can take the pressure. Believe it or not, the robot even wears jeans.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 18,
+      "img": "img18",
+      "title": "Firefighters use wetting agents to make water wetter",
+      "shortDesc": "The chemicals reduce the surface tension of plain water so it’s easier to spread and better soaks into objects, which is why it’s known as “wet water.”",
+      "desc": "The chemicals reduce the surface tension of plain water so it’s easier to spread and better soaks into objects, which is why it’s known as “wet water.”",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 19,
+      "img": "img19",
+      "title": "Cats",
+      "shortDesc": "Cats have fewer toes on their back paws",
+      "desc": "Like most four-legged mammals, cats have five toes on the front, but their back paws only have four toes. Scientists think the four-toed back paws might help them run faster.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 20,
+      "img": "img20",
+      "title": "That tiny pocket in jeans was designed to store pocket watches",
+      "shortDesc": "The original jeans had only four pockets: that tiny pocket, plus two more on the front and just one in the back.",
+      "desc": "The original jeans had only four pockets: that tiny pocket, plus two more on the front and just one in the back.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 21,
+      "img": "img21",
+      "title": "Most Disney characters wear gloves to keep animation simple",
+      "shortDesc": "Walt Disney might have been the first to put gloves on his characters, as seen in 1929’s The Opry House, starring Mickey Mouse.",
+      "desc": "Walt Disney might have been the first to put gloves on his characters, as seen in 1929’s The Opry House, starring Mickey Mouse. In addition to being easier to animate, there’s another reason for the gloves: “We didn’t want him to have mouse hands because he was supposed to be more human,” Disney told his biographer in 1957.",
+      "date": "1929",
+      "url": ""
+    },
+    {
+      "id": 22,
+      "img": "img22",
+      "title": "The current American flag was designed by a high school student",
+      "shortDesc": "It started as a school project for Bob Heft’s junior-year history class in 1958, and it only earned a B-minus.",
+      "desc": "It started as a school project for Bob Heft’s junior-year history class in 1958, and it only earned a B-minus. His design had 50 stars, even though Alaska and Hawaii weren’t states yet; Heft figured the two would earn statehood soon and showed the government his design. After President Dwight D. Eisenhower called to say the design was approved, Heft’s teacher changed his grade to an A.",
+      "date": "1958",
+      "url": "https://en.wikipedia.org/wiki/Flag_of_the_United_States"
+    },
+    {
+      "id": 23,
+      "img": "img23",
+      "title": "Cows don’t have upper front teeth",
+      "shortDesc": "They do have molars on top, in the back of their mouths, but where you’d expect upper incisors, cows, sheep, and goats have a thick layer of tissue called a dental pad. They use that with their bottom teeth to pull out grass.",
+      "desc": "They do have molars on top, in the back of their mouths, but where you’d expect upper incisors, cows, sheep, and goats have a thick layer of tissue called a dental pad. They use that with their bottom teeth to pull out grass.",
+      "date": "",
+      "url": "https://petkeen.com/do-cows-have-top-teeth/"
+    },
+    {
+      "id": 24,
+      "img": "img24",
+      "title": "Thanks to 3D printing, NASA can basically email tools to astronauts",
+      "shortDesc": "Getting new equipment to the Space Station used to take months or years, but the new technology means the tools are ready within hours.",
+      "desc": "Getting new equipment to the Space Station used to take months or years, but the new technology means the tools are ready within hours.",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/3D_printing"
+    },
+    {
+      "id": 25,
+      "img": "img25",
+      "title": "Only a quarter of the Sahara Desert is sandy",
+      "shortDesc": "Most of it is covered in gravel, though it also contains mountains and oases.",
+      "desc": "Most of it is covered in gravel, though it also contains mountains and oases. And here’s another geography fact that everyone gets wrong: It isn’t the world’s largest desert. Antarctica is.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 26,
+      "img": "img26",
+      "title": "Bananas grow upside down",
+      "shortDesc": "Or technically, we peel them upside down. Naturally, they grow outward from their stems, but that means their bottoms actually face the sky.",
+      "desc": "Or technically, we peel them upside down. Naturally, they grow outward from their stems, but that means their bottoms actually face the sky. As they get bigger, the fruits turn toward the sun, forming that distinctive curve.",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Banana"
+    },
+    {
+      "id": 27,
+      "img": "img27",
+      "title": "There were active volcanoes on the moon when dinosaurs were alive",
+      "shortDesc": "Most of the volcanoes probably stopped erupting about a billion years ago, but NASA findings have suggested there might still have been active lava flow 100 million years ago, when dinosaurs were still roaming.",
+      "desc": "Most of the volcanoes probably stopped erupting about a billion years ago, but NASA findings have suggested there might still have been active lava flow 100 million years ago, when dinosaurs were still roaming.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 28,
+      "img": "img28",
+      "title": "Human noses and ears get bigger as we age",
+      "shortDesc": "It’s pretty common to see the claim that our nose and ears are the only parts of our body that keep growing as we age, but that’s not exactly true. ",
+      "desc": "It’s pretty common to see the claim that our nose and ears are the only parts of our body that keep growing as we age, but that’s not exactly true. Our nose and ears stop growing along with the rest of our body, but thanks to the weight of gravity, both parts continue to lengthen over time, according to the Discovery Channel.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 29,
+      "img": "img29",
+      "title": "Mercedes invented a car controlled by a joystick",
+      "shortDesc": "The joystick in the 1966 Mercedes F200 showcase car controlled speed and direction, replacing both the steering wheel and pedals.",
+      "desc": "The joystick in the 1966 Mercedes F200 showcase car controlled speed and direction, replacing both the steering wheel and pedals. The car could also sense which side the driver was sitting in, so someone could control it from the passenger seat.",
+      "date": "1966",
+      "url": ""
+    },
+    {
+      "id": 30,
+      "img": "img30",
+      "title": "The U.S. government saved every public tweet from 2006 through 2017",
+      "shortDesc": "Starting in 2018, the Library of Congress decided to only keep tweets on “a very selective basis,” including elections and those dealing with something of national interest, like public policy.",
+      "desc": "Starting in 2018, the Library of Congress decided to only keep tweets on “a very selective basis,” including elections and those dealing with something of national interest, like public policy.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 31,
+      "img": "img31",
+      "title": "CIA and Starbucks",
+      "shortDesc": "The CIA headquarters has its own Starbucks, but baristas don’t write names on the cups",
+      "desc": "Its receipts say “Store Number 1” instead of “Starbucks,” and its workers need an escort to leave their work posts.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 32,
+      "img": "img32",
+      "title": "There’s only one U.S. state capital without a McDonald’s",
+      "shortDesc": "Montpelier, Vermont, doesn’t have any of those Golden Arches. It also happens to have the smallest population of any state capital, with just 7,500 residents.",
+      "desc": "Montpelier, Vermont, doesn’t have any of those Golden Arches. It also happens to have the smallest population of any state capital, with just 7,500 residents.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 33,
+      "img": "img33",
+      "title": "Europeans were scared of eating tomatoes when they were introduced",
+      "shortDesc": "Scholars think Hernán Cortés brought the seeds in 1519 with the intent of the fruits being used ornamentally in gardens.",
+      "desc": "Scholars think Hernán Cortés brought the seeds in 1519 with the intent of the fruits being used ornamentally in gardens. By the 1700s, aristocrats started eating tomatoes, but they were convinced the fruits were poisonous because people would die after eating them. In reality, the acidity from the tomatoes brought out the lead in their pewter plates, and they actually died of lead poisoning.",
+      "date": "1519",
+      "url": "https://en.wikipedia.org/wiki/Tomato"
+    },
+    {
+      "id": 34,
+      "img": "img34",
+      "title": "The inventor of the microwave appliance received only $2 for his discovery",
+      "shortDesc": "Percy Spencer was working as a researcher for American Appliance Company (now Raytheon) when he noticed that a radar set using electromagnetic waves melted the candy bar in his pocket.",
+      "desc": "Percy Spencer was working as a researcher for American Appliance Company (now Raytheon) when he noticed that a radar set using electromagnetic waves melted the candy bar in his pocket. He had the idea to make a metal box using microwaves to heat food, but the company was the one to file the patent. That was in 1945, and he received a $2 bonus but never any royalties.",
+      "date": "",
+      "url": "url"
+    },
+    {
+      "id": 35,
+      "img": "img35",
+      "title": "The Eiffel Tower can grow more than six inches during the summer",
+      "shortDesc": "The high temperatures make the iron expand.",
+      "desc": "The high temperatures make the iron expand.",
+      "date": "",
+      "url": "https://techiescientist.com/does-metal-expand-when-heated/"
+    },
+    {
+      "id": 36,
+      "img": "img36",
+      "title": "Medical errors are a top cause of death",
+      "shortDesc": "According to a Johns Hopkins research team, 250,000 deaths in the United States are caused by medical error each year.",
+      "desc": "According to a Johns Hopkins research team, 250,000 deaths in the United States are caused by medical error each year. This makes medical error the third leading cause of death in the country.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 37,
+      "img": "img37",
+      "title": "Sloths have more neck bones than giraffes",
+      "shortDesc": "Despite the difference in neck length, there are more bones in the neck of a sloth than a giraffe.",
+      "desc": "Despite the difference in neck length, there are more bones in the neck of a sloth than a giraffe. There are seven vertebrae in the neck of a giraffe, and in most mammals, but there are 10 in a sloth’s. While they’re on your mind, here are some adorable sloth pictures you totally need to see.",
+      "date": "",
+      "url": "https://www.cam.ac.uk/research/news/how-sloths-got-their-long-neck"
+    },
+    {
+      "id": 38,
+      "img": "img38",
+      "title": "Bees can fly higher than Mount Everest",
+      "shortDesc": "Bees can fly higher than 29,525 feet above sea level, according to National Geographic.",
+      "desc": "Bees can fly higher than 29,525 feet above sea level, according to National Geographic. That’s higher than Mount Everest, the tallest mountain in the world.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 39,
+      "img": "img39",
+      "title": "Ancient Egyptians used dead mice to ease toothaches",
+      "shortDesc": "In Ancient Egypt, people put a dead mouse in their mouth if they had a toothache",
+      "desc": "In Ancient Egypt, people put a dead mouse in their mouth if they had a toothache, according to Nathan Belofsky’s book Strange Medicine: A Shocking History of Real Medical Practices Through the Ages. Mice were also used as a warts remedy in Elizabethan England.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 40,
+      "img": "img40",
+      "title": "Humans have jumped farther than horses in the Olympics",
+      "shortDesc": "The Olympic world record for the longest human long jump is greater than the world record for longest horse long jump.",
+      "desc": "The Olympic world record for the longest human long jump is greater than the world record for longest horse long jump. Mike Powell set the record in 1991 by jumping 8.95 meters, and the horse Extra Dry set the record in 1900 by jumping 6.10 meters. Speaking of random fun facts about the Olympics",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 41,
+      "img": "img41",
+      "title": "Japan released sushi-inspired Kit Kats",
+      "shortDesc": "Tokyo’s Kit Kat Chocolatory shop made three types of the chocolate bar that were inspired by sushi but didn’t actually taste like raw fish.",
+      "desc": "For a limited time in 2017, Tokyo’s Kit Kat Chocolatory shop made three types of the chocolate bar that were inspired by sushi but didn’t actually taste like raw fish. The tuna sushi was raspberry, the seaweed-wrapped one tasted like pumpkin pudding, and the sea urchin sushi was the flavor of Hokkaido melon with mascarpone cheese. All were made with puffed rice, white chocolate, and a bit of wasabi.",
+      "date": "2017",
+      "url": ""
+    },
+    {
+      "id": 42,
+      "img": "img42",
+      "title": "An espresso maker was sent into space in 2015",
+      "shortDesc": "Coffee lovers will appreciate this interesting space fact",
+      "desc": "Coffee lovers will appreciate this interesting space fact: Samantha Cristoforetti was the first astronaut to get a warm and cozy piece of home sent to her while in orbit. The Italian Space Agency worked with Italian coffee manufacturer Lavazza to get the coffee capsules into space.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 43,
+      "img": "img43",
+      "title": "Toy Story 2",
+      "shortDesc": "An employee at Pixar accidentally deleted a sequence of Toy Story 2 during production",
+      "desc": "Ed Catmull, the cofounder of Pixar, wrote in his book, Creativity Inc., that the year before the movie came out, someone entered the command ‘/bin/rm -r -f *’ on the drive where the files were saved, and scenes started deleting. It would have taken a year to recreate what was deleted, but luckily another employee had a backup of the entire film on her laptop at home.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 44,
+      "img": "img44",
+      "title": "Steve Jobs, Steve Wozniak, and Ron Wayne started Apple Inc. on April Fools’ Day",
+      "shortDesc": "The three technology innovators signed the documents to form the Apple Computer Company on April 1, 1976.",
+      "desc": "The three technology innovators signed the documents to form the Apple Computer Company on April 1, 1976. But the company was not fully incorporated until January 3, 1977. Thirty years later, the company was renamed Apple Inc. and is no joke. In 2018, Apple became the country’s first trillion-dollar company.",
+      "date": "1976",
+      "url": ""
+    },
+    {
+      "id": 45,
+      "img": "img45",
+      "title": "The inventor of the tricycle personally delivered two to Queen Victoria",
+      "shortDesc": "Queen Victoria was on a tour on the Isle of Wight when her horse and carriage could not keep up with a woman riding a tricycle.",
+      "desc": "In 1881, Queen Victoria was on a tour on the Isle of Wight when her horse and carriage could not keep up with a woman riding a tricycle. Intrigued by the bike, the queen proceeded to order two. She also asked that the inventor, James Starley, arrive with the delivery. Though you might associate tricycles with toddlers, Queen Victoria made them cool among the elite at the time.",
+      "date": "1881",
+      "url": ""
+    },
+    {
+      "id": 46,
+      "img": "img46",
+      "title": "Your brain synapses shrink while you sleep",
+      "shortDesc": "Researchers at the University of Wisconsin-Madison Center for Sleep and Consciousness studied mice to observe what happens to their brains while they sleep.",
+      "desc": "Researchers at the University of Wisconsin-Madison Center for Sleep and Consciousness studied mice to observe what happens to their brains while they sleep. Dr. Chiara Cirelli and Dr. Giulio Tononi found an 18 percent decrease in the size of synapses after a few hours of sleep. Don’t worry, though—this nighttime brain shrinkage actually helps your cognitive abilities.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 47,
+      "img": "img47",
+      "title": "A waffle iron inspired one of the first pairs of Nikes",
+      "shortDesc": "He first created the Cortez shoe but wanted a sneaker that was even lighter and could be worn on a variety of surfaces.",
+      "desc": "Bill Bowerman was a track and field coach in the 1950s who didn’t like how running shoes were made. He first created the Cortez shoe but wanted a sneaker that was even lighter and could be worn on a variety of surfaces. During a waffle breakfast with his wife in 1970, he came up with the idea of using the waffle texture on the soles of running shoes. Waffle-soled shoes made their big debut in the 1972 U.S. Olympic track and field trials in Eugene, Oregon.",
+      "date": "1950s",
+      "url": ""
+    },
+    {
+      "id": 48,
+      "img": "img48",
+      "title": "The world’s first novel ends mid-sentence",
+      "shortDesc": "The Tale of Genji, written by Murasaki Shikibu in the 11th century, is considered the world’s first novel.",
+      "desc": "The Tale of Genji, written by Murasaki Shikibu in the 11th century, is considered the world’s first novel. After reading 54 intricately crafted chapters, the reader is stopped abruptly mid-sentence. One translator believes the work is complete as is, but another says we’re missing a few more pages of the story.",
+      "date": "11th century",
+      "url": ""
+    },
+    {
+      "id": 49,
+      "img": "img49",
+      "title": "The French-language Scrabble World Champion doesn’t speak French",
+      "shortDesc": "New Zealand native Nigel Richards memorized the entire French Scrabble dictionary, which has 386,000 words, in nine weeks to earn his title.",
+      "desc": "New Zealand native Nigel Richards memorized the entire French Scrabble dictionary, which has 386,000 words, in nine weeks to earn his title. He has also won the English World Scrabble Championship three times, the U.S. national championships five times, and the U.K. Open Scrabble tournament six times. This comes 20 years after a 28-year-old Richards first played the game.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 50,
+      "img": "img50",
+      "title": "A woman called the police when her ice cream didn’t have enough sprinkles",
+      "shortDesc": "The West Midlands police in England released a recording of a woman who called 999 (the U.K. version of 911) because there were “bits on one side and none on the other,” she says in the recording.",
+      "desc": "The West Midlands police in England released a recording of a woman who called 999 (the U.K. version of 911) because there were “bits on one side and none on the other,” she says in the recording. She was even more upset when the ice cream truck man did not want to give her money back.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 51,
+      "img": "img51",
+      "title": "Uncle Ben’s rice was air-dropped to World War II troops",
+      "shortDesc": "German chemist Erich Huzenlaub invented a process of parboiling rice to keep more nutrients in the rice and lessen the cooking time.",
+      "desc": "German chemist Erich Huzenlaub invented a process of parboiling rice to keep more nutrients in the rice and lessen the cooking time. The “Huzenlaub Process” had another unexpected benefit: It stopped bug infestations. The quick-cook, bug-free rice was a big advantage during World War II, and converted rice (as it was then known) was air-dropped to American and British troops. After the war, the company rebranded itself and became Uncle Ben’s Original Converted Brand Rice, named after one of the company’s best rice suppliers. The product hit grocery store shelves in 1947.",
+      "date": "1947",
+      "url": ""
+    },
+    {
+      "id": 52,
+      "img": "img52",
+      "title": "South American river turtles talk in their eggs",
+      "shortDesc": "Turtles don’t have vocal cords, and their ears are internal, so scientists believed that turtles were deaf and didn’t communicate through sounds.",
+      "desc": "Turtles don’t have vocal cords, and their ears are internal, so scientists believed that turtles were deaf and didn’t communicate through sounds. But research has found that turtles actually communicate at an extremely low frequency that sounds like “clicks, clucks, and hoots” that can only be heard through a hydrophone (a microphone used underwater). These sounds even come from the egg before the turtle hatches. Researchers hypothesize that this helps all the turtle siblings hatch at once.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 53,
+      "img": "img53",
+      "title": "Penicillin was first called “mold juice”",
+      "shortDesc": "In 1928, bacteriologist Alexander Fleming left a petri dish in his lab while he was on vacation—only to return and find that some liquid around the mold had killed the bacteria in the dish.",
+      "desc": "In 1928, bacteriologist Alexander Fleming left a petri dish in his lab while he was on vacation—only to return and find that some liquid around the mold had killed the bacteria in the dish. This became the world’s first antibiotic, but before naming it penicillin, he called it “mold juice.”",
+      "date": "1928",
+      "url": ""
+    },
+    {
+      "id": 54,
+      "img": "img54",
+      "title": "The first stroller was engineered to be pulled by a goat (or animal of similar size)",
+      "shortDesc": "shortDesc",
+      "desc": "William Kent, a landscape architect, invented the first stroller for the third Duke of Devonshire in 1733. But upper-class parents were hardly expected to put effort into transporting their children around, so Kent designed his model to be pulled by a small animal, like a goat.",
+      "date": "1733",
+      "url": ""
+    },
+    {
+      "id": 55,
+      "img": "img55",
+      "title": "May 20, 1873, is the “birthday” of blue jeans",
+      "shortDesc": "According to the Levi Strauss company, this was the day that Levi Strauss and Jacob Davis, the innovators behind the sturdy blue jeans we all love, got a patent on the process of adding metal rivets to men’s denim work pants.",
+      "desc": "According to the Levi Strauss company, this was the day that Levi Strauss and Jacob Davis, the innovators behind the sturdy blue jeans we all love, got a patent on the process of adding metal rivets to men’s denim work pants. The pants were called waist overalls until 1960, when baby boomers began calling them jeans. And FYI, this is why blue is the most popular denim color.",
+      "date": "1873",
+      "url": ""
+    },
+    {
+      "id": 56,
+      "img": "img56",
+      "title": "The MGM lion roar is trademarked",
+      "shortDesc": "At the start of any movie made by the Metro-Goldwyn-Mayer studio, the iconic lion roars at the audience.",
+      "desc": "At the start of any movie made by the Metro-Goldwyn-Mayer studio, the iconic lion roars at the audience. While MGM has gone through several iterations of lion mascots, the sound of the roar is always the same. The company trademarked the “sound mark” with the United States Patent and Trademark Office in the 1980s. Believe it or not, these famous phrases are also trademarked.",
+      "date": "1980s",
+      "url": ""
+    },
+    {
+      "id": 57,
+      "img": "img57",
+      "title": "Neil Armstrong’s hair was sold in 2004 for $3,000",
+      "shortDesc": "The lucky buyer, John Reznikoff, holds the Guinness World Record for the largest collection of hair from historical celebrities, reports NBC.",
+      "desc": "The lucky buyer, John Reznikoff, holds the Guinness World Record for the largest collection of hair from historical celebrities, reports NBC. But Armstrong’s lawyers threatened to sue Marx Sizemore, the not-so-lucky barber who cut the former astronaut’s hair; they said he violated an Ohio law that protects the rights of famous people. Sizemore said he wouldn’t pay, and Reznikoff said he wouldn’t give back the hair but that he’d donate $3,000 to charity.",
+      "date": "2004",
+      "url": ""
+    },
+    {
+      "id": 58,
+      "img": "img58",
+      "title": "Thomas Edison is the reason you love cat videos",
+      "shortDesc": "After inventing the kinetograph in 1892, Edison was able to record and watch moving images for the first time.",
+      "desc": "After inventing the kinetograph in 1892, Edison was able to record and watch moving images for the first time. He filmed short clips in his studio, some of which feature famous people like Annie Oakley and Buffalo Bill. But the real stars of these early videos are the Boxing Cats—adorable cats that he recorded in a boxing ring circa 1894.",
+      "date": "1892",
+      "url": ""
+    },
+    {
+      "id": 59,
+      "img": "img59",
+      "title": "Bees can make colored honey",
+      "shortDesc": "In France, there’s a biogas plant that manages waste from a Mars chocolate factory, where M&Ms are made.",
+      "desc": "In France, there’s a biogas plant that manages waste from a Mars chocolate factory, where M&Ms are made. Beekeepers nearby noticed that their bees were making “unnatural shades of green and blue” honey. A spokesperson from the British Beekeepers’ Association theorized that the bees eating the sugary M&M waste caused the colored honey.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 60,
+      "img": "img60",
+      "title": "Bananas glow blue under black lights",
+      "shortDesc": "To the everyday eye under normal conditions, ripe bananas appear yellow due to organic pigments called carotenoids. When bananas ripen, chlorophyll begins to break down.",
+      "desc": "To the everyday eye under normal conditions, ripe bananas appear yellow due to organic pigments called carotenoids. When bananas ripen, chlorophyll begins to break down. This pigment is the element that makes bananas glow, or fluoresce, under UV lights and appear blue.",
+      "date": "",
+      "url": "https://www.nsf.gov/news/news_images.jsp?cntn_id=115564&org=NSF"
+    },
+    {
+      "id": 61,
+      "img": "img61",
+      "title": "Wimbledon tennis balls are kept at 68 degrees Fahrenheit",
+      "shortDesc": "The temperature of a tennis ball affects how it bounces.",
+      "desc": "The temperature of a tennis ball affects how it bounces. At warmer temperatures, the gas molecules inside the ball expand, making the ball bounce higher. Lower temperatures cause the molecules to shrink and the ball to bounce lower. To make sure the best tennis balls are used, Wimbledon goes through more than 50,000 tennis balls each year.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 62,
+      "img": "img62",
+      "title": "A one-armed player scored the winning goal in the first World Cup",
+      "shortDesc": "played on the Uruguay soccer team during the first-ever World Cup in 1930.",
+      "desc": "Héctor Castro, who accidentally cut off his right forearm while using an electric saw as a teenager, played on the Uruguay soccer team during the first-ever World Cup in 1930. In the last game between Uruguay and Argentina, Castro scored the winning goal in the last minute of the game. The final score was 4–2, making Uruguay the first country to win the World Cup title.",
+      "date": "1930",
+      "url": ""
+    },
+    {
+      "id": 63,
+      "img": "img63",
+      "title": "Macaques in Japan know how to use vending machine snacks.",
+      "shortDesc": "That’s not that impressive. We do that every day.",
+      "desc": "That’s not that impressive. We do that every day.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 64,
+      "img": "img64",
+      "title": "Dolphins give each other specific names.",
+      "shortDesc": "However, these names are not like human names.",
+      "desc": "However, these names are not like human names. They make certain sounds to each other to represent each dolphin. Wait, that is kind of like human names… Steve! Carol!",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 65,
+      "img": "img65",
+      "title": "Puffins mate for life.",
+      "shortDesc": "They also make incredibly cozy homes for their babies",
+      "desc": "They also make incredibly cozy homes for their babies. The parents also take turns taking care of their egg before it hatches. So sweet!",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 66,
+      "img": "img66",
+      "title": "The quokka is the happiest animal ever.",
+      "shortDesc": "They’re not only always smiling, but they’re also one of the friendliest animals toward humans.",
+      "desc": "They’re not only always smiling, but they’re also one of the friendliest animals toward humans.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 67,
+      "img": "img67",
+      "title": "The sun is bigger than you can even imagine",
+      "shortDesc": "When you look up at the sky and see the sun beaming down at you, it’s hard to tell how truly big it is.",
+      "desc": "When you look up at the sky and see the sun beaming down at you, it’s hard to tell how truly big it is. So consider this: About a million duplicates of Earth could comfortably fit inside of it, according to NASA. And if the sun didn’t supply our main energy, we’d be shivering in the dark; its core releases energy that is the equivalent of 100 billion nuclear bombs. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 68,
+      "img": "img68",
+      "title": "Hot ice is a thing",
+      "shortDesc": "About 33 light-years away is an exoplanet called Gliese 436 b. The planet is composed of different water elements, which form burning ice.",
+      "desc": "About 33 light-years away is an exoplanet called Gliese 436 b. The planet is composed of different water elements, which form burning ice. In other words, the ice on the planet remains solid due to pressure, while the extreme surface temperature of 570° F (300° C) super-heats the water, causing it to come off as steam. Imagine putting ice in your coffee to heat it up!",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Gliese_436_b"
+    },
+    {
+      "id": 69,
+      "img": "img69",
+      "title": "Uranus is quirky",
+      "shortDesc": "As the only planet that rotates on its side, Uranus has scientists baffled.",
+      "desc": "As the only planet that rotates on its side, Uranus has scientists baffled. Some theories include that the planet’s orientation may have been altered at some point by a titanic collision with an asteroid or another planet. Either way, it’s the solar system oddball when it comes to planet rotations. But then, space is weird.",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Uranus"
+    },
+    {
+      "id": 70,
+      "img": "img70",
+      "title": "Lose weight by planet hopping",
+      "shortDesc": "If you’re, say, 140 pounds, did you know you would be about 53 pounds on Mercury?",
+      "desc": "If you’re, say, 140 pounds, did you know you would be about 53 pounds on Mercury? Without getting caught up in complicated math, the reason behind the swift weight change is the planet’s gravitational field. This is because your mass is constant across the universe, while your weight measurement changes depending on the force of gravity wherever you are—and gravity changes from planet to planet. Since Mercury’s gravitational field is less than Earth’s, you’d weigh less. If the gravitational field is more than the Earth’s, you’d, of course, weigh more. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 71,
+      "img": "img71",
+      "title": "Move over, moon rocks",
+      "shortDesc": "You don’t have to go all the ways to Mars to get a souvenir from space.",
+      "desc": "You don’t have to go all the ways to Mars to get a souvenir from space. When meteorites were tested on Earth from the Sahara Desert and Antarctica, it was revealed that some rocks come from Mars.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 72,
+      "img": "img72",
+      "title": "Poor Pluto",
+      "shortDesc": "Pluto was unceremoniously kicked off the team of full-sized planets we consider part of our solar system.",
+      "desc": "Pluto was unceremoniously kicked off the team of full-sized planets we consider part of our solar system. (The rest of them are, of course, Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, and Neptune.) “The International Astronomical Union reclassified poor Pluto as a dwarf planet in 2006—a move that had astrologers and many a stargazer alike upset at the demotion. Pluto lost its status due to being just half the width of the United States—way smaller than any of the other planets sharing the same status in the solar system.",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Pluto"
+    },
+    {
+      "id": 73,
+      "img": "img73",
+      "title": "A long trip",
+      "shortDesc": "The last time our solar system was in its current position around the Milky Way, the earliest dinosaurs were first roaming the Earth.",
+      "desc": "The last time our solar system was in its current position around the Milky Way, the earliest dinosaurs were first roaming the Earth. That’s because it takes a whopping 230 million years for our solar system to complete one single orbit around the Milky Way. That really puts that long-day feeling into perspective.",
+      "date": "2018",
+      "url": "url"
+    },
+    {
+      "id": 74,
+      "img": "img74",
+      "title": "Earth is slowing down",
+      "shortDesc": "In the days of the dinosaur, a day was only 23 hours long.",
+      "desc": "In the days of the dinosaur, a day was only 23 hours long. That’s due to the slowing of the Earth’s rotation each century by roughly two milliseconds. In 1820, the Earth’s rotation was 24 hours on the dot, notes NASA. Now, the Earth’s rotation is off by 2.5 milliseconds. We can’t blame our poor old Earth—we all slow down a bit as we age. We’ll take it if it means two more seconds of daylight in winter.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 75,
+      "img": "img75",
+      "title": "Optical illusion",
+      "shortDesc": "The sun and moon may look fairly similar in size when you look at the sky, but don’t let your eyes fool you.",
+      "desc": "The sun and moon may look fairly similar in size when you look at the sky, but don’t let your eyes fool you. Not only does the sun actually dwarf the moon in size—it’s 400 times larger—it’s also 400 times further away from Earth than the moon. That distance gives the sun the illusion of appearing moon-size.",
+      "date": "2018",
+      "url": "url"
+    },
+    {
+      "id": 76,
+      "img": "img76",
+      "title": "Daytime moon sighting",
+      "shortDesc": "Depending on the moon’s position above the horizon and how it coincides with the sun’s position, you should be able to see the moon during the daytime.",
+      "desc": "Depending on the moon’s position above the horizon and how it coincides with the sun’s position, you should be able to see the moon during the daytime. In fact, it’s actually pretty common—the only time you wouldn’t be able to see the moon is when it’s a “new” moon, meaning the lit side of the moon is facing away from the Earth.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 77,
+      "img": "img77",
+      "title": "Solar system maps are wrong",
+      "shortDesc": "If a map of the solar system was created to scale, it would be way too big to hang.",
+      "desc": "If a map of the solar system was created to scale, it would be way too big to hang. Using a single pixel to represent the moon, designer and developer Josh Worth created what he calls “a tediously accurate scale model of the solar system.” You’re probably better off going with the textbook version that makes the planets appear a wee bit closer if you want something to hang on your wall.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 78,
+      "img": "img78",
+      "title": "Bye-bye, Polaris",
+      "shortDesc": "Polaris, our North Star, isn’t leaving us anytime soon—at least not for another 12,000 years.",
+      "desc": "Polaris, our North Star, isn’t leaving us anytime soon—at least not for another 12,000 years. But when it does, the star Vega will replace it. Why? It’s all about the rotation of the Earth. As our planet’s axis changes over a very long 26,000-year cycle, the north eventually shifts to different stars. It won’t be the first time Vega gets the starring role in our night sky; it was the North Star several thousand years ago.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 79,
+      "img": "img79",
+      "title": "Mars is a bit rusty",
+      "shortDesc": "Although there isn’t any water on Mars, it’s rusty red on its surface and so is its sky.",
+      "desc": "Although there isn’t any water on Mars, it’s rusty red on its surface and so is its sky. Earth rust is made from iron and water, and one theory about the iron oxide on Mars is that it probably formed many eons ago, when there may have been water on the planet (there’s still ice at its north and south polar caps, just like on Earth). The planet remains very rich in iron oxide.",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Mars"
+    },
+    {
+      "id": 80,
+      "img": "img80",
+      "title": "Even your tears won’t fall",
+      "shortDesc": "Whether it’s tears or plain old water, the weightless atmosphere in space causes liquid to adhere to a surface rather than fall.",
+      "desc": "Whether it’s tears or plain old water, the weightless atmosphere in space causes liquid to adhere to a surface rather than fall. When it comes to tears, they’ll just form bubbles around your eyes, so you’ll look like an alien. Fitting!",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 81,
+      "img": "img81",
+      "title": "Venus runs hot and cold",
+      "shortDesc": "A planet with a reputation for an atmosphere five times hotter than boiling water, Venus has a cold spot, too.",
+      "desc": "A planet with a reputation for an atmosphere five times hotter than boiling water, Venus has a cold spot, too. Although the average temp is hot, hot, hot, there’s a cold layer hidden in its atmosphere with temperatures of -175 °C and possibly carbon dioxide ice. “The cold layer is unique, in that Earth and Mars don’t have anything like it,” said Håkan Svedhem, ESA’s Venus Express project scientist, in a press release.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 82,
+      "img": "img82",
+      "title": "Moon water might one day be a thing",
+      "shortDesc": "A study has found that the moon might one day be a space resource for water, as it contains a lot more H2O than previously thought.",
+      "desc": "A study has found that the moon might one day be a space resource for water, as it contains a lot more H2O than previously thought. Scientists conclude we could extract water from pyroclastic deposits, a substance on the moon made mostly of volcanic glass beads formed during ancient explosive eruptions.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 83,
+      "img": "img83",
+      "title": "The human stomach can dissolve razor blades",
+      "shortDesc": "If you ever swallow a razor blade, don’t panic. The human body is more capable than you think.",
+      "desc": "If you ever swallow a razor blade, don’t panic. The human body is more capable than you think. Acids are ranked on a scale from 0 to 14—the lower the pH level, the stronger the acid. Human stomach acid is typically 1.0 to 2.0, meaning that it has an incredibly strong pH. In a study published in the journal Gastrointestinal Endoscopy, scientists found that the “thickened back of a single-edged blade” dissolved after two hours of immersion in stomach acid.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 84,
+      "img": "img84",
+      "title": "A laser can get trapped in water",
+      "shortDesc": "A cool thing called “total internal reflection” happens when you point a laser beam at a jet of flowing water.",
+      "desc": "A cool thing called “total internal reflection” happens when you point a laser beam at a jet of flowing water. To demonstrate this phenomenon, PBS Learning Media released a video in which a laser is positioned on one side of a clear tank of water. When the light travels through the water, it is slowed by the heavier particles in the water, effectively “trapping” the laser beam in the water. Even as the water flow is gradually decreased, the laser beam remains contained inside the jet, until it eventually disappears when the water is turned off completely.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 85,
+      "img": "img85",
+      "title": "Earth’s oxygen is produced by the ocean",
+      "shortDesc": "Have you ever stopped to think where oxygen comes from?",
+      "desc": "Have you ever stopped to think where oxygen comes from? Your first thought may be a rainforest, but here’s a cool science fact for you: We can thank plant-based marine organisms for all that fresh air, according to the National Oceanic Service. Plankton, seaweed, and other photosynthesizers produce more than half of the world’s oxygen.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 86,
+      "img": "img86",
+      "title": "Animals use Earth’s magnetic field for orientation",
+      "shortDesc": "Lost land animals may not be able to find their way home, but sea animals might.",
+      "desc": "Lost land animals may not be able to find their way home, but sea animals might. According to the U.S. Geological Survey (USGS), “there is evidence that some animals, like sea turtles and salmon, have the ability to sense the Earth’s magnetic field and can use this sense for navigation.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 87,
+      "img": "img87",
+      "title": "A cloud can weigh around a million pounds",
+      "shortDesc": "The average cumulus cloud can weigh up to a million pounds, according to the USGS.",
+      "desc": "Your childhood dreams of floating on a weightless cloud may not withstand this science fact: The average cumulus cloud can weigh up to a million pounds, according to the USGS. That’s about as heavy as the world’s largest jet when it’s completely full of cargo and passengers.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 88,
+      "img": "img88",
+      "title": "Soil is full of life",
+      "shortDesc": "In just one teaspoon of soil, there are more microorganisms than people on the planet.",
+      "desc": "In just one teaspoon of soil, there are more microorganisms than people on the planet. “Millions of species and billions of organisms—bacteria, algae, microscopic insects, earthworms, beetles, ants, mites, fungi, and more—represent the greatest concentration of biomass anywhere on the planet,” according to the U.S. Department of Agriculture.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 89,
+      "img": "img89",
+      "title": "Rats laugh when they’re tickled",
+      "shortDesc": "These creatures are more dynamic than we think. Rats have the ability to “laugh” when tickled.",
+      "desc": "These creatures are more dynamic than we think. Rats have the ability to “laugh” when tickled. A video from National Geographic demonstrates that rats respond positively to tickling, and they even chase after the researcher’s hand in a playful manner.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 90,
+      "img": "img90",
+      "title": "Bananas are radioactive",
+      "shortDesc": " Bananas contain potassium, and since potassium decays, that makes the yellow fruit slightly radioactive.",
+      "desc": "Bananas contain potassium, and since potassium decays, that makes the yellow fruit slightly radioactive. But don’t worry—you’d need to eat ten million bananas in one sitting to die of banana-induced radiation poisoning, according to Joe Schwarcz, PhD, of McGill University.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 91,
+      "img": "img91",
+      "title": "Hot water freezes faster than cold water",
+      "shortDesc": "This may seem counterintuitive, but it’s called the Mpemba effect.",
+      "desc": "This may seem counterintuitive, but it’s called the Mpemba effect. Scientists now believe this is because the velocities of water particles have a specific disposition while they’re hot that allows them to freeze more readily. If proven correct, this finding could also be applied to everyday things, like cooling down electronic devices, according to research out of Universidad Carlos III de Madrid.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 92,
+      "img": "img92",
+      "title": "There are more trees on Earth than stars in our galaxy",
+      "shortDesc": "NASA experts believe there could be anywhere from 100 billion to 400 billion stars in the Milky Way.",
+      "desc": "NASA experts believe there could be anywhere from 100 billion to 400 billion stars in the Milky Way. However, a 2015 paper published in the journal Nature estimated that the number of trees around the world is much higher: 3.04 trillion.",
+      "date": "2015",
+      "url": ""
+    },
+    {
+      "id": 93,
+      "img": "img93",
+      "title": "Humans have genes from other species",
+      "shortDesc": "We like to think of humans as being superior to other living creatures",
+      "desc": "We like to think of humans as being superior to other living creatures, but the reality is, our genome consists of as many as 145 genes that have jumped from bacteria, fungi, other single-celled organisms, and viruses, according to a study published in the journal Genome Biology.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 94,
+      "img": "img94",
+      "title": "It can rain diamonds on other planets",
+      "shortDesc": "The atmospheres in Neptune, Uranus, and Saturn have such extreme pressure that they can crystallize carbon atoms and turn them into diamonds",
+      "desc": "The atmospheres in Neptune, Uranus, and Saturn have such extreme pressure that they can crystallize carbon atoms and turn them into diamonds, American Scientist reports. How do we know this science fact? Researchers were able to create the correct conditions in a lab to prove this occurs on Neptune and Uranus. Separately, other researchers speculate that it may rain as much as 2.2 million pounds of diamonds on parts of Saturn every year.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 95,
+      "img": "img95",
+      "title": "There were roughly 2.5 billion T. rexes on Earth, but not all at the same time",
+      "shortDesc": "Humans have been marveling at the size of T. rexes ever since first putting a full skeleton together.",
+      "desc": "Humans have been marveling at the size of T. rexes ever since first putting a full skeleton together. Now, thanks to research published in April 2021, scientists have a better idea of exactly how many of them once called Earth their (temporary) home. According to the team at the University of California, Berkeley, approximately 2.5 billion of these dinosaurs existed across more than 127,000 generations. They reached this estimate by taking into account the dinosaur’s body size, sexual maturity, and energy needs. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 96,
+      "img": "img96",
+      "title": "About half of your body is bacteria",
+      "shortDesc": "human body consists of 39 trillion bacteria",
+      "desc": "Experts estimate that the human body consists of 39 trillion bacteria and 30 trillion human cells—a roughly 1:1.3 ratio. In the past, researchers thought we were much more bacteria than human, with a ratio of 10:1.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 97,
+      "img": "img97",
+      "title": "Men are more likely to be colorblind than women",
+      "shortDesc": "The genes responsible for the most common type of colorblindness are found on the X chromosome, the National Eye Institute explains.",
+      "desc": "The genes responsible for the most common type of colorblindness are found on the X chromosome, the National Eye Institute explains. Even if women have the genes on one of their two X chromosomes, a properly functioning gene on the other one makes up for that loss. If men inherit the gene on their only X chromosome, they’ll become colorblind.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 98,
+      "img": "img98",
+      "title": "Bats don’t get sick from most viruses",
+      "shortDesc": "And yup, that includes coronaviruses.",
+      "desc": "And yup, that includes coronaviruses. Bats can, of course, contract and spread viruses, but according to research funded by the European Commission, they also have plenty of genes responsible for anti-viral activity, keeping them out of harm’s way. One exception to this is rabies, although according to Thomas Kepler, PhD, a professor of microbiology at Boston University, while bats occasionally get sick from rabies, it rarely kills them.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 99,
+      "img": "img99",
+      "title": "Humans are capable of producing venom",
+      "shortDesc": "Believe it or not, while humans do not currently produce venom, technically, we could",
+      "desc": "Believe it or not, while humans do not currently produce venom, technically, we could. In fact, all reptiles and mammals have that capability, according to an article published in the journal Proceedings of the National Academy of Sciences. Basically, we have all the tools we need, and it’s up to evolution to get us there.",
+      "date": "",
+      "url": ""
+    }
+  ],
+  "questions": [
+    {
+      "question": "How many minutes are in a full week?",
+      "option1": "90000",
+      "option2": "10000",
+      "option3": "10080",
+      "option4": "90080",
+      "trueAnswer": "10080"
+    },
+    {
+      "question": "How many elements are in the periodic table?",
+      "option1": "100",
+      "option2": "118",
+      "option3": "99",
+      "option4": "120",
+      "trueAnswer": "118"
+    },
+    {
+      "question": "What game studio makes the Red Dead Redemption series?",
+      "option1": "Sony PlayStation",
+      "option2": "Naughty Dog",
+      "option3": "RD studio",
+      "option4": "Rockstar Games",
+      "trueAnswer": "Rockstar Games"
+    },
+    {
+      "question": "How many words of Ayat Al-Kursi?",
+      "option1": "42",
+      "option2": "56",
+      "option3": "50",
+      "option4": "52",
+      "trueAnswer": "50"
+    },
+    {
+      "question": "Who is the companion who defended the Messenger of God, may God’s prayers and peace be upon him, in the Battle of Uhud until his right hand was paralyzed?",
+      "option1": "Talha bin Obaid",
+      "option2": "Saad bin Moaz",
+      "option3": "Abdullah bin Masood",
+      "option4": "Bilal bin Rabah",
+      "trueAnswer": "Talha bin Obaid"
+    },
+    {
+      "question": "Who discovered that the earth revolves around the sun?",
+      "option1": "Isaac Newton",
+      "option2": "Nicolaus Copernicus",
+      "option3": "Socrates",
+      "option4": "Anonymous",
+      "trueAnswer": "Nicolaus Copernicus"
+    },
+    {
+      "question": "Which planet has the most moons?",
+      "option1": "Pluto",
+      "option2": "Saturn",
+      "option3": "Earth",
+      "option4": "Mars",
+      "trueAnswer": "Saturn"
+    },
+    {
+      "question": "How many surahs in the Holy Quran?",
+      "option1": "112",
+      "option2": "116",
+      "option3": "100",
+      "option4": "114",
+      "trueAnswer": "114"
+    },
+    {
+      "question": "How many verses of the Holy Quran?",
+      "option1": "6246",
+      "option2": "6236",
+      "option3": "6226",
+      "option4": "6216",
+      "trueAnswer": "6236"
+    },
+    {
+      "question": "What country has won the most World Cups?",
+      "option1": "Argentina",
+      "option2": "Germany",
+      "option3": "Brazil",
+      "option4": "England",
+      "trueAnswer": "Brazil"
+    },
+    {
+      "question": "How many bones do we have in an ear?",
+      "option1": "9",
+      "option2": "6",
+      "option3": "3",
+      "option4": "1",
+      "trueAnswer": "3"
+    },
+    {
+      "question": "What Netflix show had the most streaming views in 2021?",
+      "option1": "Game of thrones",
+      "option2": "Peaky Blinders",
+      "option3": "Squid Game",
+      "option4": "La Casa De Papel",
+      "trueAnswer": "Squid Game"
+    },
+    {
+      "question": "What is the verse in which all the letters of the Arabic language come together?",
+      "option1": "The last verse in Surah Al-Fath",
+      "option2": "al-Kursi vrse",
+      "option3": "The last verse of Surah Al-Baqarah",
+      "option4": "The first verse of Surah Al-Kahf",
+      "trueAnswer": "The last verse in Surah Al-Fath"
+    },
+    {
+      "question": "What is the surah that does not begin with the basmalah?",
+      "option1": "Surah Al-Jumu'ah",
+      "option2": "Al-Fatihah",
+      "option3": "Surah Tawbah",
+      "option4": "There is no answer",
+      "trueAnswer": "Surah Tawbah"
+    },
+    {
+      "question": "What is the world's fastest bird?",
+      "option1": "The Peregrine Falcon",
+      "option2": "Corvus",
+      "option3": "Woodpecker",
+      "option4": "Parrot",
+      "trueAnswer": "The Peregrine Falcon"
+    },
+    {
+      "question": "What is the first currency in the history of the Islamic state?",
+      "option1": "Dinar",
+      "option2": "Riyal",
+      "option3": "Dirhams",
+      "option4": "Pound",
+      "trueAnswer": "Dinar"
+    },
+    {
+      "question": "What is the name of the righteous servant who was accompanied by the Prophet of God, Moses, peace be upon him?",
+      "option1": "Al-Khidr",
+      "option2": "Zulkarnain",
+      "option3": "Abraham, peace be upon him",
+      "option4": "Zakariya, peace be upon him",
+      "trueAnswer": "Al-Khidr"
+    },
+    {
+      "question": "Among the marine creatures, scientists classified one of them as the most intelligent, so what is its name?",
+      "option1": "Dolphin",
+      "option2": "Parrot",
+      "option3": "Penguin",
+      "option4": "Dog",
+      "trueAnswer": "Dolphin"
+    },
+    {
+      "question": "What sea separates Europe from Africa?",
+      "option1": "The Mediterranean Sea",
+      "option2": "The Red Sea",
+      "option3": "Arabian Sea",
+      "option4": "Black Sea",
+      "trueAnswer": "The Mediterranean Sea"
+    },
+    {
+      "question": "What color is the giraffe's tongue?",
+      "option1": "Red",
+      "option2": "Green",
+      "option3": "Blue",
+      "option4": "Black",
+      "trueAnswer": "Blue"
+    },
+    {
+      "question": "What color is in 75% of the flags of countries?",
+      "option1": "Red",
+      "option2": "Green",
+      "option3": "Blue",
+      "option4": "Black",
+      "trueAnswer": "Green"
+    },
+    {
+      "question": "In what year did the Chernobyl disaster occur?",
+      "option1": "1988",
+      "option2": "1986",
+      "option3": "1886",
+      "option4": "1990",
+      "trueAnswer": "1986"
+    },
+    {
+      "question": "What is the unit of measure for a magnetic field?",
+      "option1": "Tesla",
+      "option2": "Volt",
+      "option3": "Ampere",
+      "option4": "Second",
+      "trueAnswer": "Tesla"
+    },
+    {
+      "question": "When sound travels from air to water, what remains constant?",
+      "option1": "Speed",
+      "option2": "Indecision",
+      "option3": "Energy situation",
+      "option4": "Nothing",
+      "trueAnswer": "Indecision"
+    },
+    {
+      "question": "If you have a hollow metal ball in a circular shape, when the ball is heated what will the volume of the cavity be?",
+      "option1": "larger than the original size",
+      "option2": "less than the original size",
+      "option3": "equal to the original size",
+      "option4": "Double the original size",
+      "trueAnswer": "larger than the original size"
+    },
+    {
+      "question": "What is the reason for the shape of spherical raindrops?",
+      "option1": "Energy situation",
+      "option2": "Surface tension",
+      "option3": "Gravity",
+      "option4": "The speed of the rain",
+      "trueAnswer": "Surface tension"
+    },
+    {
+      "question": "What unit is used to measure pressure?",
+      "option1": "Pascal",
+      "option2": "Tesla",
+      "option3": "KG",
+      "option4": "Newton",
+      "trueAnswer": "Pascal"
+    },
+    {
+      "question": "Every how many years are the Olympics held?",
+      "option1": "4 years",
+      "option2": "3 years",
+      "option3": "2 years",
+      "option4": "1 years",
+      "trueAnswer": "4 years"
+    },
+    {
+      "question": "How many players does a baseball team have?",
+      "option1": "3 players",
+      "option2": "6 players",
+      "option3": "9 players",
+      "option4": "12 players",
+      "trueAnswer": "9 players"
+    },
+    {
+      "question": "What is the result of dividing 121 by 11?",
+      "option1": "9",
+      "option2": "11",
+      "option3": "12",
+      "option4": "10",
+      "trueAnswer": "11"
+    },
+    {
+      "question": "The product of 8 x 60",
+      "option1": "480",
+      "option2": "490",
+      "option3": "580",
+      "option4": "590",
+      "trueAnswer": "480"
+    },
+    {
+      "question": "What is the next prime number after 7?",
+      "option1": "11",
+      "option2": "18",
+      "option3": "16",
+      "option4": "21",
+      "trueAnswer": "11"
+    },
+    {
+      "question": "What is the result of the multiplication?\n131 x 0 x 300 x 4?",
+      "option1": "1100",
+      "option2": "0",
+      "option3": "4080",
+      "option4": "2020",
+      "trueAnswer": "0"
+    },
+    {
+      "question": "What is the solution to the following equation:\n23 + 3 ÷ 3",
+      "option1": "22",
+      "option2": "23",
+      "option3": "24",
+      "option4": "25",
+      "trueAnswer": "24"
+    },
+    {
+      "question": "How many months have 30 days?",
+      "option1": "7",
+      "option2": "5",
+      "option3": "4",
+      "option4": "1",
+      "trueAnswer": "4"
+    },
+    {
+      "question": "Result of The following numbers: 5.23 + 8.79",
+      "option1": "14.35",
+      "option2": "14.05",
+      "option3": "14.02",
+      "option4": "14.52",
+      "trueAnswer": "14.02"
+    },
+    {
+      "question": "How much is zero divided by any number?",
+      "option1": "The number",
+      "option2": "0",
+      "option3": "1",
+      "option4": "Division cannot be done",
+      "trueAnswer": "0"
+    },
+    {
+      "question": "What is the capital of Lebanon?",
+      "option1": "Cairo",
+      "option2": "Tokyo",
+      "option3": "Beirut",
+      "option4": "Berlin",
+      "trueAnswer": "Beirut"
+    },
+    {
+      "question": "What is the capital of Japan?",
+      "option1": "Beirut",
+      "option2": "Cairo",
+      "option3": "Berlin",
+      "option4": "Tokyo",
+      "trueAnswer": "Tokyo"
+    },
+    {
+      "question": "What Is The Capital Of Egypt?",
+      "option1": "Cairo",
+      "option2": "Tokyo",
+      "option3": "Abu Dhabi",
+      "option4": "Riyadh",
+      "trueAnswer": "Cairo"
+    },
+    {
+      "question": "What is the capital of Germany?",
+      "option1": "Berlin",
+      "option2": "Tokyo",
+      "option3": "Cairo",
+      "option4": "Beirut",
+      "trueAnswer": "Berlin"
+    },
+    {
+      "question": "What is the capital of Saudi Arabia?",
+      "option1": "Berlin",
+      "option2": "Riyadh",
+      "option3": "Muscat",
+      "option4": "Beirut",
+      "trueAnswer": "Riyadh"
+    },
+    {
+      "question": "What is the capital of the UAE?",
+      "option1": "Abu Dhabi",
+      "option2": "Beirut",
+      "option3": "Muscat",
+      "option4": "Berlin",
+      "trueAnswer": "Abu Dhabi"
+    },
+    {
+      "question": "What is the capital of Oman?",
+      "option1": "Beirut",
+      "option2": "Riyadh",
+      "option3": "Muscat",
+      "option4": "Cairo",
+      "trueAnswer": "Muscat"
+    },
+    {
+      "question": "What is the largest Arab Gulf country in terms of area?",
+      "option1": "Saudi Arabia",
+      "option2": "UAE",
+      "option3": "Iraq",
+      "option4": "Bahrain",
+      "trueAnswer": "Saudi Arabia"
+    },
+    {
+      "question": "What is the smallest Arab Gulf country in terms of area?",
+      "option1": "Saudi Arabia",
+      "option2": "UAE",
+      "option3": "Iraq",
+      "option4": "Bahrain",
+      "trueAnswer": "Bahrain"
+    },
+    {
+      "question": "What is the fastest mode of transportation available at the moment?",
+      "option1": "The Plane",
+      "option2": "The Train",
+      "option3": "The Car",
+      "option4": "The motorcycle",
+      "trueAnswer": "The Plane"
+    },
+    {
+      "question": "What is the name of the Islamic state that took Istanbul as its capital?",
+      "option1": "Ayyubid state",
+      "option2": "Ottoman Empire",
+      "option3": "Umayyad state",
+      "option4": "Fatimid state",
+      "trueAnswer": "Ottoman Empire"
+    },
+    {
+      "question": "How many colors does a rainbow consist of?",
+      "option1": "3",
+      "option2": "5",
+      "option3": "7",
+      "option4": "9",
+      "trueAnswer": "7"
+    },
+    {
+      "question": "What is the capital of Ethiopia?",
+      "option1": "Addis Ababa",
+      "option2": "Cairo",
+      "option3": "Buenos Aires",
+      "option4": "Canberra",
+      "trueAnswer": "Addis Ababa"
+    },
+    {
+      "question": "How many letters does the English language have?",
+      "option1": "21",
+      "option2": "28",
+      "option3": "32",
+      "option4": "26",
+      "trueAnswer": "26"
+    },
+    {
+      "question": "What is the largest plateau in the world?",
+      "option1": "Tibetan plateau",
+      "option2": "Adrar plateau",
+      "option3": "Hijaz plateau",
+      "option4": "Hadramout Plateau",
+      "trueAnswer": "Tibetan plateau"
+    },
+    {
+      "question": "What is the substance produced by mixing copper and tin together?",
+      "option1": "Cobalt",
+      "option2": "Silver",
+      "option3": "Bronze",
+      "option4": "Tin",
+      "trueAnswer": "Bronze"
+    },
+    {
+      "question": "What is the main cause of malaria?",
+      "option1": "The cats",
+      "option2": "Female mosquito",
+      "option3": "Dogs",
+      "option4": "Elephant",
+      "trueAnswer": "Female mosquito"
+    },
+    {
+      "question": "how many Arab countries are there?",
+      "option1": "20",
+      "option2": "22",
+      "option3": "24",
+      "option4": "26",
+      "trueAnswer": "22"
+    },
+    {
+      "question": "A war that lasted 40 years in the pre-Islamic period between the tribes of Taghlib and Bakr, what is its name?",
+      "option1": "Arab war",
+      "option2": "Bassous war",
+      "option3": "Gulf War",
+      "option4": "Tribal War",
+      "trueAnswer": "Bassous war"
+    },
+    {
+      "question": "What animal appears to live in a snow block 33 days?",
+      "option1": "The scorpion",
+      "option2": "Female mosquito",
+      "option3": "Dogs",
+      "option4": "Elephant",
+      "trueAnswer": "The scorpion"
+    },
+    {
+      "question": "Who discovered the multiplication table?",
+      "option1": "Socrates",
+      "option2": "Pythagoras",
+      "option3": "Alkhawarizmi",
+      "option4": "Newton",
+      "trueAnswer": "Pythagoras"
+    },
+    {
+      "question": "One of the first to say hello to our master Muhammad among the companions.",
+      "option1": "Omar bin al-khattab",
+      "option2": "Ali bin Abi Talib",
+      "option3": "Abu Dhar Al-Ghafari",
+      "option4": "Another person",
+      "trueAnswer": "Abu Dhar Al-Ghafari"
+    },
+    {
+      "question": "The rate at which a bee flaps its wing per second.",
+      "option1": "600",
+      "option2": "360",
+      "option3": "540",
+      "option4": "120",
+      "trueAnswer": "360"
+    },
+    {
+      "question": "A famous book for the Arab world, Abu Bakr al-Razi, so what is it?",
+      "option1": "Medicines and diseases",
+      "option2": "image of the liver",
+      "option3": "Spiritual medicine",
+      "option4": "herbal medicine",
+      "trueAnswer": "Spiritual medicine"
+    },
+    {
+      "question": "How many months is the pregnancy of a female elephant?",
+      "option1": "9 months",
+      "option2": "11 months",
+      "option3": "22 months",
+      "option4": "32 months",
+      "trueAnswer": "22 months"
+    },
+    {
+      "question": "Why do plants appear mostly green?",
+      "option1": "Because it does not contain chlorophyll",
+      "option2": "Because it contains chlorophyll",
+      "option3": "Because it contains starch",
+      "option4": "Because it does not contain starch",
+      "trueAnswer": "Because it contains chlorophyll"
+    },
+    {
+      "question": "Do you know how many liters of blood are in a person?",
+      "option1": "3",
+      "option2": "6",
+      "option3": "9",
+      "option4": "12",
+      "trueAnswer": "6"
+    },
+    {
+      "question": "Unit of measurement of sound",
+      "option1": "dB",
+      "option2": "Ω",
+      "option3": "V",
+      "option4": "I",
+      "trueAnswer": "dB"
+    },
+    {
+      "question": "How many cells are in the adult human body?",
+      "option1": "23 billion cells",
+      "option2": "32 billion cells",
+      "option3": "46 billion cells",
+      "option4": "64 billion cells",
+      "trueAnswer": "32 billion cells"
+    },
+    {
+      "question": "Do you know the vitamin responsible for strengthening eyesight?",
+      "option1": "Vitamin A",
+      "option2": "Vitamin B",
+      "option3": "vitamin C",
+      "option4": "Vitamin D",
+      "trueAnswer": "Vitamin A"
+    },
+    {
+      "question": "In how many years did the World Cup match between the teams take place?",
+      "option1": "1902 ",
+      "option2": "1884",
+      "option3": "1930",
+      "option4": "1963",
+      "trueAnswer": "1930"
+    },
+    {
+      "question": "She won the World Cup twice in a row, who is she?",
+      "option1": "Italy",
+      "option2": "Germany",
+      "option3": "Brazil",
+      "option4": "England",
+      "trueAnswer": "Italy"
+    },
+    {
+      "question": "What is the number of prostrations mentioned in the Holy Quran?",
+      "option1": "12",
+      "option2": "13",
+      "option3": "14",
+      "option4": "15",
+      "trueAnswer": "15"
+    },
+    {
+      "question": "Who was the first to discover the game of dominoes?",
+      "option1": "Babylonians",
+      "option2": "Germans",
+      "option3": "Arabs",
+      "option4": "The Japanese",
+      "trueAnswer": "Babylonians"
+    },
+    {
+      "question": "They are the first to circumambulate the Kaaba.",
+      "option1": "Humans",
+      "option2": "Angels",
+      "option3": "Jinn",
+      "option4": "There is no answer",
+      "trueAnswer": "Angels"
+    },
+    {
+      "question": "How many feet for an ant?",
+      "option1": "4",
+      "option2": "2",
+      "option3": "6",
+      "option4": "8",
+      "trueAnswer": "6"
+    },
+    {
+      "question": "What is the first mosque built in Egypt?",
+      "option1": "Amr Ibn Al-Aas Mosque",
+      "option2": "Muhammad Ali Mosque",
+      "option3": "Al-Azhar Mosque",
+      "option4": "Al-Hussein Mosque",
+      "trueAnswer": "Amr Ibn Al-Aas Mosque"
+    },
+    {
+      "question": "What is the number of teeth in the cat?",
+      "option1": "30",
+      "option2": "40",
+      "option3": "50",
+      "option4": "60",
+      "trueAnswer": "40"
+    },
+    {
+      "question": "What is the fastest animal in the world?",
+      "option1": "The horse",
+      "option2": "The lion",
+      "option3": "Cheetah",
+      "option4": "Tiger",
+      "trueAnswer": "Cheetah"
+    },
+    {
+      "question": "What is the number of hearts in an octopus?",
+      "option1": "0",
+      "option2": "1",
+      "option3": "2",
+      "option4": "3",
+      "trueAnswer": "3"
+    },
+    {
+      "question": "What is the heaviest animal on the planet?",
+      "option1": "The blue whale",
+      "option2": "The elephant",
+      "option3": "Sharks",
+      "option4": "Tuna fish",
+      "trueAnswer": "The blue whale"
+    },
+    {
+      "question": "Once signed Khudaibiya?",
+      "option1": "year 1 AH",
+      "option2": "year 3 AH",
+      "option3": "year 6 AH",
+      "option4": "year 9 AH",
+      "trueAnswer": "year 6 AH"
+    },
+    {
+      "question": "What does the term black gold refer to?",
+      "option1": "carbon",
+      "option2": "Dead Sea",
+      "option3": "petroleum",
+      "option4": "coal",
+      "trueAnswer": "petroleum"
+    },
+    {
+      "question": "A world-famous Egyptian scientist who won the Nobel Prize; Who is he?",
+      "option1": "Farouk Zewail",
+      "option2": "Ahmed El-Baz",
+      "option3": "Farouk El-Baz",
+      "option4": "Ahmed Zewail",
+      "trueAnswer": "Ahmed Zewail"
+    },
+    {
+      "question": "The Pyramid of Khufu in Giza is the Great Pyramid, how high is it?",
+      "option1": "99 metres",
+      "option2": "121 metres",
+      "option3": "138 metres",
+      "option4": "142 metres",
+      "trueAnswer": "138 metres"
+    },
+    {
+      "question": "What country has the largest population in the world?",
+      "option1": "China",
+      "option2": "India",
+      "option3": "Malaysia",
+      "option4": "Japan",
+      "trueAnswer": "China"
+    },
+    {
+      "question": "It is the largest Gulf in the world; So what is it?",
+      "option1": "The Gulf Of Mexico",
+      "option2": "Bay of Bengal",
+      "option3": "Arabic Gulf",
+      "option4": "Persian Gulf",
+      "trueAnswer": "The Gulf Of Mexico"
+    },
+    {
+      "question": "What is the Arab country in which the city of Jerusalem is located?",
+      "option1": "Egypt",
+      "option2": "Saudi Arabia",
+      "option3": "Palestine",
+      "option4": "Lebanon",
+      "trueAnswer": "Palestine"
+    },
+    {
+      "question": "a scientist who proved and discovered the law of gravitational attraction; So who is he?",
+      "option1": "Addison",
+      "option2": "Newton",
+      "option3": "Marconi",
+      "option4": "Hertz",
+      "trueAnswer": "Newton"
+    },
+    {
+      "question": "Who is the mother of humans since ancient times?",
+      "option1": "Mariam",
+      "option2": "Eve",
+      "option3": "ayishah",
+      "option4": "Fatema",
+      "trueAnswer": "Eve"
+    },
+    {
+      "question": "What is the first to be created from humans?",
+      "option1": "Adam",
+      "option2": "Ibrahim",
+      "option3": "Noah",
+      "option4": "Ismael",
+      "trueAnswer": "Adam"
+    },
+    {
+      "question": "What city is the capital of Turkey?",
+      "option1": "Istanbul",
+      "option2": "Antalya",
+      "option3": "Ankara",
+      "option4": "Qastamoni",
+      "trueAnswer": "Ankara"
+    },
+    {
+      "question": "What is the only animal whose eyes are open while sleeping?",
+      "option1": "the lion",
+      "option2": "Whale",
+      "option3": "dolphin",
+      "option4": "Camel",
+      "trueAnswer": "dolphin"
+    },
+    {
+      "question": "What animal has the most powerful memory in the world?",
+      "option1": "the lion",
+      "option2": "Whale",
+      "option3": "dolphin",
+      "option4": "Camel",
+      "trueAnswer": "Camel"
+    },
+    {
+      "question": "What is the first bird that appeared on Earth?",
+      "option1": "the crow",
+      "option2": "falcon",
+      "option3": "Sparrow",
+      "option4": "eagle",
+      "trueAnswer": "the crow"
+    },
+    {
+      "question": "There is a country that launched a nuclear attack on Hiroshima and Nagasaki, so what is this country?",
+      "option1": "England",
+      "option2": "United States of America",
+      "option3": "Germany",
+      "option4": "France",
+      "trueAnswer": "United States of America"
+    },
+    {
+      "question": "What animal is considered the smartest invertebrate animal in the whole world?",
+      "option1": "fish",
+      "option2": "Whale",
+      "option3": "octopus",
+      "option4": "dolphin",
+      "trueAnswer": "octopus"
+    },
+    {
+      "question": "How many Arab countries are on the African continent?",
+      "option1": "9",
+      "option2": "12",
+      "option3": "6",
+      "option4": "8",
+      "trueAnswer": "9"
+    },
+    {
+      "question": "The longest river in the world?",
+      "option1": "Yangtze River",
+      "option2": "Amazon River",
+      "option3": "The Nile River",
+      "option4": "The river does not exist here",
+      "trueAnswer": "Amazon River"
+    },
+    {
+      "question": "The strongest types of stones, what are they?",
+      "option1": "Limestone",
+      "option2": "pearls",
+      "option3": "diamond",
+      "option4": "gold",
+      "trueAnswer": "diamond"
+    },
+    {
+      "question": "In which city was Imam Ahmed bin Hanbal born?",
+      "option1": "Mecca",
+      "option2": "North Africa",
+      "option3": "Eastern Europe",
+      "option4": "Baghdad",
+      "trueAnswer": "Baghdad"
+    },
+    {
+      "question": "On which continent is the State of Palestine located?",
+      "option1": "South america",
+      "option2": "Europe",
+      "option3": "Asia",
+      "option4": "Africa",
+      "trueAnswer": "Asia"
+    },
+    {
+      "question": "The fastest sea creature, what is it?",
+      "option1": "tuna fish",
+      "option2": "Sharks",
+      "option3": "Whale",
+      "option4": "Seahorse",
+      "trueAnswer": "tuna fish"
+    }
+  ]
+}

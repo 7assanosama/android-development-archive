@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_info">معلومات التطبيق</string>
+    <string name="app_name">حظر الكاميرا</string>
+    <string name="apps_using_camera_permission">التطبيقات التي تستخدم إذن الكاميرا</string>
+    <string name="are_you_sure_you_want_exit_app">هل أنت متأكد أنك تريد الخروج.</string>
+    <string name="cameras_are_locked">الكاميرات مقفلة</string>
+    <string name="cameras_are_unlocked">الكاميرات مقفلة</string>
+    <string name="cant_continue_using_app">لا يمكن الاستمرار في استخدام التطبيق.</string>
+    <string name="chose_any_app">اختر أي تطبيق:</string>
+    <string name="device_admin_enabled">شكرا لك مشرف الجهاز نشط.</string>
+    <string name="el_qaiser_apps_in_play_store">تطبيقات القيصر في متجر بلاي</string>
+    <string name="launch_camera_app">قم بتشغيل تطبيق الكاميرا</string>
+    <string name="lock_cameras">قفل الكاميرات</string>
+    <string name="no_i_want_to_stay">لا ، أريد أن أبقى</string>
+    <string name="no_prem_desc">عذرًا ، نحتاج إلى تعيين التطبيق كـ "إذن مسؤول الجهاز" للمتابعة.</string>
+    <string name="open_App">افتح التطبيق</string>
+    <string name="package_name">اسم الحزمة:</string>
+    <string name="rate_app">قيم التطبيق</string>
+    <string name="share_app">شارك التطبيق</string>
+    <string name="tap_shield_to_lock_or_unlock">اضغط على الدرع للقفل أو الفتح.</string>
+    <string name="total_apps_count">إجمالي التطبيقات:</string>
+    <string name="uninstall_application">إلغاء تثبيت التطبيق</string>
+    <string name="uninstall_desc">تمت إزالة إذن مسؤول الجهاز ، يمكنك إلغاء تثبيت التطبيق الآن.</string>
+    <string name="unlock_cameras">افتح الكاميرات</string>
+    <string name="unsupported_device">جهازك غير مدعوم ، لكن اطمئن ، لقد أرسلنا بيان خطأ ونعمل على إصلاحه. شكرا لتفهمك الوضع.</string>
+    <string name="yes">نعم</string>
+</resources>

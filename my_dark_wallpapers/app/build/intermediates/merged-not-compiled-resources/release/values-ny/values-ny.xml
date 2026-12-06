@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="add_to_favorite">Onjezani kwa wokondedwa</string>
+    <string name="add_to_trash">Onjezani ku zinyalala</string>
+    <string name="added_to_favorite">Yowonjezedwa kwa wokondedwa</string>
+    <string name="added_to_trash">Awonjezedwa ku zinyalala</string>
+    <string name="check_network">Yang\'anani maukonde anu</string>
+    <string name="chose_any_app">Sankhani pulogalamu iliyonse:</string>
+    <string name="double_click_to_add_to_trash">Dinani kawiri kuti muwonjezere ku zinyalala</string>
+    <string name="downloading">Kutsitsa zothandizira. Chonde dikirani…</string>
+    <string name="no_content_found">Palibe zomwe zapezeka</string>
+    <string name="other">Zina</string>
+    <string name="permanently_delete">Chotsani kotheratu</string>
+    <string name="press_to_start_download">Dinani kuti muyambe kutsitsa</string>
+    <string name="rate_app">Voterani pulogalamu</string>
+    <string name="recovery">Kuchira</string>
+    <string name="recycle_bin">Recycle Bin</string>
+    <string name="remove_from_favourites">Chotsani pazokonda</string>
+    <string name="save">Sungani</string>
+    <string name="save_done">Sungani mwachita</string>
+    <string name="set_as_wallpaper">Khazikitsani ngati wallpaper</string>
+    <string name="share">Gawani</string>
+    <string name="share_app">Gawani pulogalamu</string>
+    <string name="wallpaper_set">Wallpaper yakhazikitsidwa</string>
+    <string name="welcome_desc">Tikufuna zida zotsitsa pulogalamu kuti tipitilize.</string>
+    <string name="you_loved">Munakonda</string>
+</resources>

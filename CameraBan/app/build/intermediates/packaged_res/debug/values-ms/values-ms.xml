@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_info">Maklumat Apl</string>
+    <string name="app_name">Larangan kamera</string>
+    <string name="apps_using_camera_permission">Apl Menggunakan Kebenaran Kamera</string>
+    <string name="are_you_sure_you_want_exit_app">Adakah anda pasti mahu keluar.</string>
+    <string name="cameras_are_locked">Kamera dikunci</string>
+    <string name="cameras_are_unlocked">Kamera dibuka kunci</string>
+    <string name="cant_continue_using_app">Tidak boleh terus menggunakan apl.</string>
+    <string name="chose_any_app">Pilih mana-mana aplikasi:</string>
+    <string name="device_admin_enabled">Terima kasih pentadbir peranti aktif.</string>
+    <string name="el_qaiser_apps_in_play_store">Apl El Qaiser di gedung mainan</string>
+    <string name="launch_camera_app">Lancarkan Apl Kamera</string>
+    <string name="lock_cameras">Kunci Kamera</string>
+    <string name="no_i_want_to_stay">Tidak, saya mahu tinggal</string>
+    <string name="no_prem_desc">Maaf kami perlu menetapkan apl sebagai "kebenaran pentadbir peranti" untuk meneruskan.</string>
+    <string name="open_App">Buka Apl</string>
+    <string name="package_name">Nama pakej:</string>
+    <string name="rate_app">Nilaikan apl</string>
+    <string name="share_app">Kongsi apl</string>
+    <string name="tap_shield_to_lock_or_unlock">Ketik perisai untuk mengunci atau membuka kunci.</string>
+    <string name="total_apps_count">Jumlah apl:</string>
+    <string name="uninstall_application">Nyahpasang apl</string>
+    <string name="uninstall_desc">Kebenaran pentadbir peranti dialih keluar anda boleh menyahpasang apl sekarang.</string>
+    <string name="unlock_cameras">Buka kunci Kamera</string>
+    <string name="unsupported_device">Peranti anda tidak disokong, tetapi yakinlah, kami menghantar kenyataan ralat dan kami sedang berusaha untuk membetulkannya. Terima kasih kerana memahami keadaan.</string>
+    <string name="yes">ya</string>
+</resources>

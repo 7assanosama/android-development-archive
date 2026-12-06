@@ -1,0 +1,238 @@
+[
+    {
+        "merged": "com.batterylivewallpaperpro.android.app-merged_res-29:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.batterylivewallpaperpro.android.app-main-31:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.batterylivewallpaperpro.android.app-merged_res-29:/drawable_ic_battery_overheat.xml.flat",
+        "source": "com.batterylivewallpaperpro.android.app-main-31:/drawable/ic_battery_overheat.xml"
+    },
+    {
+        "merged": "com.batterylivewallpaperpro.android.app-merged_res-29:/layout_check_battery.xml.flat",
+        "source": "com.batterylivewallpaperpro.android.app-main-31:/layout/check_battery.xml"
+    },
+    {
+        "merged": "com.batterylivewallpaperpro.android.app-merged_res-29:/layout_color_dialog.xml.flat",
+        "source": "com.batterylivewallpaperpro.android.app-main-31:/layout/color_dialog.xml"
+    },
+    {
+        "merged": "com.batterylivewallpaperpro.android.app-merged_res-29:/mipmap-xxxhdpi_ic_launcher_foreground.png.flat",
+        "source": "com.batterylivewallpaperpro.android.app-main-31:/mipmap-xxxhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.batterylivewallpaperpro.android.app-merged_res-29:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "com.batterylivewallpaperpro.android.app-main-31:/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.batterylivewallpaperpro.android.app-merged_res-29:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "com.batterylivewallpaperpro.android.app-main-31:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.batterylivewallpaperpro.android.app-merged_res-29:/layout_activity_splash.xml.flat",
+        "source": "com.batterylivewallpaperpro.android.app-main-31:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.batterylivewallpaperpro.android.app-merged_res-29:/mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "com.batterylivewallpaperpro.android.app-main-31:/mipmap-mdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.batterylivewallpaperpro.android.app-merged_res-29:/drawable_ic_heat.xml.flat",
+        "source": "com.batterylivewallpaperpro.android.app-main-31:/drawable/ic_heat.xml"
+    },
+    {
+        "merged": "com.batterylivewallpaperpro.android.app-merged_res-29:/menu_drawer.xml.flat",
+        "source": "com.batterylivewallpaperpro.android.app-main-31:/menu/drawer.xml"
+    },
+    {
+        "merged": "com.batterylivewallpaperpro.android.app-merged_res-29:/drawable-xxhdpi_ic_sticker.png.flat",
+        "source": "com.batterylivewallpaperpro.android.app-pngs-24:/drawable-xxhdpi/ic_sticker.png"
+    },
+    {
+        "merged": "com.batterylivewallpaperpro.android.app-merged_res-29:/layout_load_dialog.xml.flat",
+        "source": "com.batterylivewallpaperpro.android.app-main-31:/layout/load_dialog.xml"
+    },
+    {
+        "merged": "com.batterylivewallpaperpro.android.app-merged_res-29:/mipmap-hdpi_ic_launcher_foreground.png.flat",
+        "source": "com.batterylivewallpaperpro.android.app-main-31:/mipmap-hdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.batterylivewallpaperpro.android.app-merged_res-29:/drawable_ic_share.xml.flat",
+        "source": "com.batterylivewallpaperpro.android.app-main-31:/drawable/ic_share.xml"
+    },
+    {
+        "merged": "com.batterylivewallpaperpro.android.app-merged_res-29:/mipmap-xhdpi_ic_launcher_foreground.png.flat",
+        "source": "com.batterylivewallpaperpro.android.app-main-31:/mipmap-xhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.batterylivewallpaperpro.android.app-merged_res-29:/drawable_ic_support.xml.flat",
+        "source": "com.batterylivewallpaperpro.android.app-main-31:/drawable/ic_support.xml"
+    },
+    {
+        "merged": "com.batterylivewallpaperpro.android.app-merged_res-29:/drawable-anydpi-v24_ic_sticker.xml.flat",
+        "source": "com.batterylivewallpaperpro.android.app-pngs-24:/drawable-anydpi-v24/ic_sticker.xml"
+    },
+    {
+        "merged": "com.batterylivewallpaperpro.android.app-merged_res-29:/drawable_ic_web.xml.flat",
+        "source": "com.batterylivewallpaperpro.android.app-main-31:/drawable/ic_web.xml"
+    },
+    {
+        "merged": "com.batterylivewallpaperpro.android.app-merged_res-29:/drawable-xhdpi_ic_sticker.png.flat",
+        "source": "com.batterylivewallpaperpro.android.app-pngs-24:/drawable-xhdpi/ic_sticker.png"
+    },
+    {
+        "merged": "com.batterylivewallpaperpro.android.app-merged_res-29:/layout_floating_window.xml.flat",
+        "source": "com.batterylivewallpaperpro.android.app-main-31:/layout/floating_window.xml"
+    },
+    {
+        "merged": "com.batterylivewallpaperpro.android.app-merged_res-29:/drawable_ic_health.xml.flat",
+        "source": "com.batterylivewallpaperpro.android.app-main-31:/drawable/ic_health.xml"
+    },
+    {
+        "merged": "com.batterylivewallpaperpro.android.app-merged_res-29:/drawable_ic_battery_cold.xml.flat",
+        "source": "com.batterylivewallpaperpro.android.app-main-31:/drawable/ic_battery_cold.xml"
+    },
+    {
+        "merged": "com.batterylivewallpaperpro.android.app-merged_res-29:/drawable-xxxhdpi_ic_sticker.png.flat",
+        "source": "com.batterylivewallpaperpro.android.app-pngs-24:/drawable-xxxhdpi/ic_sticker.png"
+    },
+    {
+        "merged": "com.batterylivewallpaperpro.android.app-merged_res-29:/drawable-ldpi_ic_sticker.png.flat",
+        "source": "com.batterylivewallpaperpro.android.app-pngs-24:/drawable-ldpi/ic_sticker.png"
+    },
+    {
+        "merged": "com.batterylivewallpaperpro.android.app-merged_res-29:/layout_dialog.xml.flat",
+        "source": "com.batterylivewallpaperpro.android.app-main-31:/layout/dialog.xml"
+    },
+    {
+        "merged": "com.batterylivewallpaperpro.android.app-merged_res-29:/layout_activity_customize.xml.flat",
+        "source": "com.batterylivewallpaperpro.android.app-main-31:/layout/activity_customize.xml"
+    },
+    {
+        "merged": "com.batterylivewallpaperpro.android.app-merged_res-29:/drawable_ic_battery_full.xml.flat",
+        "source": "com.batterylivewallpaperpro.android.app-main-31:/drawable/ic_battery_full.xml"
+    },
+    {
+        "merged": "com.batterylivewallpaperpro.android.app-merged_res-29:/drawable_ic_logo.xml.flat",
+        "source": "com.batterylivewallpaperpro.android.app-main-31:/drawable/ic_logo.xml"
+    },
+    {
+        "merged": "com.batterylivewallpaperpro.android.app-merged_res-29:/mipmap-xxhdpi_ic_launcher_foreground.png.flat",
+        "source": "com.batterylivewallpaperpro.android.app-main-31:/mipmap-xxhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.batterylivewallpaperpro.android.app-merged_res-29:/drawable_ic_charging.xml.flat",
+        "source": "com.batterylivewallpaperpro.android.app-main-31:/drawable/ic_charging.xml"
+    },
+    {
+        "merged": "com.batterylivewallpaperpro.android.app-merged_res-29:/drawable_ic_battery_good.xml.flat",
+        "source": "com.batterylivewallpaperpro.android.app-main-31:/drawable/ic_battery_good.xml"
+    },
+    {
+        "merged": "com.batterylivewallpaperpro.android.app-merged_res-29:/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "com.batterylivewallpaperpro.android.app-main-31:/mipmap-xhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.batterylivewallpaperpro.android.app-merged_res-29:/layout_content_main.xml.flat",
+        "source": "com.batterylivewallpaperpro.android.app-main-31:/layout/content_main.xml"
+    },
+    {
+        "merged": "com.batterylivewallpaperpro.android.app-merged_res-29:/drawable_ic_facebook.xml.flat",
+        "source": "com.batterylivewallpaperpro.android.app-main-31:/drawable/ic_facebook.xml"
+    },
+    {
+        "merged": "com.batterylivewallpaperpro.android.app-merged_res-29:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "com.batterylivewallpaperpro.android.app-main-31:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.batterylivewallpaperpro.android.app-merged_res-29:/drawable_ic_more.xml.flat",
+        "source": "com.batterylivewallpaperpro.android.app-main-31:/drawable/ic_more.xml"
+    },
+    {
+        "merged": "com.batterylivewallpaperpro.android.app-merged_res-29:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.batterylivewallpaperpro.android.app-main-31:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.batterylivewallpaperpro.android.app-merged_res-29:/layout_nav_header_main.xml.flat",
+        "source": "com.batterylivewallpaperpro.android.app-main-31:/layout/nav_header_main.xml"
+    },
+    {
+        "merged": "com.batterylivewallpaperpro.android.app-merged_res-29:/layout_settings_dialog.xml.flat",
+        "source": "com.batterylivewallpaperpro.android.app-main-31:/layout/settings_dialog.xml"
+    },
+    {
+        "merged": "com.batterylivewallpaperpro.android.app-merged_res-29:/layout_color_item.xml.flat",
+        "source": "com.batterylivewallpaperpro.android.app-main-31:/layout/color_item.xml"
+    },
+    {
+        "merged": "com.batterylivewallpaperpro.android.app-merged_res-29:/layout_activity_main.xml.flat",
+        "source": "com.batterylivewallpaperpro.android.app-main-31:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.batterylivewallpaperpro.android.app-merged_res-29:/drawable_ic_doctor.xml.flat",
+        "source": "com.batterylivewallpaperpro.android.app-main-31:/drawable/ic_doctor.xml"
+    },
+    {
+        "merged": "com.batterylivewallpaperpro.android.app-merged_res-29:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.batterylivewallpaperpro.android.app-main-31:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.batterylivewallpaperpro.android.app-merged_res-29:/drawable_ic_customize.xml.flat",
+        "source": "com.batterylivewallpaperpro.android.app-main-31:/drawable/ic_customize.xml"
+    },
+    {
+        "merged": "com.batterylivewallpaperpro.android.app-merged_res-29:/mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "com.batterylivewallpaperpro.android.app-main-31:/mipmap-xxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.batterylivewallpaperpro.android.app-merged_res-29:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "com.batterylivewallpaperpro.android.app-main-31:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.batterylivewallpaperpro.android.app-merged_res-29:/drawable-mdpi_ic_sticker.png.flat",
+        "source": "com.batterylivewallpaperpro.android.app-pngs-24:/drawable-mdpi/ic_sticker.png"
+    },
+    {
+        "merged": "com.batterylivewallpaperpro.android.app-merged_res-29:/drawable_ic_rate.xml.flat",
+        "source": "com.batterylivewallpaperpro.android.app-main-31:/drawable/ic_rate.xml"
+    },
+    {
+        "merged": "com.batterylivewallpaperpro.android.app-merged_res-29:/mipmap-mdpi_ic_launcher_foreground.png.flat",
+        "source": "com.batterylivewallpaperpro.android.app-main-31:/mipmap-mdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.batterylivewallpaperpro.android.app-merged_res-29:/drawable_ic_settings.xml.flat",
+        "source": "com.batterylivewallpaperpro.android.app-main-31:/drawable/ic_settings.xml"
+    },
+    {
+        "merged": "com.batterylivewallpaperpro.android.app-merged_res-29:/drawable_ic_battery_unknown.xml.flat",
+        "source": "com.batterylivewallpaperpro.android.app-main-31:/drawable/ic_battery_unknown.xml"
+    },
+    {
+        "merged": "com.batterylivewallpaperpro.android.app-merged_res-29:/drawable_ic_battery_alert.xml.flat",
+        "source": "com.batterylivewallpaperpro.android.app-main-31:/drawable/ic_battery_alert.xml"
+    },
+    {
+        "merged": "com.batterylivewallpaperpro.android.app-merged_res-29:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "com.batterylivewallpaperpro.android.app-main-31:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.batterylivewallpaperpro.android.app-merged_res-29:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "com.batterylivewallpaperpro.android.app-main-31:/mipmap-xxxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.batterylivewallpaperpro.android.app-merged_res-29:/drawable_ic_voltage.xml.flat",
+        "source": "com.batterylivewallpaperpro.android.app-main-31:/drawable/ic_voltage.xml"
+    },
+    {
+        "merged": "com.batterylivewallpaperpro.android.app-merged_res-29:/drawable-hdpi_ic_sticker.png.flat",
+        "source": "com.batterylivewallpaperpro.android.app-pngs-24:/drawable-hdpi/ic_sticker.png"
+    },
+    {
+        "merged": "com.batterylivewallpaperpro.android.app-merged_res-29:/layout_not_instaled_from_google.xml.flat",
+        "source": "com.batterylivewallpaperpro.android.app-main-31:/layout/not_instaled_from_google.xml"
+    },
+    {
+        "merged": "com.batterylivewallpaperpro.android.app-merged_res-29:/layout_get_png_dialog.xml.flat",
+        "source": "com.batterylivewallpaperpro.android.app-main-31:/layout/get_png_dialog.xml"
+    }
+]

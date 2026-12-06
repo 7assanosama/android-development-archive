@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ba al dakizu</string>
+    <string name="ask_me_questions_game">Galde iezadazu - galdera jokoa</string>
+    <string name="chose_any_app">Aukeratu aplikazio bat esteka partekatzeko</string>
+    <string name="do_you_really_want_out">Benetan atera nahi duzu?</string>
+    <string name="downloading">Aplikazioa segundo gutxiren buruan erabili ahal izango duzu</string>
+    <string name="exit">Irten</string>
+    <string name="hello_you_have_20_questions_to_answer_and_for_each_question_you_have_9_seconds_your_score_will_appear_at_the_end_of_the_game">Kaixo, 20 galdera dituzu erantzuteko, eta 9 segundo dituzun galdera bakoitzeko, zure puntuazioa jokoaren amaieran agertuko da.</string>
+    <string name="language">Hizkuntza</string>
+    <string name="more_of_our_apps">Gure aplikazio gehiago</string>
+    <string name="play_again">Berriz jokatu</string>
+    <string name="rate_app">Baloratu aplikazioa</string>
+    <string name="read_more">Irakurri gehiago</string>
+    <string name="share_app">Partekatu aplikazioa</string>
+    <string name="start">Hasi</string>
+    <string name="the_correct_answer">Erantzun zuzena:</string>
+    <string name="welcome">Ongi etorri</string>
+    <string name="welcome_desc">Ongi etorri \"Ba al dakizu\" aplikaziora Dena prestatzen ari gara zuretzat. Aplikazioa segundo gutxiren buruan erabili ahal izango duzu</string>
+    <string name="you_chose">aukeratu duzu:</string>
+    <string name="you_loved">Maite zenuen</string>
+    <string name="your_score_is">Zure puntuazioa da</string>
+</resources>

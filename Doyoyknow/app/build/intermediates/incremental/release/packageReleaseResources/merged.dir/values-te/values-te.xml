@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">మీకు తెలుసా</string>
+    <string name="ask_me_questions_game">నన్ను అడగండి - ప్రశ్నలు గేమ్</string>
+    <string name="chose_any_app">లింక్‌ను భాగస్వామ్యం చేయడానికి యాప్‌ను ఎంచుకోండి</string>
+    <string name="do_you_really_want_out">మీరు నిజంగా బయటకు వెళ్లాలనుకుంటున్నారా?</string>
+    <string name="downloading">మీరు కొన్ని సెకన్లలో అప్లికేషన్‌ను ఉపయోగించగలరు</string>
+    <string name="exit">బయటకి దారి</string>
+    <string name="hello_you_have_20_questions_to_answer_and_for_each_question_you_have_9_seconds_your_score_will_appear_at_the_end_of_the_game">హలో, మీకు సమాధానం ఇవ్వడానికి 20 ప్రశ్నలు ఉన్నాయి మరియు ప్రతి ప్రశ్నకు మీకు 9 సెకన్లు ఉంటాయి, మీ స్కోర్ గేమ్ చివరిలో కనిపిస్తుంది</string>
+    <string name="language">భాష</string>
+    <string name="more_of_our_apps">మా మరిన్ని యాప్‌లు</string>
+    <string name="play_again">మళ్లీ ఆడండి</string>
+    <string name="rate_app">యాప్‌ను రేట్ చేయండి</string>
+    <string name="read_more">ఇంకా చదవండి</string>
+    <string name="share_app">యాప్‌ను భాగస్వామ్యం చేయండి</string>
+    <string name="start">ప్రారంభించండి</string>
+    <string name="the_correct_answer">సరైన సమాధానం :</string>
+    <string name="welcome">స్వాగతం</string>
+    <string name="welcome_desc">\"మీకు తెలుసా\" అప్లికేషన్‌కు స్వాగతం, మేము మీ కోసం ప్రతిదీ సిద్ధం చేస్తున్నాము. మీరు కొన్ని సెకన్లలో అప్లికేషన్‌ను ఉపయోగించగలరు</string>
+    <string name="you_chose">మీరు ఎంచుకున్నారు :</string>
+    <string name="you_loved">నువ్వు ప్రేమించావు</string>
+    <string name="your_score_is">మీ స్కోర్</string>
+</resources>

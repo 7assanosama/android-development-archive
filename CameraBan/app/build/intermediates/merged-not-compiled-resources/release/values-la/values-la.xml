@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_info">App Info</string>
+    <string name="app_name">Camera ban</string>
+    <string name="apps_using_camera_permission">Apps Using Camera Permission</string>
+    <string name="are_you_sure_you_want_exit_app">Tu certe exitus vis.</string>
+    <string name="cameras_are_locked">Camerae sunt clausae</string>
+    <string name="cameras_are_unlocked">Cameras sunt reserata</string>
+    <string name="cant_continue_using_app">Potest pergere app.</string>
+    <string name="chose_any_app">Quis app elegit:</string>
+    <string name="device_admin_enabled">Gratias tibi ago pro fabrica admin activa.</string>
+    <string name="el_qaiser_apps_in_play_store">El Qaiser apps in fabula copia</string>
+    <string name="launch_camera_app">Camera App ° launch</string>
+    <string name="lock_cameras">Lock Cameras</string>
+    <string name="no_i_want_to_stay">Non, manere volo</string>
+    <string name="no_prem_desc">Nos paenitet nos app ut "fabricae admin permissionem" apponere necesse est ut pergeremus.</string>
+    <string name="open_App">Open App</string>
+    <string name="package_name">Sarcina nomen:</string>
+    <string name="rate_app">Rate app</string>
+    <string name="share_app">Share app</string>
+    <string name="tap_shield_to_lock_or_unlock">ICTUS scutum cohibere vel reserare.</string>
+    <string name="total_apps_count">Summa apps:</string>
+    <string name="uninstall_application">Uninstall app</string>
+    <string name="uninstall_desc">Fabrica admin permission remota potes amoveas app nunc.</string>
+    <string name="unlock_cameras">Basem Cameras</string>
+    <string name="unsupported_device">Cogitatio tua non sustinetur, sed quies confirmatur, enuntiationem erroris misimus et eam reficere laboramus. Tibi gratias ago pro situ cognoscendo.</string>
+    <string name="yes">Ita</string>
+</resources>

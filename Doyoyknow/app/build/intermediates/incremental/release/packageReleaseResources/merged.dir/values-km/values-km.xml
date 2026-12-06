@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ដឹងទេ?</string>
+    <string name="ask_me_questions_game">សួរខ្ញុំ - ល្បែងសំណួរ</string>
+    <string name="chose_any_app">ជ្រើសរើសកម្មវិធីដើម្បីចែករំលែកតំណ</string>
+    <string name="do_you_really_want_out">តើអ្នកពិតជាចង់ចេញមែនទេ?</string>
+    <string name="downloading">អ្នកនឹងអាចប្រើកម្មវិធីក្នុងរយៈពេលពីរបីវិនាទី</string>
+    <string name="exit">ចេញ</string>
+    <string name="hello_you_have_20_questions_to_answer_and_for_each_question_you_have_9_seconds_your_score_will_appear_at_the_end_of_the_game">សួស្តី អ្នកមាន 20 សំណួរដែលត្រូវឆ្លើយ ហើយសម្រាប់សំណួរនីមួយៗ អ្នកមានពេល 9 វិនាទី ពិន្ទុរបស់អ្នកនឹងបង្ហាញនៅចុងបញ្ចប់នៃហ្គេម</string>
+    <string name="language">ភាសា</string>
+    <string name="more_of_our_apps">កម្មវិធីជាច្រើនទៀតរបស់យើង។</string>
+    <string name="play_again">លេង​ម្ដងទៀត</string>
+    <string name="rate_app">វាយតម្លៃកម្មវិធី</string>
+    <string name="read_more">អាន​បន្ថែម</string>
+    <string name="share_app">ចែករំលែកកម្មវិធី</string>
+    <string name="start">ចាប់ផ្តើម</string>
+    <string name="the_correct_answer">ចម្លើយត្រឹមត្រូវ៖</string>
+    <string name="welcome">សូមស្វាគមន៍</string>
+    <string name="welcome_desc">សូមស្វាគមន៍មកកាន់កម្មវិធី \"តើអ្នកដឹង\" យើងកំពុងរៀបចំអ្វីគ្រប់យ៉ាងសម្រាប់អ្នក។ អ្នកនឹងអាចប្រើកម្មវិធីក្នុងរយៈពេលពីរបីវិនាទី</string>
+    <string name="you_chose">អ្នកបានជ្រើសរើស៖</string>
+    <string name="you_loved">អ្នកបានស្រលាញ់</string>
+    <string name="your_score_is">ពិន្ទុរបស់អ្នកគឺ</string>
+</resources>

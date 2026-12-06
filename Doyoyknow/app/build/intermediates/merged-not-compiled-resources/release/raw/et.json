@@ -1,0 +1,1697 @@
+{
+  "data": [
+    {
+      "id": 1,
+      "img": "img1",
+      "title": "Maailma vanim puidust ratas",
+      "shortDesc": "Maailma vanim puidust ratas on eksisteerinud enam kui 5000 aastat",
+      "desc": "See leiti 2002. aastal, umbes 12 miili Sloveenia pealinnast Ljubljanast lõuna pool ja nüüd asub see linna muuseumis. ",
+      "date": "2002. aasta",
+      "url": "https://en.wikipedia.org/wiki/Ljubljana_Marshes_Wheel"
+    },
+    {
+      "id": 2,
+      "img": "img2",
+      "title": "Sudaanis on 255 püramiidi",
+      "shortDesc": "Sudaanis on rohkem püramiide ​​kui üheski riigis maailmas",
+      "desc": "Sudaanis pole mitte ainult rohkem püramiide ​​kui Egiptuses, vaid need pole isegi lähedal. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Nubian_pyramids"
+    },
+    {
+      "id": 3,
+      "img": "img3",
+      "title": "Aafrika kõigil neljal poolkeral",
+      "shortDesc": "Aafrika osad on kõigil neljal poolkeral",
+      "desc": "Inimestele, kelle haridustee keskendus suuresti läänemaailmale, võib olla üllatav teada saada, kui suur on Aafrika mandri suurus. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Aafrika"
+    },
+    {
+      "id": 4,
+      "img": "img4",
+      "title": "Sarvkest ei sisalda veresooni",
+      "shortDesc": "Sarvkest on üks kahest inimkeha osast, millel puuduvad veresooned",
+      "desc": "Sarvkest on silma selge osa, mis katab pupilli ja teisi silma osi. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Cornea"
+    },
+    {
+      "id": 5,
+      "img": "img5",
+      "title": "Maailma esimene animafilm",
+      "shortDesc": "Argentiinas tehti maailma esimene animafilm",
+      "desc": "Isegi kui teate palju Disney pisiasju, võite eeldada, et esimese animafilmi au kuulub Walt Disney 1937. aasta filmile Lumivalgeke ja seitse pöialpoissi. ",
+      "date": "11.09.1917",
+      "url": "https://en.wikipedia.org/wiki/El_Ap%C3%B3stol"
+    },
+    {
+      "id": 6,
+      "img": "img6",
+      "title": "Saksa šokolaadikook leiutati Texases",
+      "shortDesc": "Saksa šokolaadikoogi \"saksa\" osa pärineb Ameerika mehelt, mitte Euroopa riigist.",
+      "desc": "Saksa šokolaadikoogi \"saksa\" osa pärineb Ameerika mehelt, mitte Euroopa riigist. ",
+      "date": "13. juuni 1957",
+      "url": ""
+    },
+    {
+      "id": 7,
+      "img": "img7",
+      "title": "Filipiinid",
+      "shortDesc": "Filipiinid koosnevad 7641 saarest",
+      "desc": "Filipiinid on saarestik, mis tähendab, et see koosneb saarte rühmast - täpsemalt 7641 saarest. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Filipiinid"
+    },
+    {
+      "id": 8,
+      "img": "img8",
+      "title": "Trans-Siberi raudtee on maailma pikim",
+      "shortDesc": "Ühesuunaline reis Trans-Siberi raudteel hõlmab 3901 silla ületamist",
+      "desc": "Trans-Siberi raudtee pole mitte ainult Venemaa pikim raudtee, vaid see on ka maailma pikim. ",
+      "date": "21. juuni 1904",
+      "url": "https://en.wikipedia.org/wiki/Trans-Siberian_Railway"
+    },
+    {
+      "id": 9,
+      "img": "img9",
+      "title": "Maa sees on planeedi katmiseks piisavalt kulda",
+      "shortDesc": "Piisavalt, et katta kogu Maa pind 1,5 jala kullaga.",
+      "desc": "Selgub, et meie planeedil – või tegelikult – on üsna palju kulda: 99 protsenti väärismetallist võib leida Maa tuumast, vahendab Discover Magazine. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 10,
+      "img": "img10",
+      "title": "Inimene suudab kasutada vaid väikest osa Maa veest",
+      "shortDesc": "inimesed saavad kasutada ainult 0,007 protsenti sellest veest",
+      "desc": "Koolis õpetati meile, et suurem osa (täpsemalt 71 protsenti) planeedi pinnast on kaetud veega. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Vesi"
+    },
+    {
+      "id": 11,
+      "img": "img11",
+      "title": "Mississippi jõgi",
+      "shortDesc": "Kogu Mississippi jõe läbimiseks kulub tilgal vett 90 päeva",
+      "desc": "Mississippi jõgi on 2340 miili pikkune ja suuruselt kolmas valgla maailmas. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Mississippi_River"
+    },
+    {
+      "id": 12,
+      "img": "img12",
+      "title": "Kunagi sõid inimesed arseeni",
+      "shortDesc": "Inimesed sõid kunagi arseeni, et oma nahka parandada",
+      "desc": "Tõenäoliselt olete kuulnud, kuidas paljud viktoriaanlaste lemmikkosmeetikatooted olid täis arseeni, kuid see läheb hullemaks. ",
+      "date": "19. sajand",
+      "url": "https://en.wikipedia.org/wiki/Arseen"
+    },
+    {
+      "id": 13,
+      "img": "img13",
+      "title": "Jaapanis on üks müügiautomaat 40 inimese kohta",
+      "shortDesc": "Jaapanis arvatakse olevat üks maailma suurima müügiautomaatide tihedusega",
+      "desc": "Jaapanis arvatakse olevat üks maailma suurima müügiautomaatide tihedusega, üks iga 40 elaniku kohta riigis. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 14,
+      "img": "img14",
+      "title": "McDonald’s",
+      "shortDesc": "McDonald’s tegi kunagi närimiskummimaitselist brokolit",
+      "desc": "See pöörane McDonaldsi fakt paneb teie maitsemeeled roomama. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 15,
+      "img": "img15",
+      "title": "Esimesed apelsinid ei olnud oranžid",
+      "shortDesc": "Algsed Kagu-Aasia apelsinid olid mandariini-pomelo hübriid ja need olid tegelikult rohelised.",
+      "desc": "Algsed Kagu-Aasia apelsinid olid mandariini-pomelo hübriid ja need olid tegelikult rohelised. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 16,
+      "img": "img16",
+      "title": "Šotimaa",
+      "shortDesc": "Šotimaal on lume kohta 421 sõna",
+      "desc": "Jah, 421! ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 17,
+      "img": "img17",
+      "title": "Samsungi testid",
+      "shortDesc": "Samsung testib telefoni vastupidavust tagumikukujulise robotiga",
+      "desc": "Inimesed hoiavad oma telefone kogu aeg tagataskutesse, mistõttu Samsung lõi tagumikukujulise roboti, mis \"istub\" nende telefonile, et olla kindel, et nad suudavad survet taluda. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 18,
+      "img": "img18",
+      "title": "Tuletõrjujad kasutavad vee märjaks muutmiseks märgavaid aineid",
+      "shortDesc": "Kemikaalid vähendavad tavalise vee pindpinevust, nii et seda on lihtsam levida ja see imendub paremini esemetesse, mistõttu nimetatakse seda \"märjaks veeks\".",
+      "desc": "Kemikaalid vähendavad tavalise vee pindpinevust, nii et seda on lihtsam levida ja see imendub paremini esemetesse, mistõttu nimetatakse seda \"märjaks veeks\".",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 19,
+      "img": "img19",
+      "title": "Kassid",
+      "shortDesc": "Kasside tagakäppadel on vähem varbaid",
+      "desc": "Nagu enamikul neljajalgsetel imetajatel, on kassidel ees viis varvast, kuid nende tagakäppadel on ainult neli varvast. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 20,
+      "img": "img20",
+      "title": "See pisike teksatasku oli mõeldud taskukellade hoidmiseks",
+      "shortDesc": "Algsetel teksadel oli ainult neli taskut: see pisike tasku, lisaks veel kaks ees ja ainult üks taga.",
+      "desc": "Algsetel teksadel oli ainult neli taskut: see pisike tasku, lisaks veel kaks ees ja ainult üks taga.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 21,
+      "img": "img21",
+      "title": "Enamik Disney tegelasi kannab kindaid, et animatsioon oleks lihtne",
+      "shortDesc": "Walt Disney võis olla esimene, kes oma tegelastele kindad kätte pani, nagu on näha 1929. aasta filmis The Opry House, mille peaosas oli Miki Hiir.",
+      "desc": "Walt Disney võis olla esimene, kes oma tegelastele kindad kätte pani, nagu on näha 1929. aasta filmis The Opry House, mille peaosas oli Miki Hiir. ",
+      "date": "1929. aastal",
+      "url": ""
+    },
+    {
+      "id": 22,
+      "img": "img22",
+      "title": "Praeguse Ameerika lipu kujundas keskkooliõpilane",
+      "shortDesc": "See sai alguse 1958. aastal Bob Hefti noorema aasta ajalooklassi kooliprojektina ja teenis ainult B-miinuse.",
+      "desc": "See sai alguse 1958. aastal Bob Hefti noorema aasta ajalooklassi kooliprojektina ja teenis ainult B-miinuse. ",
+      "date": "1958. aastal",
+      "url": "https://en.wikipedia.org/wiki/Flag_of_the_United_States"
+    },
+    {
+      "id": 23,
+      "img": "img23",
+      "title": "Lehmadel ei ole ülemisi esihambaid",
+      "shortDesc": "Neil on purihambad peal, suu tagaosas, kuid seal, kus võiks eeldada ülemisi lõikehambaid, on lehmadel, lammastel ja kitsedel paks koekiht, mida nimetatakse hambapadjaks. ",
+      "desc": "Neil on purihambad peal, suu tagaosas, kuid seal, kus võiks eeldada ülemisi lõikehambaid, on lehmadel, lammastel ja kitsedel paks koekiht, mida nimetatakse hambapadjaks. ",
+      "date": "",
+      "url": "https://petkeen.com/do-cows-have-top-teeth/"
+    },
+    {
+      "id": 24,
+      "img": "img24",
+      "title": "Tänu 3D-printimisele saab NASA põhimõtteliselt astronautidele tööriistu meilida",
+      "shortDesc": "Uue varustuse toomine kosmosejaama võttis varem kuid või aastaid, kuid uus tehnoloogia tähendab, et tööriistad on valmis mõne tunniga.",
+      "desc": "Uue varustuse toomine kosmosejaama võttis varem kuid või aastaid, kuid uus tehnoloogia tähendab, et tööriistad on valmis mõne tunniga.",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/3D_printing"
+    },
+    {
+      "id": 25,
+      "img": "img25",
+      "title": "Vaid veerand Sahara kõrbest on liivane",
+      "shortDesc": "Suurem osa sellest on kaetud kruusaga, kuigi see sisaldab ka mägesid ja oaase.",
+      "desc": "Suurem osa sellest on kaetud kruusaga, kuigi see sisaldab ka mägesid ja oaase. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 26,
+      "img": "img26",
+      "title": "Banaanid kasvavad tagurpidi",
+      "shortDesc": "Või tehniliselt koorime need tagurpidi. ",
+      "desc": "Või tehniliselt koorime need tagurpidi. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Banaan"
+    },
+    {
+      "id": 27,
+      "img": "img27",
+      "title": "Dinosauruste eluajal olid Kuul aktiivsed vulkaanid",
+      "shortDesc": "Tõenäoliselt lõpetas enamik vulkaane purske umbes miljard aastat tagasi, kuid NASA leiud on näidanud, et aktiivne laavavool võis olla veel 100 miljonit aastat tagasi, kui dinosaurused veel rändasid.",
+      "desc": "Tõenäoliselt lõpetas enamik vulkaane purske umbes miljard aastat tagasi, kuid NASA leiud on näidanud, et aktiivne laavavool võis olla veel 100 miljonit aastat tagasi, kui dinosaurused veel rändasid.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 28,
+      "img": "img28",
+      "title": "Inimese ninad ja kõrvad muutuvad vananedes suuremaks",
+      "shortDesc": "Üsna tavaline on näha väidet, et meie nina ja kõrvad on ainsad meie kehaosad, mis vananedes kasvavad, kuid see pole päris tõsi. ",
+      "desc": "Üsna tavaline on näha väidet, et meie nina ja kõrvad on ainsad meie kehaosad, mis vananedes kasvavad, kuid see pole päris tõsi. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 29,
+      "img": "img29",
+      "title": "Mercedes leiutas juhtkangiga juhitava auto",
+      "shortDesc": "1966. aasta Mercedes F200 vitriinauto juhtkang kontrollis kiirust ja suunda, asendades nii rooli kui ka pedaalid.",
+      "desc": "1966. aasta Mercedes F200 vitriinauto juhtkang kontrollis kiirust ja suunda, asendades nii rooli kui ka pedaalid. ",
+      "date": "1966. aastal",
+      "url": ""
+    },
+    {
+      "id": 30,
+      "img": "img30",
+      "title": "USA valitsus salvestas aastatel 2006–2017 kõik avalikud säutsud",
+      "shortDesc": "Alates 2018. aastast otsustas Kongressi raamatukogu säilitada säutse ainult \"väga valikuliselt\", sealhulgas valimiste ja riiklike huvide, näiteks avaliku korra kohta.",
+      "desc": "Alates 2018. aastast otsustas Kongressi raamatukogu säilitada säutse ainult \"väga valikuliselt\", sealhulgas valimiste ja riiklike huvide, näiteks avaliku korra kohta.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 31,
+      "img": "img31",
+      "title": "CIA ja Starbucks",
+      "shortDesc": "CIA peakorteril on oma Starbucks, kuid baristad ei kirjuta tassidele nimesid",
+      "desc": "Selle kviitungites on kirjas \"Starbucksi asemel pood number 1\" ja selle töötajad vajavad töökohalt lahkumiseks saatjat.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 32,
+      "img": "img32",
+      "title": "On ainult üks USA osariigi pealinn, kus pole McDonald’si",
+      "shortDesc": "Vermontis asuvas Montpelieris pole ühtegi neist Kuldvõlvidest. ",
+      "desc": "Vermontis asuvas Montpelieris pole ühtegi neist Kuldvõlvidest. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 33,
+      "img": "img33",
+      "title": "Eurooplased kartsid tomatite söömist, kui neid tutvustati",
+      "shortDesc": "Teadlased arvavad, et Hernán Cortés tõi seemned 1519. aastal eesmärgiga kasutada vilju aedades dekoratiivselt.",
+      "desc": "Teadlased arvavad, et Hernán Cortés tõi seemned 1519. aastal eesmärgiga kasutada vilju aedades dekoratiivselt. ",
+      "date": "1519",
+      "url": "https://en.wikipedia.org/wiki/Tomat"
+    },
+    {
+      "id": 34,
+      "img": "img34",
+      "title": "Mikrolaineahju leiutaja sai avastuse eest vaid 2 dollarit",
+      "shortDesc": "Percy Spencer töötas American Appliance Company (praegu Raytheon) teadurina, kui märkas, et elektromagnetlaineid kasutav radarikomplekt sulatas tema taskus oleva kommiplaadi.",
+      "desc": "Percy Spencer töötas American Appliance Company (praegu Raytheon) teadurina, kui märkas, et elektromagnetlaineid kasutav radarikomplekt sulatas tema taskus oleva kommiplaadi. ",
+      "date": "",
+      "url": "url"
+    },
+    {
+      "id": 35,
+      "img": "img35",
+      "title": "Eiffeli torn võib suve jooksul kasvada rohkem kui kuus tolli",
+      "shortDesc": "Kõrge temperatuur paneb raua paisuma.",
+      "desc": "Kõrge temperatuur paneb raua paisuma.",
+      "date": "",
+      "url": "https://techiescientist.com/does-metal-expand-when-heated/"
+    },
+    {
+      "id": 36,
+      "img": "img36",
+      "title": "Meditsiinilised vead on peamine surmapõhjus",
+      "shortDesc": "Johns Hopkinsi uurimisrühma andmetel põhjustab Ameerika Ühendriikides igal aastal 250 000 surmajuhtumit meditsiiniline viga.",
+      "desc": "Johns Hopkinsi uurimisrühma andmetel põhjustab Ameerika Ühendriikides igal aastal 250 000 surmajuhtumit meditsiiniline viga. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 37,
+      "img": "img37",
+      "title": "Laiskloomadel on rohkem kaelaluid kui kaelkirjakutel",
+      "shortDesc": "Hoolimata kaela pikkuse erinevusest, on laisklooma kaelas rohkem luid kui kaelkirjakul.",
+      "desc": "Hoolimata kaela pikkuse erinevusest, on laisklooma kaelas rohkem luid kui kaelkirjakul. ",
+      "date": "",
+      "url": "https://www.cam.ac.uk/research/news/how-sloths-got-their-long-neck"
+    },
+    {
+      "id": 38,
+      "img": "img38",
+      "title": "Mesilased võivad lennata kõrgemal kui Mount Everest",
+      "shortDesc": "National Geographicu andmetel võivad mesilased lennata kõrgemal kui 29 525 jala kõrgusel merepinnast.",
+      "desc": "National Geographicu andmetel võivad mesilased lennata kõrgemal kui 29 525 jala kõrgusel merepinnast. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 39,
+      "img": "img39",
+      "title": "Muistsed egiptlased kasutasid surnud hiiri hambavalu leevendamiseks",
+      "shortDesc": "Vana-Egiptuses panid inimesed surnud hiire suhu, kui neil oli hambavalu",
+      "desc": "Nathan Belofsky raamatus Strange Medicine: A Shocking History of Real Medical Practices Through the Ages järgi panid Vana-Egiptuses inimesed surnud hiire suhu, kui neil oli hambavalu. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 40,
+      "img": "img40",
+      "title": "Inimesed on olümpiamängudel hüpanud kaugemale kui hobused",
+      "shortDesc": "Pikima inimese kaugushüppe olümpiarekord on suurem kui pikima hobuse kaugushüppe maailmarekord.",
+      "desc": "Pikima inimese kaugushüppe olümpiarekord on suurem kui pikima hobuse kaugushüppe maailmarekord. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 41,
+      "img": "img41",
+      "title": "Jaapan andis välja sushist inspireeritud Kit Katsi",
+      "shortDesc": "Tokyo Kit Kat Chocolatory pood valmistas kolme tüüpi šokolaaditahvleid, mis olid inspireeritud sushist, kuid ei maitsenud tegelikult nagu toores kala.",
+      "desc": "Piiratud aja jooksul 2017. aastal valmistas Tokyo Kit Kat Chocolatory pood kolme tüüpi šokolaaditahvleid, mis olid inspireeritud sushist, kuid mis tegelikult ei maitsenud nagu toores kala. ",
+      "date": "2017. aasta",
+      "url": ""
+    },
+    {
+      "id": 42,
+      "img": "img42",
+      "title": "2015. aastal saadeti kosmosesse espressomasin",
+      "shortDesc": "Kohvisõbrad hindavad seda huvitavat ruumi fakti",
+      "desc": "Kohvisõbrad hindavad seda huvitavat kosmosefakti: Samantha Cristoforetti oli esimene astronaut, kes sai orbiidil olles sooja ja hubase kodutüki. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 43,
+      "img": "img43",
+      "title": "Mänguasjalugu 2",
+      "shortDesc": "Pixari töötaja kustutas tootmise ajal kogemata Toy Story 2 jada",
+      "desc": "Pixari kaasasutaja Ed Catmull kirjutas oma raamatus Creativity Inc., et aasta enne filmi ilmumist sisestas keegi draivile, kuhu failid salvestati, käsu '/bin/rm -r -f *'. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 44,
+      "img": "img44",
+      "title": "Steve Jobs, Steve Wozniak ja Ron Wayne asutasid Apple Inc.-i aprillinaljapäeval",
+      "shortDesc": "Kolm tehnoloogiauuendajat allkirjastasid Apple Computer Company asutamise dokumendid 1. aprillil 1976. aastal.",
+      "desc": "Kolm tehnoloogiauuendajat allkirjastasid dokumendid Apple Computer Company asutamiseks 1. aprillil 1976. Kuid ettevõte asutati täielikult alles 3. jaanuaril 1977. Kolmkümmend aastat hiljem nimetati ettevõte ümber Apple Inciks ja see pole naljaasi. ",
+      "date": "1976. aastal",
+      "url": ""
+    },
+    {
+      "id": 45,
+      "img": "img45",
+      "title": "Kolmerattalise ratta leiutaja andis kaks isiklikult kuninganna Victoriale",
+      "shortDesc": "Kuninganna Victoria oli Wighti saarel ringreisil, kui tema hobune ja vanker ei suutnud kolmerattalisel naisel sammu pidada.",
+      "desc": "1881. aastal oli kuninganna Victoria Wighti saarel ringreisil, kui tema hobune ja vanker ei suutnud kolmerattalise rattaga sõitva naisega sammu pidada. ",
+      "date": "1881",
+      "url": ""
+    },
+    {
+      "id": 46,
+      "img": "img46",
+      "title": "Magamise ajal vähenevad teie aju sünapsid",
+      "shortDesc": "Wisconsini ülikooli Madisoni une ja teadvuse keskuse teadlased uurisid hiiri, et jälgida, mis nende ajuga magamise ajal juhtub.",
+      "desc": "Wisconsini ülikooli Madisoni une ja teadvuse keskuse teadlased uurisid hiiri, et jälgida, mis nende ajuga magamise ajal juhtub. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 47,
+      "img": "img47",
+      "title": "Vahvliraud inspireeris ühte esimestest Nike’ide paaridest",
+      "shortDesc": "Esmalt lõi ta Cortezi kinga, kuid soovis tosse, mis oleks veelgi kergem ja mida saaks kanda erinevatel pindadel.",
+      "desc": "Bill Bowerman oli 1950. aastatel kergejõustikutreener, kellele ei meeldinud jooksujalatsite valmistamine. ",
+      "date": "1950. aastad",
+      "url": ""
+    },
+    {
+      "id": 48,
+      "img": "img48",
+      "title": "Maailma esimene romaan lõpeb lause keskel",
+      "shortDesc": "Murasaki Shikibu 11. sajandil kirjutatud lugu Genjist peetakse maailma esimeseks romaaniks.",
+      "desc": "Murasaki Shikibu 11. sajandil kirjutatud lugu Genjist peetakse maailma esimeseks romaaniks. ",
+      "date": "11. sajand",
+      "url": ""
+    },
+    {
+      "id": 49,
+      "img": "img49",
+      "title": "Prantsuskeelne Scrabble'i maailmameister ei räägi prantsuse keelt",
+      "shortDesc": "Uus-Meremaa põliselanik Nigel Richards õppis tiitli teenimiseks üheksa nädalaga pähe kogu prantsuse Scrabble'i sõnaraamatu, milles on 386 000 sõna.",
+      "desc": "Uus-Meremaa põliselanik Nigel Richards õppis tiitli teenimiseks üheksa nädalaga pähe kogu prantsuse Scrabble'i sõnaraamatu, milles on 386 000 sõna. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 50,
+      "img": "img50",
+      "title": "Naine helistas politseisse, kui tema jäätisel ei olnud piisavalt pudemeid",
+      "shortDesc": "Inglismaa West Midlandsi politsei avaldas salvestuse naisest, kes helistas numbrile 999 (Ühendkuningriigi versioon 911), kuna \"ühel küljel oli tükke ja teisel polnud tükke\", ütleb ta salvestusel.",
+      "desc": "Inglismaa West Midlandsi politsei avaldas salvestuse naisest, kes helistas numbrile 999 (Ühendkuningriigi versioon 911), kuna \"ühel küljel oli tükke ja teisel polnud tükke\", ütleb ta salvestusel. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 51,
+      "img": "img51",
+      "title": "Onu Beni riis visati õhuga II maailmasõja vägedele",
+      "shortDesc": "Saksa keemik Erich Huzenlaub leiutas riisi keetmise protsessi, et hoida riisis rohkem toitaineid ja lühendada küpsetusaega.",
+      "desc": "Saksa keemik Erich Huzenlaub leiutas riisi keetmise protsessi, et hoida riisis rohkem toitaineid ja lühendada küpsetusaega. ",
+      "date": "1947. aastal",
+      "url": ""
+    },
+    {
+      "id": 52,
+      "img": "img52",
+      "title": "Lõuna-Ameerika jõekilpkonnad räägivad oma munades",
+      "shortDesc": "Kilpkonnadel ei ole häälepaelu ja nende kõrvad on sisemised, nii et teadlased uskusid, et kilpkonnad on kurdid ega suhtle helide kaudu.",
+      "desc": "Kilpkonnadel ei ole häälepaelu ja nende kõrvad on sisemised, nii et teadlased uskusid, et kilpkonnad on kurdid ega suhtle helide kaudu. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 53,
+      "img": "img53",
+      "title": "Penitsilliini nimetati esmakordselt \"hallitusmahlaks\"",
+      "shortDesc": "1928. aastal jättis bakterioloog Alexander Fleming puhkuse ajal oma laborisse Petri tassi, et naastes avastama, et hallitust ümbritsev vedelik oli tassis olevad bakterid tapnud.",
+      "desc": "1928. aastal jättis bakterioloog Alexander Fleming puhkuse ajal oma laborisse Petri tassi, et naastes avastama, et hallitust ümbritsev vedelik oli tassis olevad bakterid tapnud. ",
+      "date": "1928. aastal",
+      "url": ""
+    },
+    {
+      "id": 54,
+      "img": "img54",
+      "title": "Esimene jalutuskäru oli konstrueeritud nii, et seda tõmbaks kits (või sarnase suurusega loom)",
+      "shortDesc": "shortDesc",
+      "desc": "Maastikuarhitekt William Kent leiutas esimese jalutuskäru kolmandale Devonshire'i hertsogile aastal 1733. Vaevalt aga eeldati kõrgema klassi vanematelt, et nad pingutaksid oma laste transportimiseks, nii et Kent kujundas oma mudeli nii, et teda tõmbaks väike loom. ",
+      "date": "1733",
+      "url": ""
+    },
+    {
+      "id": 55,
+      "img": "img55",
+      "title": "20. mai 1873 on siniste teksade “sünnipäev”.",
+      "shortDesc": "Levi Straussi ettevõtte sõnul said just sel päeval meile kõigile armastatud tugevate siniste teksade uuendajad Levi Strauss ja Jacob Davis patendi metallist neetide lisamise protsessile meeste teksapükstele.",
+      "desc": "Levi Straussi ettevõtte sõnul said just sel päeval meile kõigile armastatud tugevate siniste teksade uuendajad Levi Strauss ja Jacob Davis patendi metallist neetide lisamise protsessile meeste teksapükstele. ",
+      "date": "1873",
+      "url": ""
+    },
+    {
+      "id": 56,
+      "img": "img56",
+      "title": "MGM lõvi möirgamine on kaubamärgiga kaitstud",
+      "shortDesc": "Metro-Goldwyn-Mayeri stuudio tehtud filmi alguses möirgab ikooniline lõvi publiku poole.",
+      "desc": "Metro-Goldwyn-Mayeri stuudio tehtud filmi alguses möirgab ikooniline lõvi publiku poole. ",
+      "date": "1980. aastad",
+      "url": ""
+    },
+    {
+      "id": 57,
+      "img": "img57",
+      "title": "Neil Armstrongi juuksed müüdi 2004. aastal 3000 dollari eest",
+      "shortDesc": "Õnnelikule ostjale, John Reznikoffile, kuulub ajalooliste kuulsuste suurima juuksekollektsiooni Guinnessi maailmarekord, edastab NBC.",
+      "desc": "Õnnelikule ostjale, John Reznikoffile, kuulub ajalooliste kuulsuste suurima juuksekollektsiooni Guinnessi maailmarekord, edastab NBC. ",
+      "date": "2004",
+      "url": ""
+    },
+    {
+      "id": 58,
+      "img": "img58",
+      "title": "Thomas Edison on põhjus, miks sa armastad kassivideoid",
+      "shortDesc": "Pärast kinetograafi leiutamist 1892. aastal suutis Edison esimest korda salvestada ja vaadata liikuvaid pilte.",
+      "desc": "Pärast kinetograafi leiutamist 1892. aastal suutis Edison esimest korda salvestada ja vaadata liikuvaid pilte. ",
+      "date": "1892",
+      "url": ""
+    },
+    {
+      "id": 59,
+      "img": "img59",
+      "title": "Mesilased saavad teha värvilist mett",
+      "shortDesc": "Prantsusmaal on biogaasijaam, mis käitleb Marsi šokolaaditehase jäätmeid, kus M",
+      "desc": "Prantsusmaal on biogaasijaam, mis käitleb Marsi šokolaaditehase jäätmeid, kus M",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 60,
+      "img": "img60",
+      "title": "Banaanid helendavad mustade tulede all siniselt",
+      "shortDesc": "Argisilmale tunduvad küpsed banaanid tavatingimustes kollaseks tänu orgaanilistele pigmentidele, mida nimetatakse karotenoidideks. ",
+      "desc": "Argisilmale tunduvad küpsed banaanid tavatingimustes kollaseks tänu orgaanilistele pigmentidele, mida nimetatakse karotenoidideks. ",
+      "date": "",
+      "url": "https://www.nsf.gov/news/news_images.jsp?cntn_id=115564"
+    },
+    {
+      "id": 61,
+      "img": "img61",
+      "title": "Wimbledoni tennisepallid hoitakse temperatuuril 68 kraadi Fahrenheiti järgi",
+      "shortDesc": "Tennisepalli temperatuur mõjutab seda, kuidas see põrkab.",
+      "desc": "Tennisepalli temperatuur mõjutab seda, kuidas see põrkab. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 62,
+      "img": "img62",
+      "title": "Esimese MM-i võiduvärava lõi ühekäeline mängija",
+      "shortDesc": "mängis Uruguay jalgpallikoondises esimest korda 1930. aasta maailmameistrivõistlustel.",
+      "desc": "Héctor Castro, kes lõikas teismelisena elektrisaega kasutades kogemata maha parema küünarvarre, mängis Uruguay jalgpallikoondises 1930. aasta esimest korda MM-il. Viimases mängus Uruguay ja Argentina vahel lõi Castro võiduvärava ",
+      "date": "1930. aasta",
+      "url": ""
+    },
+    {
+      "id": 63,
+      "img": "img63",
+      "title": "Jaapani makaagid oskavad kasutada automaatide suupisteid.",
+      "shortDesc": "See pole nii muljetavaldav. ",
+      "desc": "See pole nii muljetavaldav. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 64,
+      "img": "img64",
+      "title": "Delfiinid annavad üksteisele konkreetseid nimesid.",
+      "shortDesc": "Need nimed ei ole aga nagu inimeste nimed.",
+      "desc": "Need nimed ei ole aga nagu inimeste nimed. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 65,
+      "img": "img65",
+      "title": "Lunnid paarituvad kogu eluks.",
+      "shortDesc": "Samuti teevad nad oma beebidele uskumatult hubaseid kodusid",
+      "desc": "Samuti teevad nad oma beebidele uskumatult hubaseid kodusid. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 66,
+      "img": "img66",
+      "title": "Qokka on kõigi aegade õnnelikum loom.",
+      "shortDesc": "Nad mitte ainult ei naera alati, vaid on ka ühed sõbralikumad loomad inimeste suhtes.",
+      "desc": "Nad mitte ainult ei naera alati, vaid on ka ühed sõbralikumad loomad inimeste suhtes.",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 67,
+      "img": "img67",
+      "title": "Päike on suurem, kui sa isegi arvata oskad",
+      "shortDesc": "Kui vaatad üles taevasse ja näed päikest enda poole kiirgamas, on raske öelda, kui suur see tegelikult on.",
+      "desc": "Kui vaatad üles taevasse ja näed päikest enda poole kiirgamas, on raske öelda, kui suur see tegelikult on.  ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 68,
+      "img": "img68",
+      "title": "Kuum jää on asi",
+      "shortDesc": "Umbes 33 valgusaasta kaugusel asub eksoplaneet nimega Gliese 436 b. ",
+      "desc": "Umbes 33 valgusaasta kaugusel asub eksoplaneet nimega Gliese 436 b. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Gliese_436_b"
+    },
+    {
+      "id": 69,
+      "img": "img69",
+      "title": "Uraan on omapärane",
+      "shortDesc": "Ainsa planeedina, mis pöörleb külili, on Uraan teadlastel hämmingus.",
+      "desc": "Ainsa planeedina, mis pöörleb külili, on Uraan teadlastel hämmingus. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Uraan"
+    },
+    {
+      "id": 70,
+      "img": "img70",
+      "title": "Kaotada kaalu planeedi hüppamisega",
+      "shortDesc": "Kui kaalute näiteks 140 naela, siis kas teadsite, et olete Merkuuril umbes 53 naela?",
+      "desc": "Kui kaalute näiteks 140 naela, siis kas teadsite, et olete Merkuuril umbes 53 naela?  ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 71,
+      "img": "img71",
+      "title": "Liigu üle, kuu kivistab",
+      "shortDesc": "Kosmosest suveniiride hankimiseks ei pea te Marsile jõudma kõiki teid.",
+      "desc": "Kosmosest suveniiride hankimiseks ei pea te Marsile jõudma kõiki teid. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 72,
+      "img": "img72",
+      "title": "Vaene Pluuto",
+      "shortDesc": "Pluuto lükati tseremooniata välja täissuuruses planeetide meeskonnast, mida me peame oma päikesesüsteemi osaks.",
+      "desc": "Pluuto lükati tseremooniata välja täissuuruses planeetide meeskonnast, mida me peame oma päikesesüsteemi osaks. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Pluto"
+    },
+    {
+      "id": 73,
+      "img": "img73",
+      "title": "Pikk reis",
+      "shortDesc": "Viimati, kui meie päikesesüsteem oli oma praeguses asukohas Linnutee ümbruses, rändasid Maa peal esimest korda kõige varasemad dinosaurused.",
+      "desc": "Viimati, kui meie päikesesüsteem oli oma praeguses asukohas Linnutee ümbruses, rändasid Maa peal esimest korda kõige varasemad dinosaurused. ",
+      "date": "2018",
+      "url": "url"
+    },
+    {
+      "id": 74,
+      "img": "img74",
+      "title": "Maa aeglustub",
+      "shortDesc": "Dinosauruse päevil oli päev vaid 23 tundi pikk.",
+      "desc": "Dinosauruse päevil oli päev vaid 23 tundi pikk. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 75,
+      "img": "img75",
+      "title": "Optiline illusioon",
+      "shortDesc": "Päike ja kuu võivad taevasse vaadates tunduda üsna sarnase suurusega, kuid ärge laske oma silmadel end petta.",
+      "desc": "Päike ja kuu võivad taevasse vaadates tunduda üsna sarnase suurusega, kuid ärge laske oma silmadel end petta. ",
+      "date": "2018",
+      "url": "url"
+    },
+    {
+      "id": 76,
+      "img": "img76",
+      "title": "Päevane kuuvaatlus",
+      "shortDesc": "Olenevalt Kuu asukohast horisondi kohal ja sellest, kuidas see kattub Päikese asendiga, peaksite Kuud päevasel ajal nägema.",
+      "desc": "Olenevalt Kuu asukohast horisondi kohal ja sellest, kuidas see kattub Päikese asendiga, peaksite Kuud päevasel ajal nägema. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 77,
+      "img": "img77",
+      "title": "Päikesesüsteemi kaardid on valed",
+      "shortDesc": "Kui päikesesüsteemi kaart loodaks mõõtkavas, oleks see riputamiseks liiga suur.",
+      "desc": "Kui päikesesüsteemi kaart loodaks mõõtkavas, oleks see riputamiseks liiga suur. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 78,
+      "img": "img78",
+      "title": "Hüvasti, Polaris",
+      "shortDesc": "Polaris, meie põhjatäht, ei lahku meist niipea – vähemalt mitte veel 12 000 aasta pärast.",
+      "desc": "Polaris, meie põhjatäht, ei lahku meist niipea – vähemalt mitte veel 12 000 aasta pärast. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 79,
+      "img": "img79",
+      "title": "Marss on veidi roostes",
+      "shortDesc": "Kuigi Marsil pole vett, on selle pind roostepunane ja taevas samuti.",
+      "desc": "Kuigi Marsil pole vett, on selle pind roostepunane ja taevas samuti. ",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Mars"
+    },
+    {
+      "id": 80,
+      "img": "img80",
+      "title": "Isegi teie pisarad ei lange",
+      "shortDesc": "Olgu need pisarad või tavaline vana vesi, kosmose kaalutu atmosfäär paneb vedeliku pigem pinnale kleepuma, mitte kukkuma.",
+      "desc": "Olgu need pisarad või tavaline vana vesi, kosmose kaalutu atmosfäär paneb vedeliku pigem pinnale kleepuma, mitte kukkuma. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 81,
+      "img": "img81",
+      "title": "Veenus jookseb kuumalt ja külmalt",
+      "shortDesc": "Planeedil, mille atmosfäär on viis korda kuumem kui keev vesi, on ka Veenusel külm koht.",
+      "desc": "Planeedil, mille atmosfäär on viis korda kuumem kui keev vesi, on ka Veenusel külm koht. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 82,
+      "img": "img82",
+      "title": "Kuu vesi võib ühel päeval asjaks saada",
+      "shortDesc": "Uuring on leidnud, et Kuu võib ühel päeval olla vee jaoks kosmoseressurss, kuna see sisaldab palju rohkem H2O, kui seni arvati.",
+      "desc": "Uuring on leidnud, et Kuu võib ühel päeval olla vee jaoks kosmoseressurss, kuna see sisaldab palju rohkem H2O, kui seni arvati. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 83,
+      "img": "img83",
+      "title": "Inimese magu võib žiletiterad lahustada",
+      "shortDesc": "Kui te kunagi žiletitera alla neelate, ärge sattuge paanikasse. ",
+      "desc": "Kui te kunagi žiletitera alla neelate, ärge sattuge paanikasse. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 84,
+      "img": "img84",
+      "title": "Laser võib vette kinni jääda",
+      "shortDesc": "Lahe asi, mida nimetatakse \"täielikuks sisepeegelduseks\", juhtub siis, kui suunate laserkiire voolavale veejoale.",
+      "desc": "Lahe asi, mida nimetatakse \"täielikuks sisepeegelduseks\", juhtub siis, kui suunate laserkiire voolavale veejoale. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 85,
+      "img": "img85",
+      "title": "Maa hapnikku toodab ookean",
+      "shortDesc": "Kas olete kunagi mõelnud, kust hapnik tuleb?",
+      "desc": "Kas olete kunagi mõelnud, kust hapnik tuleb? ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 86,
+      "img": "img86",
+      "title": "Loomad kasutavad orienteerumiseks Maa magnetvälja",
+      "shortDesc": "Kadunud maismaaloomad ei pruugi leida koduteed, mereloomad aga küll.",
+      "desc": "Kadunud maismaaloomad ei pruugi leida koduteed, mereloomad aga küll. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 87,
+      "img": "img87",
+      "title": "Pilv võib kaaluda umbes miljon naela",
+      "shortDesc": "USGS-i andmetel võib keskmine rünkpilv kaaluda kuni miljon naela.",
+      "desc": "Teie lapsepõlveunistused kaaluta pilve peal hõljumisest ei pruugi sellele teaduslikule faktile vastu pidada: USGS-i andmetel võib keskmine rünkpilv kaaluda kuni miljon naela. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 88,
+      "img": "img88",
+      "title": "Muld on täis elu",
+      "shortDesc": "Vaid ühes teelusikatäis mullas on rohkem mikroorganisme kui planeedil inimesi.",
+      "desc": "Vaid ühes teelusikatäis mullas on rohkem mikroorganisme kui planeedil inimesi. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 89,
+      "img": "img89",
+      "title": "Rotid naeravad, kui neid kõditatakse",
+      "shortDesc": "Need olendid on dünaamilisemad, kui me arvame. ",
+      "desc": "Need olendid on dünaamilisemad, kui me arvame. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 90,
+      "img": "img90",
+      "title": "Banaanid on radioaktiivsed",
+      "shortDesc": " Banaanid sisaldavad kaaliumi ja kuna kaalium laguneb, muudab see kollase vilja kergelt radioaktiivseks.",
+      "desc": "Banaanid sisaldavad kaaliumi ja kuna kaalium laguneb, muudab see kollase vilja kergelt radioaktiivseks. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 91,
+      "img": "img91",
+      "title": "Kuum vesi külmub kiiremini kui külm vesi",
+      "shortDesc": "See võib tunduda vastuoluline, kuid seda nimetatakse Mpemba efektiks.",
+      "desc": "See võib tunduda vastuoluline, kuid seda nimetatakse Mpemba efektiks. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 92,
+      "img": "img92",
+      "title": "Maal on meie galaktikas rohkem puid kui tähti",
+      "shortDesc": "NASA eksperdid usuvad, et Linnuteel võib olla 100–400 miljardit tähte.",
+      "desc": "NASA eksperdid usuvad, et Linnuteel võib olla 100–400 miljardit tähte. ",
+      "date": "2015. aasta",
+      "url": ""
+    },
+    {
+      "id": 93,
+      "img": "img93",
+      "title": "Inimestel on geenid teistest liikidest",
+      "shortDesc": "Meile meeldib mõelda, et inimesed on teistest elusolenditest paremad",
+      "desc": "Meile meeldib mõelda, et inimesed on teistest elusolenditest paremad, kuid tegelikkuses koosneb meie genoom koguni 145 geenist, mis on hüpanud bakteritest, seentest, muudest üherakulistest organismidest ja viirustest, selgub avaldatud uuringust. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 94,
+      "img": "img94",
+      "title": "Teistel planeetidel võib teemante sadada",
+      "shortDesc": "Neptuuni, Uraani ja Saturni atmosfääris on nii äärmuslik rõhk, et need võivad kristalliseerida süsinikuaatomeid ja muuta need teemantideks",
+      "desc": "Neptuuni, Uraani ja Saturni atmosfääris on nii äärmuslik rõhk, et need võivad kristalliseerida süsinikuaatomeid ja muuta need teemantideks, vahendab American Scientist. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 95,
+      "img": "img95",
+      "title": "Maal oli umbes 2,5 miljardit T. reksit, kuid mitte kõik samal ajal",
+      "shortDesc": "Inimesed on T. rexes'i suurust imestanud alates sellest, kui nad esimest korda terve luustiku kokku panid.",
+      "desc": "Inimesed on T. rexes'i suurust imestanud alates sellest, kui nad esimest korda terve luustiku kokku panid.  ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 96,
+      "img": "img96",
+      "title": "Umbes pool teie kehast on bakterid",
+      "shortDesc": "inimkeha koosneb 39 triljonist bakterist",
+      "desc": "Ekspertide hinnangul koosneb inimkeha 39 triljonist bakterist ja 30 triljonist inimrakust – see on ligikaudu 1:1,3. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 97,
+      "img": "img97",
+      "title": "Mehed on tõenäolisemalt värvipimedad kui naised",
+      "shortDesc": "Riiklik silmainstituut selgitab, et geenid, mis põhjustavad kõige levinumat värvipimeduse tüüpi, asuvad X-kromosoomis.",
+      "desc": "Riiklik silmainstituut selgitab, et geenid, mis põhjustavad kõige levinumat värvipimeduse tüüpi, asuvad X-kromosoomis. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 98,
+      "img": "img98",
+      "title": "Nahkhiired ei jää enamikesse viirustesse haigeks",
+      "shortDesc": "Ja jah, see hõlmab ka koroonaviiruseid.",
+      "desc": "Ja jah, see hõlmab ka koroonaviiruseid. ",
+      "date": "",
+      "url": ""
+    },
+    {
+      "id": 99,
+      "img": "img99",
+      "title": "Inimene on võimeline tootma mürki",
+      "shortDesc": "Uskuge või mitte, kuigi inimesed praegu mürki ei tooda, tehniliselt võiksime",
+      "desc": "Uskuge või mitte, kuigi inimesed praegu mürki ei tooda, tehniliselt võiksime. ",
+      "date": "",
+      "url": ""
+    }
+  ],
+  "questions": [
+    {
+      "question": "Mitu minutit on täisnädalas?",
+      "option1": "90 000",
+      "option2": "10 000",
+      "option3": "10080",
+      "option4": "90080",
+      "trueAnswer": "10080"
+    },
+    {
+      "question": "Mitu elementi on perioodilisuse tabelis?",
+      "option1": "100",
+      "option2": "118",
+      "option3": "99",
+      "option4": "120",
+      "trueAnswer": "118"
+    },
+    {
+      "question": "Milline mängustuudio teeb Red Dead Redemptioni sarja?",
+      "option1": "Sony PlayStation",
+      "option2": "Naughty Koer",
+      "option3": "RD stuudio",
+      "option4": "Rockstari mängud",
+      "trueAnswer": "Rockstari mängud"
+    },
+    {
+      "question": "Mitu Ayat Al-Kursi sõna?",
+      "option1": "42",
+      "option2": "56",
+      "option3": "50",
+      "option4": "52",
+      "trueAnswer": "50"
+    },
+    {
+      "question": "Kes on see kaaslane, kes kaitses Jumala Sõnumitooja, olgu Jumala palved ja rahu tema peal Uhudi lahingus, kuni tema parem käsi oli halvatud?",
+      "option1": "Talha bin Obaid",
+      "option2": "Saad bin Moaz",
+      "option3": "Abdullah bin Masood",
+      "option4": "Bilal bin Rabah",
+      "trueAnswer": "Talha bin Obaid"
+    },
+    {
+      "question": "Kes avastas, et Maa tiirleb ümber päikese?",
+      "option1": "Isaac Newton",
+      "option2": "Nikolaus Kopernik",
+      "option3": "Sokrates",
+      "option4": "Anonüümne",
+      "trueAnswer": "Nikolaus Kopernik"
+    },
+    {
+      "question": "Millisel planeedil on kõige rohkem kuud?",
+      "option1": "Pluuto",
+      "option2": "Saturn",
+      "option3": "Maa",
+      "option4": "Marss",
+      "trueAnswer": "Saturn"
+    },
+    {
+      "question": "Mitu suurat on Pühas Koraanis?",
+      "option1": "112",
+      "option2": "116",
+      "option3": "100",
+      "option4": "114",
+      "trueAnswer": "114"
+    },
+    {
+      "question": "Mitu salmi Pühast Koraanist?",
+      "option1": "6246",
+      "option2": "6236",
+      "option3": "6226",
+      "option4": "6216",
+      "trueAnswer": "6236"
+    },
+    {
+      "question": "Milline riik on võitnud kõige rohkem maailmameistrivõistlusi?",
+      "option1": "Argentina",
+      "option2": "Saksamaa",
+      "option3": "Brasiilia",
+      "option4": "Inglismaa",
+      "trueAnswer": "Brasiilia"
+    },
+    {
+      "question": "Mitu luud meil kõrvas on?",
+      "option1": "9",
+      "option2": "6",
+      "option3": "3",
+      "option4": "1",
+      "trueAnswer": "3"
+    },
+    {
+      "question": "Millisel Netflixi saatel oli 2021. aastal kõige rohkem voogesituse vaatamisi?",
+      "option1": "Troonide mäng",
+      "option2": "Peaky Blinders",
+      "option3": "Kalmaari mäng",
+      "option4": "La Casa De Papel",
+      "trueAnswer": "Kalmaari mäng"
+    },
+    {
+      "question": "Mis on salm, milles kõik araabia keele tähed kokku saavad?",
+      "option1": "Surah Al-Fathi viimane salm",
+      "option2": "al-Kursi vrse",
+      "option3": "Surah Al-Baqarah viimane salm",
+      "option4": "Surah Al-Kahfi esimene salm",
+      "trueAnswer": "Surah Al-Fathi viimane salm"
+    },
+    {
+      "question": "Mis on suura, mis ei alga basmalah'ga?",
+      "option1": "Surah Al-Jumu'ah",
+      "option2": "Al-Fatihah",
+      "option3": "Surah Tawbah",
+      "option4": "Vastust pole",
+      "trueAnswer": "Surah Tawbah"
+    },
+    {
+      "question": "Mis on maailma kiireim lind?",
+      "option1": "Peregrine Falcon",
+      "option2": "Corvus",
+      "option3": "Rähn",
+      "option4": "papagoi",
+      "trueAnswer": "Peregrine Falcon"
+    },
+    {
+      "question": "Mis on esimene valuuta islamiriigi ajaloos?",
+      "option1": "dinaar",
+      "option2": "Riaal",
+      "option3": "Dirhamid",
+      "option4": "Nael",
+      "trueAnswer": "dinaar"
+    },
+    {
+      "question": "Mis on selle õiglase sulase nimi, kellega oli kaasas Jumala prohvet Mooses, rahu olgu temaga?",
+      "option1": "Al-Khidr",
+      "option2": "Zulkarnain",
+      "option3": "Aabraham, rahu olgu temaga",
+      "option4": "Zakariya, rahu olgu temaga",
+      "trueAnswer": "Al-Khidr"
+    },
+    {
+      "question": "Teadlased liigitasid ühe neist mereloomade hulgast kõige intelligentsemaks, mis siis selle nimi on?",
+      "option1": "delfiin",
+      "option2": "papagoi",
+      "option3": "Pingviin",
+      "option4": "Koer",
+      "trueAnswer": "delfiin"
+    },
+    {
+      "question": "Mis meri eraldab Euroopat Aafrikast?",
+      "option1": "Vahemeri",
+      "option2": "Punane meri",
+      "option3": "Araabia meri",
+      "option4": "Must meri",
+      "trueAnswer": "Vahemeri"
+    },
+    {
+      "question": "Mis värvi on kaelkirjaku keel?",
+      "option1": "Punane",
+      "option2": "Roheline",
+      "option3": "Sinine",
+      "option4": "Must",
+      "trueAnswer": "Sinine"
+    },
+    {
+      "question": "Mis värvi on 75% riikide lippudest?",
+      "option1": "Punane",
+      "option2": "Roheline",
+      "option3": "Sinine",
+      "option4": "Must",
+      "trueAnswer": "Roheline"
+    },
+    {
+      "question": "Mis aastal toimus Tšernobõli katastroof?",
+      "option1": "1988",
+      "option2": "1986. aastal",
+      "option3": "1886",
+      "option4": "1990. aasta",
+      "trueAnswer": "1986. aastal"
+    },
+    {
+      "question": "Mis on magnetvälja mõõtühik?",
+      "option1": "Tesla",
+      "option2": "Volt",
+      "option3": "Amper",
+      "option4": "Teiseks",
+      "trueAnswer": "Tesla"
+    },
+    {
+      "question": "Kui heli liigub õhust vette, siis mis jääb konstantseks?",
+      "option1": "Kiirus",
+      "option2": "Otsustamatus",
+      "option3": "Energia olukord",
+      "option4": "Mitte midagi",
+      "trueAnswer": "Otsustamatus"
+    },
+    {
+      "question": "Kui teil on õõnes ümmarguse kujuga metallkuul, siis kui suur on selle õõnsuse maht palli kuumutamisel?",
+      "option1": "suurem kui originaalsuurus",
+      "option2": "väiksem kui algne suurus",
+      "option3": "võrdne originaalsuurusega",
+      "option4": "Kahekordne originaalsuurus",
+      "trueAnswer": "suurem kui originaalsuurus"
+    },
+    {
+      "question": "Millest on tingitud sfääriliste vihmapiiskade kuju?",
+      "option1": "Energia olukord",
+      "option2": "Pind pinevus",
+      "option3": "Gravitatsioon",
+      "option4": "Vihma kiirus",
+      "trueAnswer": "Pind pinevus"
+    },
+    {
+      "question": "Millist mõõtühikut kasutatakse rõhu mõõtmiseks?",
+      "option1": "Pascal",
+      "option2": "Tesla",
+      "option3": "KG",
+      "option4": "Newton",
+      "trueAnswer": "Pascal"
+    },
+    {
+      "question": "Mitme aasta tagant olümpiamänge peetakse?",
+      "option1": "4 aastat",
+      "option2": "3 aastat",
+      "option3": "2 aastat",
+      "option4": "1 aastat",
+      "trueAnswer": "4 aastat"
+    },
+    {
+      "question": "Mitu mängijat on pesapallimeeskonnal?",
+      "option1": "3 mängijat",
+      "option2": "6 mängijat",
+      "option3": "9 mängijat",
+      "option4": "12 mängijat",
+      "trueAnswer": "9 mängijat"
+    },
+    {
+      "question": "Mis on 121 11-ga jagamise tulemus?",
+      "option1": "9",
+      "option2": "11",
+      "option3": "12",
+      "option4": "10",
+      "trueAnswer": "11"
+    },
+    {
+      "question": "Toode mõõtmetega 8 x 60",
+      "option1": "480",
+      "option2": "490",
+      "option3": "580",
+      "option4": "590",
+      "trueAnswer": "480"
+    },
+    {
+      "question": "Mis on järgmine algarv pärast 7?",
+      "option1": "11",
+      "option2": "18",
+      "option3": "16",
+      "option4": "21",
+      "trueAnswer": "11"
+    },
+    {
+      "question": "131 x 0 x 300 x 4",
+      "option1": "1100",
+      "option2": "0",
+      "option3": "4080",
+      "option4": "2020",
+      "trueAnswer": "0"
+    },
+    {
+      "question": "23 + 3 ÷ 3",
+      "option1": "22",
+      "option2": "23",
+      "option3": "24",
+      "option4": "25",
+      "trueAnswer": "24"
+    },
+    {
+      "question": "Mitu kuud on 30 päeva?",
+      "option1": "7",
+      "option2": "5",
+      "option3": "4",
+      "option4": "1",
+      "trueAnswer": "4"
+    },
+    {
+      "question": "Järgmiste numbrite tulemus: 5,23 8,79",
+      "option1": "14.35",
+      "option2": "14.05",
+      "option3": "14.02",
+      "option4": "14.52",
+      "trueAnswer": "14.02"
+    },
+    {
+      "question": "Kui palju on null jagatud mis tahes arvuga?",
+      "option1": "Number",
+      "option2": "0",
+      "option3": "1",
+      "option4": "Jagamist ei saa teha",
+      "trueAnswer": "0"
+    },
+    {
+      "question": "Mis on Liibanoni pealinn?",
+      "option1": "Kairo",
+      "option2": "Tokyo",
+      "option3": "Beirut",
+      "option4": "Berliin",
+      "trueAnswer": "Beirut"
+    },
+    {
+      "question": "Mis on Jaapani pealinn?",
+      "option1": "Beirut",
+      "option2": "Kairo",
+      "option3": "Berliin",
+      "option4": "Tokyo",
+      "trueAnswer": "Tokyo"
+    },
+    {
+      "question": "Mis on Egiptuse pealinn?",
+      "option1": "Kairo",
+      "option2": "Tokyo",
+      "option3": "Abu Dhabi",
+      "option4": "Riyadh",
+      "trueAnswer": "Kairo"
+    },
+    {
+      "question": "Mis on Saksamaa pealinn?",
+      "option1": "Berliin",
+      "option2": "Tokyo",
+      "option3": "Kairo",
+      "option4": "Beirut",
+      "trueAnswer": "Berliin"
+    },
+    {
+      "question": "Mis on Saudi Araabia pealinn?",
+      "option1": "Berliin",
+      "option2": "Riyadh",
+      "option3": "Muscat",
+      "option4": "Beirut",
+      "trueAnswer": "Riyadh"
+    },
+    {
+      "question": "Mis on AÜE pealinn?",
+      "option1": "Abu Dhabi",
+      "option2": "Beirut",
+      "option3": "Muscat",
+      "option4": "Berliin",
+      "trueAnswer": "Abu Dhabi"
+    },
+    {
+      "question": "Mis on Omaani pealinn?",
+      "option1": "Beirut",
+      "option2": "Riyadh",
+      "option3": "Muscat",
+      "option4": "Kairo",
+      "trueAnswer": "Muscat"
+    },
+    {
+      "question": "Mis on pindalalt suurim Araabia lahe riik?",
+      "option1": "Saudi Araabia",
+      "option2": "AÜE",
+      "option3": "Iraak",
+      "option4": "Bahrein",
+      "trueAnswer": "Saudi Araabia"
+    },
+    {
+      "question": "Mis on pindalalt väikseim Araabia lahe riik?",
+      "option1": "Saudi Araabia",
+      "option2": "AÜE",
+      "option3": "Iraak",
+      "option4": "Bahrein",
+      "trueAnswer": "Bahrein"
+    },
+    {
+      "question": "Milline on hetkel kõige kiirem transpordiliik?",
+      "option1": "Lennuk",
+      "option2": "Rongi",
+      "option3": "Auto",
+      "option4": "Mootorratas",
+      "trueAnswer": "Lennuk"
+    },
+    {
+      "question": "Mis on Istanbuli pealinnaks võtnud islamiriigi nimi?",
+      "option1": "Ayyubidi osariik",
+      "option2": "Ottomani impeeriumi",
+      "option3": "Omayyadi osariik",
+      "option4": "Väsinud olek",
+      "trueAnswer": "Ottomani impeeriumi"
+    },
+    {
+      "question": "Mitmest värvist koosneb vikerkaar?",
+      "option1": "3",
+      "option2": "5",
+      "option3": "7",
+      "option4": "9",
+      "trueAnswer": "7"
+    },
+    {
+      "question": "Mis on Etioopia pealinn?",
+      "option1": "Addis Abeba",
+      "option2": "Kairo",
+      "option3": "Buenos Aires",
+      "option4": "Canberra",
+      "trueAnswer": "Addis Abeba"
+    },
+    {
+      "question": "Mitu tähte on inglise keeles?",
+      "option1": "21",
+      "option2": "28",
+      "option3": "32",
+      "option4": "26",
+      "trueAnswer": "26"
+    },
+    {
+      "question": "Mis on maailma suurim platoo?",
+      "option1": "Tiibeti platoo",
+      "option2": "Adrari platoo",
+      "option3": "Hijazi platoo",
+      "option4": "Hadramouti platoo",
+      "trueAnswer": "Tiibeti platoo"
+    },
+    {
+      "question": "Mis aine tekib vase ja tina kokkusegamisel?",
+      "option1": "Koobalt",
+      "option2": "Hõbedane",
+      "option3": "Pronks",
+      "option4": "Tina",
+      "trueAnswer": "Pronks"
+    },
+    {
+      "question": "Mis on malaaria peamine põhjus?",
+      "option1": "Kassid",
+      "option2": "Emane sääsk",
+      "option3": "Koerad",
+      "option4": "Elevant",
+      "trueAnswer": "Emane sääsk"
+    },
+    {
+      "question": "mitu araabia riiki seal on?",
+      "option1": "20",
+      "option2": "22",
+      "option3": "24",
+      "option4": "26",
+      "trueAnswer": "22"
+    },
+    {
+      "question": "Mis on selle nimi, islamieelsel perioodil 40 aastat kestnud sõda Taghlibi ja Bakri hõimude vahel?",
+      "option1": "Araabia sõda",
+      "option2": "Bassi sõda",
+      "option3": "Lahesõda",
+      "option4": "Hõimude sõda",
+      "trueAnswer": "Bassi sõda"
+    },
+    {
+      "question": "Milline loom näib elavat lumeplokis 33 päeva?",
+      "option1": "Skorpion",
+      "option2": "Emane sääsk",
+      "option3": "Koerad",
+      "option4": "Elevant",
+      "trueAnswer": "Skorpion"
+    },
+    {
+      "question": "Kes avastas korrutustabeli?",
+      "option1": "Sokrates",
+      "option2": "Pythagoras",
+      "option3": "Alkhawarizmi",
+      "option4": "Newton",
+      "trueAnswer": "Pythagoras"
+    },
+    {
+      "question": "Üks esimesi, kes meie peremees Muhamedile kaaslaste seas tere ütles.",
+      "option1": "Omar bin al-khattab",
+      "option2": "Ali bin Abi Talib",
+      "option3": "Abu Dhar Al-Ghafari",
+      "option4": "Teine inimene",
+      "trueAnswer": "Abu Dhar Al-Ghafari"
+    },
+    {
+      "question": "Kiirus, millega mesilane sekundis tiiba lehvitab.",
+      "option1": "600",
+      "option2": "360",
+      "option3": "540",
+      "option4": "120",
+      "trueAnswer": "360"
+    },
+    {
+      "question": "Araabia maailma kuulus raamat Abu Bakr al-Razi, mis see siis on?",
+      "option1": "Ravimid ja haigused",
+      "option2": "maksa pilt",
+      "option3": "Vaimne meditsiin",
+      "option4": "taimne ravim",
+      "trueAnswer": "Vaimne meditsiin"
+    },
+    {
+      "question": "Mitu kuud on emase elevandi rasedus?",
+      "option1": "9 kuud",
+      "option2": "11 kuud",
+      "option3": "22 kuud",
+      "option4": "32 kuud",
+      "trueAnswer": "22 kuud"
+    },
+    {
+      "question": "Miks on taimed enamasti rohelised?",
+      "option1": "Sest see ei sisalda klorofülli",
+      "option2": "Sest see sisaldab klorofülli",
+      "option3": "Kuna see sisaldab tärklist",
+      "option4": "Sest see ei sisalda tärklist",
+      "trueAnswer": "Sest see sisaldab klorofülli"
+    },
+    {
+      "question": "Kas sa tead, mitu liitrit verd on inimeses?",
+      "option1": "3",
+      "option2": "6",
+      "option3": "9",
+      "option4": "12",
+      "trueAnswer": "6"
+    },
+    {
+      "question": "Heli mõõtühik",
+      "option1": "dB",
+      "option2": "Ω",
+      "option3": "V",
+      "option4": "I",
+      "trueAnswer": "dB"
+    },
+    {
+      "question": "Kui palju rakke on täiskasvanud inimese kehas?",
+      "option1": "23 miljardit rakku",
+      "option2": "32 miljardit rakku",
+      "option3": "46 miljardit rakku",
+      "option4": "64 miljardit rakku",
+      "trueAnswer": "32 miljardit rakku"
+    },
+    {
+      "question": "Kas teate vitamiini, mis vastutab nägemise tugevdamise eest?",
+      "option1": "A-vitamiin",
+      "option2": "B-vitamiin",
+      "option3": "C-vitamiin",
+      "option4": "D-vitamiin",
+      "trueAnswer": "A-vitamiin"
+    },
+    {
+      "question": "Mitme aasta pärast toimus koondiste MM-mäng?",
+      "option1": "1902 ",
+      "option2": "1884",
+      "option3": "1930. aasta",
+      "option4": "1963. aasta",
+      "trueAnswer": "1930. aasta"
+    },
+    {
+      "question": "Ta võitis kaks korda järjest maailmameistrivõistlused, kes ta on?",
+      "option1": "Itaalia",
+      "option2": "Saksamaa",
+      "option3": "Brasiilia",
+      "option4": "Inglismaa",
+      "trueAnswer": "Itaalia"
+    },
+    {
+      "question": "Kui palju kummardamisi on mainitud Pühas Koraanis?",
+      "option1": "12",
+      "option2": "13",
+      "option3": "14",
+      "option4": "15",
+      "trueAnswer": "15"
+    },
+    {
+      "question": "Kes avastas esimesena doominomängu?",
+      "option1": "babüloonlased",
+      "option2": "sakslased",
+      "option3": "araablased",
+      "option4": "Jaapanlased",
+      "trueAnswer": "babüloonlased"
+    },
+    {
+      "question": "Nemad on esimesed, kes Kaabast ümber saavad.",
+      "option1": "Inimesed",
+      "option2": "Inglid",
+      "option3": "Jinn",
+      "option4": "Vastust pole",
+      "trueAnswer": "Inglid"
+    },
+    {
+      "question": "Mitu jalga sipelgale?",
+      "option1": "4",
+      "option2": "2",
+      "option3": "6",
+      "option4": "8",
+      "trueAnswer": "6"
+    },
+    {
+      "question": "Mis on esimene Egiptuses ehitatud mošee?",
+      "option1": "Amr Ibn Al-Aasi mošee",
+      "option2": "Muhammad Ali mošee",
+      "option3": "Al-Azhari mošee",
+      "option4": "Al-Husseini mošee",
+      "trueAnswer": "Amr Ibn Al-Aasi mošee"
+    },
+    {
+      "question": "Kui palju hambaid on kassil?",
+      "option1": "30",
+      "option2": "40",
+      "option3": "50",
+      "option4": "60",
+      "trueAnswer": "40"
+    },
+    {
+      "question": "Mis on maailma kiireim loom?",
+      "option1": "Hobune",
+      "option2": "Lõvi",
+      "option3": "Gepard",
+      "option4": "Tiiger",
+      "trueAnswer": "Gepard"
+    },
+    {
+      "question": "Kui palju südameid on kaheksajalal?",
+      "option1": "0",
+      "option2": "1",
+      "option3": "2",
+      "option4": "3",
+      "trueAnswer": "3"
+    },
+    {
+      "question": "Mis on planeedi raskeim loom?",
+      "option1": "Sinine vaal",
+      "option2": "Elevant",
+      "option3": "Haid",
+      "option4": "Tuunikala",
+      "trueAnswer": "Sinine vaal"
+    },
+    {
+      "question": "Kunagi Khudaibiyale alla kirjutanud?",
+      "option1": "aasta 1 AH",
+      "option2": "aasta 3 AH",
+      "option3": "aasta 6 AH",
+      "option4": "aasta 9 AH",
+      "trueAnswer": "aasta 6 AH"
+    },
+    {
+      "question": "Mida tähendab mõiste must kuld?",
+      "option1": "süsinik",
+      "option2": "Surnumere",
+      "option3": "nafta",
+      "option4": "kivisüsi",
+      "trueAnswer": "nafta"
+    },
+    {
+      "question": "Maailmakuulus Egiptuse teadlane, kes võitis Nobeli preemia; ",
+      "option1": "Farouk Zewail",
+      "option2": "Ahmed El-Baz",
+      "option3": "Farouk El-Baz",
+      "option4": "Ahmed Zewail",
+      "trueAnswer": "Ahmed Zewail"
+    },
+    {
+      "question": "Khufu püramiid Gizas on suur püramiid, kui kõrge see on?",
+      "option1": "99 meetrit",
+      "option2": "121 meetrit",
+      "option3": "138 meetrit",
+      "option4": "142 meetrit",
+      "trueAnswer": "138 meetrit"
+    },
+    {
+      "question": "Millises riigis on maailma suurim rahvaarv?",
+      "option1": "Hiina",
+      "option2": "India",
+      "option3": "Malaisia",
+      "option4": "Jaapan",
+      "trueAnswer": "Hiina"
+    },
+    {
+      "question": "See on maailma suurim laht; ",
+      "option1": "Mehhiko laht",
+      "option2": "Bengali laht",
+      "option3": "Araabia laht",
+      "option4": "Pärsia laht",
+      "trueAnswer": "Mehhiko laht"
+    },
+    {
+      "question": "Mis on araabia riik, kus asub Jeruusalemm?",
+      "option1": "Egiptus",
+      "option2": "Saudi Araabia",
+      "option3": "Palestiina",
+      "option4": "Liibanon",
+      "trueAnswer": "Palestiina"
+    },
+    {
+      "question": "teadlane, kes tõestas ja avastas gravitatsioonilise külgetõmbe seaduse; ",
+      "option1": "Addison",
+      "option2": "Newton",
+      "option3": "Marconi",
+      "option4": "Hertz",
+      "trueAnswer": "Newton"
+    },
+    {
+      "question": "Kes on iidsetest aegadest inimeste ema?",
+      "option1": "Mariam",
+      "option2": "Eve",
+      "option3": "ayishah",
+      "option4": "Fatema",
+      "trueAnswer": "Eve"
+    },
+    {
+      "question": "Mis on esimene, mis inimestest luuakse?",
+      "option1": "Adam",
+      "option2": "Ibrahim",
+      "option3": "Noa",
+      "option4": "Ismael",
+      "trueAnswer": "Adam"
+    },
+    {
+      "question": "Mis linn on Türgi pealinn?",
+      "option1": "Istanbul",
+      "option2": "Antalya",
+      "option3": "Ankara",
+      "option4": "Qastamoni",
+      "trueAnswer": "Ankara"
+    },
+    {
+      "question": "Mis on ainus loom, kelle silmad magamise ajal lahti on?",
+      "option1": "lõvi",
+      "option2": "Vaal",
+      "option3": "delfiin",
+      "option4": "Kaamel",
+      "trueAnswer": "delfiin"
+    },
+    {
+      "question": "Millisel loomal on maailma võimsaim mälu?",
+      "option1": "lõvi",
+      "option2": "Vaal",
+      "option3": "delfiin",
+      "option4": "Kaamel",
+      "trueAnswer": "Kaamel"
+    },
+    {
+      "question": "Mis on esimene lind, kes Maale ilmus?",
+      "option1": "vares",
+      "option2": "pistrik",
+      "option3": "Varblane",
+      "option4": "kotkas",
+      "trueAnswer": "vares"
+    },
+    {
+      "question": "On riik, mis käivitas tuumarünnaku Hiroshimale ja Nagasakile, mis riik see siis on?",
+      "option1": "Inglismaa",
+      "option2": "Ameerika Ühendriigid",
+      "option3": "Saksamaa",
+      "option4": "Prantsusmaa",
+      "trueAnswer": "Ameerika Ühendriigid"
+    },
+    {
+      "question": "Millist looma peetakse kogu maailma targemaks selgrootuks?",
+      "option1": "kala",
+      "option2": "Vaal",
+      "option3": "kaheksajalg",
+      "option4": "delfiin",
+      "trueAnswer": "kaheksajalg"
+    },
+    {
+      "question": "Mitu araabia riiki on Aafrika mandril?",
+      "option1": "9",
+      "option2": "12",
+      "option3": "6",
+      "option4": "8",
+      "trueAnswer": "9"
+    },
+    {
+      "question": "Maailma pikim jõgi?",
+      "option1": "Jangtse jõgi",
+      "option2": "Amazonase jõgi",
+      "option3": "Niiluse jõgi",
+      "option4": "Jõge siin ei eksisteeri",
+      "trueAnswer": "Amazonase jõgi"
+    },
+    {
+      "question": "Kõige tugevamad kiviliigid, mis need on?",
+      "option1": "Lubjakivi",
+      "option2": "pärlid",
+      "option3": "teemant",
+      "option4": "kullast",
+      "trueAnswer": "teemant"
+    },
+    {
+      "question": "Millises linnas sündis imaam Ahmed bin Hanbal?",
+      "option1": "Meka",
+      "option2": "Põhja-Aafrika",
+      "option3": "Ida-Euroopa",
+      "option4": "Bagdad",
+      "trueAnswer": "Bagdad"
+    },
+    {
+      "question": "Millisel mandril asub Palestiina riik?",
+      "option1": "Lõuna-Ameerika",
+      "option2": "Euroopa",
+      "option3": "Aasia",
+      "option4": "Aafrika",
+      "trueAnswer": "Aasia"
+    },
+    {
+      "question": "Kiireim mereelukas, mis see on?",
+      "option1": "tuunikala",
+      "option2": "Haid",
+      "option3": "Vaal",
+      "option4": "Merihobune",
+      "trueAnswer": "tuunikala"
+    }
+  ]
+}

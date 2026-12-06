@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_info">एप जानकारी</string>
+    <string name="app_name">क्यामेरा प्रतिबन्ध</string>
+    <string name="apps_using_camera_permission">क्यामेरा अनुमति प्रयोग गर्ने एपहरू</string>
+    <string name="are_you_sure_you_want_exit_app">के तपाइँ निश्चित हुनुहुन्छ कि तपाइँ बाहिर निस्कन चाहनुहुन्छ।</string>
+    <string name="cameras_are_locked">क्यामेराहरू बन्द छन्</string>
+    <string name="cameras_are_unlocked">क्यामेराहरू अनलक छन्</string>
+    <string name="cant_continue_using_app">एप प्रयोग गर्न जारी राख्न सकिँदैन।</string>
+    <string name="chose_any_app">कुनै पनि एप छान्नुहोस्:</string>
+    <string name="device_admin_enabled">धन्यवाद उपकरण प्रशासक सक्रिय छ।</string>
+    <string name="el_qaiser_apps_in_play_store">प्ले स्टोरमा El Qaiser एपहरू</string>
+    <string name="launch_camera_app">क्यामेरा एप सुरु गर्नुहोस्</string>
+    <string name="lock_cameras">क्यामेराहरू लक गर्नुहोस्</string>
+    <string name="no_i_want_to_stay">होइन, म बस्न चाहन्छु</string>
+    <string name="no_prem_desc">माफ गर्नुहोस्, जारी राख्न हामीले एपलाई "उपकरण प्रशासक अनुमति" को रूपमा सेट गर्न आवश्यक छ।</string>
+    <string name="open_App">एप खोल्नुहोस्</string>
+    <string name="package_name">प्याकेज नाम:</string>
+    <string name="rate_app">मूल्याङ्कन एप</string>
+    <string name="share_app">एप साझा गर्नुहोस्</string>
+    <string name="tap_shield_to_lock_or_unlock">लक वा अनलक गर्न शिल्ड ट्याप गर्नुहोस्।</string>
+    <string name="total_apps_count">कुल एपहरू:</string>
+    <string name="uninstall_application">एप अनइन्स्टल गर्नुहोस्</string>
+    <string name="uninstall_desc">यन्त्र प्रशासक अनुमति हटाइयो तपाईं अब एप अनइन्स्टल गर्न सक्नुहुन्छ।</string>
+    <string name="unlock_cameras">क्यामेराहरू अनलक गर्नुहोस्</string>
+    <string name="unsupported_device">तपाईंको उपकरण समर्थित छैन, तर ढुक्क हुनुहोस्, हामीले त्रुटि कथन पठाएका छौं र हामी यसलाई ठीक गर्न काम गरिरहेका छौं। अवस्था बुझ्नु भएकोमा धन्यवाद।</string>
+    <string name="yes">हो</string>
+</resources>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Savez-vous</string>
+    <string name="ask_me_questions_game">Demandez-moi - jeu de questions</string>
+    <string name="chose_any_app">Choisissez une application pour partager le lien</string>
+    <string name="do_you_really_want_out">Voulez-vous vraiment sortir?</string>
+    <string name="downloading">Vous pourrez utiliser l\'application en quelques secondes</string>
+    <string name="exit">Sortir</string>
+    <string name="hello_you_have_20_questions_to_answer_and_for_each_question_you_have_9_seconds_your_score_will_appear_at_the_end_of_the_game">Bonjour, vous avez 20 questions à répondre, et pour chaque question vous disposez de 9 secondes, votre score apparaîtra à la fin du jeu</string>
+    <string name="language">Langue</string>
+    <string name="more_of_our_apps">Plus de nos applications</string>
+    <string name="play_again">Rejouer</string>
+    <string name="rate_app">Application de taux</string>
+    <string name="read_more">Lire la suite</string>
+    <string name="share_app">Partager l\'application</string>
+    <string name="start">Début</string>
+    <string name="the_correct_answer">La bonne réponse :</string>
+    <string name="welcome">Bienvenue</string>
+    <string name="welcome_desc">Bienvenue dans l\'application \"Savez-vous\" Nous préparons tout pour vous. Vous pourrez utiliser l\'application en quelques secondes</string>
+    <string name="you_chose">tu choisis :</string>
+    <string name="you_loved">Tu as aimé</string>
+    <string name="your_score_is">Ton score est</string>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_info">Sovelluksen tiedot</string>
+    <string name="app_name">Kamerakielto</string>
+    <string name="apps_using_camera_permission">Kameran käyttöoikeutta käyttävät sovellukset</string>
+    <string name="are_you_sure_you_want_exit_app">Oletko varma, että haluat poistua.</string>
+    <string name="cameras_are_locked">Kamerat on lukittu</string>
+    <string name="cameras_are_unlocked">Kamerat on avattu</string>
+    <string name="cant_continue_using_app">Sovelluksen käyttöä ei voi jatkaa.</string>
+    <string name="chose_any_app">Valitse mikä tahansa sovellus:</string>
+    <string name="device_admin_enabled">Kiitos, laitteen ylläpitäjä on aktiivinen.</string>
+    <string name="el_qaiser_apps_in_play_store">El Qaiser -sovellukset Play Storessa</string>
+    <string name="launch_camera_app">Käynnistä Kamera-sovellus</string>
+    <string name="lock_cameras">Lukitse kamerat</string>
+    <string name="no_i_want_to_stay">Ei, haluan jäädä</string>
+    <string name="no_prem_desc">Valitettavasti meidän on määritettävä sovellus "laitteen järjestelmänvalvojan oikeudeksi", jotta voimme jatkaa.</string>
+    <string name="open_App">Avaa App</string>
+    <string name="package_name">Paketin nimi :</string>
+    <string name="rate_app">Arvostele sovellus</string>
+    <string name="share_app">Jaa sovellus</string>
+    <string name="tap_shield_to_lock_or_unlock">Lukitse tai avaa lukitus napauttamalla kilpiä.</string>
+    <string name="total_apps_count">Sovellukset yhteensä:</string>
+    <string name="uninstall_application">Poista sovellus</string>
+    <string name="uninstall_desc">Laitteen järjestelmänvalvojan lupa poistettu, voit poistaa sovelluksen nyt.</string>
+    <string name="unlock_cameras">Avaa kamerat</string>
+    <string name="unsupported_device">Laitettasi ei tueta, mutta voit olla varma, lähetimme virheilmoituksen ja pyrimme korjaamaan sen. Kiitos tilanteen ymmärtämisestä.</string>
+    <string name="yes">Joo</string>
+</resources>
